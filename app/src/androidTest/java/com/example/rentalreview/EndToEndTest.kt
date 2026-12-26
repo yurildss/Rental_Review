@@ -147,7 +147,7 @@ class EndToEndTest {
         val dates = fillReview("Flat with a view", "Brazil", "São Paulo", "Campinas", photo = "file:///photos/view.jpg")
         click(hasTestTag("saveReview"))
 
-        waitFor(hasText("Flat with a view"))
+        waitForCard("Flat with a view")
         assertTrue("Newest must come first", top("Flat with a view") < topOrBelow("Older review"))
         val saved = LocalFirebase.reviewTitled("Flat with a view")
         assertEquals(ana, saved["userId"])
@@ -174,7 +174,7 @@ class EndToEndTest {
         click(hasTestTag("addScreen"))
         fillReview("Island cabin", "Aland Islands", "Eckerö", "Eckerö")
         click(hasTestTag("saveReview"))
-        waitFor(hasText("Island cabin"))
+        waitForCard("Island cabin")
 
         click(hasTestTag("searchScreen"))
         pick("Country", "Aland Islands")
@@ -332,12 +332,12 @@ class EndToEndTest {
         fillReview("Beach week", "Brazil", "São Paulo", "Campinas", address = false)
         type("listingEntry", "https://example.com/rooms/1")
         click(hasTestTag("saveReview"))
-        waitFor(hasText("Paste the link of an Airbnb listing"))
+        waitForCard("Paste the link of an Airbnb listing")
         compose.onNodeWithTag("listingEntry").performTextClearance()
         type("listingEntry", "https://www.airbnb.com.br/rooms/123?unique_share_id=abc")
         click(hasTestTag("saveReview"))
 
-        waitFor(hasText("Beach week"))
+        waitForCard("Beach week")
         val saved = LocalFirebase.reviewTitled("Beach week")
         assertEquals("Airbnb", saved["platform"])
         assertEquals("https://www.airbnb.com/rooms/123", saved["listingUrl"])
@@ -468,6 +468,9 @@ class EndToEndTest {
 
     private fun waitFor(matcher: SemanticsMatcher) =
         waitUntil("${matcher.description} is shown") { exists(matcher) }
+
+    /** The title alone would also be found in the form that is still publishing the review. */
+    private fun waitForCard(title: String) = waitFor(hasTestTag("reviewCard") and hasText(title))
 
     private fun waitUntilGone(matcher: SemanticsMatcher) =
         waitUntil("${matcher.description} is gone") { !exists(matcher) }
