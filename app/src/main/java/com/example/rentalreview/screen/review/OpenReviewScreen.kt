@@ -20,6 +20,7 @@ import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -28,10 +29,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.model.airbnbListingUrl
 import com.example.rentalreview.ui.components.AddressLine
 import com.example.rentalreview.ui.components.BackTopBar
 import com.example.rentalreview.ui.components.CommentInput
@@ -42,7 +45,7 @@ import com.example.rentalreview.ui.components.LikeButton
 import com.example.rentalreview.ui.components.LoadingState
 import com.example.rentalreview.ui.components.RatingStars
 import com.example.rentalreview.ui.components.ReviewImages
-import com.example.rentalreview.ui.components.TypeTag
+import com.example.rentalreview.ui.components.TypeTags
 import com.example.rentalreview.ui.components.formatPeriod
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
@@ -144,7 +147,7 @@ private fun ReviewDetails(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     RatingStars(uiState.rating, size = 24.dp)
-                    if (uiState.type.isNotBlank()) TypeTag(uiState.type)
+                    TypeTags(uiState.platform, uiState.type)
                 }
                 AddressLine(uiState.address, maxLines = Int.MAX_VALUE)
                 val period = formatPeriod(uiState.startDate, uiState.endDate)
@@ -163,6 +166,13 @@ private fun ReviewDetails(
                     }
                 }
                 Text(uiState.review, style = MaterialTheme.typography.bodyLarge)
+                // Checked again: what is saved may not come from this app
+                airbnbListingUrl(uiState.listingUrl)?.let { url ->
+                    val uriHandler = LocalUriHandler.current
+                    OutlinedButton(onClick = { runCatching { uriHandler.openUri(url) } }) {
+                        Text("View listing on Airbnb")
+                    }
+                }
             }
         }
         item {

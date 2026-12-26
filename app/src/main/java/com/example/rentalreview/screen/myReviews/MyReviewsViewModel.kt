@@ -103,6 +103,7 @@ class MyReviewsViewModel @Inject constructor(
             rating = rating,
             review = review,
             type = type,
+            platform = platform,
             startDate = startDate,
             endDate = endDate,
             address = address,

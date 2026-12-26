@@ -144,7 +144,7 @@ fun ReviewCard(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 RatingStars(review.rating)
                 Spacer(Modifier.weight(1f))
-                if (review.type.isNotBlank()) TypeTag(review.type)
+                TypeTags(review.platform, review.type)
             }
             Text(
                 review.title,
@@ -237,8 +237,16 @@ fun ReviewImages(urls: List<String>, modifier: Modifier = Modifier) {
     }
 }
 
+/** Where it was booked, when not a regular rental, and the property type. */
 @Composable
-fun TypeTag(type: String) {
+fun TypeTags(platform: String, type: String) {
+    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        listOf(platform, type).filter { it.isNotBlank() }.forEach { TypeTag(it) }
+    }
+}
+
+@Composable
+private fun TypeTag(type: String) {
     Text(
         type,
         style = MaterialTheme.typography.labelMedium,

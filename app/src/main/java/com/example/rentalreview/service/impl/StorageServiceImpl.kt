@@ -102,6 +102,8 @@ class StorageServiceImpl @Inject constructor(
                 mapOf(
                     "title" to review.title,
                     "type" to review.type,
+                    "platform" to review.platform,
+                    "listingUrl" to review.listingUrl,
                     "startDate" to review.startDate,
                     "endDate" to review.endDate,
                     "rating" to review.rating,

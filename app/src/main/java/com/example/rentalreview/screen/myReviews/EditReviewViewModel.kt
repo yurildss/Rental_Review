@@ -79,6 +79,7 @@ class EditReviewViewModel
     fun isFormValid(startDate: java.time.LocalDate?, endDate: java.time.LocalDate?, state: ReviewScreenState): Boolean{
         if(state.title.isEmpty()) return false
         if(state.type.isEmpty()) return false
+        if(!state.isListingValid()) return false
         if(startDate == java.time.LocalDate.now()) return false
         if(endDate == java.time.LocalDate.of(2025, 12, 31)) return false
         if(state.selectedCountryItem == com.example.rentalreview.model.Country("", "", "")) return false
@@ -161,6 +162,14 @@ class EditReviewViewModel
         _uiState.value = _uiState.value.copy(type = type)
     }
 
+    fun onPlatformChanged(platform: String){
+        _uiState.value = _uiState.value.copy(platform = platform)
+    }
+
+    fun onListingUrlChanged(listingUrl: String){
+        _uiState.value = _uiState.value.copy(listingUrl = listingUrl)
+    }
+
     fun onTitleChanged(title: String){
         _uiState.value = _uiState.value.copy(title = title)
     }
@@ -206,8 +215,8 @@ class EditReviewViewModel
     }
 
     fun ReviewScreenState.toAddress() = Address(
-        street = street,
-        number = number,
+        street = if(isAirbnb) "" else street,
+        number = if(isAirbnb) "" else number,
         city = selectedCityItem,
         state = selectedStateItem,
         zip = zip,
@@ -234,6 +243,8 @@ class EditReviewViewModel
                 zip = review.address.zip,
                 selectedCountryItem = review.address.country,
                 type = review.type,
+                platform = review.platform,
+                listingUrl = review.listingUrl,
                 rating = review.rating,
                 review = review.review,
                 userId = review.userId
@@ -266,6 +277,11 @@ class EditReviewViewModel
 
                 if(_uiState.value.type.isEmpty()){
                     SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(!_uiState.value.isListingValid()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Enter the link of an Airbnb listing or leave it empty"))
                     return@launchCatching
                 }
 
@@ -323,6 +339,8 @@ class EditReviewViewModel
                     storageService.updateReview(reviewId = reviewId, review = Review(
                         title = _uiState.value.title,
                         type = _uiState.value.type,
+                        platform = _uiState.value.platform,
+                        listingUrl = _uiState.value.listingToSave(),
                         startDate = _startDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
                         endDate = _endDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
                         rating = _uiState.value.rating,

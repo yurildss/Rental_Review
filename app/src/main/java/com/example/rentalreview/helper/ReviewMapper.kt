@@ -35,6 +35,8 @@ fun DocumentSnapshot.toReview(): Review {
         rating = getLong("rating")?.toInt() ?: 0,
         review = getString("review") ?: "",
         type = getString("type") ?: "",
+        platform = getString("platform") ?: "",
+        listingUrl = getString("listingUrl") ?: "",
         startDate = getString("startDate") ?: "",
         endDate = getString("endDate") ?: "",
         address = addressMap?.toAddress() ?: Address(),

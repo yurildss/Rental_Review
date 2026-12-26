@@ -3,11 +3,13 @@ package com.example.rentalreview.screen.review
 import android.net.Uri
 import com.example.rentalreview.common.SnackbarManager
 import com.example.rentalreview.common.SnackbarMessage
+import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.model.State
+import com.example.rentalreview.model.airbnbListingUrl
 import com.example.rentalreview.network.GeoApiService
 import com.example.rentalreview.network.citiesOf
 import com.example.rentalreview.network.statesOf
@@ -113,6 +115,14 @@ class ReviewScreenViewModel @Inject constructor(
         _uiState.value = _uiState.value.copy(type = type)
     }
 
+    fun onPlatformChanged(platform: String){
+        _uiState.value = _uiState.value.copy(platform = platform)
+    }
+
+    fun onListingUrlChanged(listingUrl: String){
+        _uiState.value = _uiState.value.copy(listingUrl = listingUrl)
+    }
+
     fun onTitleChanged(title: String){
         _uiState.value = _uiState.value.copy(title = title)
     }
@@ -183,6 +193,11 @@ class ReviewScreenViewModel @Inject constructor(
                     return@launchCatching
                 }
 
+                if(!_uiState.value.isListingValid()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Enter the link of an Airbnb listing or leave it empty"))
+                    return@launchCatching
+                }
+
                 if(startDate.value == LocalDate.now()){
                     SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
                     return@launchCatching
@@ -225,6 +240,8 @@ class ReviewScreenViewModel @Inject constructor(
                 reviewRepository.saveReview(Review(
                     title = _uiState.value.title,
                     type = _uiState.value.type,
+                    platform = _uiState.value.platform,
+                    listingUrl = _uiState.value.listingToSave(),
                     startDate = _startDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
                     endDate = _endDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
                     rating = _uiState.value.rating,
@@ -246,8 +263,8 @@ class ReviewScreenViewModel @Inject constructor(
     }
 
     fun ReviewScreenState.toAddress() = Address(
-        street = street,
-        number = number,
+        street = if(isAirbnb) "" else street,
+        number = if(isAirbnb) "" else number,
         city = selectedCityItem,
         state = selectedStateItem,
         zip = zip,
@@ -270,6 +287,8 @@ data class ReviewScreenState(
     val rating: Int = 0,
     val review: String = "",
     val type: String = "",
+    val platform: String = "",
+    val listingUrl: String = "",
     val openDialog: Boolean = false,
     val street: String = "",
     val number: String = "",
@@ -287,7 +306,15 @@ data class ReviewScreenState(
     val listOfCities: List<City> = listOf(),
     val imageGallery: List<Uri> = emptyList(),
     val buttonClick: Boolean = false
-)
+) {
+    /** Reviews are public: for these, the street and number of the host are not asked nor saved. */
+    val isAirbnb get() = platform == AIRBNB
+
+    /** The link is optional. */
+    fun isListingValid() = !isAirbnb || listingUrl.isBlank() || airbnbListingUrl(listingUrl) != null
+
+    fun listingToSave() = if (isAirbnb) airbnbListingUrl(listingUrl).orEmpty() else ""
+}
 
 data class ImageUploadState(
     val imageUrl: String = "",

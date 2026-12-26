@@ -150,13 +150,19 @@ class SearchViewModel @Inject constructor(
                     state.copy(
                         userId = accountService.currentUserId,
                         reviews = reviews.map { it?.toReviewUiState() },
-                        successSearching = true
+                        successSearching = true,
+                        platformFilter = null
                     )
                 }
             } finally {
                 _uiState.update { it.copy(isLoading = false) }
             }
         }
+    }
+
+    /** [platform] null shows everything. */
+    fun onPlatformFilter(platform: String?){
+        _uiState.update { it.copy(platformFilter = platform) }
     }
 
     /**
@@ -223,6 +229,7 @@ class SearchViewModel @Inject constructor(
             rating = rating,
             review = review,
             type = type,
+            platform = platform,
             startDate = startDate,
             endDate = endDate,
             address = address,
@@ -252,6 +259,7 @@ class SearchViewModel @Inject constructor(
  * @property expandedStateOptions Whether the state dropdown is expanded.
  * @property selectedCityItem Currently selected city.
  * @property expandedCityOptions Whether the city dropdown is expanded.
+ * @property platformFilter Only shows reviews of this platform; null shows all.
  */
 data class SearchScreenUiState(
     val userId: String = "",
@@ -267,5 +275,6 @@ data class SearchScreenUiState(
     val selectedCityItem: City = City(0, ""),
     val expandedCityOptions: Boolean = false,
     val successSearching: Boolean = false,
-    val isLoading: Boolean = false
+    val isLoading: Boolean = false,
+    val platformFilter: String? = null
 )

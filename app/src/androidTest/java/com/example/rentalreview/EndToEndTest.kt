@@ -321,6 +321,49 @@ class EndToEndTest {
         assertFalse("The account is gone", exists(hasTestTag("accountScreen")))
     }
 
+    @Test
+    fun airbnbStayHidesTheAddressAndCanBeFiltered() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.addReview("Regular house", "bia", minutesAgo = 5)
+        launchApp()
+        click(hasTestTag("addScreen"))
+        type("streetEntry", "Host's street")
+        click(hasText("Airbnb stay"))
+        fillReview("Beach week", "Brazil", "São Paulo", "Campinas", address = false)
+        type("listingEntry", "https://example.com/rooms/1")
+        click(hasTestTag("saveReview"))
+        waitFor(hasText("Paste the link of an Airbnb listing"))
+        compose.onNodeWithTag("listingEntry").performTextClearance()
+        type("listingEntry", "https://www.airbnb.com.br/rooms/123?unique_share_id=abc")
+        click(hasTestTag("saveReview"))
+
+        waitForCard("Beach week")
+        val saved = LocalFirebase.reviewTitled("Beach week")
+        assertEquals("Airbnb", saved.getString("platform"))
+        assertEquals("https://www.airbnb.com/rooms/123", saved.getString("listingUrl"))
+        assertEquals("", saved.getString("address.street"))
+        assertEquals("", saved.getString("address.number"))
+
+        click(hasTestTag("searchScreen"))
+        pick("Country", "Brazil")
+        pick("State", "São Paulo")
+        pick("City", "Campinas")
+        click(hasTestTag("searchButton"))
+        click(hasText("Regular rentals"))
+        waitUntilGone(hasText("Beach week"))
+        assertTrue(exists(hasText("Regular house")))
+        // First in the filtered list, but second in the whole list
+        click(hasText("Save"))
+        waitForData { LocalFirebase.reviewTitled("Regular house").get("favoriteIdsUsers") == listOf(ana) }
+        assertEquals(emptyList<String>(), LocalFirebase.reviewTitled("Beach week").get("favoriteIdsUsers"))
+        click(hasText("Airbnb stays"))
+        waitFor(hasText("Beach week"))
+        assertFalse(exists(hasText("Regular house")))
+
+        click(hasText("Beach week"))
+        scrollTo(hasText("View listing on Airbnb"))
+    }
+
     // Steps
 
     private fun launchApp() {
@@ -342,7 +385,7 @@ class EndToEndTest {
 
     /** Fills the form and returns the period chosen in the calendar. */
     private fun fillReview(
-        title: String, country: String, state: String, city: String, photo: String? = null
+        title: String, country: String, state: String, city: String, photo: String? = null, address: Boolean = true
     ): Pair<LocalDate, LocalDate> {
         click(hasContentDescription("Rate 5 out of 5"))
         type("titleEntry", title)
@@ -352,8 +395,10 @@ class EndToEndTest {
         pick("Country", country)
         pick("State", state)
         pick("City", city)
-        type("streetEntry", "Rua B")
-        type("numberEntry", "20")
+        if (address) {
+            type("streetEntry", "Rua B")
+            type("numberEntry", "20")
+        }
 
         click(hasTestTag("dateRangeSelector"))
         // The form takes today as "not chosen"

@@ -49,6 +49,8 @@ fun ReviewEditEntryScreen(
             updateReview = viewModel::updateReview,
             onDateRangeSelected = viewModel::onDateRangeSelected,
             onTitleChanged = viewModel::onTitleChanged,
+            onPlatformChanged = viewModel::onPlatformChanged,
+            onListingUrlChanged = viewModel::onListingUrlChanged,
             onStreetChanged = viewModel::onStreetChanged,
             onNumberChanged = viewModel::onNumberChanged,
             onCountrySelected = viewModel::onCountryChanged,
