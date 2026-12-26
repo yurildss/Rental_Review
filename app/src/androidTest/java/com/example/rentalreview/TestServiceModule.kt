@@ -7,9 +7,11 @@ import com.example.rentalreview.network.BundledGeoService
 import com.example.rentalreview.network.GeoApiService
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.AdsService
+import com.example.rentalreview.service.ModerationService
 import com.example.rentalreview.service.StorageService
 import com.example.rentalreview.service.UploadImageService
 import com.example.rentalreview.service.impl.AccountServiceImpl
+import com.example.rentalreview.service.impl.ModerationServiceImpl
 import com.example.rentalreview.service.impl.StorageServiceImpl
 import com.example.rentalreview.service.module.ServiceModule
 import dagger.Binds
@@ -27,6 +29,9 @@ abstract class TestServiceModule {
 
     @Binds
     abstract fun storageService(impl: StorageServiceImpl): StorageService
+
+    @Binds
+    abstract fun moderationService(impl: ModerationServiceImpl): ModerationService
 
     @Binds
     abstract fun geoApiService(impl: BundledGeoService): GeoApiService

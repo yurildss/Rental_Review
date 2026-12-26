@@ -11,5 +11,7 @@
     <string name="sign_up_success">Success sign up!</string>
     <string name="password_reset_sent">Check your email for the link to choose a new password</string>
     <string name="account_deleted">Your account was deleted</string>
+    <string name="report_sent">Thank you. We will review your report</string>
+    <string name="user_blocked">Blocked. You will not see what they publish</string>
     <string name="ad_label">Ad</string>
 </resources>

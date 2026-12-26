@@ -9,15 +9,16 @@ import com.example.rentalreview.network.citiesOf
 import com.example.rentalreview.network.statesOf
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.screen.home.ReviewUiState
+import com.example.rentalreview.screen.home.without
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
 import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
-import javax.inject.Inject
 
 /**
  * ViewModel for the Search screen.
@@ -160,6 +161,8 @@ class SearchViewModel @Inject constructor(
         }
     }
 
+    fun hideBlocked(blocked: Set<String>) = _uiState.update { it.copy(reviews = it.reviews.without(blocked)) }
+
     /** [platform] null shows everything. */
     fun onPlatformFilter(platform: String?){
         _uiState.update { it.copy(platformFilter = platform) }
@@ -237,7 +240,8 @@ class SearchViewModel @Inject constructor(
             comments = comments,
             timestamp = timestamp,
             favoriteIds = favoriteIdsUsers,
-            imageUrl = imageUri
+            imageUrl = imageUri,
+            authorId = userId
         )
     }
 }

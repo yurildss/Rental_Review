@@ -31,6 +31,9 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.screen.ads.adsFor
+import com.example.rentalreview.screen.moderation.ModerationActions
+import com.example.rentalreview.screen.moderation.ModerationDialogs
+import com.example.rentalreview.screen.moderation.ModerationViewModel
 import com.example.rentalreview.screen.perfil.ProfileScreen
 import com.example.rentalreview.screen.review.ReviewEntryScreen
 import com.example.rentalreview.screen.search.SearchScreen
@@ -49,16 +52,19 @@ fun FeedScreen(
     onSettingsClick: () -> Unit,
     onReviewClick: (String) -> Unit,
     navAfterLogOut: () -> Unit,
-    viewModel: FeedScreenViewModel = hiltViewModel()
+    viewModel: FeedScreenViewModel = hiltViewModel(),
+    moderation: ModerationViewModel = hiltViewModel()
 ){
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val ads = adsFor(adSlots(uiState.reviews.size))
 
+    ModerationDialogs(moderation, viewModel::hideBlocked)
     HomeScaffold(uiState.navItems, uiState.selectedItem, viewModel::onNavItemClicked) { page ->
         when(page){
             0 -> FeedContent(
                 uiState = uiState,
                 ads = ads,
+                moderation = moderation,
                 onRefresh = viewModel::getInitialReviews,
                 onLoadNextPage = viewModel::getMoreReviews,
                 onLike = viewModel::likeReview,
@@ -126,6 +132,7 @@ fun HomeScaffold(
 fun FeedContent(
     uiState: FeedScreenUiState,
     ads: List<InlineAd> = emptyList(),
+    moderation: ModerationActions? = null,
     onRefresh: () -> Unit = {},
     onLoadNextPage: () -> Unit = {},
     onLike: (id: String, index: Int) -> Unit = { _, _ -> },
@@ -176,7 +183,8 @@ fun FeedContent(
                 onToggleComments = { onToggleComments(index) },
                 comment = uiState.comment,
                 onCommentChange = onCommentChange,
-                onSendComment = { onSendComment(review.id, index) }
+                onSendComment = { onSendComment(review.id, index) },
+                moderation = moderation
             )
         }
     }

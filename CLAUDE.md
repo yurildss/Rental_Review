@@ -55,6 +55,8 @@ The application id is `com.habitold.app`, which `app/google-services.json` must 
 
 **Airbnb stays** are reviews with `platform = "Airbnb"` (empty for regular rentals and older reviews). Their street and number are never saved, because reviews are public, and `listingUrl` only holds what `airbnbListingUrl()` (`model/Airbnb.kt`) returns. Airbnb's guidelines allow naming it, but not using its logo or suggesting a partnership.
 
+**Reporting and blocking**, which Google Play requires, are in `screen/moderation`: a screen with other people's content places `ModerationDialogs` once and passes the `ModerationViewModel` down as `ModerationActions`. Blocked people are the `blocked` map (id to name) in the user's own profile. `StorageServiceImpl` leaves them out of everything it returns, and `hideBlocked` in each ViewModel hides what was already loaded. Reports go to the `reports` collection, which the app only writes: they are read in the Firebase console.
+
 **Deleting an account** (`SettingsViewModel`) confirms the password, then runs `StorageService.deleteUserData`, then deletes the login. New places that store a user id must be added to `deleteUserData`.
 
 There are two different `ReviewUiState` classes: `screen/home` (shared by all list screens) and `screen/review` (detail screen only). Check the import.

@@ -6,25 +6,29 @@ import com.example.rentalreview.common.SnackbarManager
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.AdsService
+import com.example.rentalreview.service.ModerationService
 import com.example.rentalreview.service.StorageService
 import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
-import javax.inject.Inject
 
 @HiltViewModel
 class SettingsViewModel @Inject constructor(
     private val accountService: AccountService,
     private val storageService: StorageService,
-    private val adsService: AdsService
+    private val adsService: AdsService,
+    private val moderationService: ModerationService
 ) : RentalReviewAppViewModel() {
 
     private val _uiState = MutableStateFlow(SettingsUiState())
     val uiState = _uiState.asStateFlow()
+
+    val blocked = moderationService.blocked
 
     val showAdPrivacy: Boolean
         get() = adsService.privacyOptionsRequired
@@ -38,6 +42,19 @@ class SettingsViewModel @Inject constructor(
             }
             SnackbarManager.showMessage(R.string.password_reset_sent)
         }
+    }
+
+    fun openBlocked() {
+        launchCatching {
+            withContext(Dispatchers.IO) { moderationService.loadBlocked() }
+            _uiState.update { it.copy(showingBlocked = true) }
+        }
+    }
+
+    fun closeBlocked() = _uiState.update { it.copy(showingBlocked = false) }
+
+    fun unblock(userId: String) {
+        launchCatching { withContext(Dispatchers.IO) { moderationService.unblock(userId) } }
     }
 
     fun openDeleteDialog() = _uiState.update { it.copy(confirmingDelete = true) }
@@ -72,5 +89,6 @@ class SettingsViewModel @Inject constructor(
 data class SettingsUiState(
     val confirmingDelete: Boolean = false,
     val password: String = "",
-    val isDeleting: Boolean = false
+    val isDeleting: Boolean = false,
+    val showingBlocked: Boolean = false
 )

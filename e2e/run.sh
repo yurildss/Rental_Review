@@ -44,11 +44,16 @@ trap stop_emulator EXIT
 trap 'exit 130' INT TERM
 
 echo "Waiting for the Android emulator (log: $LOG)"
-for _ in $(seq 180); do
+for second in $(seq 180); do
     kill -0 "$EMULATOR_PID" 2>/dev/null || { cat "$LOG" >&2; exit 1; }
     # The network comes up some seconds after Android, and without it no test reaches Firebase
     [ "$("$ADB" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] &&
         "$ADB" shell ip route get 10.0.2.2 >/dev/null 2>&1 && booted=1 && break
+    # Sometimes the Wi-Fi never connects by itself
+    if ((second % 40 == 0)); then
+        echo "No network yet, restarting the Wi-Fi of the emulator"
+        "$ADB" shell "svc wifi disable; sleep 2; svc wifi enable" >/dev/null 2>&1 || true
+    fi
     sleep 1
 done
 [ "${booted:-}" = 1 ] || { echo "The Android emulator did not start" >&2; exit 1; }
