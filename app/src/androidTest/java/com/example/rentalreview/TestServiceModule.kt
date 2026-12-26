@@ -50,9 +50,13 @@ class FakeUploadImageService @Inject constructor() : UploadImageService {
 }
 
 class FakeAdsService @Inject constructor() : AdsService {
+    companion object {
+        var enabled = true
+    }
+
     override val privacyOptionsRequired = false
 
-    override suspend fun prepare(activity: Activity) = true
+    override suspend fun prepare(activity: Activity) = enabled
 
     override suspend fun loadAd() = InlineAd("Fake ad", "Nothing for sale", "Open", "Tests")
 

@@ -71,6 +71,8 @@ There are two different `ReviewUiState` classes: `screen/home` (shared by all li
 
 Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core library desugaring, so it needs no `@RequiresApi`.
 
+**Store page** (`store/`) has the texts, images and form answers for Google Play. `store/README.md` tells how to take the pictures again when the screens change.
+
 **Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. GitHub Pages publishes it from `master` at https://yurildss.github.io/Rental_Review/, and the app links to it through `common/Website.kt`. `app-ads.txt` only works at the root of a domain. When the app collects, shares or deletes data differently, change these pages in both languages.
 
 ## Known issues
