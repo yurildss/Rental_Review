@@ -550,7 +550,9 @@ class EndToEndTest {
         val searchBox = hasSetTextAction() and hasText("Search")
         waitFor(hasTestTag(option) or searchBox)
         if (exists(searchBox)) compose.onNode(searchBox).performTextInput(option)
-        click(hasTestTag(option), scroll = false)
+        waitFor(hasTestTag(option))
+        // Not a touch: the keyboard may still be moving the list, and the touch would miss the option
+        compose.onNodeWithTag(option).performSemanticsAction(SemanticsActions.OnClick)
         waitUntilGone(hasTestTag(option))
     }
 
