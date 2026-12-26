@@ -8,6 +8,9 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 export ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
+# avdmanager and the emulator do not always agree on the default
+export ANDROID_AVD_HOME="${ANDROID_AVD_HOME:-$HOME/.android/avd}"
+mkdir -p "$ANDROID_AVD_HOME"
 IMAGE="system-images;android-35;google_apis;x86_64"
 AVD=rental_e2e
 PORT=5584
