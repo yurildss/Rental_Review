@@ -1,0 +1,164 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BC	Banská Bystrica
+	104370	Banská Bystrica
+	104371	Banská Štiavnica
+	104376	Brezno
+	104589	Čierny Balog
+	104381	Detva
+	104385	Dudince
+	104388	Fiľakovo
+	104397	Hriňová
+	104398	HrochoťSlovakia
+	104408	Kováčová
+	104415	Kremnica
+	104417	Krupina
+	104426	Lučenec
+	104440	Nová Baňa
+	104527	Poltár
+	104535	Revúca
+	104536	Rimavská Sobota
+	104559	Svätý Anton
+	104562	Tisovec
+	104573	Veľký Krtíš
+	104597	Žarnovica
+	104601	Žiar nad Hronom
+	104585	Zvolen
+BL	Bratislava
+	104374	Bratislava
+	104375	Bratislava - Vajnory
+	104386	Dunajská Lužná
+	104403	Ivanka pri Dunaji
+	104428	Malacky
+	104429	Marianka
+	104434	Modra
+	104524	Pezinok
+	104540	Senec
+	104555	Stupava
+	104560	Svätý Jur
+	104576	Vinosady
+KI	Košice
+	104588	Čierna nad Tisou
+	104382	Dobšiná
+	104392	Gelnica
+	104404	Kavečany
+	104409	Košice
+	104416	Krompachy
+	104431	Medzev
+	104433	Michalovce
+	104435	Moldava nad Bodvou
+	104537	Rožňava
+	104542	Sečovce
+	104547	Sobrance
+	104549	Spišská Nová Ves
+	104554	Strážske
+	104565	Trebišov
+	104575	Vinné
+	104599	Žehra
+NI	Nitra
+	104400	Hurbanovo
+	104406	Kolárovo
+	104407	Komárno
+	104421	Levice
+	104438	Nitra
+	104445	Nové Zámky
+	104591	Šahy
+	104593	Šaľa
+	104595	Štúrovo
+	104596	Šurany
+	104558	Svodín
+	104563	Tlmače
+	104564	Topoľčany
+	104580	Vráble
+	104600	Želiezovce
+	104584	Zlaté Moravce
+PV	Prešov
+	104372	Bardejov
+	104380	Chlmec
+	104393	Giraltovce
+	104399	Humenné
+	104405	Kežmarok
+	104422	Levoča
+	104423	Lipany
+	104590	Ľubica
+	104432	Medzilaborce
+	104442	Nová Lesná
+	104526	Podolínec
+	104528	Poprad
+	104530	Prešov
+	104539	Sabinov
+	104546	Snina
+	104548	Spišská Belá
+	104550	Spišské Podhradie
+	104552	Stará Ľubovňa
+	104594	Štrba
+	104553	Stropkov
+	104556	Svidník
+	104557	Svit
+	104577	Vranov nad Topľou
+	104578	Vrbov
+	104583	Vyšné Ružbachy
+	104582	Vysoké Tatry
+	104598	Ždiar
+TC	Trenčín
+	104379	Bánovce nad Bebravou
+	104373	Bojnice
+	104377	Brezová pod Bradlom
+	104586	Čachtice
+	104384	Dubnica nad Váhom
+	104394	Handlová
+	104402	Ilava
+	104419	Lehota pod Vtáčnikom
+	104436	Myjava
+	104437	Nemšová
+	104441	Nová Dubnica
+	104443	Nováky
+	104444	Nové Mesto nad Váhom
+	104523	Partizánske
+	104529	Považská Bystrica
+	104532	Prievidza
+	104533	Púchov
+	104551	Stará Turá
+	104566	Trenčianske Teplice
+	104567	Trenčín
+TA	Trnava
+	104387	Dunajská Streda
+	104389	Gabčíkovo
+	104390	Galanta
+	104391	Gbely
+	104395	Hlohovec
+	104396	Holíč
+	104420	Leopoldov
+	104525	Piešťany
+	104592	Šamorín
+	104541	Senica
+	104543	Skalica
+	104544	Sládkovičovo
+	104545	Smolenice
+	104568	Trnava
+	104574	Veľký Meder
+	104579	Vrbové
+ZI	Žilina
+	104378	Bytča
+	104587	Čadca
+	104383	Dolný Kubín
+	104401	Hybe
+	104414	Krasňany
+	104418	Kysucké Nové Mesto
+	104424	Liptovský Hrádok
+	104425	Liptovský Mikuláš
+	104427	Lúčky
+	104430	Martin
+	104446	Námestovo
+	104439	Nižná
+	104521	Oravská Lesná
+	104522	Oravský Podzámok
+	104531	Pribylina
+	104534	Rajec
+	104538	Ružomberok
+	104561	Terchová
+	104569	Trstená
+	104571	Turčianske Teplice
+	104570	Turzovka
+	104572	Tvrdošín
+	104581	Vrútky
+	104602	Žilina

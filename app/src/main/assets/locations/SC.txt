@@ -1,0 +1,37 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+02	Anse Boileau
+	102906	Anse Boileau
+03	Anse Etoile
+	160109	Anse Etoile
+05	Anse Royale
+	102907	Anse Royale
+01	Anse-aux-Pins
+04	Au Cap
+06	Baie Lazare
+07	Baie Sainte Anne
+08	Beau Vallon
+	102908	Beau Vallon
+09	Bel Air
+10	Bel Ombre
+	102909	Bel Ombre
+11	Cascade
+	102910	Cascade
+12	Glacis
+13	Grand'Anse Mahé
+14	Grand'Anse Praslin
+26	Ile Perseverance I
+27	Ile Perseverance II
+15	La Digue
+16	La Rivière Anglaise
+	102913	Victoria
+24	Les Mamelles
+17	Mont Buxton
+18	Mont Fleuri
+19	Plaisance
+20	Pointe La Rue
+21	Port Glaud
+	102911	Port Glaud
+25	Roche Caiman
+22	Saint Louis
+23	Takamaka
+	102912	Takamaka

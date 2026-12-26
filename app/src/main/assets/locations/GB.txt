@@ -1,0 +1,3969 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ABE	Aberdeen
+	48168	Aberdeen
+	49125	Cove
+	49204	Cults
+	49369	Dyce
+	50181	Kingswells
+	50588	Milltimber
+	50716	Newmacher
+	50901	Peterculter
+	50953	Port Erroll
+ABD	Aberdeenshire
+	48165	Aberchirder
+	48185	Aboyne
+	48218	Alford
+	48346	Ballater
+	48360	Balmedie
+	48368	Banchory
+	48369	Banff
+	48579	Boddam
+	49187	Cruden Bay
+	49457	Ellon
+	49603	Fraserburgh
+	50028	Huntly
+	50057	Insch
+	50058	Inverbervie
+	50065	Inverurie
+	50113	Kemnay
+	50189	Kintore
+	50257	Laurencekirk
+	50459	Macduff
+	50602	Mintlaw
+	50693	New Pitsligo
+	50735	Newtonhill
+	50808	Oldmeldrum
+	50902	Peterhead
+	50918	Pitmedden
+	50966	Portlethen
+	50972	Portsoy
+	51106	Rosehearty
+	51120	Rothienorman
+	51169	Saint Cyrus
+	51473	Stonehaven
+	51645	Torphins
+	51679	Turriff
+	51843	Westhill
+	51875	Whitehills
+ANS	Angus
+	48266	Arbroath
+	48669	Brechin
+	48868	Carnoustie
+	49587	Forfar
+	49610	Friockheim
+	49941	Hillside
+	50211	Kirriemuir
+	50289	Letham
+	50617	Monifieth
+	50621	Montrose
+	50648	Muirhead
+ANN	Antrim and Newtownabbey
+	48259	Antrim
+	48260	Antrim and Newtownabbey
+	48352	Ballyclare
+	49188	Crumlin
+	49296	Doagh
+	50739	Newtownabbey
+	51030	Randalstown
+	51572	Templepatrick
+AND	Ards and North Down
+	48353	Ballygowan
+	48359	Ballywalter
+	48371	Bangor
+	49081	Comber
+	49302	Donaghadee
+	49751	Greyabbey
+	49975	Holywood
+	50194	Kircubbin
+	50585	Millisle
+	50740	Newtownards
+	50957	Portaferry
+	50958	Portavogie
+AGB	Argyll and Bute
+	48271	Ardrishaig
+	48840	Campbeltown
+	48857	Cardross
+	49361	Dunoon
+	49626	Garelochhead
+	49888	Helensburgh
+	50078	Isle of Islay
+	50074	Isle Of Mull
+	50142	Kilcreggan
+	50378	Lochgilphead
+	50796	Oban
+	50952	Port Bannatyne
+	51072	Rhu
+	51109	Rosneath
+	51119	Rothesay
+	51192	Sandbank
+	51558	Tarbert
+	51634	Tobermory
+ABC	Armagh, Banbridge and Craigavon
+	48277	Armagh
+	48366	Banbridge
+	49139	Craigavon
+	49642	Gilford
+	50099	Keady
+	50468	Magheralin
+	50644	Moy
+	50956	Portadown
+	51034	Rathfriland
+	51553	Tandragee
+	51751	Waringstown
+BDG	Barking and Dagenham
+	48386	Barking
+	48446	Becontree
+	48905	Chadwell Heath
+	49070	Collier Row
+	49219	Dagenham
+BNE	Barnet
+	48397	Barnet
+	49439	Edgware
+	49922	High Barnet
+BNS	Barnsley
+	166593	Barnsley
+	48519	Birdwell
+	48589	Bolton upon Dearne
+	48899	Cawthorne
+	49195	Cudworth
+	49234	Darfield
+	49241	Darton
+	49299	Dodworth
+	49725	Great Houghton
+	49752	Grimethorpe
+	50016	Hoyland Nether
+	50882	Penistone
+	51305	Silkstone
+	51966	Wombwell
+BAS	Bath and North East Somerset
+	48426	Bath
+	48524	Bishop Sutton
+	48838	Cameley
+	48959	Chew Magna
+	49041	Clutton
+	49084	Compton Martin
+	49110	Corston
+	49398	East Harptree
+	50132	Keynsham
+	50546	Mendip
+	50577	Midsomer Norton
+	50862	Paulton
+	50864	Peasedown Saint John
+	50994	Priston
+	50997	Publow
+	51020	Radstock
+	51054	Redlynch
+	51189	Saltford
+	51626	Timsbury
+	51791	Wellow
+BDF	Bedford
+	166594	Bedford
+	48719	Bromham
+	48856	Cardington
+	49017	Clapham
+	49097	Cople
+	49709	Great Barford
+	49817	Harrold
+	50115	Kempston
+	50116	Kempston Hardwick
+	50795	Oakley
+	50929	Podington
+	51089	Riseley
+	51128	Roxton
+	51250	Sharnbrook
+	51407	Stagsden
+	51443	Stevington
+	51444	Stewartby
+	51913	Wilstead
+BFS	Belfast
+	48458	Belfast
+	48867	Carnmoney
+	48884	Castlereagh
+	50097	Jordanstown
+BEX	Bexley
+	48468	Belvedere
+	48490	Bexley
+	49481	Erith
+	51302	Sidcup
+	51788	Welling
+BIR	Birmingham
+	48191	Acocks Green
+	48304	Aston
+	48414	Bartley Green
+	48521	Birmingham
+	48880	Castle Vale
+	49953	Hockley
+	51521	Sutton Coldfield
+	51764	Washwood Heath
+BBD	Blackburn with Darwen
+	48543	Blackburn
+	49243	Darwen
+	49440	Edgworth
+	49794	Hameldon Hill
+BPL	Blackpool
+	48300	Askam in Furness
+	48408	Barrow in Furness
+	48548	Blackpool
+	49228	Dalton in Furness
+	49577	Flookburgh
+	49618	Fylde
+	49697	Grange-over-Sands
+	49728	Great Marton
+	49849	Haverigg
+	50586	Millom
+	51533	Swarthmoor
+	51695	Ulverston
+BGW	Blaenau Gwent
+	48181	Abertillery
+	48740	Brynmawr
+	49215	Cwm
+	49431	Ebbw Vale
+	51661	Tredegar
+	51717	Victoria
+BOL	Bolton
+	48550	Blackrod
+	48587	Bolton
+	49533	Farnworth
+	50003	Horwich
+	50100	Kearsley
+	50330	Little Lever
+	51844	Westhoughton
+BCP	Bournemouth, Christchurch and Poole
+	167869	Bournemouth
+	48713	Broadstone
+	48844	Canford Heath
+	48988	Christchurch
+	50855	Parkstone
+	167870	Poole
+	51917	Wimborne Minster
+BRC	Bracknell Forest
+	48644	Bracknell
+	49184	Crowthorne
+	164727	Sandhurst
+BRD	Bradford
+	48196	Addingham
+	48338	Baildon
+	48515	Bingley
+	166596	Bradford
+	48771	Burley in Wharfedale
+	49199	Cullingworth
+	49263	Denholme
+	49854	Haworth
+	50043	Ilkley
+	50105	Keighley
+	50547	Menston
+	50839	Oxenhope
+	51011	Queensbury
+	51284	Shipley
+	51307	Silsden
+	51437	Steeton
+	51912	Wilsden
+BEN	Brent
+	51798	Wembley
+BGE	Bridgend
+	48177	Aberkenfig
+	48484	Betws
+	48683	Bridgend
+	48901	Cefn Cribwr
+	49060	Coity
+	50465	Maesteg
+	50799	Ogmore Vale
+	50880	Pencoed
+	50936	Pont Rhyd-y-cyff
+	50945	Pontycymer
+	50960	Porthcawl
+	50991	Price Town
+	51009	Pyle
+BNH	Brighton and Hove
+	48695	Brighton
+	48696	Brighton and Hove
+	50011	Hove
+	50924	Plumpton Green
+	50970	Portslade
+	51123	Rottingdean
+	51362	South Nutfield
+BST	Bristol
+	48535	Bishopsworth
+	48703	Bristol
+BRY	Bromley
+	48500	Biggin Hill
+	48979	Chislehurst
+	50818	Orpington
+	51292	Shortlands
+BKM	Buckinghamshire
+	48242	Amersham
+	48243	Amersham on the Hill
+	48305	Aston Clinton
+	48324	Aylesbury
+	48436	Beaconsfield
+	48624	Bourne End
+	48699	Brill
+	48748	Buckingham
+	48909	Chalfont Saint Peter
+	48910	Chalfont St Giles
+	48940	Cheddington
+	48951	Chesham
+	49262	Denham
+	49531	Farnham Royal
+	49638	Gerrards Cross
+	49724	Great Horwood
+	49729	Great Missenden
+	49771	Haddenham
+	49932	High Wycombe
+	50037	Hyde Heath
+	50087	Iver
+	50089	Ivinghoe
+	50324	Little Chalfont
+	50394	Long Crendon
+	50414	Longwick
+	50512	Marlow
+	50730	Newton Longville
+	50920	Pitstone
+	50992	Princes Risborough
+	51231	Seer Green
+	51436	Steeple Claydon
+	51446	Stewkley
+	51466	Stoke Poges
+	51470	Stokenchurch
+	51627	Tingewick
+	51720	Waddesdon
+	51801	Wendover
+	51846	Weston Turville
+	51928	Wing
+	51932	Wingrave
+	51936	Winslow
+BUR	Bury
+	48798	Bury
+	50989	Prestwich
+	51016	Radcliffe
+	51026	Ramsbottom
+	51111	Rossendale
+	51651	Tottington
+	51872	Whitefield
+CAY	Caerphilly
+	48164	Abercarn
+	48182	Abertridwr
+	48384	Bargoed
+	48452	Bedwas
+	48553	Blackwood
+	48813	Caerphilly
+	49189	Crumlin
+	49271	Deri
+	49580	Fochriw
+	49636	Gelligaer
+	49902	Hengoed
+	50343	Llanbradach
+	50460	Machen
+	50675	Nelson
+	50697	New Tredegar
+	50703	Newbridge
+	51075	Rhymney
+	51088	Risca
+	164730	Ystrad Mynach
+CLD	Calderdale
+	48387	Barkisland
+	48692	Brighouse
+	49106	Cornholme
+	49452	Elland
+	49594	Foulridge
+	49784	Halifax
+	49881	Hebden Bridge
+	49974	Holywell Green
+	50432	Luddenden Foot
+	50657	Mytholmroyd
+	51032	Rastrick
+	51087	Ripponden
+	51377	Southowram
+	51384	Sowerby Bridge
+	51636	Todmorden
+	51736	Walsden
+CAM	Cambridgeshire
+	48206	Alconbury
+	48363	Balsham
+	48379	Bar Hill
+	48423	Bassingbourn
+	48576	Bluntisham
+	48621	Bottisham
+	48659	Brampton
+	48743	Buckden
+	48797	Burwell
+	48833	Cambourne
+	48834	Cambridge
+	48835	Cambridgeshire
+	48934	Chatteris
+	49082	Comberton
+	49115	Cottenham
+	49298	Doddington
+	49368	Duxford
+	49376	Earith
+	49429	Eaton Socon
+	49467	Ely
+	49543	Fenstanton
+	49584	Fordham
+	49600	Fowlmere
+	49615	Fulbourn
+	49625	Gamlingay
+	49645	Girton
+	49671	Godmanchester
+	49719	Great Gransden
+	49730	Great Paxton
+	49819	Harston
+	49833	Haslingfield
+	49897	Hemingford Grey
+	49942	Hilton
+	49951	Histon
+	50005	Houghton
+	50026	Huntingdon
+	50083	Isleham
+	50157	Kimbolton
+	50313	Linton
+	50331	Little Paxton
+	50336	Littleport
+	50411	Longstanton
+	50482	Manea
+	50491	March
+	50537	Melbourn
+	50539	Meldreth
+	50671	Needingworth
+	50793	Oakington
+	50820	Orwell
+	50832	Over
+	50852	Papworth Everard
+	51028	Ramsey
+	51174	Saint Neots
+	51204	Sawston
+	51205	Sawtry
+	51338	Soham
+	51341	Somersham
+	51451	Stilton
+	51500	Stretham
+	51534	Swavesey
+	51746	Warboys
+	51768	Waterbeach
+	51883	Whittlesey
+	51884	Whittlesford
+	51903	Wilburton
+	51907	Willingham
+	51916	Wimblington
+	51941	Wisbech
+	51943	Witchford
+	52017	Yaxley
+CMD	Camden
+	48466	Belsize Park
+	48837	Camden Town
+CRF	Cardiff
+	48854	Cardiff
+	50891	Pentyrch
+	51021	Radyr
+CMN	Carmarthenshire
+	48246	Ammanford
+	48784	Burry Port
+	48862	Carmarthen
+	49172	Cross Hands
+	49647	Glanamman
+	50138	Kidwelly
+	50344	Llandeilo
+	50345	Llandovery
+	50348	Llandybie
+	50350	Llanelli
+	50370	Llansteffan
+	50708	Newcastle Emlyn
+	50878	Pencader
+	50942	Pontyates
+	50943	Pontyberem
+	51167	Saint Clears
+	51671	Trimsaran
+	51677	Tumble
+	51684	Tycroes
+	51877	Whitland
+CCG	Causeway Coast and Glens
+	48349	Ballintoy Harbour
+	48351	Ballycastle
+	48354	Ballykelly
+	48356	Ballymoney
+	48358	Ballypatrick
+	48802	Bushmills
+	48885	Castlerock
+	49067	Coleraine
+	49213	Cushendall
+	49354	Dungiven
+	49359	Dunloy
+	49632	Garvagh
+	49655	Glenariff
+	50152	Kilrea
+	50303	Limavady
+	50968	Portrush
+	50973	Portstewart
+CBF	Central Bedfordshire
+	48247	Ampthill
+	48275	Arlesey
+	48417	Barton-le-Clay
+	48501	Biggleswade
+	48575	Blunham
+	48808	Caddington
+	48913	Chalton
+	48962	Chicksands
+	49036	Clifton
+	49039	Clophill
+	49143	Cranfield
+	49363	Dunstable
+	49428	Eaton Bray
+	49496	Eversholt
+	49498	Everton
+	49575	Flitwick
+	49741	Greenfield
+	49809	Harlington
+	49865	Haynes
+	49876	Heath and Reach
+	49906	Henlow
+	49955	Hockliffe
+	50006	Houghton Conquest
+	50034	Husborne Crawley
+	50122	Kensworth
+	50240	Langford
+	50277	Leighton Buzzard
+	50287	Letchworth
+	50300	Lidlington
+	50520	Marston Moretaine
+	50529	Maulden
+	50550	Meppershall
+	50584	Millbrook
+	50977	Potton
+	51003	Pulloxhill
+	51080	Ridgmont
+	51198	Sandy
+	51256	Shefford
+	51281	Shillington
+	51308	Silsoe
+	51419	Stanbridge
+	51481	Stotfold
+	51495	Streatley
+	51574	Tempsford
+	51635	Toddington
+	51650	Totternhoe
+	51848	Westoning
+	51954	Woburn
+CGN	Ceredigion
+	48162	Aberaeron
+	48180	Aberporth
+	48183	Aberystwyth
+	48613	Borth
+	48633	Bow Street
+	48855	Cardigan
+	50233	Lampeter
+	50340	Llanarth
+	50349	Llandysul
+	50365	Llanilar
+	50694	New Quay
+	50885	Penparcau
+	51664	Tregaron
+CHE	Cheshire East
+	48212	Alderley Edge
+	48229	Alsager
+	48316	Audlem
+	48585	Bollington
+	48760	Bunbury
+	48943	Chelford
+	48986	Chorlton
+	49086	Congleton
+	49154	Crewe
+	49289	Disley
+	49679	Goostrey
+	49928	High Legh
+	49964	Holmes Chapel
+	50223	Knutsford
+	50458	Macclesfield
+	50574	Middlewich
+	50608	Mobberley
+	50663	Nantwich
+	50979	Poynton
+	50985	Prestbury
+	51099	Rode Heath
+	51191	Sandbach
+	51845	Weston
+	51911	Wilmslow
+CHW	Cheshire West and Chester
+	48214	Aldford
+	48554	Blacon
+	48956	Chester
+	49194	Cuddington
+	49456	Ellesmere Port
+	49613	Frodsham
+	49761	Guilden Sutton
+	49893	Helsby
+	49982	Hoole
+	50108	Kelsall
+	50175	Kingsley
+	50477	Malpas
+	50564	Mickle Trafford
+	50615	Mollington
+	50639	Mouldsworth
+	50676	Neston
+	50782	Northwich
+	51201	Saughall
+	51561	Tarporley
+	51562	Tarvin
+	51563	Tattenhall
+	51779	Weaverham
+	51905	Willaston
+	51935	Winsford
+KHL	City of Kingston upon Hull
+	50179	Kingston upon Hull
+STH	City of Southampton
+	49792	Hamble-le-Rice
+	153932	Southampton
+	51834	West Wellow
+CLK	Clackmannanshire
+	48222	Alloa
+	48234	Alva
+	49014	Clackmannan
+	49301	Dollar
+	50548	Menstrie
+	51624	Tillicoultry
+	51676	Tullibody
+CWY	Conwy
+	48176	Abergele
+	48485	Betws-y-Coed
+	49078	Colwyn Bay
+	49255	Deganwy
+	50347	Llandudno
+	50353	Llanfairfechan
+	50357	Llangoed
+	50368	Llanrwst
+	50369	Llansantffraid Glan Conwy
+	50884	Penmaenmawr
+CON	Cornwall
+	48583	Bodmin
+	48752	Bude
+	48755	Bugle
+	48826	Callington
+	48832	Camborne
+	48839	Camelford
+	48904	Chacewater
+	49257	Delabole
+	49297	Dobwalls
+	49525	Falmouth
+	49571	Flexbury
+	49597	Four Lanes
+	49599	Fowey
+	49637	Germoe
+	49768	Gunnislake
+	49863	Hayle
+	49894	Helston
+	50239	Landrake
+	50256	Launceston
+	50319	Liskeard
+	50415	Looe
+	50417	Lostwithiel
+	50490	Marazion
+	50562	Mevagissey
+	50641	Mount Hawke
+	50651	Mullion
+	50656	Mylor Bridge
+	50662	Nanpean
+	50724	Newquay
+	50845	Padstow
+	50853	Par
+	50888	Penryn
+	50889	Pensilva
+	50894	Penzance
+	50895	Perranporth
+	50896	Perranwell
+	50934	Polperro
+	50935	Polzeath
+	50961	Porthleven
+	50969	Portscatho
+	50995	Probus
+	51055	Redruth
+	51094	Roche
+	51097	Rock
+	51162	Saint Agnes
+	51168	Saint Columb Major
+	51171	Saint Dennis
+	51177	Saint Stephen
+	51186	Saltash
+	51396	St Austell
+	51398	St Ives
+	51399	St Just
+	51403	St. Day
+	51453	Stithians
+	51628	Tintagel
+	51646	Torpoint
+	51675	Truro
+	51697	Uny Lelant
+	51722	Wadebridge
+COV	Coventry
+	49127	Coventry
+	50125	Keresley
+CRY	Croydon
+	49186	Croydon
+	51006	Purley
+	51351	South Croydon
+	51605	Thornton Heath
+	51835	West Wickham
+CMA	Cumbria
+	48240	Ambleside
+	48262	Appleby-in-Westmorland
+	48303	Aspatria
+	48773	Burneside
+	48859	Carlisle
+	49026	Cleator Moor
+	49052	Cockermouth
+	49207	Cumbria
+	49227	Dalston
+	49250	Dearham
+	49268	Denton Holme
+	49291	Distington
+	49447	Egremont
+	49572	Flimby
+	49612	Frizington
+	50118	Kendal
+	50128	Keswick
+	50199	Kirkby Stephen
+	50524	Maryport
+	50887	Penrith
+	51165	Saint Bees
+	51217	Scotby
+	51224	Seascale
+	51228	Sedbergh
+	51248	Shap
+	51306	Silloth
+	51852	Wetheral
+	51873	Whitehaven
+	51901	Wigton
+	51923	Windermere
+	51987	Workington
+DAL	Darlington
+	48538	Bishopton
+	166598	Darlington
+DEN	Denbighshire
+	48581	Bodelwyddan
+	49259	Denbigh
+	49372	Dyserth
+	49905	Henllan
+	50358	Llangollen
+	50984	Prestatyn
+	51073	Rhuddlan
+	51074	Rhyl
+	51150	Ruthin
+	51164	Saint Asaph
+	51663	Trefnant
+DER	Derby
+	49269	Derby
+	51313	Sinfin
+	51740	Walton
+DBY	Derbyshire
+	48219	Alfreton
+	48287	Ashbourne
+	48306	Aston-on-Trent
+	48339	Bakewell
+	48389	Barlborough
+	48422	Baslow
+	48465	Belper
+	48551	Blackwell
+	48586	Bolsover
+	48612	Borrowash
+	48805	Buxton
+	48916	Chapel en le Frith
+	48958	Chesterfield
+	48969	Chinley
+	49040	Clowne
+	49153	Creswell
+	49167	Cromford
+	49316	Dove Holes
+	49319	Doveridge
+	49329	Dronfield
+	49336	Duffield
+	49491	Etwall
+	49555	Findern
+	49649	Glapwell
+	49662	Glossop
+	49842	Hathersage
+	49862	Hayfield
+	49873	Heage
+	49875	Heanor
+	50042	Ilkeston
+	50141	Kilburn
+	50146	Killamarsh
+	50327	Little Eaton
+	50395	Long Eaton
+	50526	Matlock
+	50538	Melbourne
+	50691	New Mills
+	50911	Pilsley
+	50915	Pinxton
+	51063	Repton
+	51085	Ripley
+	51287	Shirebrook
+	51289	Shirland
+	51367	South Wingfield
+	51434	Staveley
+	51526	Swadlincote
+	51557	Tansley
+	51617	Tibshelf
+	51621	Tideswell
+	51819	West Hallam
+	51857	Whaley Bridge
+	51885	Whitwell
+	51930	Wingerworth
+	51940	Wirksworth
+	52025	Youlgreave
+DRS	Derry City and Strabane
+	48882	Castlederg
+	49203	Culmore
+	49272	Derry
+	49446	Eglinton
+	50389	Londonderry County Borough
+	50741	Newtownstewart
+	51314	Sion Mills
+	51486	Strabane
+DEV	Devon
+	48160	Abbotskerswell
+	48263	Appledore
+	48288	Ashburton
+	48323	Axminster
+	48403	Barnstaple
+	48476	Bere Alston
+	48497	Bideford
+	48531	Bishopsteignton
+	48628	Bovey Tracey
+	48631	Bow
+	48651	Bradninch
+	48666	Braunton
+	48744	Buckfastleigh
+	48753	Budleigh Salterton
+	48908	Chagford
+	48990	Chudleigh
+	48991	Chudleigh Knighton
+	48992	Chulmleigh
+	49079	Colyton
+	49080	Combe Martin
+	49099	Copplestone
+	49151	Crediton
+	49201	Cullompton
+	49240	Dartmouth
+	49247	Dawlish
+	49357	Dunkeswell
+	49503	Exeter
+	49505	Exminster
+	49506	Exmouth
+	49605	Fremington
+	49732	Great Torrington
+	49840	Hatherleigh
+	49879	Heavitree
+	49900	Hemyock
+	49967	Holsworthy
+	49977	Honiton
+	49995	Horrabridge
+	50041	Ilfracombe
+	50066	Ipplepen
+	50090	Ivybridge
+	50124	Kenton
+	50169	Kingsbridge
+	50172	Kingskerswell
+	50176	Kingsteignton
+	50301	Lifton
+	50450	Lympstone
+	50454	Lynton
+	50511	Marldon
+	50609	Modbury
+	50624	Morchard Bishop
+	50630	Moretonhampstead
+	50727	Newton Abbot
+	50729	Newton Ferrers
+	50732	Newton Poppleford
+	50767	North Tawton
+	50772	Northam
+	50800	Okehampton
+	50827	Ottery St Mary
+	50993	Princetown
+	51179	Salcombe
+	51190	Sampford Peverell
+	51303	Sidmouth
+	51312	Silverton
+	51346	South Brent
+	51361	South Molton
+	51432	Starcross
+	51462	Stoke Gabriel
+	51565	Tavistock
+	51568	Teignmouth
+	51633	Tiverton
+	51643	Topsham
+	51649	Totnes
+	51691	Uffculme
+	51799	Wembury
+	51865	Whimple
+	51904	Willand
+	51933	Winkleigh
+	51945	Witheridge
+	51970	Woodbury
+	52019	Yealmpton
+	52020	Yelverton
+DNC	Doncaster
+	48199	Adwick le Street
+	48280	Armthorpe
+	48301	Askern
+	48315	Auckley
+	48396	Barnburgh
+	48432	Bawtry
+	48474	Bentley
+	48841	Campsall
+	48852	Carcroft
+	49089	Conisbrough
+	49303	Doncaster
+	49559	Finningley
+	50195	Kirk Sandall
+	50515	Marr
+	50563	Mexborough
+	50633	Moss
+	50783	Norton
+	51411	Stainforth
+	51596	Thorne
+	51619	Tickhill
+	51724	Wadworth
+DOR	Dorset
+	48211	Alderholt
+	48438	Beaminster
+	48477	Bere Regis
+	48561	Blandford Forum
+	48626	Bourton
+	48630	Bovington Camp
+	48688	Bridport
+	48926	Charlton Marshall
+	48927	Charminster
+	48928	Charmouth
+	48961	Chickerell
+	48966	Child Okeford
+	49105	Corfe Castle
+	49307	Dorchester
+	49421	Easton
+	49547	Ferndown
+	49593	Fortuneswell
+	50445	Lyme Regis
+	50455	Lytchett Matravers
+	50471	Maiden Newton
+	50487	Manston
+	50513	Marnhull
+	50579	Milborne St Andrew
+	50637	Motcombe
+	50833	Overcombe
+	50912	Pimperne
+	50965	Portland
+	51000	Puddletown
+	51244	Shaftesbury
+	51265	Sherborne
+	51280	Shillingstone
+	51400	St Leonards
+	51413	Stalbridge
+	51505	Sturminster Marshall
+	51506	Sturminster Newton
+	51528	Swanage
+	51612	Three Legged Cross
+	51716	Verwood
+	51749	Wareham
+	51856	Weymouth
+	51978	Wool
+	52022	Yetminster
+DUD	Dudley
+	48690	Brierley Hill
+	166599	Dudley
+	49390	East Chevington
+	49782	Halesowen
+	50182	Kingswinford
+	51482	Stourbridge
+DGY	Dumfries and Galloway
+	48255	Annan
+	48817	Cairnryan
+	48878	Castle Douglas
+	49220	Dalbeattie
+	49341	Dumfries
+	49424	Eastriggs
+	49750	Gretna
+	50203	Kirkconnel
+	50204	Kirkcudbright
+	50243	Langholm
+	50376	Locharbriggs
+	50379	Lochmaben
+	50381	Lockerbie
+	50611	Moffat
+	50733	Newton Stewart
+	51199	Sanquhar
+	51488	Stranraer
+	51600	Thornhill
+DND	Dundee
+	49346	Dundee
+DUR	Durham
+	48256	Annfield Plain
+	48395	Barnard Castle
+	48522	Bishop Auckland
+	48523	Bishop Middleham
+	48634	Bowburn
+	48661	Brandon
+	48779	Burnopfield
+	48886	Castleside
+	48957	Chester-le-Street
+	49053	Cockfield
+	49092	Consett
+	49119	Coundon
+	49136	Coxhoe
+	49169	Crook
+	49366	Durham
+	49382	Easington
+	49494	Evenwood
+	49551	Ferryhill
+	49561	Fishburn
+	49620	Gainford
+	49836	Haswell
+	49855	Hawthorn
+	49925	High Etherley
+	50030	Hunwick
+	50107	Kelloe
+	50237	Lanchester
+	50245	Langley Park
+	50422	Low Etherley
+	50654	Murton
+	50728	Newton Aycliffe
+	50870	Pelton
+	50903	Peterlee
+	51160	Sacriston
+	51222	Seaham
+	51229	Sedgefield
+	51267	Sherburn
+	51268	Sherburn Hill
+	51279	Shildon
+	51356	South Hetton
+	51387	Spennymoor
+	51409	Staindrop
+	51424	Stanhope
+	51426	Stanley
+	51433	Startforth
+	51554	Tanfield
+	51601	Thornley
+	51653	Tow Law
+	51669	Trimdon
+	51670	Trimdon Grange
+	51709	Ushaw Moor
+	51813	West Cornforth
+	51830	West Rainton
+	51908	Willington
+	51929	Wingate
+	51950	Witton Gilbert
+	51961	Wolsingham
+EAL	Ealing
+	48193	Acton
+	48674	Brent
+	49742	Greenford
+	50778	Northolt
+	51369	Southall
+EAY	East Ayrshire
+	48312	Auchinleck
+	48892	Catrine
+	49177	Crosshouse
+	49208	Cumnock
+	49223	Dalmellington
+	49225	Dalrymple
+	49242	Darvel
+	49330	Drongan
+	49358	Dunlop
+	49544	Fenwick
+	49624	Galston
+	50150	Kilmarnock
+	50151	Kilmaurs
+	50387	Logan
+	50528	Mauchline
+	50634	Mossblown
+	50649	Muirkirk
+	50687	New Cumnock
+	50719	Newmilns
+	50797	Ochiltree
+	50859	Patna
+	51445	Stewarton
+EDU	East Dunbartonshire
+	48439	Bearsden
+	48526	Bishopbriggs
+	50206	Kirkintilloch
+	50280	Lennoxtown
+	50281	Lenzie
+	50590	Milngavie
+	50594	Milton of Campsie
+	51648	Torrance
+	51681	Twechar
+ELN	East Lothian
+	48178	Aberlady
+	48220	Allanton
+	49051	Cockenzie
+	49343	Dunbar
+	49403	East Linton
+	49766	Gullane
+	49772	Haddington
+	50408	Longniddry
+	50462	Macmerry
+	50655	Musselburgh
+	50749	North Berwick
+	50816	Ormiston
+	50879	Pencaitland
+	50988	Prestonpans
+	51659	Tranent
+ERW	East Renfrewshire
+	48407	Barrhead
+	48800	Busby
+	49020	Clarkston
+	49374	Eaglesham
+	49639	Giffnock
+	50673	Neilston
+	50731	Newton Mearns
+	51602	Thornliebank
+	51769	Waterfoot
+ERY	East Riding of Yorkshire
+	48202	Airmyn
+	48208	Aldbrough
+	48392	Barmby on the Marsh
+	48454	Beeford
+	48470	Bempton
+	48486	Beverley
+	48660	Brandesburton
+	48687	Bridlington
+	48727	Brough
+	48742	Bubwith
+	48787	Burstwick
+	48791	Burton Pidsea
+	48949	Cherry Burton
+	49326	Driffield
+	49360	Dunnington
+	49364	Dunswell
+	49425	Eastrington
+	49453	Ellerker
+	49454	Ellerton
+	49490	Etton
+	49567	Flamborough
+	49616	Full Sutton
+	49640	Gilberdyke
+	49677	Goole
+	49866	Hayton
+	49886	Hedon
+	49963	Hollym
+	49994	Hornsea
+	50004	Hotham
+	50013	Howden
+	50131	Keyingham
+	50144	Kilham
+	50266	Leconfield
+	50293	Leven
+	50332	Little Weighton
+	50383	Lockington
+	50437	Lund
+	50505	Market Weighton
+	50658	Nafferton
+	50750	North Cave
+	50755	North Ferriby
+	50760	North Newbald
+	50828	Ottringham
+	50860	Patrington
+	50928	Pocklington
+	50932	Pollington
+	51040	Rawcliffe
+	51105	Roos
+	51208	Scalby
+	51322	Skelton
+	51323	Skidby
+	51325	Skipsea
+	51335	Snaith
+	51347	South Cave
+	51394	Sproatley
+	51418	Stamford Bridge
+	51525	Sutton upon Derwent
+	51599	Thorngumbald
+	51620	Tickton
+	51694	Ulrome
+	51731	Walkington
+	51854	Wetwang
+	51902	Wilberfoss
+	51946	Withernsea
+	51958	Wold Newton
+ESX	East Sussex
+	48431	Battle
+	48489	Bexhill-on-Sea
+	48582	Bodle Street
+	48796	Burwash
+	48804	Buxted
+	48829	Camber
+	49181	Crowborough
+	49294	Ditchling
+	49416	Eastbourne
+	49519	Fairlight
+	49573	Flimwell
+	49586	Forest Row
+	49611	Friston
+	49757	Groombridge
+	49779	Hailsham
+	49835	Hastings
+	49877	Heathfield
+	49912	Herstmonceux
+	49987	Horam
+	50294	Lewes
+	50713	Newhaven
+	50714	Newick
+	50743	Ninfield
+	50776	Northiam
+	50863	Peacehaven
+	50906	Pevensey
+	50907	Pevensey Bay
+	51082	Ringmer
+	51092	Robertsbridge
+	51153	Rye
+	51172	Saint Leonards-on-Sea
+	51221	Seaford
+	51349	South Chailey
+	51618	Ticehurst
+	51655	Town Row
+	51689	Uckfield
+	51723	Wadhurst
+	51921	Winchelsea Beach
+	51952	Wivelsfield Green
+EDH	Edinburgh
+	48343	Balerno
+	49069	Colinton
+	49211	Currie
+	49441	Edinburgh
+	50208	Kirkliston
+	50702	Newbridge
+	51012	Queensferry
+	51035	Ratho
+	51871	Whitecraig
+ENF	Enfield
+	49476	Enfield Town
+	49775	Hadley Wood
+ENG	England
+ESS	Essex
+	48187	Abridge
+	48227	Alresford
+	48231	Althorne
+	48420	Basildon
+	48492	Bicknacre
+	48503	Billericay
+	48541	Black Notley
+	48596	Boreham
+	48639	Boxted
+	48653	Braintree
+	48677	Brentwood
+	48694	Brightlingsea
+	48746	Buckhurst Hill
+	48764	Bures Saint Mary
+	48775	Burnham-on-Crouch
+	48843	Canewdon
+	48847	Canvey Island
+	48879	Castle Hedingham
+	48944	Chelmsford
+	48964	Chigwell
+	48974	Chipping Ongar
+	49016	Clacton-on-Sea
+	49059	Coggeshall
+	49061	Colchester
+	49063	Cold Norton
+	49229	Danbury
+	49253	Dedham
+	49318	Dovercourt
+	49379	Earls Colne
+	49448	Eight Ash Green
+	49459	Elmstead Market
+	49461	Elsenham
+	49478	Epping
+	49609	Frinton-on-Sea
+	49686	Gosfield
+	49708	Great Bardfield
+	49712	Great Bentley
+	49714	Great Chesterford
+	49715	Great Dunmow
+	49723	Great Horkesley
+	49726	Great Leighs
+	49733	Great Wakering
+	49737	Great Yeldham
+	49773	Hadleigh
+	49789	Halstead
+	49810	Harlow
+	49830	Harwich
+	49838	Hatfield Heath
+	49839	Hatfield Peverel
+	49929	High Ongar
+	50050	Ingatestone
+	50054	Ingrave
+	50111	Kelvedon
+	50112	Kelvedon Hatch
+	50262	Layer de la Haye
+	50325	Little Clacton
+	50326	Little Dunmow
+	50328	Little Hallingbury
+	50475	Maldon
+	50484	Manningtree
+	50508	Marks Tey
+	50605	Mistley
+	50919	Pitsea
+	51043	Rayleigh
+	51044	Rayne
+	51096	Rochford
+	51125	Rowhedge
+	51133	Roydon
+	51161	Saffron Walden
+	51300	Sible Hedingham
+	51309	Silver End
+	51345	South Benfleet
+	51376	Southminster
+	51435	Steeple Bumpstead
+	51454	Stock
+	51548	Takeley
+	51587	Thaxted
+	51592	Theydon Bois
+	51609	Thorpe le Soken
+	51631	Tiptree
+	51638	Tollesbury
+	51639	Tolleshunt Knights
+	51738	Waltham Abbey
+	51742	Walton-on-the-Naze
+	51805	West Bergholt
+	51828	West Mersea
+	51891	Wickford
+	51893	Wickham Bishops
+	51944	Witham
+	51953	Wivenhoe
+	52000	Writtle
+FAL	Falkirk
+	48203	Airth
+	48374	Banknock
+	48641	Bo’ness
+	48591	Bonnybridge
+	48697	Brightons
+	48871	Carron
+	48872	Carronshore
+	49265	Denny
+	49266	Dennyloanhead
+	49356	Dunipace
+	49698	Grangemouth
+	49743	Greenhill
+	49786	Hallglen
+	49871	Head of Muir
+	50248	Larbert
+	50258	Laurieston
+	50463	Maddiston
+	50933	Polmont
+	51050	Redding
+	51051	Reddingmuirhead
+	51276	Shieldhill
+	51328	Slamannan
+	51438	Stenhousemuir
+	51850	Westquarter
+FMO	Fermanagh and Omagh
+	48347	Ballinamallard
+	49328	Dromore
+	49477	Enniskillen
+	49560	Fintona
+	50073	Irvinestown
+	50320	Lisnaskea
+	50811	Omagh
+FIF	Fife
+	48171	Aberdour
+	48258	Anstruther
+	48314	Auchtermuchty
+	48348	Ballingry
+	48361	Balmullo
+	48745	Buckhaven
+	48780	Burntisland
+	48816	Cairneyhill
+	48853	Cardenden
+	49046	Coaltown of Balgonie
+	49130	Cowdenbeath
+	49140	Crail
+	49174	Crossford
+	49176	Crossgates
+	49209	Cupar
+	49221	Dalgety Bay
+	49352	Dunfermline
+	49413	East Wemyss
+	49522	Falkland
+	49607	Freuchie
+	49660	Glenrothes
+	49931	High Valleyfield
+	50062	Inverkeithing
+	50110	Kelty
+	50121	Kennoway
+	50159	Kincardine
+	50163	Kinghorn
+	50164	Kinglassie
+	50173	Kingskettle
+	50202	Kirkcaldy
+	50226	Ladybank
+	50285	Leslie
+	50291	Leuchars
+	50292	Leven
+	50304	Limekilns
+	50377	Lochgelly
+	50438	Lundin Links
+	50507	Markinch
+	50558	Methil
+	50704	Newburgh
+	50723	Newport-on-Tay
+	50762	North Queensferry
+	50794	Oakley
+	50921	Pittenweem
+	51114	Rosyth
+	51163	Saint Andrews
+	51173	Saint Monans
+	51183	Saline
+	51566	Tayport
+	51603	Thornton
+	51656	Townhill
+	51926	Windygates
+FLN	Flintshire
+	48335	Bagillt
+	48730	Broughton
+	48750	Buckley
+	48810	Caergwrle
+	49254	Deeside
+	166597	Ewloe
+	49574	Flint
+	49740	Greenfield
+	49756	Gronant
+	49850	Hawarden
+	49973	Holywell
+	49983	Hope
+	50273	Leeswood
+	50614	Mold
+	50636	Mostyn
+	50779	Northop
+	50892	Penyffordd
+	51668	Treuddyn
+GAT	Gateshead
+	48563	Blaydon-on-Tyne
+	48983	Chopwell
+	49539	Felling
+	166600	Gateshead
+	50231	Lamesley
+	51126	Rowlands Gill
+	51864	Whickham
+GLG	Glasgow
+	48864	Carmunnock
+	49650	Glasgow
+	50681	Netherlee
+GLS	Gloucestershire
+	48319	Avening
+	48405	Barnwood
+	48478	Berkeley
+	48527	Bishops Cleeve
+	48572	Blockley
+	48627	Bourton on the Water
+	48668	Bream
+	48700	Brimscombe
+	48911	Chalford
+	48925	Charlton Kings
+	48947	Cheltenham
+	48972	Chipping Campden
+	48996	Churchdown
+	48999	Cinderford
+	49000	Cirencester
+	49049	Coates
+	49066	Coleford
+	49108	Corse
+	49306	Donnington
+	49333	Drybrook
+	49367	Dursley
+	49418	Eastington
+	49516	Fairford
+	49602	Frampton on Severn
+	49663	Gloucester
+	50027	Huntley
+	50265	Lechlade
+	50405	Longhope
+	50441	Lydbrook
+	50444	Lydney
+	50565	Mickleton
+	50597	Minchinhampton
+	50607	Mitcheldean
+	50629	Moreton in Marsh
+	50660	Nailsworth
+	50712	Newent
+	50777	Northleach
+	50847	Painswick
+	51137	Ruardean
+	51251	Sharpness
+	51299	Shurdington
+	51348	South Cerney
+	51474	Stonehouse
+	51484	Stow on the Wold
+	51494	Stratton
+	51503	Stroud
+	51580	Tetbury
+	51582	Tewkesbury
+	51841	Westfield
+	51920	Winchcombe
+	51993	Wotton-under-Edge
+GRE	Greenwich
+	48157	Abbey Wood
+GWN	Gwynedd
+	48340	Bala
+	48370	Bangor
+	48393	Barmouth
+	48481	Bethesda
+	48556	Blaenau-Ffestiniog
+	48812	Caernarfon
+	49093	Conwy
+	49156	Criccieth
+	49256	Deiniolen
+	49300	Dolgellau
+	49370	Dyffryn Ardudwy
+	49807	Harlech
+	50341	Llanbedr
+	50342	Llanberis
+	50367	Llanrug
+	50672	Nefyn
+	50886	Penrhyndeudraeth
+	50893	Penygroes
+	50962	Porthmadog
+	51008	Pwllheli
+	51549	Tal-y-bont
+	51551	Talysarn
+	51660	Trawsfynydd
+	51665	Tregarth
+	51688	Tywyn
+	52008	Y Felinheli
+HCK	Hackney
+HAL	Halton
+	48230	Alston
+	49233	Daresbury
+	49790	Halton
+	51144	Runcorn
+	51897	Widnes
+HMF	Hammersmith and Fulham
+HAM	Hampshire
+	48161	Abbotts Ann
+	48213	Aldershot
+	48232	Alton
+	48249	Andover
+	48252	Anna Valley
+	48421	Basingstoke
+	48530	Bishops Waltham
+	48532	Bishopstoke
+	48595	Bordon
+	48619	Botley
+	48658	Bramley
+	48662	Bransgore
+	48716	Brockenhurst
+	48770	Burley
+	48786	Bursledon
+	48809	Cadnam
+	49064	Colden Common
+	49083	Compton
+	49135	Cowplain
+	49168	Crondall
+	49264	Denmead
+	49392	East Dean
+	49419	Eastleigh
+	49474	Emsworth
+	49497	Eversley
+	49526	Fareham
+	49528	Farnborough
+	49569	Fleet
+	49585	Fordingbridge
+	49598	Four Marks
+	49688	Gosport
+	49825	Hartley Wintney
+	49846	Havant
+	49864	Hayling Island
+	49885	Hedge End
+	49935	Highclere
+	50038	Hythe
+	50168	Kings Worthy
+	50171	Kingsclere
+	50269	Lee-on-the-Solent
+	50316	Liphook
+	50321	Liss
+	50400	Long Sutton
+	50447	Lymington
+	50451	Lyndhurst
+	50494	Marchwood
+	50583	Milford on Sea
+	50683	Netley
+	50685	New Alresford
+	50692	New Milton
+	50748	North Baddesley
+	50798	Odiham
+	50801	Old Basing
+	50835	Overton
+	50904	Petersfield
+	51084	Ringwood
+	51103	Romsey
+	51266	Sherborne St John
+	51530	Swanmore
+	51535	Sway
+	51544	Tadley
+	51652	Totton
+	51772	Waterlooville
+	51816	West End
+	51892	Wickham
+	51922	Winchester
+	52015	Yateley
+HRY	Haringey
+	49180	Crouch End
+	49815	Harringay
+HRW	Harrow
+	49744	Greenhill
+	49818	Harrow on the Hill
+	50914	Pinner
+	51427	Stanmore
+HPL	Hartlepool
+	49466	Elwick
+	49739	Greatham
+	166601	Hartlepool
+HAV	Havering
+	49144	Cranham
+	49458	Elm Park
+	49811	Harold Wood
+	49991	Hornchurch
+	51101	Romford
+	51699	Upminster
+HEF	Herefordshire
+	48464	Belmont
+	48722	Bromyard
+	49150	Credenhill
+	49313	Dorstone
+	49502	Ewyas Harold
+	49908	Hereford
+	50174	Kingsland
+	50267	Ledbury
+	50282	Leominster
+	50413	Longtown
+	50435	Lugwardine
+	50814	Orleton
+	51110	Ross on Wye
+	51804	Weobley
+	51899	Wigmore
+HRT	Hertfordshire
+	48159	Abbots Langley
+	48299	Ashwell
+	48342	Baldock
+	48479	Berkhamsted
+	48529	Bishops Stortford
+	48597	Borehamwood
+	48629	Bovingdon
+	48733	Broxbourne
+	48762	Buntingford
+	48801	Bushey
+	48954	Cheshunt
+	48985	Chorleywood
+	49055	Codicote
+	49196	Cuffley
+	49245	Datchworth
+	49463	Elstree
+	49706	Great Amwell
+	49812	Harpenden
+	49837	Hatfield
+	49895	Hemel Hempstead
+	49913	Hertford
+	49952	Hitchin
+	49957	Hoddesdon
+	50158	Kimpton
+	50166	Kings Langley
+	50218	Knebworth
+	50288	Letchworth Garden City
+	50323	Little Amwell
+	50489	Maple Cross
+	50509	Markyate
+	50645	Much Hadham
+	50802	Old Harlow
+	50916	Pirton
+	50975	Potters Bar
+	50998	Puckeridge
+	51018	Radlett
+	51046	Redbourn
+	51079	Rickmansworth
+	51134	Royston
+	51203	Sawbridgeworth
+	51258	Shenley
+	51395	St Albans
+	51429	Stansted Mountfitchet
+	51440	Stevenage
+	51672	Tring
+	51730	Walkern
+	51739	Waltham Cross
+	51748	Ware
+	51773	Watford
+	51778	Watton at Stone
+	51795	Welwyn
+	51796	Welwyn Garden City
+	51860	Wheathampstead
+HLD	Highland
+	48225	Alness
+	48268	Ardersier
+	48320	Aviemore
+	48345	Balintore
+	48440	Beauly
+	48724	Brora
+	48848	Caol
+	49091	Conon Bridge
+	49200	Culloden
+	49286	Dingwall
+	49310	Dornoch
+	49332	Drumnadrochit
+	49493	Evanton
+	49590	Fort William
+	49592	Fortrose
+	49675	Golspie
+	49700	Grantown on Spey
+	49785	Halkirk
+	50060	Invergordon
+	50064	Inverness
+	50185	Kingussie
+	50523	Maryburgh
+	50595	Milton of Leys
+	50647	Muir of Ord
+	50661	Nairn
+	50736	Newtonmore
+	50967	Portree
+	51334	Smithton
+	51493	Strathpeffer
+	51547	Tain
+	51615	Thurso
+	51693	Ullapool
+	51890	Wick
+HIL	Hillingdon
+	49806	Harefield
+	49861	Hayes
+	50088	Iver Heath
+	51143	Ruislip
+	163986	Uxbridge
+	51814	West Drayton
+HNS	Hounslow
+	48676	Brentford
+	49540	Feltham
+	50009	Hounslow
+	50085	Isleworth
+IVC	Inverclyde
+	49692	Gourock
+	49747	Greenock
+	50063	Inverkip
+	50076	Isle of Bute
+	50149	Kilmacolm
+	50954	Port Glasgow
+	51800	Wemyss Bay
+AGY	Isle of Anglesey
+	48245	Amlwch
+	48250	Anglesey
+	48441	Beaumaris
+	48472	Benllech
+	48580	Bodedern
+	48902	Cemaes Bay
+	49619	Gaerwen
+	49971	Holyhead
+	50351	Llanerchymedd
+	50354	Llanfairpwllgwyngyll
+	50356	Llangefni
+	50545	Menai Bridge
+	50610	Moelfre
+	51071	Rhosneigr
+	51714	Valley
+IOW	Isle of Wight
+	48469	Bembridge
+	48649	Brading
+	48693	Brighstone
+	49131	Cowes
+	49391	East Cowes
+	49606	Freshwater
+	49672	Godshill
+	50711	Newchurch
+	50721	Newport
+	50744	Niton
+	51152	Ryde
+	51194	Sandown
+	51227	Seaview
+	51246	Shalfleet
+	51247	Shanklin
+	51404	St. Helens
+	51715	Ventnor
+	52012	Yarmouth
+IOS	Isles of Scilly
+	50019	Hugh Town
+	50084	St Mary's Isles of Scilly
+ISL	Islington
+	48267	Archway
+	48380	Barbican
+	48401	Barnsbury
+	49032	Clerkenwell
+	49962	Holloway
+	50086	Islington
+KEC	Kensington and Chelsea
+	48946	Chelsea
+	49738	Greater London
+KEN	Kent
+	48286	Ash
+	48290	Ashford
+	48325	Aylesford
+	48326	Aylesham
+	48385	Barham
+	48494	Biddenden
+	48516	Birchington-on-Sea
+	48565	Blean
+	48598	Borough Green
+	48673	Brenchley
+	48679	Bridge
+	48712	Broadstairs
+	48769	Burham
+	48846	Canterbury
+	48851	Capel le Ferne
+	48922	Charing
+	48929	Chartham
+	49142	Cranbrook
+	49232	Darenth
+	49239	Dartford
+	49248	Deal
+	49317	Dover
+	49371	Dymchurch
+	49407	East Peckham
+	49417	Eastchurch
+	49426	Eastry
+	49436	Edenbridge
+	49511	Eynsford
+	49513	Eythorne
+	49535	Faversham
+	49565	Five Oak Green
+	49581	Folkestone
+	49691	Goudhurst
+	49703	Gravesend
+	49745	Greenhithe
+	49776	Hadlow
+	49814	Harrietsham
+	49824	Hartley
+	49852	Hawkhurst
+	49853	Hawkinge
+	49872	Headcorn
+	49911	Herne Bay
+	49926	High Halden
+	49999	Horsmonden
+	50002	Horton Kirby
+	50091	Iwade
+	50117	Kemsing
+	50120	Kennington
+	50165	Kings Hill
+	50228	Lamberhurst
+	50279	Lenham
+	50297	Leysdown-on-Sea
+	50334	Littlebourne
+	50403	Longfield
+	50427	Lower Halstow
+	50442	Lydd
+	50446	Lyminge
+	50449	Lympne
+	50474	Maidstone
+	50495	Marden
+	50496	Margate
+	50549	Meopham
+	50695	New Romney
+	50715	Newington
+	50823	Otford
+	50843	Paddock Wood
+	50874	Pembury
+	51010	Queenborough
+	51029	Ramsgate
+	51102	Romney Marsh
+	51131	Royal Tunbridge Wells
+	51147	Rusthall
+	51176	Saint Peters
+	51196	Sandwich
+	51240	Sevenoaks
+	51242	Shadoxhurst
+	51254	Sheerness
+	51260	Shepherdswell
+	51316	Sissinghurst
+	51317	Sittingbourne
+	51337	Snodland
+	51386	Speldhurst
+	51402	St Mary's Bay
+	51431	Staplehurst
+	51507	Sturry
+	51513	Sundridge
+	51529	Swanley
+	51531	Swanscombe
+	51556	Tankerton
+	51577	Tenterden
+	51583	Teynham
+	51640	Tonbridge
+	51698	Upchurch
+	51770	Wateringbury
+	51823	West Kingsdown
+	51827	West Malling
+	51840	Westerham
+	51842	Westgate on Sea
+	51880	Whitstable
+	51931	Wingham
+	51971	Woodchurch
+	51983	Wootton
+	51994	Wouldham
+	52001	Wrotham
+	52005	Wye
+	52009	Yalding
+KTT	Kingston upon Thames
+	48955	Chessington
+	49295	Ditton Hill
+	49979	Hook
+	50180	Kingston upon Thames
+	50689	New Malden
+	51514	Surbiton
+	51985	Worcester Park
+KIR	Kirklees
+	48429	Batley
+	48547	Blackmoorfoot
+	49023	Clayton West
+	49027	Cleckheaton
+	49261	Denby Dale
+	49279	Dewsbury
+	49471	Emley
+	49576	Flockton
+	49883	Heckmondwike
+	49965	Holmfirth
+	50018	Huddersfield
+	50196	Kirkburton
+	50312	Linthwaite
+	50338	Liversedge
+	50516	Marsden
+	50542	Meltham
+	50543	Meltham Mills
+	50603	Mirfield
+	51257	Shelley
+	51261	Shepley
+KWL	Knowsley
+	50035	Huyton
+	50197	Kirkby
+	50983	Prescot
+LBH	Lambeth
+	50229	Lambeth
+LAN	Lancashire
+	48188	Accrington
+	48198	Adlington
+	48265	Appley Bridge
+	48282	Arnside
+	48332	Bacup
+	48375	Banks
+	48400	Barnoldswick
+	48412	Barrowford
+	48433	Bay Horse
+	48509	Billington
+	48588	Bolton le Sands
+	48689	Brierfield
+	48702	Brinscall
+	48778	Burnley
+	48785	Burscough
+	48865	Carnforth
+	48891	Caton
+	48893	Catterall
+	48932	Chatburn
+	48984	Chorley
+	48993	Church
+	49024	Clayton le Moors
+	49025	Clayton-le-Woods
+	49034	Cleveleys
+	49037	Clitheroe
+	49074	Colne
+	49100	Coppull
+	49179	Croston
+	49375	Earby
+	49434	Eccleston
+	49437	Edenfield
+	49464	Elswick
+	49492	Euxton
+	49570	Fleetwood
+	49604	Freckleton
+	49623	Galgate
+	49630	Garstang
+	49678	Goosnargh
+	49716	Great Eccleston
+	49721	Great Harwood
+	49802	Hapton
+	49832	Haslingden
+	49919	Heysham
+	50198	Kirkby Lonsdale
+	50205	Kirkham
+	50236	Lancaster
+	50242	Langho
+	50296	Leyland
+	50409	Longridge
+	50456	Lytham St Annes
+	50592	Milnthorpe
+	50627	Morecambe
+	50674	Nelson
+	50817	Ormskirk
+	50844	Padiham
+	50854	Parbold
+	50978	Poulton-le-Fylde
+	50981	Preesall
+	50987	Preston
+	51042	Rawtenstall
+	51090	Rishton
+	51140	Rufford
+	51159	Sabden
+	51310	Silverdale
+	51320	Skelmersdale
+	51560	Tarleton
+	51606	Thornton-Cleveleys
+	51759	Warton
+	51858	Whalley
+	51886	Whitworth
+	51997	Wrea Green
+LDS	Leeds
+	48174	Aberford
+	48382	Bardsey
+	48616	Boston Spa
+	48656	Bramham
+	48657	Bramhope
+	48914	Chapel Allerton
+	49072	Collingham
+	49400	East Keswick
+	49627	Garforth
+	49765	Guiseley
+	49959	Holbeck
+	49997	Horsforth
+	50191	Kippax
+	50270	Leeds
+	50385	Lofthouse
+	50631	Morley
+	50824	Otley
+	50948	Pool
+	51001	Pudsey
+	51211	Scarcroft
+	51213	Scholes
+	51243	Shadwell
+	51536	Swillington
+	51597	Thorner
+	51607	Thorp Arch
+	51853	Wetherby
+	52018	Yeadon
+LCE	Leicester
+	50274	Leicester
+LEC	Leicestershire
+	48257	Anstey
+	48285	Asfordby
+	48289	Ashby-de-la-Zouch
+	48337	Bagworth
+	48391	Barlestone
+	48410	Barrow upon Soar
+	48540	Blaby
+	48620	Bottesford
+	164728	Braunstone
+	48731	Broughton Astley
+	48792	Burton on the Wolds
+	48877	Castle Donington
+	49047	Coalville
+	49111	Cosby
+	49120	Countesthorpe
+	49163	Croft
+	49276	Desford
+	49305	Donisthorpe
+	49377	Earl Shilton
+	49475	Enderby
+	49568	Fleckney
+	49658	Glenfield
+	49717	Great Glen
+	49841	Hathern
+	49944	Hinckley
+	50007	Houghton on the Hill
+	50033	Husbands Bosworth
+	50039	Ibstock
+	50104	Kegworth
+	50134	Kibworth Harcourt
+	50193	Kirby Muxloe
+	50393	Long Clawson
+	50401	Long Whatton
+	50418	Loughborough
+	50440	Lutterworth
+	50497	Market Bosworth
+	50500	Market Harborough
+	50506	Markfield
+	50535	Measham
+	50544	Melton Mowbray
+	50613	Moira
+	50643	Mountsorrel
+	50665	Narborough
+	50701	Newbold Verdon
+	50790	Oadby
+	51013	Queniborough
+	51014	Quorndon
+	51033	Ratby
+	51039	Ravenstone
+	51121	Rothley
+	51200	Sapcote
+	51263	Shepshed
+	51304	Sileby
+	51464	Stoke Golding
+	51477	Stoney Stanton
+	51541	Syston
+	51900	Wigston Magna
+	52007	Wymeswold
+LEW	Lewisham
+	48444	Beckenham
+	48545	Blackheath
+LIN	Lincolnshire
+	48217	Alford
+	48248	Ancaster
+	48381	Bardney
+	48411	Barrowby
+	48424	Bassingham
+	48425	Baston
+	48504	Billingborough
+	48507	Billinghay
+	48578	Blyton
+	48615	Boston
+	48623	Bourne
+	48642	Bracebridge Heath
+	48663	Branston
+	48767	Burgh le Marsh
+	48788	Burton
+	48803	Butterwick
+	48819	Caistor
+	48900	Caythorpe
+	48915	Chapel Saint Leonards
+	49022	Claypole
+	49075	Colsterworth
+	49088	Coningsby
+	49128	Cowbit
+	49146	Cranwell
+	49182	Crowland
+	49304	Donington
+	49355	Dunholme
+	49563	Fishtoft
+	49621	Gainsborough
+	49635	Gedney Hill
+	49685	Gosberton
+	49699	Grantham
+	49718	Great Gonerby
+	49882	Heckington
+	49887	Heighington
+	49958	Holbeach
+	49970	Holton le Clay
+	49990	Horncastle
+	50053	Ingoldmells
+	50102	Keelby
+	50212	Kirton
+	50247	Langtoft
+	50263	Leasingham
+	50306	Lincoln
+	50391	Long Bennington
+	50419	Louth
+	50457	Mablethorpe
+	50480	Manby
+	50498	Market Deeping
+	50503	Market Rasen
+	50557	Metheringham
+	50569	Middle Rasen
+	50640	Moulton Chapel
+	50666	Navenby
+	50684	Nettleham
+	50764	North Somercotes
+	50768	North Thoresby
+	50780	Northorpe
+	50804	Old Leake
+	50913	Pinchbeck
+	51146	Ruskington
+	51206	Saxilby
+	51218	Scotter
+	51301	Sibsey
+	51318	Skegness
+	51319	Skellingthorpe
+	51329	Sleaford
+	51368	South Witham
+	51385	Spalding
+	51388	Spilsby
+	51417	Stamford
+	51449	Stickney
+	51508	Sudbrooke
+	51516	Sutterton
+	51520	Sutton Bridge
+	51538	Swineshead
+	51581	Tetney
+	51613	Thurlby
+	51721	Waddington
+	51725	Wainfleet All Saints
+	51762	Washingborough
+	51859	Whaplode
+	51975	Woodhall Spa
+	51995	Wragby
+LBC	Lisburn and Castlereagh
+	48253	Annahilt
+	48269	Ardglass
+	48357	Ballynahinch
+	48873	Carryduff
+	49348	Dundonald
+	49350	Dundrum
+	49656	Glenavy
+	49940	Hillsborough
+	50317	Lisburn
+	50318	Lisburn and Castlereagh
+	50612	Moira
+LIV	Liverpool
+	50337	Liverpool
+LND	London
+	49011	City of London
+LUT	Luton
+	50439	Luton
+MAN	Manchester
+	48546	Blackley
+	48772	Burnage
+	48942	Cheetham Hill
+	48987	Chorlton cum Hardy
+	49190	Crumpsall
+	49283	Didsbury
+	49524	Fallowfield
+	50020	Hulme
+	50410	Longsight
+	166602	Manchester
+MDW	Medway
+	48221	Allhallows
+	48933	Chatham
+	49035	Cliffe
+	49205	Culverstone Green
+	49214	Cuxton
+	49643	Gillingham
+	49695	Grain
+	49787	Halling
+	49927	High Halstow
+	49978	Hoo
+	50251	Larkfield
+	51024	Rainham
+	51095	Rochester
+	51502	Strood
+MTY	Merthyr Tydfil
+	48163	Abercanaid
+	48172	Aberfan
+	48451	Bedlinog
+	50554	Merthyr Tydfil
+	51666	Treharris
+MRT	Merton
+	50606	Mitcham
+	50626	Morden
+MEA	Mid and East Antrim
+	48200	Ahoghill
+	48355	Ballymena
+	48728	Broughshane
+	48866	Carnlough
+	48870	Carrickfergus
+	49090	Connor
+	49202	Cullybackey
+	49746	Greenisland
+	50253	Larne
+	50959	Portglenone
+	51874	Whitehead
+MUL	Mid Ulster
+	48460	Bellaghy
+	48881	Castledawson
+	49045	Coalisland
+	49096	Cookstown
+	49323	Draperstown
+	49353	Dungannon
+	49566	Fivemiletown
+	50466	Maghera
+	50467	Magherafelt
+	50616	Moneymore
+MDB	Middlesbrough
+	50571	Middlesbrough
+MLN	Midlothian
+	48513	Bilston
+	48592	Bonnyrigg
+	49222	Dalkeith
+	49231	Danderhall
+	49680	Gorebridge
+	50375	Loanhead
+	50533	Mayfield
+	50881	Penicuik
+	51107	Rosewell
+	51108	Roslin
+MIK	Milton Keynes
+	48567	Bletchley
+	48632	Bow Brickhill
+	48652	Bradwell
+	49468	Emberton
+	49801	Hanslope
+	50259	Lavendon
+	50593	Milton Keynes
+	50722	Newport Pagnell
+	50809	Olney
+	51272	Sherington
+	51465	Stoke Goldington
+	51766	Water Eaton
+	51955	Woburn Sands
+MON	Monmouthshire
+	48175	Abergavenny
+	48815	Caerwent
+	48824	Caldicot
+	48948	Chepstow
+	49644	Gilwern
+	49693	Govilon
+	50360	Llangybi
+	50470	Magor
+	50619	Monmouth
+	51022	Raglan
+	51100	Rogiet
+	51629	Tintern
+	51696	Undy
+	51710	Usk
+MRY	Moray
+	48747	Buckie
+	48768	Burghead
+	48924	Charlestown of Aberlour
+	49198	Cullen
+	49337	Dufftown
+	49451	Elgin
+	49556	Findochty
+	49579	Fochabers
+	49589	Forres
+	49985	Hopeman
+	50106	Keith
+	50186	Kinloss
+	50298	Lhanbryde
+	50416	Lossiemouth
+	50964	Portknockie
+	51118	Rothes
+NTL	Neath Port Talbot
+	48558	Blaengwynfi
+	48705	Briton Ferry
+	48738	Bryn
+	48739	Brynamman
+	49162	Croeserw
+	49192	Crynant
+	49216	Cwmafan
+	49666	Glyn-neath
+	49667	Glyncorrwg
+	50667	Neath
+	50955	Port Talbot
+	51064	Resolven
+	51239	Seven Sisters
+	51546	Taibach
+	52027	Ystalyfera
+NET	Newcastle upon Tyne
+	48475	Benwell
+	49687	Gosforth
+	49869	Hazlerigg
+	50705	Newburn
+	166603	Newcastle upon Tyne
+NWM	Newham
+NWP	Newport
+	48811	Caerleon
+	50518	Marshfield
+	50720	Newport
+NMD	Newry, Mourne and Down
+	48254	Annalong
+	48887	Castlewellan
+	49175	Crossgar
+	49178	Crossmaglen
+	49321	Downpatrick
+	50145	Kilkeel
+	50148	Killyleagh
+	50707	Newcastle
+	50725	Newry
+	51113	Rostrevor
+	51178	Saintfield
+	51756	Warrenpoint
+NFK	Norfolk
+	48190	Acle
+	48292	Ashill
+	48310	Attleborough
+	48327	Aylsham
+	48372	Banham
+	48636	Bowthorpe
+	48704	Briston
+	48723	Brooke
+	48735	Brundall
+	48818	Caister-on-Sea
+	48898	Cawston
+	49030	Clenchwarton
+	49076	Coltishall
+	49113	Costessey
+	49161	Cringleford
+	49166	Cromer
+	49274	Dersingham
+	49281	Dickleburgh
+	49290	Diss
+	49293	Ditchingham
+	49320	Downham Market
+	49393	East Dereham
+	49397	East Harling
+	49472	Emneth
+	49520	Fakenham
+	49542	Feltwell
+	49595	Foulsham
+	49683	Gorleston-on-Sea
+	49736	Great Yarmouth
+	49754	Grimston
+	49755	Griston
+	49808	Harleston
+	49870	Heacham
+	49898	Hemsby
+	49916	Hethersett
+	49948	Hingham
+	49956	Hockwold cum Wilton
+	49986	Hopton on Sea
+	49993	Horning
+	49996	Horsford
+	50012	Hoveton
+	50025	Hunstanton
+	50162	King's Lynn
+	50310	Lingwood
+	50384	Loddon
+	50399	Long Stratton
+	50521	Martham
+	50527	Mattishall
+	50650	Mulbarton
+	50652	Mundesley
+	50653	Mundford
+	50669	Necton
+	50754	North Elmham
+	50769	North Walsham
+	50785	Norwich
+	50815	Ormesby St Margaret
+	50831	Outwell
+	50834	Overstrand
+	50950	Poringland
+	51015	Rackheath
+	51056	Reedham
+	51057	Reepham
+	51214	Scole
+	51271	Sheringham
+	51282	Shipdham
+	51336	Snettisham
+	51374	Southery
+	51390	Spixworth
+	51414	Stalham
+	51461	Stoke Ferry
+	51527	Swaffham
+	51578	Terrington Saint John
+	51579	Terrington St Clement
+	51591	Thetford
+	51608	Thorpe Hamlet
+	51614	Thurlton
+	51707	Upwell
+	51777	Watton
+	51784	Weeting
+	51793	Wells-next-the-Sea
+	51833	West Walton
+NAY	North Ayrshire
+	48272	Ardrossan
+	48456	Beith
+	49224	Dalry
+	49325	Dreghorn
+	49518	Fairlie
+	50072	Irvine
+	50075	Isle of Arran
+	50077	Isle of Cumbrae
+	50140	Kilbirnie
+	50155	Kilwinning
+	50232	Lamlash
+	50249	Largs
+	50587	Millport
+	51188	Saltcoats
+	51321	Skelmorlie
+	51393	Springside
+	51441	Stevenston
+	51822	West Kilbride
+NEL	North East Lincolnshire
+	49028	Cleethorpes
+	49753	Grimsby
+	49874	Healing
+	50021	Humberston
+	50045	Immingham
+	50224	Laceby
+	51415	Stallingborough
+	51737	Waltham
+NLK	North Lanarkshire
+	48201	Airdrie
+	48291	Ashgill
+	48383	Bargeddie
+	48463	Bellshill
+	48549	Blackridge
+	48821	Calderbank
+	48822	Caldercruix
+	48858	Carfin
+	48917	Chapelhall
+	48989	Chryston
+	49029	Cleland
+	49048	Coatbridge
+	49185	Croy
+	49206	Cumbernauld
+	49631	Gartcosh
+	49657	Glenboig
+	49659	Glenmavis
+	49821	Harthill
+	49972	Holytown
+	50154	Kilsyth
+	50622	Moodiesburn
+	50638	Motherwell
+	50696	New Stevenston
+	50699	Newarthill
+	50717	Newmains
+	50837	Overtown
+	50922	Plains
+	51185	Salsburgh
+	51294	Shotts
+	51439	Stepps
+	51718	Viewpark
+	51942	Wishaw
+NLN	North Lincolnshire
+	48261	Appleby
+	48398	Barnetby le Wold
+	48409	Barrow upon Humber
+	48416	Barton upon Humber
+	48467	Belton
+	48691	Brigg
+	48729	Broughton
+	48782	Burringham
+	48793	Burton upon Stather
+	49183	Crowle
+	49420	Eastoft
+	49480	Epworth
+	49694	Goxhill
+	49767	Gunness
+	49857	Haxey
+	49921	Hibaldstow
+	50098	Keadby
+	50213	Kirton in Lindsey
+	50556	Messingham
+	50838	Owston Ferry
+	51047	Redbourne
+	51212	Scawby
+	51219	Scunthorpe
+	51692	Ulceby
+	51938	Winterton
+	51989	Worlaby
+	51996	Wrawby
+NNH	North Northamptonshire
+	48640	Bozeat
+	48698	Brigstock
+	48790	Burton Latimer
+	49103	Corby
+	49117	Cottingham
+	49275	Desborough
+	49378	Earls Barton
+	49422	Easton on the Hill
+	49558	Finedon
+	49634	Geddington
+	49933	Higham Ferrers
+	50068	Irchester
+	50071	Irthlingborough
+	50129	Kettering
+	50774	Northamptonshire
+	50830	Oundle
+	51037	Raunds
+	51083	Ringstead
+	51122	Rothwell
+	51145	Rushden
+	51430	Stanwick
+	51542	Sywell
+	51610	Thrapston
+	51789	Wellingborough
+	51960	Wollaston
+	51973	Woodford
+NSM	North Somerset
+	48378	Banwell
+	48559	Blagdon
+	48564	Bleadon
+	48650	Bradley Cross
+	48717	Brockley
+	48783	Burrington
+	48997	Churchill
+	49033	Clevedon
+	49087	Congresbury
+	49351	Dundry
+	49423	Easton-in-Gordano
+	50178	Kingston Seymour
+	50382	Locking
+	50390	Long Ashton
+	50659	Nailsea
+	50963	Portishead
+	51193	Sandford
+	51847	Weston-super-Mare
+	51927	Winford
+	51934	Winscombe
+	51999	Wrington
+	52016	Yatton
+NTY	North Tyneside
+	48330	Backworth
+	50763	North Shields
+	51288	Shiremoor
+	51686	Tynemouth
+	51734	Wallsend
+	51879	Whitley Bay
+	51896	Wideopen
+NYK	North Yorkshire
+	48390	Barlby
+	48447	Bedale
+	48611	Boroughbridge
+	48667	Brayton
+	48720	Brompton
+	48777	Burniston
+	48807	Byram
+	48831	Camblesforth
+	48894	Catterick
+	48895	Catterick Garrison
+	48897	Cawood
+	48994	Church Fenton
+	49173	Cross Hills
+	49230	Danby
+	49383	Easingwold
+	49385	East Ayton
+	49470	Embsay
+	49553	Filey
+	49628	Gargrave
+	49665	Glusburn
+	49702	Grassington
+	49707	Great Ayton
+	49793	Hambleton
+	49816	Harrogate
+	49890	Hellifield
+	49891	Helmsley
+	49896	Hemingbrough
+	49923	High Bentham
+	50024	Hunmanby
+	50051	Ingleby Greenhow
+	50052	Ingleton
+	50201	Kirkbymoorside
+	50217	Knaresborough
+	50295	Leyburn
+	50421	Low Bradley
+	50479	Malton
+	50525	Masham
+	50618	Monk Fryston
+	50752	North Duffield
+	50771	Northallerton
+	50850	Pannal
+	50858	Pateley Bridge
+	50909	Pickering
+	51076	Riccall
+	51077	Richmond
+	51081	Rillington
+	51086	Ripon
+	51210	Scarborough
+	51216	Scorton
+	51234	Selby
+	51238	Settle
+	51269	Sherburn in Elmet
+	51270	Sheriff Hutton
+	51326	Skipton
+	51330	Sleights
+	51360	South Milford
+	51391	Spofforth
+	51408	Stainburn
+	51471	Stokesley
+	51543	Tadcaster
+	51593	Thirsk
+	51604	Thornton Dale
+	51868	Whitby
+NIR	Northern Ireland
+NBL	Northumberland
+	48189	Acklington
+	48192	Acomb
+	48226	Alnwick
+	48239	Amble
+	48293	Ashington
+	48364	Bamburgh
+	48437	Beadnell
+	48450	Bedlington
+	48459	Belford
+	48461	Bellingham
+	48480	Berwick-Upon-Tweed
+	48577	Blyth
+	48982	Choppington
+	49102	Corbridge
+	49141	Cramlington
+	49237	Darras Hall
+	49469	Embleton
+	49541	Felton
+	49777	Hadston
+	49791	Haltwhistle
+	49860	Haydon Bridge
+	49884	Heddon on the Wall
+	49918	Hexham
+	50284	Lesbury
+	50406	Longhorsley
+	50407	Longhoughton
+	50430	Lowick
+	50453	Lynemouth
+	50632	Morpeth
+	50700	Newbiggin-by-the-Sea
+	50766	North Sunderland
+	50825	Otterburn
+	50868	Pegswood
+	50939	Ponteland
+	50996	Prudhoe
+	51115	Rothbury
+	51223	Seahouses
+	51226	Seaton Delaval
+	51233	Seghill
+	51278	Shilbottle
+	51327	Slaley
+	51412	Stakeford
+	51428	Stannington
+	51457	Stocksfield
+	51752	Warkworth
+	51881	Whittingham
+	51980	Wooler
+	52006	Wylam
+NGM	Nottingham
+	48419	Basford
+	50686	New Basford
+	50786	Nottingham
+NTT	Nottinghamshire
+	48281	Arnold
+	48302	Aslockton
+	48321	Awsworth
+	48329	Babworth
+	48445	Beckingham
+	48511	Bilsthorpe
+	48514	Bingham
+	48517	Bircotes
+	48569	Blidworth
+	48622	Boughton
+	48789	Burton Joyce
+	48828	Calverton
+	49018	Clarborough
+	49114	Cotgrave
+	49170	Cropwell Bishop
+	49388	East Bridgford
+	49402	East Leake
+	49405	East Markham
+	49427	Eastwood
+	49444	Edwinstowe
+	49529	Farndon
+	49532	Farnsfield
+	49690	Gotham
+	49805	Hardwick Village
+	50017	Hucknall
+	50133	Keyworth
+	50156	Kimberley
+	50161	King's Clipstone
+	50200	Kirkby in Ashfield
+	50423	Lowdham
+	50485	Mansfield
+	50486	Mansfield Woodhouse
+	50504	Market Warsop
+	50604	Misterton
+	50698	Newark on Trent
+	50751	North Collingham
+	51017	Radcliffe on Trent
+	51025	Rainworth
+	51031	Ranskill
+	51038	Ravenshead
+	51065	Retford
+	51138	Ruddington
+	51350	South Collingham
+	51381	Southwell
+	51519	Sutton Bonington
+	51523	Sutton in Ashfield
+	51524	Sutton on Trent
+	51680	Tuxford
+	51701	Upper Langwith
+	51758	Warsop
+	51807	West Bridgford
+	51988	Worksop
+OLD	Oldham
+	164724	Chadderton
+	49258	Delph
+	49284	Diggle
+	49515	Failsworth
+	50807	Oldham
+	51135	Royton
+	51252	Shaw
+ORK	Orkney Islands
+	50210	Kirkwall
+	50812	Orkney
+	51197	Sandwick
+	51501	Stromness
+ELS	Outer Hebrides
+	48406	Barra
+	48471	Benbecula
+	50079	Isle of Lewis
+	50080	Isle of North Uist
+	50081	Isle of South Uist
+	51479	Stornoway
+OXF	Oxfordshire
+	48184	Abingdon
+	48194	Adderbury
+	48241	Ambrosden
+	48365	Bampton
+	48367	Banbury
+	48473	Benson
+	48491	Bicester
+	48568	Blewbury
+	48573	Bloxham
+	48765	Burford
+	48875	Carterton
+	48912	Chalgrove
+	48923	Charlbury
+	48970	Chinnor
+	48973	Chipping Norton
+	48981	Cholsey
+	49134	Cowley
+	49252	Deddington
+	49282	Didcot
+	49334	Ducklington
+	49396	East Hanney
+	49512	Eynsham
+	49527	Faringdon
+	49629	Garsington
+	49681	Goring
+	49758	Grove
+	49829	Harwell
+	49904	Henley-on-Thames
+	49981	Hook Norton
+	50136	Kidlington
+	50177	Kingston Bagpuize
+	50492	Marcham
+	50600	Minster Lovell
+	50757	North Leigh
+	50840	Oxford
+	51019	Radley
+	51116	Rotherfield Peppard
+	51286	Shipton under Wychwood
+	51297	Shrivenham
+	51342	Somerton
+	51343	Sonning Common
+	51420	Standlake
+	51422	Stanford in the Vale
+	51442	Steventon
+	51476	Stonesfield
+	51522	Sutton Courtenay
+	51584	Thame
+	51733	Wallingford
+	51745	Wantage
+	51775	Watlington
+	51861	Wheatley
+	51948	Witney
+	51963	Wolvercote
+	51977	Woodstock
+	52013	Yarnton
+PEM	Pembrokeshire
+	49191	Crymych
+	49562	Fishguard
+	49648	Glandwr
+	49676	Goodwick
+	49847	Haverfordwest
+	49980	Hook
+	50022	Hundleton
+	50095	Johnston
+	50143	Kilgetty
+	50290	Letterston
+	50359	Llangwm
+	50582	Milford Haven
+	50664	Narberth
+	50742	Neyland
+	50871	Pembroke
+	50872	Pembroke Dock
+	50876	Penally
+	51170	Saint Davids
+	51202	Saundersfoot
+	51389	Spittal
+	51448	Steynton
+	51573	Templeton
+	51576	Tenby
+PKN	Perth and Kinross
+	48173	Aberfeldy
+	48179	Abernethy
+	48223	Almondbank
+	48238	Alyth
+	48313	Auchterarder
+	48373	Bankfoot
+	48560	Blairgowrie
+	48681	Bridge of Earn
+	49085	Comrie
+	49124	Coupar Angus
+	49160	Crieff
+	49482	Errol
+	50049	Inchture
+	50061	Invergowrie
+	50187	Kinross
+	50404	Longforgan
+	50436	Luncarty
+	50560	Methven
+	50589	Milnathort
+	50898	Perth
+	50917	Pitlochry
+	51215	Scone
+	51425	Stanley
+PTE	Peterborough
+	48394	Barnack
+	48888	Castor
+	49509	Eye
+	49661	Glinton
+	49892	Helpston
+	50775	Northborough
+	166604	Peterborough
+	51598	Thorney
+	51744	Wansford
+	51949	Wittering
+PLY	Plymouth
+	166605	Plymouth
+	50926	Plympton
+	50927	Plymstock
+POR	Portsmouth
+	49112	Cosham
+	166607	Portsmouth
+	51355	South Hayling
+	51379	Southsea
+POW	Powys
+	48670	Brecon
+	48756	Builth Wells
+	49158	Crickhowell
+	49596	Four Crosses
+	49763	Guilsfield
+	49858	Hay
+	50219	Knighton
+	50346	Llandrindod Wells
+	50352	Llanfair Caereinion
+	50355	Llanfyllin
+	50361	Llangynidr
+	50364	Llanidloes
+	50366	Llanrhaeadr-ym-Mochnant
+	50461	Machynlleth
+	50737	Newtown
+	50986	Presteigne
+	51066	Rhayader
+	51550	Talgarth
+	51794	Welshpool
+RDG	Reading
+	51045	Reading
+RDB	Redbridge
+	49696	Grange Hill
+	49780	Hainault
+	51974	Woodford Green
+RCC	Redcar and Cleveland
+	48510	Bilsdale
+	48593	Boosbeck
+	48726	Brotton
+	49764	Guisborough
+	50308	Lingdale
+	50386	Loftus
+	50519	Marske-by-the-Sea
+	50690	New Marske
+	51048	Redcar
+	51187	Saltburn-by-the-Sea
+	51324	Skinningrove
+RFW	Renfrewshire
+	48537	Bishopton
+	48682	Bridge of Weir
+	49450	Elderslie
+	49483	Erskine
+	50010	Houston
+	50014	Howwood
+	50048	Inchinnan
+	50096	Johnstone
+	50139	Kilbarchan
+	50315	Linwood
+	50380	Lochwinnoch
+	50848	Paisley
+	51060	Renfrew
+RCT	Rhondda Cynon Taf
+	48166	Abercynon
+	48167	Aberdare
+	48448	Beddau
+	48741	Brynna
+	164729	Clydach Vale
+	49217	Cwmbach
+	49546	Ferndale
+	49641	Gilfach Goch
+	49950	Hirwaun
+	50362	Llanharan
+	50363	Llanharry
+	50371	Llantrisant
+	50372	Llantwit Fardre
+	50374	Llwynypia
+	50642	Mountain Ash
+	50890	Pentre
+	50944	Pontyclun
+	50947	Pontypridd
+	51067	Rhondda
+	51641	Tonypandy
+	51642	Tonyrefail
+	51667	Treorchy
+	52023	Ynysybwl
+RIC	Richmond upon Thames
+	49797	Hampton
+	51567	Teddington
+	163987	Twickenham
+RCH	Rochdale
+	49920	Heywood
+	50333	Littleborough
+	50573	Middleton
+	50591	Milnrow
+	51093	Rochdale
+	51747	Wardle
+ROT	Rotherham
+	48889	Catcliffe
+	49287	Dinnington
+	49820	Harthill
+	49889	Hellaby
+	50215	Kiveton Park
+	50478	Maltby
+	51041	Rawmarsh
+	166608	Rotherham
+	51637	Todwick
+	51662	Treeton
+	51728	Wales
+	51774	Wath upon Dearne
+	51802	Wentworth
+	51976	Woodsetts
+RUT	Rutland
+	49104	Corby Glen
+	49116	Cottesmore
+	49443	Edith Weston
+	49473	Empingham
+	49485	Essendine
+	49508	Exton
+	49748	Greetham
+	50130	Ketton
+	50241	Langham
+	50488	Manton
+	50502	Market Overton
+	50625	Morcott
+	50759	North Luffenham
+	50792	Oakham
+	51154	Ryhall
+	51225	Seaton
+	51359	South Luffenham
+	51703	Uppingham
+SLF	Salford
+	49432	Eccles
+	50069	Irlam
+	50329	Little Hulton
+	51181	Salford
+	51539	Swinton
+	51729	Walkden
+SAW	Sandwell
+	49138	Cradley Heath
+	50190	Kinvere
+	50682	Netherton
+	50806	Oldbury
+	51127	Rowley Regis
+	51333	Smethwick
+	51630	Tipton
+	51781	Wednesbury
+	51808	West Bromwich
+SCT	Scotland
+SCB	Scottish Borders
+	48977	Chirnside
+	49065	Coldstream
+	49362	Duns
+	49381	Earlston
+	49510	Eyemouth
+	49622	Galashiels
+	49851	Hawick
+	50056	Innerleithen
+	50094	Jedburgh
+	50109	Kelso
+	50255	Lauder
+	50530	Maxwellheugh
+	50541	Melrose
+	50738	Newtown St Boswells
+	50867	Peebles
+	51166	Saint Boswells
+	51235	Selkirk
+	51682	Tweedbank
+	51825	West Linton
+SFT	Sefton
+	48594	Bootle
+	49171	Crosby
+	49588	Formby
+	49938	Hightown
+	50046	Ince Blundell
+	50322	Litherland
+	50469	Maghull
+	51378	Southport
+	51771	Waterloo
+SHF	Sheffield
+	48455	Beighton
+	48774	Burngreave
+	48918	Chapeltown
+	49984	Hope Valley
+	50829	Oughtibridge
+	51255	Sheffield
+	51456	Stocksbridge
+ZET	Shetland Islands
+	50283	Lerwick
+	51209	Scalloway
+SHR	Shropshire
+	48204	Albrighton
+	48236	Alveley
+	48418	Baschurch
+	48434	Bayston Hill
+	48493	Bicton
+	48525	Bishop's Castle
+	48685	Bridgnorth
+	48725	Broseley
+	48751	Bucknell
+	48995	Church Stretton
+	49031	Cleobury Mortimer
+	49038	Clive
+	49147	Craven Arms
+	49455	Ellesmere
+	49583	Ford
+	49669	Gobowen
+	49720	Great Hanwood
+	49937	Highley
+	164725	Loughton
+	50434	Ludlow
+	50499	Market Drayton
+	50601	Minsterley
+	50646	Much Wenlock
+	50822	Oswestry
+	50851	Pant
+	50940	Pontesbury
+	50980	Prees
+	51151	Ruyton-XI-Towns
+	51157	Ryton
+	51253	Shawbury
+	51277	Shifnal
+	51295	Shrewsbury
+	51797	Wem
+	51869	Whitchurch
+SLG	Slough
+	49073	Colnbrook
+	51332	Slough
+SOL	Solihull
+	48362	Balsall Common
+	48945	Chelmsley Wood
+	49280	Dickens Heath
+	49311	Dorridge
+	49798	Hampton in Arden
+	49954	Hockley Heath
+	50221	Knowle
+	50552	Meriden
+	51290	Shirley
+	166609	Solihull
+SOM	Somerset
+	48322	Axbridge
+	48528	Bishops Lydeard
+	48675	Brent Knoll
+	48686	Bridgwater
+	48736	Bruton
+	48776	Burnham-on-Sea
+	48876	Castle Cary
+	48920	Chard
+	48939	Cheddar
+	48965	Chilcompton
+	49152	Creech Saint Michael
+	49155	Crewkerne
+	49212	Curry Rivel
+	49324	Draycott
+	49339	Dulverton
+	49495	Evercreech
+	49614	Frome
+	49652	Glastonbury
+	49907	Henstridge
+	49934	Highbridge
+	50029	Huntspill
+	50040	Ilchester
+	50044	Ilminster
+	50246	Langport
+	50522	Martock
+	50553	Merriott
+	50578	Milborne Port
+	50596	Milverton
+	50598	Minehead
+	50679	Nether Stowey
+	50761	North Petherton
+	50951	Porlock
+	51005	Puriton
+	51098	Rode
+	51264	Shepton Mallet
+	51283	Shipham
+	51364	South Petherton
+	51469	Stoke-sub-Hamdon
+	51496	Street
+	51564	Taunton
+	51571	Templecombe
+	51765	Watchet
+	51780	Wedmore
+	51792	Wells
+	51812	West Coker
+	51849	Westonzoyland
+	51909	Williton
+	51918	Wincanton
+	51951	Wiveliscombe
+	51979	Woolavington
+	52021	Yeovil
+SAY	South Ayrshire
+	48328	Ayr
+	48462	Bellsbank
+	49137	Coylton
+	49349	Dundonald
+	49646	Girvan
+	50531	Maybole
+	50990	Prestwick
+	51540	Symington
+	51559	Tarbolton
+	51673	Troon
+SGC	South Gloucestershire
+	48224	Almondsbury
+	48237	Alveston
+	48539	Bitton
+	48921	Charfield
+	48975	Chipping Sodbury
+	50183	Kingswood
+	50483	Mangotsfield
+	50517	Marshfield
+	50810	Olveston
+	50910	Pilning
+	50999	Pucklechurch
+	51241	Severn Beach
+	51463	Stoke Gifford
+	51595	Thornbury
+	51687	Tytherington
+	51889	Wick
+	51895	Wickwar
+	52014	Yate
+SLK	South Lanarkshire
+	48499	Biggar
+	48552	Blackwood
+	48562	Blantyre
+	48618	Bothwell
+	48836	Cambuslang
+	48861	Carluke
+	48869	Carnwath
+	49044	Coalburn
+	49226	Dalserf
+	49314	Douglas
+	49401	East Kilbride
+	49591	Forth
+	49795	Hamilton
+	49924	High Blantyre
+	50234	Lanark
+	50252	Larkhall
+	50261	Law
+	50286	Lesmahagow
+	51149	Rutherglen
+	51475	Stonehouse
+	51491	Strathaven
+	51690	Uddingston
+STY	South Tyneside
+	49387	East Boldon
+	49880	Hebburn
+	50093	Jarrow
+	51365	South Shields
+	51588	The Boldons
+	51867	Whitburn
+SOS	Southend-on-Sea
+	50254	Latchingdon and Snoreham
+	50534	Mayland
+	51175	Saint Osyth
+	51372	Southchurch Village
+	51373	Southend-on-Sea
+	51837	Westcliff-on-Sea
+SWK	Southwark
+	48707	Brixton
+	48708	Brixton Hill
+	50866	Peckham
+SHN	St Helens
+	48505	Billinge
+	49859	Haydock
+	50734	Newton-le-Willows
+	51023	Rainford
+	51397	St Helens
+STS	Staffordshire
+	48158	Abbots Bromley
+	48228	Alrewas
+	48279	Armitage
+	48317	Audley
+	48388	Barlaston
+	48415	Barton under Needwood
+	48483	Betley
+	48496	Biddulph
+	48678	Brewood
+	48781	Burntwood
+	48794	Burton upon Trent
+	48845	Cannock
+	48931	Chasetown
+	48935	Cheadle
+	48941	Cheddleton
+	49056	Codsall
+	49077	Colwich
+	49433	Eccleshall
+	49487	Essington
+	49536	Fazeley
+	49537	Featherstone
+	49668	Gnosall
+	49722	Great Haywood
+	49735	Great Wyrley
+	50103	Keele
+	50137	Kidsgrove
+	50271	Leek
+	50299	Lichfield
+	50464	Madeley
+	50532	Mayfield
+	50709	Newcastle under Lyme
+	50784	Norton Canes
+	50861	Pattingham
+	50883	Penkridge
+	51142	Rugeley
+	51259	Shenstone
+	51405	Stafford
+	51421	Standon
+	51472	Stone
+	51552	Tamworth
+	51711	Uttoxeter
+	51862	Wheaton Aston
+	51882	Whittington
+	51965	Wombourne
+	52026	Yoxall
+STG	Stirling
+	48344	Balfron
+	48376	Bannockburn
+	48680	Bridge of Allan
+	48825	Callander
+	49133	Cowie
+	49315	Doune
+	49344	Dunblane
+	49523	Fallin
+	50147	Killearn
+	50192	Kippen
+	50923	Plean
+	166610	Stirling
+	51492	Strathblane
+SKP	Stockport
+	48655	Bramhall
+	48671	Bredbury
+	48936	Cheadle Heath
+	48937	Cheadle Hulme
+	49868	Hazel Grove
+	49878	Heaton Chapel
+	50514	Marple
+	51455	Stockport
+STT	Stockton-on-Tees
+	48506	Billingham
+	48860	Carlton
+	49373	Eaglescliffe
+	51450	Stillington
+	166611	Stockton-on-Tees
+	51594	Thornaby-on-Tees
+	52011	Yarm
+STE	Stoke-on-Trent
+	50412	Longton
+	51468	Stoke-on-Trent
+	51678	Tunstall
+SFK	Suffolk
+	48209	Aldeburgh
+	48331	Bacton
+	48443	Beccles
+	48502	Bildeston
+	48617	Botesdale
+	48654	Bramford
+	48761	Bungay
+	48799	Bury St Edmunds
+	48850	Capel Saint Mary
+	49019	Clare
+	49021	Claydon
+	49095	Cookley
+	49251	Debenham
+	49386	East Bergholt
+	49460	Elmswell
+	49507	Exning
+	49538	Felixstowe
+	49601	Framlingham
+	49654	Glemsford
+	49710	Great Barton
+	49734	Great Waldingfield
+	49760	Grundisburgh
+	49783	Halesworth
+	49844	Haughley
+	49848	Haverhill
+	49960	Holbrook
+	50067	Ipswich
+	50092	Ixworth
+	50101	Kedington
+	50126	Kesgrave
+	50127	Kessingland
+	50227	Lakenheath
+	50260	Lavenham
+	50278	Leiston
+	50398	Long Melford
+	50429	Lowestoft
+	50580	Mildenhall
+	50670	Needham Market
+	50718	Newmarket
+	51059	Rendlesham
+	51078	Rickinghall
+	51207	Saxmundham
+	51293	Shotley Gate
+	51383	Southwold
+	51485	Stowmarket
+	51487	Stradbroke
+	51509	Sudbury
+	51616	Thurston
+	51776	Wattisham
+	51894	Wickham Market
+	51969	Woodbridge
+	51982	Woolpit
+SND	Sunderland
+	49408	East Rainton
+	49917	Hetton-Le-Hole
+	50008	Houghton-Le-Spring
+	51156	Ryhope
+	51512	Sunderland
+	51763	Washington
+SRY	Surrey
+	48197	Addlestone
+	164726	Ashford
+	48294	Ashtead
+	48336	Bagshot
+	48377	Banstead
+	48487	Bewbush
+	48566	Bletchingley
+	48570	Blindley Heath
+	48830	Camberley
+	48849	Capel
+	48890	Caterham
+	48950	Chertsey
+	48963	Chiddingfold
+	48968	Chilworth
+	48980	Chobham
+	48998	Churt
+	49050	Cobham
+	49145	Cranleigh
+	49308	Dorking
+	49309	Dormansland
+	49399	East Horsley
+	49406	East Molesey
+	49445	Egham
+	49462	Elstead
+	49479	Epsom
+	49484	Esher
+	49500	Ewell
+	49501	Ewhurst
+	49517	Fairlands
+	49530	Farnham
+	49608	Frimley
+	49617	Furnace Green
+	49670	Godalming
+	49673	Godstone
+	49689	Gossops Green
+	49713	Great Bookham
+	49762	Guildford
+	49831	Haslemere
+	49943	Hinchley Wood
+	49945	Hindhead
+	49966	Holmwood
+	49989	Horley
+	50216	Knaphill
+	50244	Langley Green
+	50264	Leatherhead
+	50302	Lightwater
+	50309	Lingfield
+	50428	Lower Kingswood
+	50472	Maidenbower
+	50581	Milford
+	50746	Normandy
+	50826	Ottershaw
+	50842	Oxted
+	50865	Peaslake
+	51053	Redhill
+	51058	Reigate
+	51182	Salfords
+	51237	Send
+	51262	Shepperton
+	51410	Staines
+	51511	Sunbury-on-Thames
+	51545	Tadworth
+	51585	Thames Ditton
+	51719	Virginia Water
+	51741	Walton-on-Thames
+	51753	Warlingham
+	51809	West Byfleet
+	51811	West Clandon
+	51820	West Horsley
+	51829	West Molesey
+	51838	Westcott
+	51855	Weybridge
+	51887	Whyteleafe
+	51924	Windlesham
+	51947	Witley
+	51956	Woking
+	51959	Woldingham
+	51967	Wood Street Village
+	51990	Wormley
+STN	Sutton
+	48874	Carshalton
+	48938	Cheam
+	49118	Coulsdon
+	51517	Sutton
+SWA	Swansea
+	48533	Bishopston
+	49042	Clydach
+	49165	Crofty
+	49684	Gorseinon
+	49759	Grovesend
+	50875	Pen-clawdd
+	50937	Pontarddulais
+	50941	Pontlliw
+	51375	Southgate
+	51532	Swansea
+	51611	Three Crosses
+SWD	Swindon
+	48534	Bishopstone
+	48710	Broad Blunsdon
+	48978	Chiseldon
+	49800	Hannington
+	49939	Highworth
+	51537	Swindon
+	51743	Wanborough
+	52002	Wroughton
+TAM	Tameside
+	48297	Ashton-under-Lyne
+	49267	Denton
+	49331	Droylsden
+	49338	Dukinfield
+	49845	Haughton Green
+	49930	High Peak
+	49961	Hollingworth
+	50036	Hyde
+	50402	Longdendale
+	50635	Mossley
+	51416	Stalybridge
+TFW	Telford and Wrekin
+	49438	Edgmond
+	49774	Hadley
+	50070	Ironbridge
+	50791	Oakengates
+	51569	Telford
+	51790	Wellington
+	51972	Woodcote
+THR	Thurrock
+	48318	Aveley
+	48759	Bulphan
+	48906	Chadwell St Mary
+	48907	Chafford Hundred
+	49412	East Tilbury
+	49704	Grays
+	49992	Horndon on the Hill
+	50819	Orsett
+	51004	Purfleet
+	51363	South Ockendon
+	51423	Stanford-le-Hope
+	51623	Tilbury
+	51832	West Thurrock
+TOB	Torbay
+	48706	Brixham
+	49054	Cockington
+	50846	Paignton
+	51647	Torquay
+TOF	Torfaen
+	48557	Blaenavon
+	49218	Cwmbran
+	50946	Pontypool
+TWH	Tower Hamlets
+	48482	Bethnal Green
+	48842	Canary Wharf
+TRF	Trafford
+	48233	Altrincham
+	48635	Bowdon
+	49653	Glazebury
+	49781	Hale
+	50856	Partington
+	51180	Sale
+	51499	Stretford
+	51625	Timperley
+	51658	Trafford Park
+	51708	Urmston
+VGL	Vale of Glamorgan
+	48413	Barry
+	49129	Cowbridge
+	49285	Dinas Powys
+	50373	Llantwit Major
+	50877	Penarth
+	51069	Rhoose
+	51803	Wenvoe
+	51888	Wick
+WKF	Wakefield
+	48334	Badsworth
+	48883	Castleford
+	49164	Crofton
+	49238	Darrington
+	49550	Ferrybridge
+	49564	Fitzwilliam
+	49899	Hemsworth
+	49988	Horbury
+	50220	Knottingley
+	50268	Ledsham
+	50420	Low Ackworth
+	50559	Methley
+	50572	Middlestown
+	50788	Notton
+	50821	Ossett
+	50938	Pontefract
+	51155	Ryhill
+	51249	Sharlston
+	51352	South Elmsall
+	51704	Upton
+	51726	Wakefield
+	51981	Woolley
+WLS	Wales
+WLL	Walsall
+	48215	Aldridge
+	48574	Bloxwich
+	48732	Brownhills
+	49235	Darlaston
+	50869	Pelsall
+	51497	Streetly
+	166612	Walsall
+	51906	Willenhall
+WFT	Waltham Forest
+WND	Wandsworth
+	49380	Earlsfield
+WRT	Warrington
+	48264	Appleton Thorn
+	48795	Burtonwood
+	49197	Culcheth
+	49701	Grappenhall
+	49731	Great Sankey
+	50448	Lymm
+	51459	Stockton Heath
+	166613	Warrington
+	51939	Winwick
+WAR	Warwickshire
+	48205	Alcester
+	48308	Atherstone
+	48453	Bedworth
+	48498	Bidford-on-Avon
+	48701	Brinklow
+	49210	Curdworth
+	49345	Dunchurch
+	49504	Exhall
+	49803	Harbury
+	49826	Hartshill
+	49843	Hatton
+	49903	Henley in Arden
+	50119	Kenilworth
+	50160	Kineton
+	50170	Kingsbury
+	50272	Leek Wootton
+	50396	Long Itchington
+	50397	Long Lawford
+	50424	Lower Brailes
+	50789	Nuneaton
+	50931	Polesworth
+	51130	Royal Leamington Spa
+	51141	Rugby
+	51158	Ryton on Dunsmore
+	51285	Shipston on Stour
+	51370	Southam
+	51458	Stockton
+	51490	Stratford-upon-Avon
+	51504	Studley
+	51760	Warwick
+	51767	Water Orton
+	51786	Wellesbourne
+	51787	Wellesbourne Mountford
+	51910	Wilmcote
+	51962	Wolston
+	52003	Wroxall
+WBK	West Berkshire
+	48646	Bradfield
+	48820	Calcot
+	49062	Cold Ash
+	49910	Hermitage
+	50023	Hungerford
+	50188	Kintbury
+	50230	Lambourn
+	50706	Newbury
+	50849	Pangbourne
+	51489	Stratfield Mortimer
+	51586	Thatcham
+	51590	Theale
+	51700	Upper Basildon
+	51821	West Ilsley
+	51937	Winterbourne
+WDU	West Dunbartonshire
+	48216	Alexandria
+	48350	Balloch
+	48590	Bonhill
+	49043	Clydebank
+	49340	Dumbarton
+	49365	Duntocher
+	49514	Faifley
+	50803	Old Kilpatrick
+	51062	Renton
+	51713	Vale of Leven
+WLN	West Lothian
+	48195	Addiebrownhill
+	48276	Armadale
+	48428	Bathgate
+	48542	Blackburn
+	48734	Broxburn
+	49389	East Calder
+	49414	East Whitburn
+	49534	Fauldhouse
+	50209	Kirknewton
+	50311	Linlithgow
+	50339	Livingston
+	50566	Mid Calder
+	50930	Polbeth
+	51036	Ratho Station
+	51220	Seafield
+	51478	Stoneyburn
+	51810	West Calder
+	51866	Whitburn
+	51919	Winchburgh
+WNH	West Northamptonshire
+	48571	Blisworth
+	48643	Brackley
+	48665	Braunston
+	48709	Brixworth
+	48754	Bugbrooke
+	48806	Byfield
+	49058	Cogenhoe
+	49157	Crick
+	49246	Daventry
+	49249	Deanshanger
+	49430	Eattington
+	49578	Flore
+	49770	Hackleton
+	49804	Hardingstone
+	49813	Harpole
+	49827	Hartwell
+	49949	Hinton
+	50153	Kilsby
+	50167	Kings Sutton
+	50214	Kislingbury
+	50392	Long Buckby
+	50677	Nether Heyford
+	50773	Northampton
+	50976	Potterspury
+	51091	Roade
+	51311	Silverstone
+	51392	Spratton
+	51654	Towcester
+	51783	Weedon Beck
+	51785	Welford
+	51818	West Haddon
+WSX	West Sussex
+	48270	Ardingly
+	48283	Arundel
+	48298	Ashurst
+	48341	Balcombe
+	48399	Barnham
+	48508	Billingshurst
+	48518	Birdham
+	48584	Bognor Regis
+	48614	Bosham
+	48638	Boxgrove
+	48711	Broadfield
+	48714	Broadwater
+	48766	Burgess Hill
+	48960	Chichester
+	49101	Copthorne
+	49132	Cowfold
+	49148	Crawley
+	49149	Crawley Down
+	49193	Cuckfield
+	49395	East Grinstead
+	49415	East Wittering
+	49549	Fernhurst
+	49557	Findon
+	49582	Fontwell
+	49682	Goring-by-Sea
+	49799	Handcross
+	49834	Hassocks
+	49867	Haywards Heath
+	49901	Henfield
+	49998	Horsham
+	50000	Horsted Keynes
+	50032	Hurstpierpoint
+	50238	Lancing
+	50335	Littlehampton
+	50575	Midhurst
+	50857	Partridge Green
+	50905	Petworth
+	51002	Pulborough
+	51139	Rudgwick
+	51148	Rustington
+	51236	Selsey
+	51291	Shoreham-by-Sea
+	51331	Slinfold
+	51354	South Harting
+	51380	Southwater
+	51447	Steyning
+	51480	Storrington
+	51555	Tangmere
+	51727	Walberton
+	51755	Warnham
+	51839	Westergate
+	51991	Worthing
+	52010	Yapton
+WSM	Westminster
+	48430	Battersea
+	48435	Bayswater
+	49012	City of Westminster
+	50388	London
+	51817	West End of London
+WGN	Wigan
+	48186	Abram
+	48296	Ashton in Makerfield
+	48309	Atherton
+	49674	Golborne
+	49946	Hindley
+	50047	Ince-in-Makerfield
+	50276	Leigh
+	51275	Shevington
+	51685	Tyldesley
+	51898	Wigan
+WIL	Wiltshire
+	48207	Aldbourne
+	48210	Alderbury
+	48244	Amesbury
+	48295	Ashton Keynes
+	48311	Atworth
+	48495	Biddestone
+	48637	Box
+	48648	Bradford-on-Avon
+	48664	Bratton
+	48757	Bulford
+	48758	Bulkington
+	48763	Burbage
+	48827	Calne
+	48919	Chapmanslade
+	48967	Chilton Foliat
+	48971	Chippenham
+	49068	Colerne
+	49071	Collingbourne Kingston
+	49109	Corsham
+	49159	Cricklade
+	49277	Devizes
+	49288	Dinton
+	49322	Downton
+	49442	Edington
+	49711	Great Bedwyn
+	49947	Hindon
+	49968	Holt
+	50225	Lacock
+	50250	Lark Hill
+	50305	Limpley Stoke
+	50431	Luckington
+	50433	Ludgershall
+	50443	Lydiard Millicent
+	50452	Lyneham
+	50476	Malmesbury
+	50501	Market Lavington
+	50510	Marlborough
+	50540	Melksham
+	50551	Mere
+	50570	Middle Winterslow
+	50599	Minety
+	50680	Netheravon
+	50908	Pewsey
+	50974	Potterne
+	51007	Purton
+	51027	Ramsbury
+	51124	Rowde
+	51132	Royal Wootton Bassett
+	51184	Salisbury
+	51230	Seend
+	51245	Shalbourne
+	51273	Sherston
+	51296	Shrewton
+	51382	Southwick
+	51518	Sutton Benger
+	51622	Tidworth
+	51632	Tisbury
+	51674	Trowbridge
+	51705	Upton Scudamore
+	51754	Warminster
+	51836	Westbury
+	51851	Westwood
+	51876	Whiteparish
+	51878	Whitley
+	51914	Wilton
+	51968	Woodborough
+	51992	Worton
+WNM	Windsor and Maidenhead
+	48284	Ascot
+	49094	Cookham
+	49244	Datchet
+	49488	Eton
+	49489	Eton Wick
+	50001	Horton
+	50473	Maidenhead
+	50805	Old Windsor
+	51870	White Waltham
+	51925	Windsor
+WRL	Wirral
+	48442	Bebington
+	48520	Birkenhead
+	48718	Bromborough
+	49705	Greasby
+	49915	Heswall
+	50015	Hoylake
+	50628	Moreton
+	50688	New Ferry
+	50982	Prenton
+	51732	Wallasey
+	51824	West Kirby
+WOK	Wokingham
+	48930	Charvil
+	49554	Finchampstead
+	50031	Hurst
+	50426	Lower Earley
+	51683	Twyford
+	51750	Wargrave
+	166614	Wokingham
+WLV	Wolverhampton
+	48512	Bilston
+	49126	Coven
+	51782	Wednesfield
+	166615	Wolverhampton
+WOR	Worcestershire
+	48235	Alvechurch
+	48307	Astwood Bank
+	48333	Badsey
+	48404	Barnt Green
+	48457	Belbroughton
+	48488	Bewdley
+	48672	Bredon
+	48715	Broadway
+	48721	Bromsgrove
+	49327	Droitwich
+	49435	Eckington
+	49499	Evesham
+	49548	Fernhill Heath
+	49727	Great Malvern
+	49778	Hagley
+	49788	Hallow
+	49822	Hartlebury
+	49828	Harvington
+	49976	Honeybourne
+	50055	Inkberrow
+	50114	Kempsey
+	50135	Kidderminster
+	50184	Kington
+	50425	Lower Broadheath
+	50897	Pershore
+	51052	Redditch
+	51104	Romsley
+	51358	South Littleton
+	51467	Stoke Prior
+	51483	Stourport-on-Severn
+	51575	Tenbury Wells
+	51706	Upton upon Severn
+	51984	Worcester
+	52004	Wychbold
+WRX	Wrexham
+	48737	Brymbo
+	48976	Chirk
+	49057	Coedpoeth
+	49749	Gresford
+	50493	Marchwiel
+	50836	Overton
+	51070	Rhosllanerchrugog
+	51112	Rossett
+	51136	Ruabon
+	51998	Wrexham
+YOR	York
+	48536	Bishopthorpe
+	49098	Copmanthorpe
+	49465	Elvington
+	49856	Haxby
+	49969	Holtby
+	50314	Linton upon Ouse
+	50678	Nether Poppleton
+	51498	Strensall
+	51702	Upper Poppleton
+	51863	Wheldrake
+	52024	York

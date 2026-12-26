@@ -1,0 +1,37 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BM	Bomi
+	66561	Tubmanburg
+BG	Bong
+	66553	Gbarnga
+GP	Gbarpolu
+	66548	Bopolu
+GB	Grand Bassa
+	66549	Buchanan
+CM	Grand Cape Mount
+	66559	Robertsport
+GG	Grand Gedeh
+	66563	Zwedru
+GK	Grand Kru
+	66546	Barclayville
+LO	Lofa
+	66562	Voinjama
+MG	Margibi
+	165178	Harbel
+	66556	Kakata
+MY	Maryland
+	66555	Harper
+	165179	Pleebo City
+MO	Montserrado
+	66547	Bensonville
+	66557	Monrovia
+NI	Nimba
+	165180	Buutuo
+	66552	Ganta
+	66558	New Yekepa
+	66560	Sanniquellie
+RI	River Cess
+	66550	River Cess
+RG	River Gee
+	66551	Fish Town
+SI	Sinoe
+	66554	Greenville

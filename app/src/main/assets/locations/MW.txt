@@ -1,0 +1,93 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BA	Balaka
+	67944	Balaka
+BL	Blantyre
+C	Central
+	67956	Dedza District
+	67958	Dowa District
+	67962	Kasungu District
+	67964	Lilongwe
+	67965	Lilongwe District
+	67974	Mchinji District
+	67988	Nkhotakota District
+	67992	Ntcheu District
+	67993	Ntchisi
+	67994	Ntchisi District
+	68000	Salima District
+CK	Chikwawa
+	67948	Chikwawa
+CR	Chiradzulu
+CT	Chitipa
+	67953	Chitipa
+DE	Dedza
+	67955	Dedza
+DO	Dowa
+	67957	Dowa
+	67976	Mponela
+KR	Karonga
+	67959	Karonga
+KS	Kasungu
+	67961	Kasungu
+LK	Likoma
+	67963	Likoma
+LI	Lilongwe
+MH	Machinga
+MG	Mangochi
+	67971	Mangochi
+	67975	Monkey Bay
+MC	Mchinji
+	67973	Mchinji
+MU	Mulanje
+	67977	Mulanje
+MW	Mwanza
+	67979	Mwanza
+MZ	Mzimba
+	67981	Mzimba
+NE	Neno
+NB	Nkhata Bay
+	67985	Nkhata Bay
+NK	Nkhotakota
+	67987	Nkhotakota
+N	Northern
+	67954	Chitipa District
+	67960	Karonga District
+	67966	Livingstonia
+	67982	Mzimba District
+	67983	Mzuzu
+	67986	Nkhata Bay District
+	67998	Rumphi District
+NS	Nsanje
+	67989	Nsanje
+NU	Ntcheu
+	67991	Ntcheu
+NI	Ntchisi
+PH	Phalombe
+	67995	Phalombe
+RU	Rumphi
+	67997	Rumphi
+SA	Salima
+	67950	Chipoka
+	67999	Salima
+S	Southern
+	67945	Balaka District
+	67946	Blantyre
+	67947	Blantyre District
+	67949	Chikwawa District
+	67951	Chiradzulu
+	67952	Chiradzulu District
+	67967	Liwonde
+	67969	Machinga
+	67970	Machinga District
+	67972	Mangochi District
+	67978	Mulanje District
+	67980	Mwanza District
+	67984	Neno
+	67990	Nsanje District
+	67996	Phalombe District
+	68002	Thyolo District
+	68003	Zomba
+	68004	Zomba District
+TH	Thyolo
+	67968	Luchenza
+	68001	Thyolo
+ZO	Zomba

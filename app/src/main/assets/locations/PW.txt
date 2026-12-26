@@ -1,0 +1,32 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+002	Aimeliik
+	89709	Ngchemiangel
+004	Airai
+	89712	Ngetkib
+010	Angaur
+	89700	Angaur State
+050	Hatohobei
+	89714	Tobi Village
+100	Kayangel
+	89702	Kayangel
+150	Koror
+	89704	Koror
+212	Melekeok
+	89706	Melekeok Village
+214	Ngaraard
+	89715	Ulimang
+218	Ngarchelong
+	89707	Mengellang
+222	Ngardmau
+	89708	Ngardmau
+224	Ngatpang
+226	Ngchesar
+	89710	Ngchesar Hamlet
+227	Ngeremlengui
+	89701	Imeong Hamlet
+228	Ngiwal
+	89711	Ngerkeai
+350	Peleliu
+	89703	Kloulklubed
+370	Sonsorol
+	89713	Sonsorol Village

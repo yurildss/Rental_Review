@@ -1,0 +1,37 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+11	Bouenza
+	164551	Bouansa
+	17345	Kayes
+	164550	Loutété
+	17348	Madingou
+	164553	Mouyondzi
+	164549	Nkayi
+BZV	Brazzaville
+	17339	Brazzaville
+8	Cuvette
+	17349	Makoua
+	17352	Owando
+	164552	Oyo
+15	Cuvette-Ouest
+	17342	Ewo
+5	Kouilou
+	164555	Loango
+2	Lékoumou
+	17354	Sibiti
+7	Likouala
+	164554	Bétou
+	17344	Impfondo
+9	Niari
+	17341	Dolisie
+	17350	Mossendjo
+14	Plateaux
+	17340	Djambala
+	17343	Gamboma
+16	Pointe-Noire
+	17347	Loandjili
+	17353	Pointe-Noire
+12	Pool
+	17346	Kinkala
+13	Sangha
+	17351	Ouésso
+	17355	Sémbé

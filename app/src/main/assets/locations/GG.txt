@@ -1,0 +1,18 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+04	Alderney
+01	Castel
+02	Forest
+	160552	Forest Parish
+07	Sark
+03	St Andrew
+05	St Martin
+06	St Peter Port
+	160553	Saint Peter Port
+08	St Pierre du Bois
+	160555	Saint Pierre du Bois Parish
+	160554	Vale Parish
+09	St Sampson
+	160556	Saint Sampson
+10	St Saviour
+11	Torteval
+12	Vale

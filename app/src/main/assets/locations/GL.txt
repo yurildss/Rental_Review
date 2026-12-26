@@ -1,0 +1,24 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AV	Avannaata
+	154930	Ilulissat
+	154931	Qaanaaq
+	154933	Upernavik
+	154932	Uummannaq
+KU	Kujalleq
+	154934	Nanortalik
+	154935	Narsaq
+	154936	Qaqortoq
+QT	Qeqertalik
+	154937	Aasiaat
+	154938	Kangaatsiaq
+	154939	Qasigiannguit
+	154940	Qeqertarsuaq
+QE	Qeqqata
+	154941	Maniitsoq
+	154942	Sisimiut
+SM	Sermersooq
+	154944	Ittoqqortoormiit
+	154945	Ivittuut
+	154946	Nuuk
+	154947	Paamiut
+	154943	Tasiilaq

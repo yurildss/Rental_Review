@@ -1,0 +1,44 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AK	Akkar
+	65939	Caza de Aakkar
+BH	Baalbek-Hermel
+	165166	Aarsâl
+	65933	Baalbek
+	65941	Caza de Baalbek
+	165167	Chmistâr
+	165168	El Hermel
+BA	Beirut
+	65936	Beirut
+	65951	Ra’s Bayrūt
+BI	Beqaa
+	65930	Aanjar
+	65955	Zahlé
+JL	Mount Lebanon
+	165165	Aley
+	65932	Baabda
+	165170	Beït ed Dîne
+	65937	Bhamdoun
+	65938	Bhamdoûn el Mhatta
+	65947	Byblos
+	65940	Caza de Baabda
+	65948	Jounieh
+NA	Nabatieh
+	65931	Ain Ebel
+	65942	Caza de Bent Jbaïl
+	65943	Caza de Nabatîyé
+	65946	Habboûch
+	165171	Hasbaya
+	65949	Marjayoun
+	65950	Nabatîyé et Tahta
+AS	North
+	165169	Amioûn
+	65934	Batroûn
+	65935	Bsharri
+	65953	Tripoli
+	165173	Zghartā
+JA	South
+	65944	En Nâqoûra
+	65945	Ghazieh
+	165172	Jezzine
+	65952	Sidon
+	65954	Tyre

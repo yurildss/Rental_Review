@@ -1,0 +1,40 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+1	Estuaire
+	48131	Cocobeach
+	48138	Libreville
+	48150	Ntoum
+	164722	Owendo
+2	Haut-Ogooué
+	48133	Franceville
+	48139	Lékoni
+	48145	Moanda
+	48147	Mounana
+	48151	Okondja
+3	Moyen-Ogooué
+	48136	Lambaréné
+	48149	Ndjolé
+	164723	Oyam
+4	Ngounié
+	48132	Fougamou
+	48142	Mbigou
+	48143	Mimongo
+	48146	Mouila
+	48148	Ndendé
+5	Nyanga
+	48141	Mayumba
+	48155	Tchibanga
+6	Ogooué-Ivindo
+	48130	Booué
+	48140	Makokou
+	48156	Zadie
+7	Ogooué-Lolo
+	48135	Koulamoutou
+	48137	Lastoursville
+8	Ogooué-Maritime
+	48134	Gamba
+	48152	Omboué
+	48154	Port-Gentil
+9	Woleu-Ntem
+	48129	Bitam
+	48144	Mitzic
+	48153	Oyem

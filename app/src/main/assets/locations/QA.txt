@@ -1,0 +1,24 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ZA	Al Daayen
+KH	Al Khor
+	89856	Al Ghuwayrīyah
+	89858	Al Khawr
+RA	Al Rayyan
+	89861	Ar Rayyān
+	89869	Umm Bāb
+WA	Al Wakrah
+	89859	Al Wakrah
+	89860	Al Wukayr
+	89868	Musay‘īd
+SH	Al-Shahaniya
+	89857	Al Jumaylīyah
+	89863	Ash Shīḩānīyah
+	89865	Dukhān
+DA	Doha
+	89864	Doha
+MS	Madinat ash Shamal
+	89862	Ar Ruways
+	89866	Fuwayriţ
+	89867	Madīnat ash Shamāl
+US	Umm Salal
+	89870	Umm Şalāl Muḩammad

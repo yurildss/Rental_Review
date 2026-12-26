@@ -1,0 +1,167 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+M	Central
+	57446	Bet Dagan
+	57449	Bet Yiẕẖaq
+	57450	Bnei Ayish
+	164828	El‘ad
+	57463	Elyakhin
+	57467	Eṭ Ṭaiyiba
+	57466	Even Yehuda
+	57468	Gan Yavne
+	57469	Ganei Tikva
+	57470	Gedera
+	57478	Hod HaSharon
+	57483	Jaljūlya
+	57491	Kafr Qāsim
+	57494	Kefar H̱abad
+	57500	Kfar Saba
+	57499	Kfar Yona
+	57503	Lapid
+	57505	Lod
+	57507	Mazkeret Batya
+	57515	Modi‘in Makkabbim Re‘ut
+	57525	Neẖalim
+	57522	Ness Ziona
+	57523	Netanya
+	57526	Nirit
+	57527	Nof Ayalon
+	57528	Nordiyya
+	57531	Pardesiya
+	57533	Petaẖ Tiqwa
+	57534	Qalansuwa
+	57541	Ra'anana
+	57546	Ramla
+	57548	Reẖovot
+	57549	Rishon LeẔiyyon
+	57550	Rosh Ha‘Ayin
+	57556	Savyon
+	57560	Shoham
+	57565	Tel Mond
+	57568	Tirah
+	57573	Yavné
+	57574	Yehud
+	57580	Ẕur Moshe
+HA	Haifa
+	164834	‘Ara-‘Ar‘ara
+	57440	Atlit
+	164832	Bāqa el Gharbīya
+	57455	Caesarea
+	57457	Daliyat al Karmel
+	57461	El Fureidīs
+	57473	Hadera
+	57474	Haifa
+	57480	Ibṭīn
+	164839	Kafr Qari‘
+	57521	Nesher
+	164829	Pardés H̱anna Karkur
+	57535	Qiryat Ata
+	57536	Qiryat Bialik
+	57538	Qiryat Moẕqin
+	57540	Qiryat Yam
+	57547	Rekhasim
+	57569	Tirat Karmel
+	57570	Umm el Faḥm
+	164836	Zikhron Ya‘aqov
+JM	Jerusalem
+	57434	Abū Ghaush
+	57447	Bet Shemesh
+	57484	Jerusalem
+	57509	Mevasseret Ẕiyyon
+	57571	West Jerusalem
+	57579	Ẕur Hadassa
+Z	Northern
+	57581	‘Eilabun
+	57583	‘Uzeir
+	57435	Acre
+	57436	Afula
+	57442	Basmat Ṭab‘ūn
+	57445	Beit Jann
+	57448	Bet She’an
+	57454	Bīr el Maksūr
+	57453	Bu‘eina
+	57452	Buqei‘a
+	57456	Dabbūrīya
+	57458	Deir Ḥannā
+	57462	El Mazra‘a
+	57464	Er Reina
+	57465	Esh Sheikh Dannūn
+	57578	Ḥurfeish
+	57481	Iksāl
+	57486	Jīsh
+	57485	Judeida Makr
+	57502	Kābūl
+	57487	Kafr Kammā
+	57488	Kafr Kannā
+	57489	Kafr Mandā
+	57490	Kafr Miṣr
+	57492	Karmi’el
+	57493	Kaukab Abū el Hījā
+	57495	Kefar Rosh HaNiqra
+	57497	Kfar Tavor
+	57498	Kfar Vradim
+	57501	Kfar Yasif
+	57577	maalot Tarshīhā
+	57506	Maghār
+	57508	Metula
+	57513	Mi‘ilyā
+	57511	Migdal Ha‘Emeq
+	57516	Nahariyya
+	57518	Naḥf
+	57517	Nazareth
+	57519	Nefat ‘Akko
+	57520	Nein
+	164830	Nof HaGalil
+	57532	Pasuta
+	57539	Qiryat Shemona
+	57545	Ramat Yishay
+	57551	Rosh Pinna
+	57552	Rumat Heib
+	57553	Safed
+	57561	Sājūr
+	57554	Sakhnīn
+	57555	Sallama
+	57559	Shibli
+	57558	Shlomi
+	57562	Sūlam
+	57563	Tamra
+	57566	Tiberias
+	57567	Timrat
+	57572	Yavne’el
+	164835	Yoqne‘am ‘Illit
+D	Southern
+	57582	‘En Boqeq
+	57437	Arad
+	57438	Ashdod
+	57439	Ashkelon
+	57444	Beersheba
+	57459	Dimona
+	57460	Eilat
+	164837	H̱ura
+	57537	Kiryat Gat
+	164838	Kuseifa
+	57504	Lehavim
+	57510	Midreshet Ben-Gurion
+	57512	Mitzpe Ramon
+	57524	Netivot
+	57529	Ofaqim
+	164833	Qiryat Mal’akhi
+	57542	Rahat
+	57557	Sderot
+	57576	Yeroẖam
+TA	Tel Aviv
+	57441	Azor
+	57443	Bat Yam
+	57451	Bnei Brak
+	57471	Giv'at Shmuel
+	57472	Givatayim
+	57476	Herzliya
+	57477	Herzliya Pituah
+	57479	H̱olon
+	57482	Jaffa
+	57496	Kfar Shmaryahu
+	164831	Kiryat Ono
+	57530	Or Yehuda
+	57543	Ramat Gan
+	57544	Ramat HaSharon
+	57564	Tel Aviv
+	57575	Yehud-Monosson

@@ -1,0 +1,54 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AK	Acklins
+BY	Berry Islands
+BI	Bimini
+	15686	Alice Town
+BP	Black Point
+CI	Cat Island
+	15688	Arthur’s Town
+CO	Central Abaco
+	15699	Marsh Harbour
+CS	Central Andros
+CE	Central Eleuthera
+CK	Crooked Island
+	15691	Colonel Hill
+EG	East Grand Bahama
+	15697	High Rock
+EX	Exuma
+	15696	George Town
+FP	Freeport
+	15695	Freeport
+	15698	Lucaya
+GC	Grand Cay
+HI	Harbour Island
+	15694	Dunmore Town
+HT	Hope Town
+IN	Inagua
+	15700	Matthew Town
+LI	Long Island
+	15689	Clarence Town
+MC	Mangrove Cay
+MG	Mayaguana
+	15685	Abraham’s Bay
+MI	Moore's Island
+NP	New Providence
+	143913	Nassau
+NO	North Abaco
+	15692	Cooper’s Town
+NS	North Andros
+	15687	Andros Town
+	15702	San Andros
+NE	North Eleuthera
+RI	Ragged Island
+	15693	Duncan Town
+RC	Rum Cay
+	15701	Port Nelson
+SS	San Salvador Island
+	15690	Cockburn Town
+SO	South Abaco
+SA	South Andros
+SE	South Eleuthera
+SW	Spanish Wells
+	15703	Spanish Wells
+WG	West Grand Bahama
+	15704	West End

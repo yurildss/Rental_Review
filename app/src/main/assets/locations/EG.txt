@@ -1,0 +1,231 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ALX	Alexandria
+	149594	Abu Qir
+	149595	Agami
+	31787	Alexandria
+	149596	Ar-Raml
+	149597	Borg El Arab
+	149598	Montaza
+	149599	New Borg El Arab
+	149600	Sidi Bishr
+ASN	Aswan
+	31756	Abu Simbel
+	164670	As Sibā‘īyah
+	31791	Aswan
+	164644	Darāw
+	31819	Edfu
+	31829	Kom Ombo
+AST	Asyut
+	31755	Abnūb
+	31758	Abū Tīj
+	31764	Al Badārī
+	31781	Al Qūşīyah
+	31792	Asyūţ
+	31807	Dayrūţ
+	31836	Manfalūţ
+BH	Beheira
+	31759	Abū al Maţāmīr
+	164645	Abū Ḩummuş
+	31760	Ad Dilinjāt
+	164659	Al Maḩmūdīyah
+	164652	Ar Raḩmānīyah
+	31804	Damanhur
+	31879	Ḩawsh ‘Īsá
+	31820	Idkū
+	31826	Kafr ad Dawwār
+	31830	Kawm Ḩamādah
+	31857	Rosetta
+	164654	Shubrākhīt
+BNS	Beni Suef
+	31768	Al Fashn
+	31782	Al Wāsiţah
+	31798	Banī Suwayf
+	164642	Bibā
+	31801	Būsh
+	31869	Sumusţā as Sulţānī
+C	Cairo
+	149582	Badr
+	149583	Bulaq
+	31802	Cairo
+	160438	Cairo Downtown
+	149584	El Mataria
+	149585	Fustat
+	149586	Hadayek El Kobba
+	149587	Heliopolis
+	149588	Helwan
+	149589	Maadi
+	160437	Nasr City
+	149591	New Administrative Capital of Egypt
+	160442	New Cairo
+	160440	Rehab
+	149592	Shubra
+	149593	Tura
+	160439	Zamalek
+DK	Dakahlia
+	31762	Aga
+	31770	Al Jammālīyah
+	31775	Al Manşūrah
+	31774	Al Manzalah
+	31776	Al Maţarīyah
+	164639	As Sinbillāwayn
+	31800	Bilqās
+	31808	Dikirnis
+	31844	Minyat an Naşr
+	164638	Mīt Ghamr
+	164646	Nabarūh
+	31865	Shirbīn
+	31876	Ţalkhā
+DT	Damietta
+	31880	‘Izbat al Burj
+	31794	Az Zarqā
+	31805	Damietta
+	31815	Fāraskūr
+	164671	Mīt Abū Ghālib
+FYM	Faiyum
+	31769	Al Fayyūm
+	31818	Ibshawāy
+	31823	Iţsā
+	31877	Ţāmiyah
+GH	Gharbia
+	31777	Al Maḩallah al Kubrá
+	31799	Basyūn
+	31828	Kafr az Zayyāt
+	31855	Quţūr
+	31860	Samannūd
+	31872	Tanta
+	31874	Zefta
+GZ	Giza
+	31786	Al ‘Ayyāţ
+	31766	Al Bawīţī
+	31783	Al Ḩawāmidīyah
+	31795	Aş Şaff
+	31793	Awsīm
+	31816	Giza
+	31833	Madīnat Sittah Uktūbar
+IS	Ismailia
+	164661	Al Qanţarah
+	164657	Fāyīd
+	31821	Ismailia
+KFS	Kafr El-Sheikh
+	31784	Al Ḩāmūl
+	164648	Balţīm
+	164643	Biyalā
+	31810	Disūq
+	31814	Fuwwah
+	31827	Kafr ash Shaykh
+	31837	Markaz Disūq
+	31845	Munshāt ‘Alī Āghā
+	164653	Muţūbas
+	164650	Qillīn
+	31870	Sīdī Sālim
+LX	Luxor
+	31822	Esna
+	31832	Luxor
+	31840	Markaz al Uqşur
+	164663	Ţūd
+MT	Matrouh
+	31785	Al ‘Alamayn
+	164674	Al Ḩammām
+	164673	An-Najaylah
+	164676	As Sallūm
+	164664	El Dabaa
+	31843	Mersa Matruh
+	164655	Sīdī Barānī
+	31866	Siwa Oasis
+MN	Minya
+	31757	Abū Qurqāş
+	164669	Al ‘Idwah
+	31797	Banī Mazār
+	31806	Dayr Mawās
+	164640	Maghāghah
+	31835	Mallawī
+	31842	Maţāy
+	31778	Minya
+	31861	Samālūţ
+MNF	Monufia
+	31767	Al Bājūr
+	31789	Ash Shuhadā’
+	31790	Ashmūn
+	164649	Birkat as Sab‘
+	31846	Munūf
+	31854	Quwaysinā
+	31863	Shibīn al Kawm
+	31871	Talā
+WAD	New Valley
+	31772	Al Khārijah
+	164666	Mūţ
+	31852	Qaşr al Farāfirah
+SIN	North Sinai
+	31788	Arish
+	164668	Ash Shaykh Zuwayd
+PTS	Port Said
+	31850	Port Said
+KB	Qalyubia
+	31771	Al Khānkah
+	31779	Al Qanāţir al Khayrīyah
+	31796	Banhā
+	149590	Musturud
+	160441	Obour City
+	164656	Qahā
+	31851	Qalyub
+	31864	Shibīn al Qanāṭir
+	164637	Shubrā al Khaymah
+	31873	Toukh
+KN	Qena
+	164675	Abū Ţisht
+	164658	Al Waqf
+	31809	Dishnā
+	31813	Farshūţ
+	164672	Jarājūs
+	31831	Kousa
+	31847	Naja' Ḥammādī
+	164667	Naqādah
+	31853	Qinā
+BA	Red Sea
+	31780	Al Quşayr
+	31811	El Gouna
+	164665	Hala'ib
+	31817	Hurghada
+	31834	Makadi Bay
+	31841	Marsa Alam
+	31856	Ras Gharib
+	31858	Safaga
+SHR	Sharqia
+	149220	10th of Ramadan
+	149228	Al Qurein
+	164651	At Tall al Kabīr
+	149223	Awlad Saqr
+	149224	Bilbeis
+	149225	Diyarb Negm
+	149226	El Husseiniya
+	149229	Faqous
+	149230	Hihya
+	149231	Kafr Saqr
+	149221	Markaz Abū Ḩammād
+	149232	Mashtoul El Souk
+	149233	Minya El Qamh
+	149234	New Salhia
+	164662	Şān al Ḩajar al Qiblīyah
+	149235	Zagazig
+SHG	Sohag
+	31763	Akhmīm
+	31765	Al Balyanā
+	31773	Al Manshāh
+	164647	Al Marāghah
+	31824	Girga
+	31825	Juhaynah
+	31838	Markaz Jirjā
+	31839	Markaz Sūhāj
+	164660	Sāqultah
+	31867	Sohag
+	31875	Ţahţā
+	164641	Ţimā
+JS	South Sinai
+	31803	Dahab
+	31812	El-Tor
+	31849	Nuwaybi‘a
+	31859	Saint Catherine
+	31862	Sharm el-Sheikh
+SUZ	Suez
+	31761	Ain Sukhna
+	31868	Suez

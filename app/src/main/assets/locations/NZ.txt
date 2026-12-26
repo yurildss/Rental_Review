@@ -1,0 +1,167 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AUK	Auckland
+	79773	Auckland
+	79823	Mangere
+	79824	Manukau City
+	79833	Muriwai Beach
+	79834	Murrays Bay
+	79843	North Shore
+	79852	Pakuranga
+	79854	Papakura
+	79856	Parakai
+	79865	Pukekohe East
+	79869	Red Hill
+	79873	Rosebank
+	79874	Rothesay Bay
+	79885	Takanini
+	79886	Tamaki
+	79896	Titirangi
+	79907	Waitakere
+	79910	Waiuku
+	79914	Warkworth
+	79917	Wellsford
+	79924	Wiri
+BOP	Bay of Plenty
+	79791	Edgecumbe
+	79809	Katikati
+	79811	Kawerau
+	79821	Maketu
+	79835	Murupara
+	79845	Opotiki
+	79875	Rotorua
+	79889	Tauranga
+	79901	Waihi Beach
+	79919	Whakatane
+CAN	Canterbury
+	79769	Amberley
+	79771	Ashburton
+	79780	Burnham
+	79783	Christchurch
+	79788	Darfield
+	166864	Fairlie
+	79795	Geraldine
+	79805	Kaiapoi
+	79816	Leeston
+	79818	Lincoln
+	79829	Methven
+	79849	Oxford
+	79861	Pleasant Point
+	79864	Prebbleton
+	79868	Rakaia
+	165431	Rangiora
+	79872	Rolleston
+	79893	Timaru
+	79895	Tinwald
+	79925	Woodend
+CIT	Chatham Islands
+	79908	Waitangi
+GIS	Gisborne
+	79796	Gisborne
+HKB	Hawke's Bay
+	79800	Hastings
+	79836	Napier
+	79887	Taradale
+	79906	Wairoa
+MWT	Manawatu-Whanganui
+	79779	Bulls
+	166865	Feilding
+	79794	Foxton
+	79817	Levin
+	79853	Palmerston North
+	79904	Waiouru
+	79913	Whanganui
+MBH	Marlborough
+	79775	Blenheim
+	79860	Picton
+NSN	Nelson
+	79837	Nelson
+NTL	Northland
+	79768	Ahipara
+	79789	Dargaville
+	166863	Kaikohe
+	79807	Kaitaia
+	79810	Kawakawa
+	79813	Kerikeri
+	79828	Maungatapere
+	163962	Maungaturoto
+	79831	Moerewa
+	79842	Ngunguru
+	79851	Paihia
+	79876	Ruakaka
+	79882	Taipa
+	79903	Waimate North
+	79921	Whangarei
+OTA	Otago
+	79770	Arrowtown
+	79774	Balclutha
+	79787	Cromwell
+	79790	Dunedin
+	79815	Kingston
+	79830	Milton
+	79844	Oamaru
+	79855	Papatowai
+	79863	Portobello
+	79866	Queenstown
+	79912	Wanaka
+STL	Southland
+	79776	Bluff
+	79797	Gore
+	79804	Invercargill
+	79871	Riverton
+	79890	Te Anau
+	79923	Winton
+TKI	Taranaki
+	79792	Eltham
+	79801	Hawera
+	79838	New Plymouth
+	79846	Opunake
+	79858	Patea
+	153921	Stratford
+	79909	Waitara
+TAS	Tasman
+	79777	Brightwater
+	79825	Mapua
+	79832	Motueka
+	79870	Richmond
+	79884	Takaka
+	79911	Wakefield
+WKO	Waikato
+	79781	Cambridge
+	79786	Coromandel
+	79799	Hamilton
+	163963	Huntly
+	79827	Matamata
+	79840	Ngaruawahia
+	79841	Ngatea
+	163964	Otaua
+	79848	Otorohanga
+	79850	Paeroa
+	79867	Raglan
+	79883	Tairua
+	79888	Taupo
+	79891	Te Kauwhata
+	79892	Thames
+	79897	Tokoroa
+	79898	Turangi
+	79900	Waihi
+	79920	Whangamata
+	79922	Whitianga
+WGN	Wellington
+	79778	Brooklyn
+	79782	Castlepoint
+	79812	Kelburn
+	79814	Khandallah
+	79819	Lower Hutt
+	166866	Martinborough
+	79826	Masterton
+	79847	Otaki
+	79857	Paraparaumu
+	79859	Petone
+	79862	Porirua
+	79899	Upper Hutt
+	79905	Waipawa
+	79915	Wellington
+WTC	West Coast
+	79798	Greymouth
+	79802	Hokitika
+	79918	Westport

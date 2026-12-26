@@ -1,0 +1,262 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ABS	Absheron
+	8069	Ceyranbatan
+	8073	Digah
+	8085	Gyuzdek
+	164469	Hokmali
+	8099	Khirdalan
+	8148	Qobu
+	8169	Saray
+AGM	Agdam
+	8049	Aghdam
+AGS	Agdash
+	8050	Ağdaş
+AGC	Aghjabadi
+	8037	Aghjabadi
+	8048	Avşar
+AGA	Agstafa
+	8038	Aghstafa
+	8163	Saloğlu
+	8188	Vurğun
+AGU	Agsu
+	8039	Aghsu
+AST	Astara
+	8047	Astara
+	8103	Kizhaba
+BAB	Babek
+	164470	Nehram
+BA	Baku
+	8042	Amirdzhan
+	8051	Badamdar
+	8053	Bakıxanov
+	8052	Baku
+	8054	Balakhani
+	8060	Bilajari
+	8061	Bilajer
+	8062	Binagadi
+	8063	Biny Selo
+	8066	Buzovna
+	8093	Hövsan
+	8100	Khojasan
+	8104	Korgöz
+	8111	Lokbatan
+	8113	Mardakan
+	8116	Maştağa
+	8121	Nardaran
+	8123	Nizami Rayonu
+	8131	Pirallahı
+	8134	Puta
+	8136	Qala
+	8142	Qaraçuxur
+	8149	Qobustan
+	8159	Ramana
+	8162	Sabunçu
+	8168	Sanqaçal
+	8184	Türkan
+	8197	Yeni Suraxanı
+	8201	Zabrat
+	8205	Zyrya
+BAL	Balakan
+	8058	Belokany
+	8135	Qabaqçöl
+BAR	Barda
+	8055	Barda
+	8167	Samuxlu
+BEY	Beylagan
+	8059	Beylagan
+	8064	Birinci Aşıqlı
+	8078	Dünyamalılar
+	8128	Orjonikidze
+	8200	Yuxarı Aran
+BIL	Bilasuvar
+	8133	Pushkino
+DAS	Dashkasan
+	8199	Dashkasan
+	8187	Verkhniy Dashkesan
+FUZ	Fizuli
+	8080	Fuzuli
+	8092	Horadiz
+GA	Ganja
+	8081	Ganja
+GAD	Gədəbəy
+	8044	Arıqdam
+	8045	Arıqıran
+	8067	Böyük Qaramurad
+	8105	Gadabay
+	8124	Novosaratovka
+QOB	Gobustan
+	8150	Gobustan
+GOR	Goranboy
+	8084	Goranboy
+	8158	Qızılhacılı
+GOY	Goychay
+	8082	Geoktschai
+GYG	Goygol
+	8196	Goygol
+HAC	Hajigabul
+	8088	Hacıqabul
+	8119	Mughan
+IMI	Imishli
+	8094	Imishli
+ISM	Ismailli
+	8056	Basqal
+	8210	İsmayıllı
+CAB	Jabrayil
+	8096	Jebrail
+CAL	Jalilabad
+	8132	Göytəpə
+	8095	Jalilabad
+CUL	Julfa
+KAL	Kalbajar
+	8098	Kalbajar
+	8186	Vank
+KAN	Kangarli
+XAC	Khachmaz
+	8189	Xaçmaz
+	8191	Xudat
+XA	Khankendi
+	157074	Khankendi
+XIZ	Khizi
+	8041	Altıağac
+	8101	Khizi
+	8102	Kilyazi
+	8213	Şuraabad
+XCI	Khojali
+	8046	Askyaran
+	8190	Xocalı
+KUR	Kurdamir
+	8106	Kyurdarmir
+LAC	Lachin
+	8109	Laçın
+LAN	Lankaran
+LA	Lankaran
+	8090	Haftoni
+	8108	Lankaran
+LER	Lerik
+	8110	Lerik
+XVD	Martuni
+	8089	Hadrut
+	8125	Novyy Karanlug
+	8155	Qırmızı Bazar
+MAS	Masally
+	8065	Boradigah
+	8115	Masally
+MI	Mingachevir
+	8118	Mingachevir
+NA	Naftalan
+	157073	Naftalan
+NV	Nakhchivan
+	8120	Nakhchivan
+NX	Nakhchivan
+	8068	Cahri
+	8206	Çalxanqala
+	8072	Deste
+	8157	Givrag
+	8091	Heydarabad
+	8071	Julfa
+	8097	Julfa Rayon
+	8129	Oğlanqala
+	8126	Ordubad
+	8127	Ordubad Rayon
+	8170	Sedarak
+	8211	Shahbuz
+	8172	Shahbuz Rayon
+	8175	Sharur City
+	8179	Sumbatan-diza
+	8181	Tazakend
+	8195	Yaycı
+NEF	Neftchala
+	8122	Neftçala
+	8171	Severo-Vostotchnyi Bank
+	8178	Sovetabad
+	8192	Xıllı
+OGU	Oghuz
+	8130	Oğuz
+ORD	Ordubad
+QAB	Qabala
+	8154	Qabala
+QAX	Qakh
+	8208	Çinarlı
+	8144	Qax
+	8145	Qax İngiloy
+	8146	Qaxbaş
+QAZ	Qazakh
+	8147	Gazakh
+QBA	Quba
+	8087	Hacıhüseynli
+	8151	Quba
+QBI	Qubadli
+	8152	Qubadlı
+QUS	Qusar
+	8153	Qusar
+	8165	Samur
+SAT	Saatly
+	8214	Əhmədbəyli
+	8160	Saatlı
+SAB	Sabirabad
+	8161	Sabirabad
+SAD	Sadarak
+SAL	Salyan
+	8141	Qaraçala
+	8164	Salyan
+SMX	Samukh
+	8140	Qarayeri
+	8156	Qırmızı Samux
+	8166	Samukh
+SBN	Shabran
+	8074	Divichibazar
+SAH	Shahbuz
+SA	Shaki
+	8176	Sheki
+SAK	Shaki
+	8057	Baş Göynük
+SMI	Shamakhi
+	8173	Shamakhi
+SKR	Shamkir
+	8075	Dolyar
+	8077	Dzagam
+	8143	Qasım İsmayılov
+	8174	Şəmkir
+SAR	Sharur
+SR	Shirvan
+	8212	Şirvan
+SUS	Shusha
+	8177	Shusha
+SIY	Siazan
+	8083	Gilgilçay
+	8107	Kyzyl-Burun
+SM	Sumqayit
+	8070	Corat
+	8086	Hacı Zeynalabdin
+	8180	Sumqayıt
+TAR	Tartar
+	8114	Martakert
+	8182	Tartar
+TOV	Tovuz
+	8207	Çatax
+	8209	Çobansığnaq
+	8076	Dondar Quşçu
+	164471	Govlar
+	8139	Qaraxanlı
+	8183	Tovuz
+	8193	Yanıqlı
+UCA	Ujar
+	8185	Ujar
+YAR	Yardymli
+	8194	Yardımlı
+YEV	Yevlakh
+	8043	Aran
+	8138	Qaramanlı
+YE	Yevlakh
+	8198	Yevlakh
+ZAN	Zangilan
+	8117	Mincivan
+	8202	Zangilan
+ZAQ	Zaqatala
+	8040	Aliabad
+	8079	Faldarlı
+	8112	Mamrux
+	8137	Qandax
+	8203	Zaqatala
+ZAR	Zardab
+	8204	Zardob

@@ -1,0 +1,69 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+B	Batken
+	64886	Aydarken
+	64888	Batken
+	64896	Iradan
+	64909	Karavan
+	64915	Kyzyl-Kyya
+	64897	Razzakov
+	64923	Suluktu
+GB	Bishkek
+	64891	Bishkek
+C	Chuy
+	64884	Alamudunskiy Rayon
+	64890	Belovodskoye
+	64894	Chuyskiy Rayon
+	64898	Ivanovka
+	64902	Kaindy
+	64903	Kant
+	64906	Kara-Balta
+	64911	Kemin
+	165135	Kojomkul
+	64917	Lebedinovka
+	64921	Sokulukskiy Rayon
+	64922	Sosnovka
+	64928	Tokmok
+	64934	Ysyk-Ata
+Y	Issyk-Kul
+	64882	Ak-Suu
+	64887	Balykchy
+	64892	Cholpon-Ata
+	64901	Kadzhi-Say
+	64908	Karakol
+	64916	Kyzyl-Suu
+	64931	Tyup
+J	Jalal-Abad
+	64883	Ala-Buka
+	64889	Bazar-Korgon
+	165139	Kanysh-Kyya
+	64910	Kazarman
+	64912	Kerben
+	64913	Kochkor-Ata
+	64899	Manas
+	165136	Massy
+	64924	Suzak
+	64927	Tash-Kumyr
+	64929	Toktogul
+	64930	Toktogul District
+N	Naryn
+	64885	At-Bashi
+	165138	Baetovo
+	165140	Chayek
+	64900	Jumgal
+	64918	Naryn
+GO	Osh
+	64920	Osh
+O	Osh
+	64893	Chong-Alay
+	64895	Daroot-Korgon
+	64904	Kara Kulja
+	64905	Kara Suu
+	64914	Kyzyl-Eshme
+	64919	Nookat
+	64932	Uzgen
+	64933	Uzgen District
+T	Talas
+	64907	Kara-Buurinskiy Rayon
+	165137	Kyzyl-Adyr
+	64925	Talas
+	64926	Talasskiy Rayon

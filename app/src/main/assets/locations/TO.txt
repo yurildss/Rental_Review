@@ -1,0 +1,14 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+02	Haʻapai
+	107049	Pangai
+01	ʻEua
+	107051	‘Ohonua
+03	Niuas
+	107045	Hihifo
+04	Tongatapu
+	107044	Haveluloto
+	107046	Kolonga
+	107048	Nuku‘alofa
+	107050	Vaini
+05	Vavaʻu
+	107047	Neiafu

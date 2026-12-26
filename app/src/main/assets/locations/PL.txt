@@ -1,0 +1,4654 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+30	Greater Poland
+	85788	Babiak
+	85805	Baranów
+	85803	Baranowo
+	85847	Białośliwie
+	85881	Blizanów
+	85903	Bojanowo
+	85904	Bojanowo Stare
+	85919	Borek Wielkopolski
+	85934	Bralin
+	85939	Brdów
+	85941	Brenno
+	85944	Brodnica
+	85952	Broniszewice
+	85954	Brudzew
+	173325	Brudzew
+	85984	Budzyń
+	85988	Buk
+	86041	Chocz
+	86047	Chodów
+	86046	Chodzież
+	86063	Chrzypsko Wielkie
+	86099	Czajków
+	86102	Czapury
+	86111	Czarnków
+	86125	Czempiń
+	86128	Czermin
+	86134	Czerniejewo
+	86143	Czerwonak
+	86234	Dąbie
+	86156	Damasławek
+	86159	Daszewice
+	86169	Dobra
+	86178	Dobrzyca
+	173295	Dobrzyca
+	86182	Dolsk
+	86188	Dominowo
+	86189	Dopiewo
+	173298	Dopiewo
+	86191	Doruchów
+	86194	Drawsko
+	86208	Duszniki
+	86304	Gizałki
+	173296	Gizałki
+	86313	Gniezno
+	173235	Godziesze Wielkie
+	202691	Godziesze Wielkie
+	86328	Golina
+	173245	Golina
+	173328	Gołańcz
+	86354	Gołańcz
+	86357	Gołuchów
+	202692	Gołuchów
+	86340	Gorzyce Wielkie
+	86347	Gostyń
+	173224	Gostyń
+	173286	Grabów nad Prosną
+	86369	Grabów nad Prosną
+	86372	Granowo
+	202722	Granowo
+	202700	Grodziec
+	86374	Grodziec
+	86376	Grodzisk Wielkopolski
+	173228	Grodzisk Wielkopolski
+	86394	Grzegorzew
+	202701	Grzegorzew
+	86483	Jabłonna
+	86496	Janków Przygodzki
+	86505	Jaraczewo
+	173231	Jaraczewo
+	173232	Jarocin
+	86509	Jarocin
+	86522	Jastrowie
+	173337	Jastrowie
+	173308	Jutrosin
+	86573	Jutrosin
+	86580	Kaczory
+	202718	Kaczory
+	86586	Kalisz
+	86593	Kamieniec
+	202723	Kamieniec
+	202702	Kawęczyn
+	86622	Kawęczyn
+	86625	Kazimierz Biskupi
+	173246	Kazimierz Biskupi
+	173314	Kaźmierz
+	86630	Kaźmierz
+	86856	Kępno
+	173241	Kępno
+	202724	Kiszkowo
+	86641	Kiszkowo
+	86643	Kleczew
+	173247	Kleczew
+	86647	Kleszczewo
+	202725	Kleszczewo
+	173220	Kłecko
+	86861	Kłecko
+	86865	Kłodawa
+	173244	Kłodawa
+	202693	Kobyla Góra
+	86663	Kobyla Góra
+	86666	Kobylin
+	173259	Kobylin
+	86667	Kobylnica
+	86740	Kołaczkowo
+	173332	Kołaczkowo
+	86745	Koło
+	86686	Komorniki
+	86689	Konary
+	86693	Konin
+	86851	Kórnik
+	173300	Kórnik
+	173256	Kościan
+	86752	Kościan
+	86754	Kościelec
+	202703	Kościelec
+	173299	Kostrzyn
+	86714	Kostrzyn
+	86723	Kotlin
+	173233	Kotlin
+	173260	Koźmin Wielkopolski
+	86758	Koźmin Wielkopolski
+	86759	Koźminek
+	202694	Koźminek
+	173338	Krajenka
+	86762	Krajenka
+	86765	Kramsk
+	173248	Kramsk
+	202695	Kraszewice
+	86775	Kraszewice
+	86779	Krobia
+	173225	Krobia
+	86783	Krosno
+	86785	Krotoszyn
+	173261	Krotoszyn
+	86806	Krzemieniewo
+	202776	Krzemieniewo
+	173319	Krzykosy
+	86814	Krzykosy
+	173249	Krzymów
+	202704	Krzymów
+	86820	Krzywiń
+	173257	Krzywiń
+	173217	Krzyż Wielkopolski
+	86821	Krzyż Wielkopolski
+	86829	Książ Wielkopolski
+	173323	Książ Wielkopolski
+	86845	Kuślin
+	173272	Kuślin
+	173269	Kwilcz
+	86850	Kwilcz
+	86976	Lądek
+	173311	Lądek
+	86883	Leszno
+	86898	Licheń Stary
+	86910	Lipka
+	173339	Lipka
+	202713	Lipno
+	86918	Lipno
+	86927	Lisków
+	173236	Lisków
+	202719	Lubasz
+	86933	Lubasz
+	86956	Luboń
+	86973	Lwówek
+	173273	Lwówek
+	88820	Łęka Opatowska
+	173242	Łęka Opatowska
+	88781	Łobżenica
+	173289	Łobżenica
+	88801	Łubowo
+	202726	Łubowo
+	202705	Malanów
+	86985	Malanów
+	86992	Margonin
+	173215	Margonin
+	173290	Miasteczko Krajeńskie
+	87015	Miasteczko Krajeńskie
+	87029	Miedzichowo
+	173274	Miedzichowo
+	173270	Międzychód
+	87061	Międzychód
+	87034	Miejska Górka
+	173309	Miejska Górka
+	202727	Mieleszyn
+	87036	Mieleszyn
+	87041	Mieścisko
+	202728	Mieścisko
+	173287	Mikstat
+	87045	Mikstat
+	87074	Miłosław
+	173333	Miłosław
+	87094	Mosina
+	173301	Mosina
+	173302	Murowana Goślina
+	87113	Murowana Goślina
+	173237	Mycielin
+	173334	Nekla
+	87144	Nekla
+	87151	Niechanowo
+	173221	Niechanowo
+	87188	Nowe Miasto nad Wartą
+	173320	Nowe Miasto nad Wartą
+	173279	Nowe Skalmierzyce
+	87191	Nowe Skalmierzyce
+	87208	Nowy Tomyśl
+	202731	Nowy Tomyśl
+	87216	Oborniki
+	173277	Oborniki
+	87221	Obrzycko
+	87228	Odolanów
+	173280	Odolanów
+	173340	Okonek
+	87234	Okonek
+	87252	Olszówka
+	202706	Olszówka
+	173275	Opalenica
+	87254	Opalenica
+	87257	Opatów
+	87259	Opatówek
+	173238	Opatówek
+	173312	Orchowo
+	87265	Orchowo
+	87279	Osieczna
+	173264	Osieczna
+	202707	Osiek Mały
+	87289	Osiek Mały
+	87290	Osiek nad Notecią
+	87297	Ostroróg
+	173315	Ostroróg
+	173281	Ostrów Wielkopolski
+	87311	Ostrów Wielkopolski
+	87301	Ostrowite
+	202708	Ostrowite
+	173288	Ostrzeszów
+	87306	Ostrzeszów
+	87336	Pakosław
+	202714	Pakosław
+	87340	Pamiątkowo
+	87362	Pecna
+	87861	Pępowo
+	202715	Pępowo
+	87364	Perzów
+	173243	Perzów
+	202716	Piaski
+	87371	Piaski
+	87403	Piła
+	87406	Pleszew
+	173297	Pleszew
+	87407	Plewiska
+	87409	Pniewy
+	173316	Pniewy
+	173303	Pobiedziska
+	87410	Pobiedziska
+	87420	Pogorzela
+	173226	Pogorzela
+	87775	Połajewo
+	202720	Połajewo
+	173227	Poniec
+	87440	Poniec
+	87770	Powidz
+	202711	Powidz
+	87774	Poznań
+	87807	Przedecz
+	87813	Przemęt
+	202717	Przemęt
+	87824	Przygodzice
+	173282	Przygodzice
+	173326	Przykona
+	87825	Przykona
+	87850	Puszczykowo
+	87858	Pyzdry
+	173335	Pyzdry
+	173229	Rakoniewice
+	87909	Rakoniewice
+	87914	Raszków
+	173283	Raszków
+	173310	Rawicz
+	87919	Rawicz
+	87943	Rogalinek
+	87946	Rogoźno
+	173278	Rogoźno
+	87957	Rokietnica
+	202729	Rokietnica
+	87964	Rozdrażew
+	173262	Rozdrażew
+	87999	Rychtal
+	88000	Rychwał
+	173250	Rychwał
+	88002	Ryczywół
+	202721	Ryczywół
+	88005	Rydzyna
+	173265	Rydzyna
+	173251	Rzgów
+	88028	Rzgów Pierwszy
+	88065	Siedlec
+	202730	Siedlec
+	88088	Sieraków
+	173271	Sieraków
+	88090	Sieroszewice
+	173284	Sieroszewice
+	88096	Skalmierzyce
+	88109	Skoki
+	173329	Skoki
+	88119	Skulsk
+	173252	Skulsk
+	88832	Ślesin
+	173254	Ślesin
+	88347	Słupca
+	88350	Słupia pod Kępnem
+	202696	Słuszków
+	88834	Śmigiel
+	173258	Śmigiel
+	88835	Śmiłowo
+	88146	Sompolno
+	88159	Sośnie
+	173285	Sośnie
+	88837	Śrem
+	173324	Śrem
+	173321	Środa Wielkopolska
+	88838	Środa Wielkopolska
+	88187	Stare Miasto
+	173253	Stare Miasto
+	88201	Stawiszyn
+	173239	Stawiszyn
+	88243	Stęszew
+	173304	Stęszew
+	88222	Strzałkowo
+	202709	Strzałkowo
+	88254	Suchy Las
+	173305	Suchy Las
+	88260	Sulmierzyce
+	88275	Swarzędz
+	173306	Swarzędz
+	88864	Święciechowa
+	173266	Święciechowa
+	88281	Sypniewo
+	88285	Szamocin
+	173216	Szamocin
+	88286	Szamotuły
+	173317	Szamotuły
+	202697	Szczytniki
+	173240	Szczytniki
+	88321	Szydłowo
+	173291	Szydłowo
+	88367	Tarnówka
+	202777	Tarnówka
+	88363	Tarnowo Podgórne
+	173307	Tarnowo Podgórne
+	88396	Trzcianka
+	173218	Trzcianka
+	88399	Trzcinica
+	202698	Trzcinica
+	88411	Trzemeszno
+	173222	Trzemeszno
+	88422	Tuliszków
+	173327	Tuliszków
+	88424	Turek
+	88452	Ujście
+	173292	Ujście
+	88633	Wągrowiec
+	88476	Wapno
+	173330	Wapno
+	88499	Wieleń
+	173219	Wieleń
+	88501	Wielichowo
+	173230	Wielichowo
+	88518	Wierzbinek
+	173255	Wierzbinek
+	88529	Wijewo
+	173267	Wijewo
+	88533	Wilczogóra
+	88536	Wilczyn
+	202710	Wilczyn
+	88539	Wilkowice
+	88549	Witaszyce
+	88551	Witkowo
+	173223	Witkowo
+	88647	Władysławów
+	202712	Władysławów
+	88653	Włoszakowice
+	173268	Włoszakowice
+	88597	Wolsztyn
+	173331	Wolsztyn
+	173318	Wronki
+	88605	Wronki
+	88606	Września
+	173336	Września
+	88614	Wyrzysk
+	173293	Wyrzysk
+	88617	Wysoka
+	173294	Wysoka
+	88672	Zagórów
+	173313	Zagórów
+	88679	Zakrzewo
+	173341	Zakrzewo
+	173322	Zaniemyśl
+	88693	Zaniemyśl
+	88715	Zbąszyń
+	173276	Zbąszyń
+	88716	Zduny
+	173263	Zduny
+	88880	Żelazków
+	202699	Żelazków
+	88884	Żerków
+	173234	Żerków
+	88746	Złotniki
+	88751	Złotów
+26	Holy Cross
+	85819	Baćkowice
+	173108	Baćkowice
+	85820	Bałtów
+	173114	Bałtów
+	85823	Bejsce
+	202638	Bejsce
+	202666	Bieliny
+	85858	Bieliny
+	85883	Bliżyn
+	173125	Bliżyn
+	85894	Bodzentyn
+	173091	Bodzentyn
+	85897	Bogoria
+	202656	Bogoria
+	202639	Brody
+	85945	Brody
+	85963	Brzeziny
+	85996	Busko-Zdrój
+	86073	Chęciny
+	86034	Chmielnik
+	88754	Ćmielów
+	173115	Ćmielów
+	86113	Czarnocin
+	202640	Czarnocin
+	86154	Daleszyce
+	86186	Domaszowice
+	86210	Dwikozy
+	173119	Dwikozy
+	86217	Działoszyce
+	86268	Fałków
+	173103	Fałków
+	86316	Gnojno
+	202641	Gnojno
+	86415	Górno
+	173092	Górno
+	86350	Gowarczów
+	173104	Gowarczów
+	86396	Grzybowa Góra
+	86458	Imielno
+	173082	Imielno
+	86463	Iwaniska
+	173109	Iwaniska
+	86578	Jędrzejów
+	202662	Jędrzejów
+	86607	Kaniów
+	86627	Kazimierza Wielka
+	173089	Kazimierza Wielka
+	86633	Kielce
+	86638	Kije
+	202642	Kije
+	202657	Klimontów
+	86650	Klimontów
+	173135	Kluczewsko
+	202655	Kluczewsko
+	202663	Końskie
+	86750	Końskie
+	86699	Koprzywnica
+	173120	Koprzywnica
+	86712	Kostomłoty Drugie
+	86713	Kostomłoty Pierwsze
+	86774	Krasocin
+	173136	Krasocin
+	86839	Kunów
+	173116	Kunów
+	86916	Lipnik
+	173110	Lipnik
+	88814	Łączna
+	173126	Łączna
+	88759	Łagów
+	173093	Łagów
+	88787	Łoniów
+	173121	Łoniów
+	88791	Łopuszno
+	173094	Łopuszno
+	88798	Łubnice
+	173131	Łubnice
+	87008	Małogoszcz
+	173083	Małogoszcz
+	87003	Masłów
+	202643	Masłów Pierwszy
+	202644	Michałów
+	87023	Michałów
+	87028	Miedziana Góra
+	173095	Miedziana Góra
+	87057	Mirzec
+	173129	Mirzec
+	87079	Mniów
+	173096	Mniów
+	87090	Morawica
+	202645	Morawica
+	202636	Moskorzew
+	173137	Moskorzew
+	87132	Nagłowice
+	173084	Nagłowice
+	87176	Nowa Słupia
+	173097	Nowa Słupia
+	173100	Nowiny
+	87204	Nowy Korczyn
+	173077	Nowy Korczyn
+	87218	Obrazów
+	173122	Obrazów
+	87235	Oksa
+	173085	Oksa
+	87240	Oleśnica
+	173132	Oleśnica
+	87256	Opatów
+	173111	Opatów
+	87255	Opatowiec
+	202646	Opatowiec
+	87282	Osiedle-Nowiny
+	87283	Osiek
+	202658	Osiek
+	87299	Ostrowiec Świętokrzyski
+	87327	Ożarów
+	173112	Ożarów
+	87331	Pacanów
+	173078	Pacanów
+	87360	Pawłów
+	202647	Pawłów
+	87378	Piekoszów
+	173098	Piekoszów
+	87381	Pierzchnica
+	202648	Pierzchnica
+	87405	Pińczów
+	173118	Pińczów
+	87776	Połaniec
+	202665	Połaniec
+	202637	Radków
+	173138	Radków
+	87890	Radoszyce
+	173105	Radoszyce
+	87911	Raków
+	173099	Raków
+	87947	Rogów
+	87970	Ruda Maleniecka
+	173106	Ruda Maleniecka
+	88014	Rytwiany
+	173133	Rytwiany
+	88043	Sadowie
+	202659	Sadowie
+	88045	Samborzec
+	173123	Samborzec
+	88046	Sandomierz
+	88054	Secemin
+	173139	Secemin
+	88328	Sędziszów
+	173086	Sędziszów
+	88095	Skalbmierz
+	173090	Skalbmierz
+	88100	Skarżysko Kościelne
+	173127	Skarżysko Kościelne
+	88101	Skarżysko-Kamienna
+	88348	Słupia
+	173087	Słupia
+	202649	Słupia
+	173107	Słupia Konecka
+	88127	Smyków
+	202650	Smyków
+	88131	Sobków
+	173088	Sobków
+	88144	Solec-Zdrój
+	173079	Solec-Zdrój
+	88242	Stąporków
+	202664	Stąporków
+	88179	Starachowice
+	88198	Staszów
+	173134	Staszów
+	88207	Stopnica
+	173080	Stopnica
+	88214	Strawczyn
+	173101	Strawczyn
+	88250	Suchedniów
+	173128	Suchedniów
+	88322	Szydłów
+	202651	Szydłów
+	88368	Tarłów
+	173113	Tarłów
+	88421	Tuczępy
+	202652	Tuczępy
+	88632	Wąchock
+	173130	Wąchock
+	88489	Waśniów
+	173117	Waśniów
+	88506	Wielka Wieś
+	88534	Wilczyce
+	202660	Wilczyce
+	88560	Wiślica
+	173081	Wiślica
+	88654	Włoszczowa
+	173140	Włoszczowa
+	88568	Wodzisław
+	202653	Wodzisław
+	202661	Wojciechowice
+	88572	Wojciechowice
+	88585	Wola Jachowa
+	88666	Zagnańsk
+	173102	Zagnańsk
+	88702	Zawichost
+	173124	Zawichost
+	88744	Złota
+	202654	Złota
+04	Kuyavia-Pomerania
+	85781	Aleksandrów Kujawski
+	85808	Barcin
+	172168	Barcin
+	85812	Bartniczka
+	85814	Baruchowo
+	85839	Białe Błota
+	202322	Białe Błota
+	85889	Bobrowniki
+	85891	Bobrowo
+	85917	Boniewo
+	85943	Brodnica
+	85966	Brześć Kujawski
+	85971	Brzozie
+	85973	Brzuze
+	85989	Bukowiec
+	85999	Bydgoszcz
+	86007	Bytoń
+	86021	Cekcyn
+	172156	Cekcyn
+	86031	Chełmno
+	172111	Chełmno
+	86032	Chełmża
+	86038	Choceń
+	86044	Chodecz
+	172162	Chodecz
+	86058	Chrostkowo
+	86078	Ciechocin
+	86079	Ciechocinek
+	86136	Czerniewice
+	86137	Czernikowo
+	86237	Dąbrowa
+	86239	Dąbrowa Chełmińska
+	86254	Dębowa Łąka
+	86171	Dobre
+	86180	Dobrzyń nad Wisłą
+	86203	Drzycim
+	86266	Fabianki
+	202340	Fabianki
+	86272	Fordon
+	86424	Gąsawa
+	172169	Gąsawa
+	86312	Gniewkowo
+	172121	Gniewkowo
+	86329	Golub-Dobrzyń
+	86419	Górzno
+	172102	Górzno
+	86344	Gostycyn
+	172157	Gostycyn
+	86386	Grudziądz
+	86388	Gruta
+	172117	Gruta
+	86459	Inowrocław
+	172122	Inowrocław
+	86469	Izbica Kujawska
+	172163	Izbica Kujawska
+	86485	Jabłonowo Pomorskie
+	172103	Jabłonowo Pomorskie
+	86493	Janikowo
+	202348	Janikowo
+	172170	Janowiec Wielkopolski
+	86501	Janowiec Wielkopolski
+	86558	Jeżewo
+	202323	Jeżewo
+	86555	Jeziora Wielkie
+	172130	Jeziora Wielkie
+	86600	Kamień Krajeński
+	172142	Kamień Krajeński
+	86631	Kcynia
+	172133	Kcynia
+	86857	Kęsowo
+	172158	Kęsowo
+	202330	Kijewo Królewskie
+	172112	Kijewo Królewskie
+	86639	Kikół
+	172127	Kikół
+	172098	Koneck
+	202341	Koneck
+	86705	Koronowo
+	172107	Koronowo
+	86725	Kowal
+	86730	Kowalewo Pomorskie
+	172116	Kowalewo Pomorskie
+	86793	Kruszwica
+	172123	Kruszwica
+	172160	Książki
+	202331	Książki
+	86917	Lipno
+	86924	Lisewo
+	172113	Lisewo
+	86929	Lniano
+	172146	Lniano
+	172164	Lubanie
+	86931	Lubanie
+	172151	Lubicz
+	86939	Lubicz Dolny
+	86940	Lubicz Górny
+	86943	Lubień Kujawski
+	172165	Lubień Kujawski
+	202324	Lubiewo
+	86941	Lubiewo
+	86957	Lubraniec
+	172166	Lubraniec
+	172171	Łabiszyn
+	88755	Łabiszyn
+	88769	Łasin
+	172118	Łasin
+	88796	Łubianka
+	172152	Łubianka
+	172153	Łysomice
+	88808	Łysomice
+	87086	Mogilno
+	172131	Mogilno
+	87101	Mrocza
+	172134	Mrocza
+	87135	Nakło nad Notecią
+	172135	Nakło nad Notecią
+	87168	Nieszawa
+	87179	Nowa Wieś Wielka
+	172108	Nowa Wieś Wielka
+	87180	Nowe
+	172147	Nowe
+	172154	Obrowo
+	87219	Obrowo
+	87276	Osie
+	172148	Osie
+	202342	Osięciny
+	87294	Osięciny
+	87285	Osiek
+	172104	Osiek
+	202332	Osiek
+	87292	Osielsko
+	172109	Osielsko
+	87300	Ostrowite
+	87338	Pakość
+	172124	Pakość
+	172114	Papowo Biskupie
+	202333	Papowo Biskupie
+	87393	Piotrków Kujawski
+	172136	Piotrków Kujawski
+	87868	Płużnica
+	172161	Płużnica
+	202325	Pruszcz
+	87797	Pruszcz
+	87874	Raciążek
+	172099	Raciążek
+	87885	Radomin
+	202334	Radomin
+	87898	Radziejów
+	172137	Radziejów
+	87903	Radzyń Chełmiński
+	172119	Radzyń Chełmiński
+	87944	Rogowo
+	172138	Rogowo
+	172172	Rogowo
+	202343	Rogowo
+	202335	Rogóźno
+	87952	Rogóźno
+	172125	Rojewo
+	202326	Rojewo
+	88012	Rypin
+	172139	Rypin
+	88040	Sadki
+	202327	Sadki
+	172143	Sępólno Krajeńskie
+	88333	Sępólno Krajeńskie
+	88060	Sicienko
+	202328	Sicienko
+	88124	Skępe
+	172128	Skępe
+	88115	Skrwilno
+	172140	Skrwilno
+	88831	Ślesin
+	88833	Śliwice
+	202329	Śliwice
+	88142	Solec Kujawski
+	172110	Solec Kujawski
+	88160	Sośno
+	172144	Sośno
+	202336	Stolno
+	172115	Stolno
+	88232	Strzelno
+	172132	Strzelno
+	88847	Świecie
+	202350	Świecie
+	88848	Świecie nad Osą
+	172120	Świecie nad Osą
+	88849	Świedziebnia
+	172105	Świedziebnia
+	88850	Świekatowo
+	172149	Świekatowo
+	88280	Sypniewo
+	88317	Szubin
+	202349	Szubin
+	88444	Tłuchowo
+	172129	Tłuchowo
+	88383	Topólka
+	202344	Topólka
+	88384	Toruń
+	88417	Tuchola
+	172159	Tuchola
+	202337	Unisław
+	88456	Unisław
+	88631	Wąbrzeźno
+	88471	Waganiec
+	172100	Waganiec
+	88634	Wąpielsk
+	172141	Wąpielsk
+	172150	Warlubie
+	88478	Warlubie
+	88557	Więcbork
+	172145	Więcbork
+	202345	Wielgie
+	88500	Wielgie
+	88504	Wielka Nieszawka
+	172155	Wielka Nieszawka
+	88524	Wierzchosławice
+	88649	Włocławek
+	172167	Włocławek
+	202346	Zakrzewo
+	172101	Zakrzewo
+	172106	Zbiczno
+	202338	Zbiczno
+	202347	Zbójno
+	88713	Zbójno
+	88741	Zławieś Wielka
+	202339	Zławieś Wielka
+	88748	Złotniki Kujawskie
+	172126	Złotniki Kujawskie
+	88888	Żnin
+	172173	Żnin
+12	Lesser Poland
+	85783	Alwernia
+	85785	Andrychów
+	85790	Babice
+	85794	Bachowice
+	85795	Balice
+	85797	Balin
+	85815	Barwałd Górny
+	85816	Barwałd Średni
+	86010	Bębło
+	86011	Bęczarka
+	85840	Białka
+	85841	Białka Tatrzańska
+	85849	Biały Dunajec
+	85851	Biecz
+	85869	Bieńkówka
+	85871	Binarowa
+	172515	Biskupice
+	85873	Biskupice Radłowskie
+	85885	Bobowa
+	85892	Bochnia
+	85908	Bolechowice
+	85916	Bolęcin
+	85910	Bolesław
+	85918	Borek
+	85930	Borzęcin
+	85931	Borzęta
+	85949	Brodła
+	85946	Brody
+	85977	Brzączowice
+	85960	Brzesko
+	85961	Brzeszcze
+	85962	Brzezinka
+	85968	Brzeźnica
+	202461	Brzeźnica
+	85986	Budzów
+	85990	Bukowina Tatrzańska
+	85991	Bukowno
+	85994	Bulowice
+	86000	Bystra
+	172493	Bystra-Sidzina
+	86029	Chełmek
+	86030	Chełmiec
+	86043	Chocznia
+	86062	Chrzanów
+	86071	Chyżne
+	86094	Ciężkowice
+	86107	Czarna Góra
+	86112	Czarnochowice
+	86118	Czarny Dunajec
+	86121	Czchów
+	86133	Czernichów
+	86147	Czułów
+	86241	Dąbrowa Tarnowska
+	86251	Dębno
+	86164	Dobczyce
+	86167	Dobra
+	86226	Dziewin
+	86269	Filipowice
+	86277	Frydman
+	86278	Frydrychowice
+	86293	Gdów
+	172516	Gdów
+	86295	Giebułtów
+	86298	Gierałtowice
+	86426	Głogoczów
+	86315	Gnojnik
+	172407	Gnojnik
+	172442	Gołcza
+	202469	Gołcza
+	86333	Gorenice
+	86334	Gorlice
+	86402	Gręboszów
+	172412	Gręboszów
+	172455	Gródek nad Dunajcem
+	202477	Gródek nad Dunajcem
+	86379	Grojec
+	86381	Gromnik
+	172498	Gromnik
+	86387	Gruszów Wielki
+	86389	Grybów
+	172456	Grybów
+	86393	Grzechynia
+	86443	Harbutowice
+	172421	Igołomia-Wawrzeńczyce
+	86461	Inwałd
+	172422	Iwanowice
+	202769	Iwanowice Włościańskie
+	172408	Iwkowa
+	86465	Iwkowa
+	86471	Izdebnik
+	86480	Jabłonka
+	172469	Jabłonka
+	86487	Jadowniki
+	86488	Jadowniki Mokre
+	86497	Janowice
+	86510	Jaroszowice
+	86517	Jasień
+	86513	Jasienica
+	86526	Jastrzębia
+	86533	Jawornik
+	86554	Jerzmanowice
+	172423	Jerzmanowice-Przeginia
+	86564	Jodłówka
+	86565	Jodłówka-Wałki
+	172436	Jodłownik
+	202478	Jodłownik
+	86568	Jordanów
+	86571	Juszczyn
+	86588	Kalwaria Zebrzydowska
+	172508	Kalwaria Zebrzydowska
+	86599	Kamień
+	86590	Kamienica
+	172437	Kamienica
+	172457	Kamionka Wielka
+	86604	Kamionka Wielka
+	86619	Kasina Wielka
+	86620	Kaszów
+	86859	Kęty
+	172482	Kęty
+	86642	Klecza Dolna
+	86649	Klikuszowa
+	86651	Klimontów
+	86654	Klucze
+	172478	Klucze
+	86656	Kluszkowce
+	86860	Kłaj
+	172517	Kłaj
+	86664	Kobylanka
+	172424	Kocmyrzów-Luborzyca
+	86675	Kokotów
+	172488	Koniusza
+	202471	Koniusza
+	172458	Korzenna
+	86709	Korzenna
+	86755	Kościelisko
+	172506	Kościelisko
+	172489	Koszyce
+	202464	Koszyce
+	86718	Koszyce
+	86719	Koszyce Wielkie
+	86739	Kozłów
+	172443	Kozłów
+	86763	Kraków
+	86787	Krościenko nad Dunajcem
+	172470	Krościenko nad Dunajcem
+	86788	Krośnica
+	86795	Krynica-Zdrój
+	172459	Krynica-Zdrój
+	86799	Kryspinów
+	86801	Krzczonów
+	86827	Krzęcin
+	86804	Krzeczów
+	86812	Krzeszów
+	86808	Krzeszowice
+	172425	Krzeszowice
+	86816	Krzyszkowice
+	86817	Krzywaczka
+	172444	Książ Wielki
+	202465	Książ Wielki
+	86836	Kuków
+	86848	Kwaczała
+	86868	Lachowice
+	86870	Lanckorona
+	86871	Lasek
+	86872	Laskowa
+	202479	Laskowa
+	86887	Leńcze
+	86891	Leśnica
+	86896	Libertów
+	86897	Libiąż
+	172410	Libiąż
+	86902	Limanowa
+	86908	Lipinki
+	172415	Lipinki
+	86913	Lipnica Mała
+	172402	Lipnica Murowana
+	202483	Lipnica Murowana
+	172471	Lipnica Wielka
+	202480	Lipnica Wielka
+	86914	Lipnica Wielka
+	86915	Lipnik
+	86926	Lisia Góra
+	172499	Lisia Góra
+	172426	Liszki
+	86928	Liszki
+	86942	Lubień
+	86952	Lubomierz
+	202470	Luborzyca
+	86965	Ludźmierz
+	86966	Luszowice
+	88756	Łabowa
+	172460	Łabowa
+	88812	Łącko
+	172461	Łącko
+	88813	Łączany
+	88765	Łapanów
+	172403	Łapanów
+	88766	Łapczyca
+	88767	Łapsze Niżne
+	172472	Łapsze Niżne
+	88828	Łętownia
+	88790	Łopuszna
+	88794	Łososina Dolna
+	172462	Łososina Dolna
+	88802	Łukowa
+	88804	Łukowica
+	172438	Łukowica
+	88806	Łużna
+	172416	Łużna
+	172494	Maków Podhalański
+	86984	Maków Podhalański
+	86988	Malec
+	86990	Maniowy
+	87002	Maszkienice
+	87125	Mędrzechów
+	172413	Mędrzechów
+	87126	Mętków
+	87020	Michałowice
+	172427	Michałowice
+	172445	Miechów
+	87026	Miechów
+	87027	Miechów Charsznica
+	87067	Miękinia
+	87077	Mników
+	87082	Modlnica
+	87083	Modlniczka
+	87085	Mogilany
+	172428	Mogilany
+	172417	Moszczenica
+	87098	Moszczenica
+	87109	Mszana Dolna
+	87110	Mszana Górna
+	172509	Mucharz
+	202462	Mucharz
+	172463	Muszyna
+	87115	Muszyna
+	87122	Myślachowice
+	87123	Myślenice
+	172448	Myślenice
+	87137	Naprawa
+	172464	Nawojowa
+	87142	Nawojowa
+	87145	Nidek
+	87154	Niedomice
+	87156	Niedzica
+	87159	Niedźwiedź
+	172439	Niedźwiedź
+	87167	Niepołomice
+	87172	Nowa Góra
+	87177	Nowa Wieś
+	87181	Nowe Brzesko
+	87206	Nowy Sącz
+	87207	Nowy Targ
+	87209	Nowy Wiśnicz
+	202484	Nowy Wiśnicz
+	87225	Ochojno
+	87227	Ochotnica Dolna
+	172473	Ochotnica Dolna
+	87233	Okocim
+	87237	Olesno
+	202485	Olesno
+	172479	Olkusz
+	87242	Olkusz
+	87243	Olszana
+	87251	Olszówka
+	87323	Ołpiny
+	87278	Osieczany
+	87284	Osiek
+	172483	Osiek
+	202463	Osiek
+	87291	Osielec
+	87314	Ostrężnica
+	87302	Ostrowsko
+	87325	Oświęcim
+	172484	Oświęcim
+	87339	Palcza
+	172490	Pałecznica
+	202466	Pałecznica
+	87354	Pawlikowice
+	87361	Pcim
+	172449	Pcim
+	87375	Piekary
+	87377	Piekielnik
+	87400	Piwniczna-Zdrój
+	172465	Piwniczna-Zdrój
+	172500	Pleśna
+	87408	Pleśna
+	87863	Płaza
+	87415	Podegrodzie
+	202481	Podegrodzie
+	87419	Podłęże
+	87418	Podwilk
+	87424	Pogórska Wola
+	87421	Pogorzyce
+	87431	Polanka Wielka
+	172485	Polanka Wielka
+	87441	Ponikiew
+	87447	Porąbka Uszewska
+	87448	Poręba
+	87450	Poręba Spytkowska
+	87451	Poręba Wielka
+	87445	Poronin
+	172507	Poronin
+	172491	Proszowice
+	87792	Proszowice
+	87802	Przecieszyn
+	87803	Przeciszów
+	172486	Przeciszów
+	87809	Przeginia
+	87820	Przyborów
+	87830	Przytkowice
+	87840	Psary
+	87869	Raba Wyżna
+	172474	Raba Wyżna
+	172475	Rabka-Zdrój
+	87870	Rabka-Zdrój
+	172450	Raciechowice
+	202472	Raciechowice
+	172446	Racławice
+	202467	Racławice
+	87877	Racławice
+	88036	Rączna
+	87880	Radgoszcz
+	172414	Radgoszcz
+	87905	Radłów
+	87883	Radocza
+	172492	Radziemice
+	202473	Radziemice
+	87900	Radziszów
+	87908	Rajsko
+	87924	Regulice
+	87942	Roczyny
+	87953	Rokiciny
+	87960	Ropa
+	172418	Ropa
+	87973	Rudawa
+	87980	Rudnik
+	87989	Rusocice
+	88003	Ryczów
+	88006	Ryglice
+	202486	Ryglice
+	172466	Rytro
+	88013	Rytro
+	88031	Rząska
+	88021	Rzepiennik Strzyżewski
+	172501	Rzepiennik Strzyżewski
+	88023	Rzeszotary
+	88026	Rzezawa
+	172404	Rzezawa
+	88029	Rzozów
+	88030	Rzyki
+	88047	Sanka
+	88326	Sąspów
+	88330	Sękowa
+	172419	Sękowa
+	88061	Sidzina
+	88067	Siedliska
+	88073	Siemiechów
+	88078	Sieniawa
+	88084	Siepraw
+	172451	Siepraw
+	88086	Sieradza
+	88105	Skała
+	172429	Skała
+	88102	Skawica
+	88103	Skawina
+	172430	Skawina
+	88104	Skawinki
+	88110	Skomielna Czarna
+	88116	Skrzydlna
+	88117	Skrzyszów
+	172502	Skrzyszów
+	172447	Słaboszów
+	202468	Słaboszów
+	172431	Słomniki
+	88341	Słomniki
+	88342	Słopnice
+	172440	Słopnice
+	88351	Słupiec
+	88128	Smęgorzów
+	88151	Sosnowice
+	88162	Spytkowice
+	172476	Spytkowice
+	172510	Spytkowice
+	202482	Spytkowice
+	88166	Stanisław Dolny
+	88167	Stanisław Górny
+	88168	Stanisławice
+	88194	Stary Sącz
+	172467	Stary Sącz
+	88196	Stary Wiśnicz
+	88216	Stronie
+	88237	Stróża
+	88220	Stryszawa
+	172495	Stryszawa
+	172511	Stryszów
+	88221	Stryszów
+	88248	Sucha Beskidzka
+	88271	Sułkowice
+	172452	Sułkowice
+	172432	Sułoszowa
+	88272	Sułoszowa
+	88863	Świątniki Górne
+	172433	Świątniki Górne
+	172477	Szaflary
+	88284	Szaflary
+	88287	Szarów
+	88290	Szczawnica
+	172468	Szczawnica
+	88299	Szczucin
+	88301	Szczurowa
+	172409	Szczurowa
+	172505	Szerzyny
+	88309	Szerzyny
+	88323	Szynwałd
+	88355	Targanice
+	88356	Targowisko
+	88365	Tarnów
+	88361	Tarnowiec
+	88372	Tenczynek
+	88376	Tokarnia
+	172453	Tokarnia
+	88378	Tomaszkowice
+	88381	Tomice
+	172512	Tomice
+	88382	Toporzysko
+	88414	Trąbki
+	88395	Trzciana
+	172405	Trzciana
+	172411	Trzebinia
+	88407	Trzebinia
+	88410	Trzebunia
+	88412	Trzemeśnia
+	172480	Trzyciąż
+	202474	Trzyciąż
+	172503	Tuchów
+	88419	Tuchów
+	88439	Tylicz
+	88440	Tymbark
+	172441	Tymbark
+	172420	Uście Gorlickie
+	88467	Uście Gorlickie
+	88469	Wadowice
+	172513	Wadowice
+	88472	Waksmund
+	88486	Wawrzeńczyce
+	88640	Węglówka
+	88644	Węgrzce Wielkie
+	88502	Wieliczka
+	88505	Wielka Wieś
+	172434	Wielka Wieś
+	202475	Wielka Wieś
+	172514	Wieprz
+	88514	Wieprz
+	88523	Wierzchosławice
+	202487	Wierzchosławice
+	88528	Wietrzychowice
+	88563	Wiśniowa
+	172454	Wiśniowa
+	88548	Witanowice
+	88550	Witkowice
+	88652	Włosienica
+	88577	Wojnicz
+	88582	Wola Batorska
+	88583	Wola Dębińska
+	88584	Wola Filipowska
+	88587	Wola Radziszowska
+	88591	Wola Zabierzowska
+	88594	Wolbrom
+	172481	Wolbrom
+	88600	Wołowice
+	88602	Woźniki
+	88607	Wrząsowice
+	88616	Wysoka
+	88655	Zabierzów
+	202476	Zabierzów
+	88656	Zabierzów Bocheński
+	88871	Żabno
+	172504	Żabno
+	88657	Zaborze
+	88668	Zagórnik
+	88670	Zagórze
+	88673	Zakliczyn
+	202488	Zakliczyn
+	88675	Zakopane
+	88680	Zakrzów
+	88683	Zalas
+	88874	Żarki
+	88698	Zarzecze
+	88699	Zator
+	172487	Zator
+	88706	Zawoja
+	172496	Zawoja
+	88720	Zebrzydowice
+	88879	Żegocina
+	172406	Żegocina
+	88723	Zembrzyce
+	172497	Zembrzyce
+	88730	Zielonki
+	172435	Zielonki
+	88745	Złota
+	88733	Zubrzyca Dolna
+	88734	Zubrzyca Górna
+	88896	Żurowa
+02	Lower Silesia
+	85810	Bardo
+	85853	Bielany Wrocławskie
+	85854	Bielawa
+	85866	Bierutów
+	85875	Biskupin
+	85895	Bogatynia
+	85899	Boguszów-Gorce
+	85911	Bolesławiec
+	85914	Bolków
+	202317	Bolków
+	85932	Bozkow
+	85959	Brzeg Dolny
+	85985	Budzów
+	86002	Bystrzyca
+	86003	Bystrzyca Kłodzka
+	172027	Bystrzyca Kłodzka
+	86039	Chocianów
+	86050	Chojnów
+	86080	Ciechów
+	86084	Cieplice Śląskie Zdrój
+	86085	Ciepłowody
+	86087	Cieszków
+	86117	Czarny Bór
+	86129	Czernica
+	86235	Dąbie
+	86261	Długołęka
+	86174	Dobroszyce
+	86209	Duszniki-Zdrój
+	86215	Dziadowa Kłoda
+	86227	Dziećmorowice
+	86225	Dzierżoniów
+	172006	Dzierżoniów
+	86423	Gądów Mały
+	86288	Gaworzyce
+	172052	Gaworzyce
+	86427	Głogów
+	86435	Głuszyca
+	172075	Głuszyca
+	86436	Głuszyca Górna
+	86309	Gniechowice
+	86408	Góra
+	172012	Góra
+	86363	Grabiszyn
+	86364	Grabiszynek
+	86401	Grębocice
+	172053	Grębocice
+	172001	Gromadka
+	86380	Gromadka
+	86392	Gryfów Śląski
+	172044	Gryfów Śląski
+	86447	Henryków
+	86499	Janowice Wielkie
+	172020	Janowice Wielkie
+	86507	Jarnołtów-Jerzmanowo
+	86531	Jawor
+	86537	Jaworzyna Śląska
+	172064	Jaworzyna Śląska
+	86541	Jedlina-Zdrój
+	86548	Jelcz
+	86549	Jelcz Laskowice
+	172051	Jelcz-Laskowice
+	86550	Jelenia Góra
+	172013	Jemielno
+	202307	Jemielno
+	172009	Jerzmanowa
+	202292	Jerzmanowa
+	172021	Jeżów Sudecki
+	86561	Jeżów Sudecki
+	86569	Jordanów Śląski
+	172081	Jordanów Śląski
+	86570	Jugów
+	86594	Kamieniec Wrocławski
+	86595	Kamieniec Ząbkowicki
+	172087	Kamieniec Ząbkowicki
+	172024	Kamienna Góra
+	86596	Kamienna Góra
+	86618	Karłowice
+	86615	Karpacz
+	86852	Kąty Wrocławskie
+	172082	Kąty Wrocławskie
+	86636	Kiełczów
+	86866	Kłodzko
+	86661	Kobierzyce
+	172083	Kobierzyce
+	172057	Kondratowice
+	202310	Kondratowice
+	172060	Kostomłoty
+	202311	Kostomłoty
+	202293	Kotla
+	86722	Kotla
+	86729	Kowale-Popiele
+	86731	Kowary
+	86733	Kozanów
+	86789	Krośnice
+	202312	Krośnice
+	172035	Krotoszyce
+	202294	Krotoszyce
+	86811	Krzeszów
+	86813	Krzyki
+	86831	Księże Małe-Księże Wielkie
+	86835	Kudowa-Zdrój
+	86837	Kunice
+	202295	Kunice
+	172028	Lądek-Zdrój
+	86977	Lądek-Zdrój
+	86877	Legnica
+	86878	Legnickie Pole
+	172036	Legnickie Pole
+	172039	Leśna
+	86889	Leśna
+	86893	Leśnica-Ratyń-Pustki
+	86886	Lewin Kłodzki
+	172029	Lewin Kłodzki
+	86936	Lubań
+	86935	Lubawka
+	172025	Lubawka
+	86944	Lubin
+	86953	Lubomierz
+	172045	Lubomierz
+	86963	Ludwikowice Kłodzkie
+	86974	Lwówek Śląski
+	202318	Lwówek Śląski
+	88758	Łagiewniki
+	172007	Łagiewniki
+	88760	Łagów
+	172061	Malczyce
+	86987	Malczyce
+	172065	Marcinowice
+	202309	Marcinowice
+	172026	Marciszów
+	86991	Marciszów
+	86998	Marszowice
+	87011	Maślice Małe
+	87012	Maślice Wielkie
+	172016	Męcinka
+	202296	Męcinka
+	172048	Międzybórz
+	87060	Międzybórz
+	87063	Międzylesie
+	172030	Międzylesie
+	202314	Miękinia
+	87068	Miękinia
+	87038	Mieroszów
+	172076	Mieroszów
+	172084	Mietków
+	202313	Mietków
+	172047	Milicz
+	87050	Milicz
+	87071	Miłkowice
+	202297	Miłkowice
+	87053	Mirków
+	87056	Mirsk
+	172046	Mirsk
+	87103	Mrozów
+	172017	Mściwojów
+	202298	Mściwojów
+	172022	Mysłakowice
+	87120	Mysłakowice
+	172014	Niechlów
+	202308	Niechlów
+	172008	Niemcza
+	87163	Niemcza
+	87173	Nowa Ruda
+	172031	Nowa Ruda
+	172002	Nowogrodziec
+	87195	Nowogrodziec
+	87217	Oborniki Śląskie
+	172069	Oborniki Śląskie
+	87241	Oleśnica
+	87245	Olszanica
+	87250	Olszyna
+	87322	Oława
+	172003	Osiecznica
+	202289	Osiecznica
+	87280	Osiedle Henrykowskie
+	87281	Osiedle Kosmonautów
+	87286	Osiek
+	87298	Ostroszowice
+	87348	Partynice
+	87352	Paszowice
+	172018	Paszowice
+	87358	Pawłowice-Kłokoczyce
+	172010	Pęcław
+	202299	Pęcław
+	87373	Piechowice
+	172096	Pielgrzymka
+	202300	Pielgrzymka
+	172092	Pieńsk
+	87386	Pieńsk
+	87383	Pieszyce
+	172005	Pieszyce
+	87389	Pilczyce
+	87404	Piława Górna
+	87396	Pisarzowice
+	172040	Platerówka
+	202290	Platerówka
+	202291	Podgórzyn
+	87416	Podgórzyn
+	87430	Polanica-Zdrój
+	87436	Polkowice
+	172054	Polkowice
+	87782	Poświętne
+	87771	Powstańców Śląskich Wschód
+	87772	Powstańców Śląskich Zachód-Centrum Południow
+	87784	Pracze Odrzańskie-Janówek
+	87789	Prochowice
+	172037	Prochowice
+	172070	Prusice
+	87796	Prusice
+	87811	Przemków
+	172055	Przemków
+	172058	Przeworno
+	87815	Przeworno
+	87839	Psary
+	87841	Psie Pole Południe-Kiełczów
+	87881	Radków
+	172032	Radków
+	172056	Radwanice
+	202301	Radwanice
+	87892	Radwanice
+	87917	Ratowice
+	87925	Rejon alei Kromera
+	87926	Rejon placu Grunwaldzkiego
+	87927	Rejon placu Świętego Macieja
+	87928	Rejon ulicy Borowskiej-Południe
+	87929	Rejon ulicy Klęczkowskiej
+	87930	Rejon ulicy Mieleckiej
+	87931	Rejon ulicy Saperów
+	87932	Rejon ulicy Traugutta
+	88034	Różanka-Polanka
+	87975	Rudna
+	172042	Rudna
+	172038	Ruja
+	202302	Ruja
+	88829	Ścinawa
+	172043	Ścinawa
+	88331	Sępolno
+	88063	Siechnice
+	88070	Siekierczyn
+	172041	Siekierczyn
+	88125	Smolec
+	88133	Sobótka
+	172085	Sobótka
+	88155	Sołtysowice
+	88154	Sosnówka
+	88839	Środa Śląska
+	172062	Środa Śląska
+	88164	Stabłowice
+	88172	Stanowice
+	88175	Stara Kamienica
+	172023	Stara Kamienica
+	172077	Stare Bogaczowice
+	88182	Stare Bogaczowice
+	88208	Stoszowice
+	172088	Stoszowice
+	88209	Strachocin-Wojnów
+	88217	Stronie Śląskie
+	172033	Stronie Śląskie
+	88224	Strzegom
+	172066	Strzegom
+	88231	Strzelin
+	202321	Strzelin
+	88259	Sulików
+	172093	Sulików
+	88274	Sułów
+	88842	Świdnica
+	172067	Świdnica
+	88845	Świebodzice
+	88851	Świeradów-Zdrój
+	88857	Świerzawa
+	202319	Świerzawa
+	88865	Święta Katarzyna
+	88277	Swojczyce
+	88278	Syców
+	172049	Syców
+	88291	Szczawno-Zdrój
+	88296	Szczepanów
+	88304	Szczytna
+	172034	Szczytna
+	88310	Szklarska Poręba
+	88408	Trzebnica
+	172071	Trzebnica
+	88432	Twardogóra
+	172050	Twardogóra
+	88441	Tyniec Mały
+	88446	Uciechów
+	88447	Udanin
+	172063	Udanin
+	172019	Wądroże Wielkie
+	202304	Wądroże Wielkie
+	88475	Walim
+	172078	Walim
+	88487	Wałbrzych
+	172004	Warta Bolesławiecka
+	202303	Warta Bolesławiecka
+	88636	Wąsosz
+	172015	Wąsosz
+	88639	Węgliniec
+	172094	Węgliniec
+	88556	Wiązów
+	172059	Wiązów
+	88495	Widawa-Lipa Piotrowska-Polanowice
+	88521	Wierzbno
+	88535	Wilczyce
+	88543	Wilków
+	88559	Wińsko
+	172079	Wińsko
+	172072	Wisznia Mała
+	202315	Wisznia Mała
+	88565	Wleń
+	202320	Wleń
+	88575	Wojcieszów
+	88578	Wojszyce
+	88601	Wołów
+	172080	Wołów
+	88604	Wrocław
+	88739	Ząbkowice Śląskie
+	172089	Ząbkowice Śląskie
+	88664	Zacisze
+	88667	Zagrodno
+	202305	Zagrodno
+	88681	Zakrzów
+	88686	Zalesie i Stadion
+	88878	Żarów
+	172068	Żarów
+	88704	Zawidów
+	172073	Zawonia
+	202316	Zawonia
+	88886	Żerniki Wrocławskie
+	88725	Zgorzelec
+	172095	Zgorzelec
+	88726	Zgorzelisko
+	88731	Ziębice
+	172090	Ziębice
+	88747	Złotniki
+	88749	Złotoryja
+	172097	Złotoryja
+	88750	Złoty Stok
+	172091	Złoty Stok
+	88887	Żmigród
+	172074	Żmigród
+	88902	Żórawina
+	172086	Żórawina
+	172011	Żukowice
+	202306	Żukowice
+06	Lublin
+	85775	Abramów
+	85776	Adamów
+	85779	Aleksandrów
+	85786	Annopol
+	85804	Baranów
+	85818	Batorz
+	85831	Bełżec
+	85832	Bełżyce
+	85836	Biała Podlaska
+	85878	Biłgoraj
+	85876	Biszcza
+	85920	Borki
+	85928	Borzechów
+	85997	Bychawa
+	86027	Chełm
+	86045	Chodel
+	86061	Chrzanów
+	86097	Cyców
+	86124	Czemierniki
+	86248	Dęblin
+	86253	Dębowa Kłoda
+	86192	Dołhobyczów
+	202767	Dominów
+	86190	Dorohusk
+	86196	Drelów
+	86205	Dubienka
+	86232	Dzwola
+	86267	Fajsławice
+	172201	Fajsławice
+	172211	Firlej
+	86271	Firlej
+	86273	Frampol
+	172183	Frampol
+	202370	Garbów
+	86282	Garbów
+	172219	Głusk
+	86320	Godziszów
+	86321	Godziszów Pierwszy
+	202384	Godziszów Trzeci
+	202387	Goraj
+	86332	Goraj
+	86337	Gorzków
+	202388	Gorzków-Osada
+	86360	Gościeradów
+	86365	Grabowiec
+	202389	Grabowiec
+	172264	Hanna
+	202351	Hanna
+	172265	Hańsk
+	86444	Hańsk
+	86450	Horodło
+	172195	Horodło
+	86452	Hrubieszów
+	86468	Izbica
+	172202	Izbica
+	86486	Jabłoń
+	86481	Jabłonna
+	86491	Jakubowice Murowane
+	86503	Janów Lubelski
+	172200	Janów Lubelski
+	172174	Janów Podlaski
+	86504	Janów Podlaski
+	86500	Janowiec
+	172240	Janowiec
+	172256	Jarczów
+	86506	Jarczów
+	86521	Jastków
+	202371	Jastków
+	172212	Jeziorzany
+	86557	Jeziorzany
+	86575	Józefów
+	172184	Józefów
+	202372	Józefów nad Wisłą
+	86577	Józefów nad Wisłą
+	172245	Kąkolewnica
+	202398	Kąkolewnica
+	172189	Kamień
+	202361	Kamień
+	172213	Kamionka
+	86603	Kamionka
+	86610	Karczmiska
+	202373	Karczmiska Pierwsze
+	172241	Kazimierz Dolny
+	86626	Kazimierz Dolny
+	86863	Kłoczew
+	172249	Kłoczew
+	202357	Kobylany
+	172214	Kock
+	86672	Kock
+	86674	Kodeń
+	202352	Kodeń
+	172270	Komarów-Osada
+	86683	Komarów-Osada
+	86684	Komarówka Podlaska
+	172246	Komarówka Podlaska
+	86751	Końskowola
+	86697	Konstantynów
+	202353	Konstantynów
+	86736	Kozubszczyzna
+	86776	Kraśniczyn
+	172204	Kraśniczyn
+	86777	Kraśnik
+	86770	Krasnobród
+	172271	Krasnobród
+	172203	Krasnystaw
+	86773	Krasnystaw
+	86796	Krynice
+	172257	Krynice
+	202397	Krzczonów
+	86802	Krzczonów
+	86819	Krzywda
+	172229	Krzywda
+	86832	Księżomierz
+	86833	Księżpol
+	202390	Księżpol
+	172242	Kurów
+	86843	Kurów
+	86890	Leśna Podlaska
+	202354	Leśna Podlaska
+	172190	Leśniowice
+	202362	Leśniowice
+	86932	Lubartów
+	86947	Lublin
+	86962	Lubycza Królewska
+	172258	Lubycza Królewska
+	202374	Ludwin
+	86964	Ludwin
+	88757	Łabunie
+	172272	Łabunie
+	88772	Łaszczów
+	88773	Łaziska
+	172235	Łaziska
+	88816	Łęczna
+	172225	Łęczna
+	88784	Łomazy
+	172175	Łomazy
+	88788	Łopiennik Górny
+	172205	Łopiennik Górny
+	88805	Łuków
+	88803	Łukowa
+	202391	Łukowa
+	202375	Markuszów
+	86996	Markuszów
+	87014	Mełgiew
+	172253	Mełgiew
+	172273	Miączyn
+	87058	Miączyn
+	87022	Michałów
+	87025	Michów
+	202376	Michów
+	87064	Międzyrzec Podlaski
+	87046	Milanów
+	202355	Milanów
+	172226	Milejów
+	87049	Milejów
+	87052	Mircze
+	172196	Mircze
+	202385	Modliborzyce
+	87081	Modliborzyce
+	87143	Nałęczów
+	172243	Nałęczów
+	172220	Niedrzwica Duża
+	87155	Niedrzwica Duża
+	87157	Niedźwiada
+	202377	Niedźwiada
+	172274	Nielisz
+	87161	Nielisz
+	87162	Niemce
+	172221	Niemce
+	172250	Nowodwór
+	87193	Nowodwór
+	87222	Obsza
+	172185	Obsza
+	202396	Opole Lubelskie
+	87263	Opole Lubelskie
+	87309	Ostrów Lubelski
+	172215	Ostrów Lubelski
+	172216	Ostrówek
+	87313	Ostrówek
+	87347	Parczew
+	172237	Parczew
+	172254	Piaski
+	87370	Piaski
+	87399	Piszczac
+	87414	Podedwórze
+	172238	Podedwórze
+	87428	Pokrówka
+	87439	Poniatowa
+	87452	Potok Górny
+	172186	Potok Górny
+	202386	Potok Wielki
+	87453	Potok Wielki
+	87832	Przytoczno
+	87846	Puchaczów
+	172227	Puchaczów
+	87851	Puławy
+	87871	Rachanie
+	202392	Rachanie
+	172275	Radecznica
+	87879	Radecznica
+	87904	Radzyń Podlaski
+	87933	Rejowiec
+	87934	Rejowiec Fabryczny
+	87951	Rogóźno
+	87958	Rokitno
+	172176	Rokitno
+	172177	Rossosz
+	202356	Rossosz
+	172191	Ruda-Huta
+	87972	Ruda-Huta
+	87978	Rudnik
+	172206	Rudnik
+	87992	Rybczewice
+	88008	Ryki
+	172251	Ryki
+	88018	Rzeczyca
+	88053	Sawin
+	202363	Sawin
+	172217	Serniki
+	88056	Serniki
+	88058	Serokomla
+	172230	Serokomla
+	172192	Siedliszcze
+	202364	Siedliszcze
+	172239	Siemień
+	88074	Siemień
+	88082	Siennica Różana
+	172207	Siennica Różana
+	172276	Sitno
+	88094	Sitno
+	88106	Skierbieszów
+	172277	Skierbieszów
+	88335	Sławatycze
+	88150	Sosnowica
+	202365	Sosnowica
+	172178	Sosnówka
+	88153	Sosnówka
+	88161	Spiczyn
+	172228	Spiczyn
+	172231	Stanin
+	202382	Stanin
+	172266	Stary Brus
+	202366	Stary Brus
+	88468	Stary Uścimów
+	88197	Stary Zamość
+	172278	Stary Zamość
+	88244	Stężyca
+	88206	Stoczek Łukowski
+	172222	Strzyżewice
+	202378	Strzyżewice
+	88234	Strzyżowice
+	88273	Sułów
+	172279	Sułów
+	202393	Sułów
+	172259	Susiec
+	88266	Susiec
+	88843	Świdnik
+	172208	Szastarka
+	88288	Szastarka
+	88292	Szczebrzeszyn
+	172280	Szczebrzeszyn
+	172260	Tarnawatka
+	88358	Tarnawatka
+	88360	Tarnogród
+	172187	Tarnogród
+	172261	Telatyn
+	88371	Telatyn
+	88374	Terespol
+	172179	Terespol
+	88375	Tereszpol
+	88379	Tomaszów Lubelski
+	88388	Trawniki
+	172255	Trawniki
+	172232	Trzebieszów
+	88405	Trzebieszów
+	172197	Trzeszczany
+	202394	Trzeszczany Pierwsze
+	172209	Trzydnik Duży
+	88413	Trzydnik Duży
+	172180	Tuczna
+	202358	Tuczna
+	172188	Turobin
+	88425	Turobin
+	88443	Tyszowce
+	172262	Tyszowce
+	172198	Uchanie
+	202395	Uchanie
+	172247	Ulan-Majorat
+	202359	Ulan-Majorat
+	172263	Ulhówek
+	88454	Ulhówek
+	88466	Ułęż
+	172252	Ułęż
+	172267	Urszulin
+	88459	Urszulin
+	88461	Urzędów
+	172210	Urzędów
+	172218	Uścimów
+	88637	Wąwolnica
+	202379	Wąwolnica
+	172199	Werbkowice
+	88491	Werbkowice
+	172193	Wierzbica
+	202367	Wierzbica
+	88540	Wilkołaz
+	88541	Wilków
+	172236	Wilków
+	172181	Wisznice
+	88546	Wisznice
+	88650	Włodawa
+	172248	Wohyń
+	88570	Wohyń
+	88573	Wojciechów
+	202380	Wojciechów
+	172233	Wojcieszków
+	88574	Wojcieszków
+	88579	Wojsławice
+	172234	Wola Mysłowska
+	202383	Wola Mysłowska
+	88589	Wola Sernicka
+	88590	Wola Uhruska
+	172268	Wola Uhruska
+	172269	Wyryki
+	202368	Wyryki-Połód
+	88621	Wysokie
+	172223	Wysokie
+	88678	Zakrzew
+	172224	Zakrzew
+	88682	Zakrzówek
+	202381	Zakrzówek
+	172182	Zalesie
+	202360	Zalesie
+	88691	Zamch
+	88692	Zamość
+	172194	Żmudź
+	202369	Żmudź
+	88903	Żółkiewka
+	202768	Żółkiewka-Osada
+	88735	Zwierzyniec
+	172281	Zwierzyniec
+	88900	Żyrzyn
+	172244	Żyrzyn
+08	Lubusz
+	85791	Babimost
+	85880	Bledzew
+	85887	Bobrowice
+	85896	Bogdaniec
+	85901	Bojadła
+	85947	Brody
+	85979	Brójce
+	86004	Bytnica
+	86006	Bytom Odrzański
+	86096	Cybinka
+	86139	Czerwieńsk
+	86233	Dąbie
+	86162	Deszczno
+	86165	Dobiegniew
+	172298	Dobiegniew
+	86197	Drezdenko
+	86342	Gorzów Wielkopolski
+	86420	Górzyca
+	172295	Górzyca
+	86352	Gozdnica
+	86404	Gubin
+	86473	Iłowa
+	172315	Iłowa
+	86518	Jasień
+	202408	Jasień
+	86553	Jenin
+	86611	Kargowa
+	172309	Kargowa
+	86645	Klenica
+	86864	Kłodawa
+	172282	Kłodawa
+	86681	Kolsko
+	172291	Kolsko
+	86695	Konotop
+	86715	Kostrzyn nad Odrą
+	86760	Kożuchów
+	172292	Kożuchów
+	86784	Krosno Odrzańskie
+	172286	Krosno Odrzańskie
+	86809	Krzeszyce
+	172302	Krzeszyce
+	86838	Kunice Żarskie
+	86909	Lipinki Łużyckie
+	172319	Lipinki Łużyckie
+	86945	Lubiszyn
+	172283	Lubiszyn
+	86949	Lubniewice
+	172303	Lubniewice
+	86958	Lubrza
+	202400	Lubrza
+	86960	Lubsko
+	172320	Lubsko
+	88761	Łagów
+	202401	Łagów
+	88826	Łęknica
+	87009	Małomice
+	172316	Małomice
+	86999	Maszewo
+	202402	Maszewo
+	87062	Międzylesie
+	87065	Międzyrzecz
+	172287	Międzyrzecz
+	172317	Niegosławice
+	202403	Niegosławice
+	87175	Nowa Sól
+	87184	Nowe Miasteczko
+	172293	Nowe Miasteczko
+	87197	Nowogród Bobrzański
+	172310	Nowogród Bobrzański
+	87224	Ochla
+	87324	Ośno Lubuskie
+	172296	Ośno Lubuskie
+	87318	Otyń
+	172294	Otyń
+	87817	Przewóz
+	172321	Przewóz
+	87822	Przyborów
+	87831	Przytoczna
+	172288	Przytoczna
+	87842	Pszczew
+	202399	Pszczew
+	88022	Rzepin
+	202406	Rzepin
+	88050	Santok
+	172284	Santok
+	88069	Siedlisko
+	202404	Siedlisko
+	88079	Sieniawa
+	88080	Sieniawa Żarska
+	88123	Skąpe
+	172306	Skąpe
+	88120	Skwierzyna
+	172289	Skwierzyna
+	88334	Sława
+	172324	Sława
+	88344	Słońsk
+	172304	Słońsk
+	88345	Słubice
+	172297	Słubice
+	88185	Stare Kurowo
+	172299	Stare Kurowo
+	88227	Strzelce Krajeńskie
+	172300	Strzelce Krajeńskie
+	88256	Sulechów
+	172311	Sulechów
+	88262	Sulęcin
+	202407	Sulęcin
+	88841	Świdnica
+	172312	Świdnica
+	88846	Świebodzin
+	202409	Świebodzin
+	88289	Szczaniec
+	172307	Szczaniec
+	88312	Szlichtyngowa
+	172325	Szlichtyngowa
+	88313	Szprotawa
+	172318	Szprotawa
+	88385	Torzym
+	172305	Torzym
+	88397	Trzciel
+	172290	Trzciel
+	88402	Trzebiechów
+	172313	Trzebiechów
+	88403	Trzebiel
+	172322	Trzebiel
+	88423	Tuplice
+	172323	Tuplice
+	88552	Witnica
+	172285	Witnica
+	88610	Wschowa
+	172326	Wschowa
+	88612	Wymiarki
+	202405	Wymiarki
+	88661	Zabór
+	172314	Zabór
+	88872	Żagań
+	88877	Żary
+	88714	Zbąszynek
+	172308	Zbąszynek
+	88728	Zielona Góra
+	88736	Zwierzyń
+	172301	Zwierzyn
+10	Łódź
+	202417	Aleksandrów
+	85780	Aleksandrów
+	85782	Aleksandrów Łódzki
+	85784	Andrespol
+	86012	Będków
+	85822	Bedlno
+	85828	Bełchatów
+	85837	Biała Rawska
+	85838	Białaczów
+	85855	Bielawy
+	86014	Błaszki
+	85888	Bobrowniki
+	85912	Bolesławiec
+	85913	Bolimów
+	85980	Brąszewice
+	85978	Brójce
+	85964	Brzeziny
+	85969	Brzeźnio
+	85981	Buczek
+	85983	Budziszewice
+	172384	Budziszewice
+	85995	Burzenin
+	86072	Chąśno
+	86082	Cielądz
+	172373	Cielądz
+	202418	Czarnocin
+	86114	Czarnocin
+	86116	Czarnożyły
+	86119	Czastary
+	86135	Czerniewice
+	86243	Dąbrowice
+	86155	Dalików
+	86160	Daszyna
+	172334	Daszyna
+	86262	Dłutów
+	86163	Dmosin
+	172400	Dmosin
+	86175	Dobroń
+	172363	Dobryszyce
+	202419	Dobryszyce
+	86184	Domaniewice
+	86201	Drużbice
+	86202	Drzewica
+	86218	Działoszyn
+	86280	Galewice
+	172395	Galewice
+	86290	Gałków Mały
+	86294	Gidle
+	172364	Gidle
+	86430	Głowno
+	86434	Głuchów
+	202453	Głuchów
+	172378	Godzianów
+	86318	Godzianów
+	86330	Gomunice
+	172365	Gomunice
+	172335	Góra Świętej Małgorzaty
+	86411	Góra Świętej Małgorzaty
+	86336	Gorzkowice
+	172353	Gorzkowice
+	172375	Goszczanów
+	86348	Goszczanów
+	86362	Grabica
+	202420	Grabica
+	202414	Grabów
+	86368	Grabów
+	86460	Inowłódz
+	86560	Jeżów
+	172401	Jeżów
+	172366	Kamieńsk
+	86602	Kamieńsk
+	86623	Kawęczyn Nowy
+	172348	Kiełczygłów
+	202441	Kiełczygłów
+	172338	Kiernozia
+	86634	Kiernozia
+	86648	Kleszczów
+	202421	Kleszczów
+	202442	Klonowa
+	86652	Klonowa
+	86655	Kluki
+	202422	Kluki
+	172367	Kobiele Wielkie
+	202423	Kobiele Wielkie
+	202454	Kocierzew Południowy
+	86671	Kocierzew Południowy
+	172368	Kodrąb
+	202424	Kodrąb
+	172340	Koluszki
+	86682	Koluszki
+	172388	Konopnica
+	202443	Konopnica
+	86698	Konstantynów Łódzki
+	86732	Kowiesy
+	172379	Kowiesy
+	86790	Krośniewice
+	172329	Krośniewice
+	86823	Krzyżanów
+	202436	Krzyżanów
+	202415	Ksawerów
+	86828	Ksawerów
+	86844	Kutno
+	86895	Lgota Wielka
+	202425	Lgota Wielka
+	172380	Lipce Reymontowskie
+	86905	Lipce Reymontowskie
+	86950	Lubochnia
+	172385	Lubochnia
+	202444	Lutomiersk
+	86968	Lutomiersk
+	86971	Lututów
+	202445	Lututów
+	172369	Ładzice
+	202426	Ładzice
+	202437	Łanięta
+	88764	Łanięta
+	88770	Łask
+	172332	Łask
+	88817	Łęczyca
+	88825	Łęki Szlacheckie
+	172354	Łęki Szlacheckie
+	88810	Łódź
+	88795	Łowicz
+	88799	Łubnice
+	172396	Łubnice
+	202455	Łyszkowice
+	88809	Łyszkowice
+	86982	Maków
+	172381	Maków
+	172370	Masłowice
+	202427	Masłowice
+	172344	Mniszków
+	87078	Mniszków
+	87089	Mokrsko
+	172389	Mokrsko
+	202428	Moszczenica
+	87099	Moszczenica
+	87149	Nieborów
+	172349	Nowa Brzeźnica
+	202410	Nowa Brzeźnica
+	87189	Nowe Ostrowy
+	172330	Nowe Ostrowy
+	172341	Nowosolna
+	172382	Nowy Kawęczyn
+	172345	Opoczno
+	87261	Opoczno
+	87264	Oporów
+	202438	Oporów
+	202446	Osjaków
+	87295	Osjaków
+	172390	Ostrówek
+	202447	Ostrówek
+	87303	Ostrowy
+	87328	Ożarów
+	87321	Ozorków
+	87330	Pabianice
+	87335	Pajęczno
+	172350	Pajęczno
+	172346	Paradyż
+	87345	Paradyż
+	87350	Parzęczew
+	202416	Parzęczew
+	172391	Pątnów
+	87859	Pątnów
+	87860	Pęczniew
+	172359	Pęczniew
+	202439	Piątek
+	87401	Piątek
+	87394	Piotrków Trybunalski
+	87862	Pławno
+	87412	Poddębice
+	202460	Poddębice
+	172347	Poświętne
+	87781	Poświętne
+	87806	Przedbórz
+	202459	Przedbórz
+	87886	Radomsko
+	87918	Rawa Mazowiecka
+	88037	Ręczno
+	172355	Ręczno
+	172374	Regnów
+	87923	Regnów
+	87949	Rogów
+	202456	Rogów
+	87954	Rokiciny
+	87955	Rokiciny-Kolonia
+	87966	Rozprza
+	202429	Rozprza
+	202448	Rusiec
+	87987	Rusiec
+	172351	Rząśnia
+	202430	Rząśnia
+	202431	Rzeczyca
+	88017	Rzeczyca
+	88027	Rzgów
+	172342	Rzgów
+	202457	Sadkowice
+	88041	Sadkowice
+	88327	Sędziejowice
+	202449	Sędziejowice
+	172352	Siemkowice
+	88076	Siemkowice
+	88085	Sieradz
+	88107	Skierniewice
+	88111	Skomlin
+	172392	Skomlin
+	202432	Sławno
+	88338	Sławno
+	88349	Słupia
+	172383	Słupia
+	202413	Sokolniki
+	88137	Sokolniki
+	88192	Starowa Góra
+	88219	Stryków
+	172399	Stryków
+	202440	Strzelce
+	88226	Strzelce
+	88229	Strzelce Wielkie
+	202411	Strzelce Wielkie
+	172356	Sulejów
+	88257	Sulejów
+	88261	Sulmierzyce
+	202433	Sulmierzyce
+	172336	Świnice Warckie
+	88860	Świnice Warckie
+	88283	Szadek
+	172398	Szadek
+	88298	Szczerców
+	172327	Szczerców
+	88380	Tomaszów Mazowiecki
+	88429	Tuszyn
+	172343	Tuszyn
+	172386	Ujazd
+	88449	Ujazd
+	88455	Uniejów
+	172360	Uniejów
+	88474	Walichnowy
+	88482	Warta
+	172376	Warta
+	172361	Wartkowice
+	88483	Wartkowice
+	88494	Widawa
+	202450	Widawa
+	172371	Wielgomłyny
+	202434	Wielgomłyny
+	172393	Wieluń
+	88511	Wieluń
+	88515	Wieruszów
+	172397	Wieruszów
+	172394	Wierzchlas
+	88522	Wierzchlas
+	88553	Witonia
+	172337	Witonia
+	88567	Wodzierady
+	172333	Wodzierady
+	88586	Wola Krzysztoporska
+	172357	Wola Krzysztoporska
+	172358	Wolbórz
+	88595	Wolbórz
+	88608	Wróblew
+	202451	Wróblew
+	172362	Zadzim
+	88665	Zadzim
+	88694	Zapolice
+	202452	Zapolice
+	202435	Żarnów
+	88876	Żarnów
+	88717	Zduńska Wola
+	172339	Zduny
+	202458	Zduny
+	172387	Żelechlinek
+	88881	Żelechlinek
+	88722	Zelów
+	172328	Zelów
+	88724	Zgierz
+	88743	Złoczew
+	172377	Złoczew
+	88897	Żychlin
+	172331	Żychlin
+	172372	Żytno
+	202412	Żytno
+14	Mazovia
+	85793	Baboszewo
+	85801	Baniocha
+	85802	Baranowo
+	85824	Bemowo
+	85834	Biała
+	85843	Białobrzegi
+	85846	Białołeka
+	85852	Bielany
+	85859	Bielsk
+	85863	Bieniewice
+	85870	Bieżuń
+	86017	Błędów
+	86016	Błonie
+	85893	Bodzanów
+	85900	Boguty-Pianki
+	85921	Borkowice
+	85925	Borowie
+	85938	Brańszczyk
+	172692	Brańszczyk
+	85942	Brochów
+	85948	Brody-Parcele
+	85951	Brok
+	85955	Brudzeń Duży
+	85957	Brwinów
+	202537	Brwinów
+	85993	Bulkowo
+	86020	Cegłów
+	86022	Celestynów
+	86023	Ceranów
+	86033	Chlewiska
+	86054	Chorzele
+	86057	Chotcza
+	86070	Chynów
+	86077	Ciechanów
+	86083	Ciepielów
+	86110	Czarnia
+	86131	Czernice Borowe
+	86140	Czerwin
+	86142	Czerwińsk Nad Wisłą
+	86144	Czerwonka
+	86244	Dąbrówka
+	86246	Dębe Wielkie
+	86260	Długosiodło
+	86170	Dobre
+	86183	Domanice
+	86198	Drobin
+	86206	Duczki
+	86219	Dziekanów Leśny
+	86224	Dzierzążnia
+	86222	Dzierzgowo
+	86422	Gąbin
+	172613	Gąbin
+	172548	Garbatka-Letnisko
+	86281	Garbatka-Letnisko
+	86286	Garwolin
+	86425	Gąsocin
+	86297	Gielniów
+	172629	Gielniów
+	172523	Glinojeck
+	86306	Glinojeck
+	202517	Gniewoszów
+	172549	Gniewoszów
+	172524	Gołymin-Ośrodek
+	86358	Gołymin-Ośrodek
+	86410	Góra Kalwaria
+	172608	Góra Kalwaria
+	172530	Górzno
+	86418	Górzno
+	86345	Gostynin
+	86349	Goszczyn
+	172541	Goszczyn
+	172590	Goworowo
+	86351	Goworowo
+	86421	Gózd
+	172641	Gózd
+	172657	Gozdowo
+	86353	Gozdowo
+	172550	Grabów nad Pilicą
+	202518	Grabów nad Pilicą
+	86371	Granica
+	86400	Grębków
+	172678	Grębków
+	172539	Grodzisk Mazowiecki
+	86375	Grodzisk Mazowiecki
+	86399	Grójec
+	172542	Grójec
+	172525	Grudusk
+	86385	Grudusk
+	86405	Guzów
+	86407	Gzy
+	172635	Gzy
+	172572	Halinów
+	86440	Halinów
+	86449	Hornówek
+	202494	Huszlew
+	172560	Huszlew
+	172661	Iłów
+	86475	Iłów
+	86476	Iłża
+	172642	Iłża
+	86467	Izabelin
+	86482	Jabłonna
+	172554	Jabłonna
+	172665	Jabłonna Lacka
+	86484	Jabłonna Lacka
+	86489	Jadów
+	172685	Jadów
+	172540	Jaktorów
+	202532	Jaktorów
+	86492	Jakubów
+	172573	Jakubów
+	86512	Jasienica
+	86516	Jasieniec
+	172543	Jasieniec
+	172669	Jastrząb
+	86523	Jastrząb
+	86525	Jastrzębia
+	172643	Jastrzębia
+	202519	Jedlińsk
+	86542	Jedlińsk
+	86543	Jedlnia-Letnisko
+	86544	Jednorożec
+	172626	Jednorożec
+	172620	Joniec
+	86566	Joniec
+	86574	Józefosław
+	86576	Józefów
+	86579	Kabaty
+	86582	Kadzidło
+	202502	Kadzidło
+	172574	Kałuszyn
+	86628	Kałuszyn
+	86605	Kampinos
+	172673	Kampinos
+	172603	Karczew
+	86609	Karczew
+	86614	Karniewo
+	172565	Karniewo
+	172697	Kazanów
+	86624	Kazanów
+	86637	Kiełpin
+	86644	Klembów
+	172686	Klembów
+	172630	Klwów
+	86657	Klwów
+	86669	Kobyłka
+	86743	Kołbiel
+	172604	Kołbiel
+	86687	Komorów
+	86696	Konstancin-Jeziorna
+	172609	Konstancin-Jeziorna
+	172647	Korczew
+	86701	Korczew
+	86708	Korytnica
+	172679	Korytnica
+	172666	Kosów Lacki
+	86721	Kosów Lacki
+	86724	Kotuń
+	202526	Kotuń
+	86726	Kowala
+	86735	Kozienice
+	172551	Kozienice
+	172627	Krasne
+	86768	Krasne
+	86772	Krasnosielc
+	172566	Krasnosielc
+	172628	Krzynowłoga Mała
+	86815	Krzynowłoga Mała
+	86834	Kuczbork-Osada
+	172702	Kuczbork-Osada
+	172575	Latowicz
+	86874	Latowicz
+	86876	Legionowo
+	202503	Lelis
+	172591	Lelis
+	172586	Leoncin
+	202489	Leoncin
+	86882	Leszno
+	172674	Leszno
+	172610	Lesznowola
+	86884	Lesznowola
+	86920	Lipowiec Kościelny
+	172578	Lipowiec Kościelny
+	86922	Lipsko
+	86955	Lubowidz
+	86967	Lutocin
+	172703	Lutocin
+	172614	Łąck
+	88811	Łąck
+	88762	Łajski
+	88771	Łaskarzew
+	88782	Łochów
+	172680	Łochów
+	172675	Łomianki
+	88785	Łomianki
+	88792	Łosice
+	172561	Łosice
+	172592	Łyse
+	88807	Łyse
+	172531	Maciejowice
+	86980	Maciejowice
+	202520	Magnuszew
+	172552	Magnuszew
+	86983	Maków Mazowiecki
+	87005	Mała Wieś
+	202509	Mała Wieś
+	172597	Małkinia Górna
+	87007	Małkinia Górna
+	86994	Marki
+	87001	Maszewo Duże
+	87018	Miastków Kościelny
+	172532	Miastków Kościelny
+	87024	Michałów-Reginów
+	87019	Michałowice
+	172624	Michałowice
+	172681	Miedzna
+	87030	Miedzna
+	87069	Miętne
+	87047	Milanówek
+	87075	Mińsk Mazowiecki
+	172670	Mirów
+	202770	Mirów Stary
+	87127	Mława
+	87128	Młodzieszyn
+	172662	Młodzieszyn
+	172567	Młynarze
+	87130	Młynarze
+	87080	Mochowo
+	172658	Mochowo
+	172544	Mogielnica
+	87084	Mogielnica
+	87087	Mokobody
+	172648	Mokobody
+	87088	Mokotów
+	87091	Mordy
+	172649	Mordy
+	172576	Mrozy
+	87102	Mrozy
+	202527	Mrozy
+	87111	Mszczonów
+	87117	Mysiadło
+	87119	Myszyniec
+	172593	Myszyniec
+	172625	Nadarzyn
+	87131	Nadarzyn
+	87140	Naruszewo
+	172621	Naruszewo
+	172587	Nasielsk
+	87141	Nasielsk
+	87166	Nieporęt
+	172555	Nieporęt
+	172663	Nowa Sucha
+	202533	Nowa Sucha
+	87182	Nowe Grocholice
+	87183	Nowe Lipiny
+	87185	Nowe Miasto
+	87187	Nowe Miasto nad Pilicą
+	172545	Nowe Miasto nad Pilicą
+	172615	Nowy Duninów
+	87201	Nowy Duninów
+	87203	Nowy Dwór Mazowiecki
+	87212	Nur
+	172598	Nur
+	172636	Obryte
+	87220	Obryte
+	87226	Ochota
+	87230	Odrzywół
+	172631	Odrzywół
+	172526	Ojrzeń
+	87232	Ojrzeń
+	202495	Olszanka
+	172562	Olszanka
+	172594	Olszewo-Borki
+	202504	Olszewo-Borki
+	87260	Opinogóra Górna
+	172527	Opinogóra Górna
+	172671	Orońsko
+	87270	Orońsko
+	87277	Osieck
+	172605	Osieck
+	87305	Ostrołęka
+	87310	Ostrów Mazowiecka
+	87312	Ostrówek
+	87316	Otrębusy
+	87317	Otwock
+	87319	Owczarnia
+	87329	Ożarów Mazowiecki
+	172676	Ożarów Mazowiecki
+	172537	Pacyna
+	87332	Pacyna
+	87344	Paprotnia
+	172650	Paprotnia
+	202528	Paprotnia
+	202529	Parysów
+	87349	Parysów
+	87368	Piaseczno
+	172611	Piaseczno
+	87372	Piastów
+	87387	Pilawa
+	202538	Pilawa
+	87392	Pionki
+	202496	Platerów
+	172563	Platerów
+	87864	Płock
+	87865	Płoniawy-Bramura
+	172568	Płoniawy-Bramura
+	87867	Płońsk
+	172546	Pniewy
+	202521	Pniewy
+	87413	Podebłocie
+	87417	Podkowa Leśna
+	87427	Pokrzywnica
+	202498	Pokrzywnica
+	87435	Policzna
+	172698	Policzna
+	172588	Pomiechówek
+	87438	Pomiechówek
+	87780	Poświętne
+	172687	Poświętne
+	202522	Potworów
+	87455	Potworów
+	87786	Praga Północ
+	87785	Praga Południe
+	87788	Prażmów
+	202491	Prażmów
+	172518	Promna
+	87790	Promna
+	87799	Pruszków
+	87800	Przasnysz
+	87814	Przesmyki
+	172651	Przesmyki
+	172699	Przyłęk
+	87835	Przyłęk
+	87828	Przysucha
+	172632	Przysucha
+	87833	Przytyk
+	87852	Pułtusk
+	172637	Pułtusk
+	202534	Puszcza Mariańska
+	87849	Puszcza Mariańska
+	87873	Raciąż
+	87884	Radom
+	87895	Radzanów
+	172519	Radzanów
+	172579	Radzanów
+	202523	Radzanów
+	202510	Radzanowo
+	87894	Radzanowo
+	87897	Radziejowice
+	172704	Radziejowice
+	172688	Radzymin
+	87902	Radzymin
+	87916	Raszyn
+	202492	Raszyn
+	87922	Regimin
+	172528	Regimin
+	202490	Reguły
+	87936	Rembertów
+	87937	Repki
+	172667	Repki
+	172659	Rościszewo
+	87968	Rościszewo
+	88033	Różan
+	172569	Różan
+	172633	Rusinów
+	87988	Rusinów
+	87993	Rybie
+	87995	Rybno
+	172664	Rybno
+	88001	Ryczywół
+	88032	Rząśnik
+	172693	Rząśnik
+	172558	Rzeczniów
+	88016	Rzeczniów
+	88019	Rzekuń
+	172595	Rzekuń
+	172570	Rzewnie
+	88025	Rzewnie
+	88039	Sabnie
+	202530	Sabnie
+	172682	Sadowne
+	88044	Sadowne
+	88048	Sanniki
+	202511	Sanniki
+	202497	Sarnaki
+	88051	Sarnaki
+	88057	Serock
+	172556	Serock
+	172553	Sieciechów
+	202524	Sieciechów
+	88064	Siedlce
+	88075	Siemiątkowo
+	202499	Siemiątkowo
+	202531	Siennica
+	88081	Siennica
+	88083	Sienno
+	202525	Sienno
+	172660	Sierpc
+	88091	Sierpc
+	88099	Skaryszew
+	88122	Skórzec
+	172652	Skórzec
+	202512	Słubice
+	88346	Słubice
+	88352	Słupno
+	172616	Słupno
+	202513	Słupno
+	88130	Sobienie Jeziory
+	172606	Sobienie-Jeziory
+	172533	Sobolew
+	88132	Sobolew
+	88134	Sochaczew
+	88135	Sochocin
+	172622	Sochocin
+	88140	Sokołów Podlaski
+	88143	Solec Nad Wisłą
+	172559	Solec nad Wisłą
+	172694	Somianka
+	202505	Somianka
+	172529	Sońsk
+	88156	Sońsk
+	88840	Śródmieście
+	88169	Stanisławów
+	172577	Stanisławów
+	88170	Stanisławów Pierwszy
+	202514	Stara Biała
+	172617	Stara Biała
+	172520	Stara Błotnica
+	88173	Stara Błotnica
+	88177	Stara Kornica
+	172564	Stara Kornica
+	172677	Stare Babice
+	88181	Stare Babice
+	88193	Staroźreby
+	172618	Staroźreby
+	172599	Stary Lubotyń
+	202506	Stary Lubotyń
+	88204	Sterdyń
+	172668	Sterdyń
+	172683	Stoczek
+	88205	Stoczek
+	88211	Strachówka
+	172689	Strachówka
+	172521	Stromiec
+	88215	Stromiec
+	88225	Strzegowo
+	172580	Strzegowo
+	172581	Stupsk
+	88241	Stupsk
+	88247	Sucha
+	88252	Suchożebry
+	172653	Suchożebry
+	88255	Sulbiny Górne
+	88258	Sulejówek
+	88270	Sułkowice
+	88852	Świercze
+	172638	Świercze
+	172571	Sypniewo
+	88279	Sypniewo
+	202515	Szczawin Kościelny
+	172538	Szczawin Kościelny
+	88302	Szczutowo
+	202516	Szczutowo
+	88306	Szelków
+	88314	Szreńsk
+	172582	Szreńsk
+	172600	Szulborze Wielkie
+	202500	Szulborze Wielkie
+	88319	Szydłowiec
+	172672	Szydłowiec
+	172583	Szydłowo
+	88320	Szydłowo
+	88354	Tarczyn
+	172612	Tarczyn
+	88357	Targówek
+	88370	Tczów
+	172700	Tczów
+	202535	Teresin
+	88373	Teresin
+	88445	Tłuszcz
+	172690	Tłuszcz
+	88415	Trąbki
+	88387	Trablice
+	88389	Trojanów
+	172534	Trojanów
+	172596	Troszyn
+	88390	Troszyn
+	88391	Truskaw
+	88457	Ursus
+	88458	Ursynów
+	88477	Warka
+	172547	Warka
+	88480	Warsaw
+	88481	Warsaw
+	172601	Wąsewo
+	202507	Wąsewo
+	88485	Wawer
+	88645	Węgrów
+	88493	Wesoła
+	202493	Wiązowna
+	172607	Wiązowna
+	172584	Wieczfnia Kościelna
+	88497	Wieczfnia Kościelna
+	88503	Wieliszew
+	172557	Wieliszew
+	172634	Wieniawa
+	88512	Wieniawa
+	88517	Wierzbica
+	172644	Wierzbica
+	172684	Wierzbno
+	88520	Wierzbno
+	88531	Wilanów
+	88537	Wilga
+	172535	Wilga
+	172639	Winnica
+	88544	Winnica
+	88545	Wiskitki
+	88561	Wiśniew
+	172654	Wiśniew
+	172585	Wiśniewo
+	88562	Wiśniewo
+	88648	Włochy
+	88566	Wodynie
+	172655	Wodynie
+	88580	Wola
+	88588	Wola Rębkowska
+	88593	Wolanów
+	172645	Wolanów
+	172691	Wołomin
+	88599	Wołomin
+	88626	Wyśmierzyce
+	172522	Wyśmierzyce
+	172695	Wyszków
+	88624	Wyszków
+	88625	Wyszogród
+	172619	Wyszogród
+	88868	Żabia Wola
+	202536	Żabia Wola
+	88869	Żabieniec
+	88738	Ząbki
+	172696	Zabrodzie
+	202508	Zabrodzie
+	88676	Zakroczym
+	172589	Zakroczym
+	172646	Zakrzew
+	88677	Zakrzew
+	88685	Zalesie Górne
+	88707	Załuski
+	172623	Załuski
+	172602	Zaręby Kościelne
+	202501	Zaręby Kościelne
+	88700	Zatory
+	172640	Zatory
+	88703	Zawidz
+	88710	Zbuczyn
+	172656	Zbuczyn
+	172536	Żelechów
+	88882	Żelechów
+	88729	Zielonka
+	88889	Żoliborz
+	88895	Żuromin
+	88737	Zwoleń
+	172701	Zwoleń
+	88899	Żyrardów
+20	Podlaskie
+	85787	Augustów
+	172849	Bargłów Kościelny
+	202590	Bargłów Kościelny
+	85845	Białowieża
+	85850	Białystok
+	85860	Bielsk Podlaski
+	85933	Boćki
+	85937	Brańsk
+	86052	Choroszcz
+	86076	Ciechanowiec
+	86105	Czarna Białostocka
+	172854	Czarna Białostocka
+	86126	Czeremcha
+	86148	Czyżew
+	86238	Dąbrowa Białostocka
+	86179	Dobrzyniewo Duże
+	86200	Drohiczyn
+	86270	Filipów
+	202591	Filipów
+	172890	Giby
+	86331	Goniądz
+	172883	Goniądz
+	172872	Grabowo
+	202579	Grabowo
+	86370	Grajewo
+	172865	Grajewo
+	86384	Gródek
+	172855	Gródek
+	172893	Grodzisk
+	202562	Grodzisk
+	86439	Hajnówka
+	172897	Janów
+	202563	Janów
+	172884	Jasionówka
+	202564	Jasionówka
+	172885	Jaświły
+	202565	Jaświły
+	86545	Jedwabne
+	172876	Jedwabne
+	172905	Jeleniewo
+	202592	Jeleniewo
+	172856	Juchnowiec Kościelny
+	202566	Juchnowiec Kościelny
+	86646	Kleszczele
+	172870	Kleszczele
+	172912	Klukowo
+	202580	Klukowo
+	86659	Knyszyn
+	172886	Knyszyn
+	172913	Kobylin-Borzymy
+	202581	Kobylin-Borzymy
+	86679	Kolno
+	172918	Kołaki Kościelne
+	202582	Kołaki Kościelne
+	86771	Krasnopol
+	172891	Krasnopol
+	86797	Krynki
+	172898	Krynki
+	172887	Krypno
+	202567	Krypno Kościelne
+	172914	Kulesze Kościelne
+	202583	Kulesze Kościelne
+	86847	Kuźnica
+	172899	Kuźnica
+	86921	Lipsk
+	172850	Lipsk
+	88768	Łapy
+	172857	Łapy
+	88786	Łomża
+	87010	Mały Płock
+	172873	Mały Płock
+	172877	Miastkowo
+	202584	Miastkowo
+	87021	Michałowo
+	172894	Mielnik
+	202568	Mielnik
+	87048	Milejczyce
+	172895	Milejczyce
+	87100	Mońki
+	172888	Mońki
+	87138	Narew
+	202569	Narew
+	172871	Narewka
+	202570	Narewka
+	172915	Nowe Piekuty
+	202585	Nowe Piekuty
+	172851	Nowinka
+	202772	Nowinka
+	87196	Nowogród
+	202601	Nowogród
+	172900	Nowy Dwór
+	202571	Nowy Dwór
+	87213	Nurzec-Stacja
+	202572	Nurzec-Stacja
+	87266	Orla
+	202573	Orla
+	172896	Perlejewo
+	202586	Perlejewo
+	87402	Piątnica
+	172878	Piątnica
+	172852	Płaska
+	202593	Płaska
+	172858	Poświętne
+	202574	Poświętne
+	172906	Przerośl
+	202594	Przerośl
+	172879	Przytuły
+	202587	Przytuły
+	87854	Puńsk
+	202595	Puńsk
+	87875	Raczki
+	172907	Raczki
+	87901	Radziłów
+	172866	Radziłów
+	87907	Rajgród
+	172867	Rajgród
+	87974	Rudka
+	202575	Rudka
+	172908	Rutka-Tartak
+	202596	Rutka-Tartak
+	172919	Rutki
+	87990	Rutki-Kossaki
+	88055	Sejny
+	172892	Sejny
+	172901	Sidra
+	202576	Sidra
+	88072	Siemiatycze
+	88836	Śniadowo
+	172880	Śniadowo
+	88141	Sokółka
+	172902	Sokółka
+	88138	Sokoły
+	172916	Sokoły
+	88200	Stawiski
+	172874	Stawiski
+	88251	Suchowola
+	172903	Suchowola
+	88264	Supraśl
+	202600	Supraśl
+	88265	Suraż
+	172859	Suraż
+	88269	Suwałki
+	172909	Suwałki
+	88300	Szczuczyn
+	172868	Szczuczyn
+	88308	Szepietowo
+	172917	Szepietowo
+	172853	Sztabin
+	202597	Sztabin
+	172904	Szudziałowo
+	202577	Szudziałowo
+	88318	Szumowo
+	172920	Szumowo
+	172910	Szypliszki
+	202598	Szypliszki
+	172889	Trzcianne
+	202588	Trzcianne
+	172875	Turośl
+	202771	Turośl
+	88426	Turośń Kościelna
+	172860	Turośń Kościelna
+	88438	Tykocin
+	172861	Tykocin
+	88484	Wasilków
+	172862	Wasilków
+	88635	Wąsosz
+	172869	Wąsosz
+	172911	Wiżajny
+	202599	Wiżajny
+	88554	Wizna
+	172881	Wizna
+	88622	Wysokie Mazowieckie
+	88623	Wyszki
+	202578	Wyszki
+	88663	Zabłudów
+	172863	Zabłudów
+	88690	Zambrów
+	172864	Zawady
+	202589	Zawady
+	88712	Zbójna
+	172882	Zbójna
+22	Pomerania
+	85800	Banino
+	85886	Bobowo
+	85902	Bojano
+	85915	Bolszewo
+	85929	Borzytuchom
+	85956	Brusy
+	86008	Bytów
+	86018	Cedry Wielkie
+	86025	Cewice
+	86074	Chłapowo
+	86036	Chmielno
+	86042	Choczewo
+	86049	Chojnice
+	86067	Chwaszczyno
+	86106	Czarna Dąbrówka
+	86108	Czarna Woda
+	172962	Czarna Woda
+	86109	Czarne
+	86138	Czersk
+	86152	Człuchów
+	86157	Damnica
+	86249	Dębnica Kaszubska
+	86161	Debrzno
+	86220	Dziemiany
+	86223	Dzierzgoń
+	86283	Garcz
+	86285	Gardeja
+	172945	Gardeja
+	86291	Gdańsk
+	86292	Gdynia
+	86437	Główczyce
+	202615	Główczyce
+	172968	Gniew
+	86310	Gniew
+	86311	Gniewino
+	172973	Gniewino
+	86314	Gnieżdżewo
+	86359	Gościcino
+	86367	Grabowo Kościerskie
+	86446	Hel
+	86520	Jastarnia
+	86527	Jastrzębia Góra
+	86585	Kaliska
+	202605	Kaliska
+	86616	Karsin
+	172940	Karsin
+	86617	Kartuzy
+	172935	Kartuzy
+	86854	Kępice
+	172960	Kępice
+	86668	Kobylnica
+	86673	Koczała
+	172928	Koczała
+	86676	Kolbudy
+	172931	Kolbudy
+	86678	Koleczkowo
+	86744	Kołczygłowy
+	172921	Kołczygłowy
+	172927	Konarzyny
+	202616	Konarzyny
+	202606	Kosakowo
+	86710	Kosakowo
+	86756	Kościerzyna
+	86727	Kowale
+	86781	Krokowa
+	172958	Krokowa
+	86794	Krynica Morska
+	86849	Kwidzyn
+	86978	Lębork
+	172951	Lichnowy
+	202602	Lichnowy
+	172974	Linia
+	86903	Linia
+	86904	Liniewo
+	172941	Liniewo
+	86912	Lipnica
+	172922	Lipnica
+	86923	Lipusz
+	172942	Lipusz
+	86925	Lisewo Malborskie
+	86938	Lubichowo
+	172963	Lubichowo
+	86946	Lublewo Gdańskie
+	86972	Luzino
+	172975	Luzino
+	88778	Łeba
+	88818	Łęczyce
+	202607	Łęczyce
+	88819	Łęgowo
+	86986	Malbork
+	87017	Miastko
+	172923	Miastko
+	87043	Mikołajki Pomorskie
+	172977	Mikołajki Pomorskie
+	87073	Miłoradz
+	172952	Miłoradz
+	172969	Morzeszczyn
+	202608	Morzeszczyn
+	87096	Mosty
+	87104	Mrzezino
+	172943	Nowa Karczma
+	202609	Nowa Karczma
+	87178	Nowa Wieś Lęborska
+	172949	Nowa Wieś Lęborska
+	87202	Nowy Dwór Gdański
+	172954	Nowy Dwór Gdański
+	87205	Nowy Staw
+	172953	Nowy Staw
+	87267	Orle
+	202610	Osieczna
+	172964	Osieczna
+	202611	Osiek
+	87287	Osiek
+	87296	Ostaszewo
+	172955	Ostaszewo
+	87346	Parchowo
+	172924	Parchowo
+	87363	Pelplin
+	172970	Pelplin
+	87425	Pogórze
+	87456	Potęgowo
+	202617	Potęgowo
+	87783	Prabuty
+	172946	Prabuty
+	87798	Pruszcz Gdański
+	87801	Przechlewo
+	172929	Przechlewo
+	87818	Przodkowo
+	172936	Przodkowo
+	87834	Przywidz
+	202612	Przywidz
+	87844	Pszczółki
+	172932	Pszczółki
+	87847	Puck
+	172959	Puck
+	87921	Reda
+	87935	Rekowo Dolne
+	87962	Rotmanka
+	87986	Rumia
+	88007	Ryjewo
+	172947	Ryjewo
+	88015	Rzeczenica
+	172930	Rzeczenica
+	88042	Sadlinki
+	172948	Sadlinki
+	88087	Sierakowice
+	202613	Sierakowice
+	172965	Skarszewy
+	88098	Skarszewy
+	88121	Skórcz
+	88353	Słupsk
+	88129	Smętowo Graniczne
+	172966	Smętowo Graniczne
+	172961	Smołdzino
+	88126	Smołdzino
+	88145	Somonino
+	172937	Somonino
+	88148	Sopot
+	88176	Stara Kiszewa
+	172944	Stara Kiszewa
+	88188	Stare Pole
+	202603	Stare Pole
+	88190	Starogard Gdański
+	202604	Stary Dzierzgoń
+	172978	Stary Dzierzgoń
+	172979	Stary Targ
+	88195	Stary Targ
+	88202	Stegna
+	172956	Stegna
+	88245	Stężyca
+	202614	Stężyca
+	88213	Straszyn
+	88233	Strzelno
+	88239	Studzienice
+	202618	Studzienice
+	172971	Subkowy
+	88246	Subkowy
+	88253	Suchy Dąb
+	172933	Suchy Dąb
+	88263	Sulęczyno
+	172938	Sulęczyno
+	88307	Szemud
+	172976	Szemud
+	88311	Szlachta
+	88315	Sztum
+	172980	Sztum
+	88316	Sztutowo
+	172957	Sztutowo
+	88369	Tczew
+	172972	Tczew
+	88416	Trąbki Wielkie
+	172934	Trąbki Wielkie
+	88404	Trzebielino
+	172925	Trzebielino
+	88418	Tuchomie
+	172926	Tuchomie
+	88462	Ustka
+	88490	Wejherowo
+	172950	Wicko
+	202619	Wicko
+	88507	Wielki Kack
+	88526	Wierzchucino
+	88646	Władysławowo
+	88708	Zblewo
+	172967	Zblewo
+	88883	Żelistrzewo
+	88892	Żukowo
+	172939	Żukowo
+24	Silesia
+	86009	Bąków
+	85821	Bażanowice
+	86013	Będzin
+	85829	Bełk
+	85830	Bełsznica
+	85826	Bestwina
+	85827	Bestwinka
+	85861	Bielsko-Biala
+	85867	Bieruń
+	85879	Blachownia
+	85890	Bobrowniki
+	85906	Bojszowy
+	85907	Bojszowy Nowe
+	85923	Boronów
+	173019	Boronów
+	85926	Borowno
+	85927	Borucin
+	85940	Brenna
+	85953	Bronów
+	85965	Brzeziny Śląskie
+	85982	Buczkowice
+	85987	Bujaków
+	86001	Bystra
+	86005	Bytom
+	86026	Chałupki
+	86028	Chełm Śląski
+	173051	Chełm Śląski
+	86053	Choroń
+	86055	Chorzów
+	86060	Chruszczobród
+	86069	Chybie
+	86075	Ciasna
+	86093	Cięcina
+	86081	Cielmice
+	86088	Cieszyn
+	86090	Cisiec
+	86092	Cisownica
+	86098	Cynków
+	86100	Czaniec
+	86103	Czarków
+	86122	Czechowice-Dziedzice
+	86123	Czeladź
+	86130	Czernica
+	86132	Czernichów
+	86141	Czerwionka-Leszczyny
+	86150	Częstochowa
+	86149	Czyżowice
+	86240	Dąbrowa Górnicza
+	86242	Dąbrowa Zielona
+	86256	Dębowiec
+	86166	Dobieszowice
+	86199	Drogomyśl
+	86231	Dzięgielów
+	86276	Frydek
+	86284	Gardawice
+	86287	Gaszowice
+	173042	Gaszowice
+	202627	Gierałtowice
+	86299	Gierałtowice
+	86303	Gilowice
+	173064	Gilowice
+	202620	Gilowice
+	86307	Gliwice
+	86308	Gniazdów
+	86317	Goczałkowice Zdrój
+	173031	Goczałkowice-Zdrój
+	173052	Godów
+	86322	Godów
+	86319	Godziszka
+	86327	Goleszów
+	172989	Goleszów
+	86356	Gołkowice
+	86409	Góra
+	86414	Górki Wielkie
+	86339	Gorzyce
+	173053	Gorzyce
+	86341	Gorzyczki
+	86346	Gostyń
+	86445	Hażlach
+	172990	Hażlach
+	86448	Herby
+	173020	Herby
+	86455	Huta Stara B
+	86457	Imielin
+	202622	Irządze
+	173056	Irządze
+	172991	Istebna
+	86462	Istebna
+	86494	Jankowice
+	86495	Jankowice Rybnickie
+	202623	Janów
+	172994	Janów
+	86498	Janowice
+	86514	Jasienica
+	202621	Jasienica
+	86524	Jastrząb
+	86528	Jastrzębie Zdrój
+	86535	Jaworze
+	172984	Jaworze
+	86536	Jaworzno
+	86538	Jaworzynka
+	86547	Jejkowice
+	173043	Jejkowice
+	173065	Jeleśnia
+	86551	Jeleśnia
+	86572	Juszczyna
+	86581	Kaczyce
+	86583	Kalej
+	86584	Kalety
+	86589	Kamesznica
+	86592	Kamienica Polska
+	172995	Kamienica Polska
+	86606	Kamyk
+	86608	Kaniów
+	86621	Katowice
+	86862	Kłobuck
+	173011	Kłobuck
+	172996	Kłomnice
+	86867	Kłomnice
+	86658	Knurów
+	86660	Kobiernice
+	86662	Kobiór
+	173032	Kobiór
+	173021	Kochanowice
+	86670	Kochanowice
+	86748	Kończyce Małe
+	86749	Kończyce Wielkie
+	86690	Koniaków
+	86691	Koniecpol
+	172997	Koniecpol
+	172998	Konopiska
+	86694	Konopiska
+	86700	Korbielów
+	86704	Kornowac
+	173036	Kornowac
+	86753	Kościelec
+	86717	Koszarawa
+	173066	Koszarawa
+	173022	Koszęcin
+	86720	Koszęcin
+	86734	Koziegłowy
+	173027	Koziegłowy
+	172985	Kozy
+	86737	Kozy
+	86780	Kroczyce
+	173057	Kroczyce
+	173046	Krupski Młyn
+	86792	Krupski Młyn
+	202624	Kruszyna
+	172999	Kruszyna
+	86798	Kryry
+	86800	Krzanowice
+	173037	Krzanowice
+	173012	Krzepice
+	86807	Krzepice
+	86822	Krzyżanowice
+	202628	Krzyżanowice
+	86824	Krzyżowa
+	86825	Krzyżowice
+	86830	Książenice
+	86846	Kuźnia Raciborska
+	173038	Kuźnia Raciborska
+	86869	Laliki
+	86979	Lędziny
+	86880	Lelów
+	173000	Lelów
+	86888	Leśna
+	86901	Ligota
+	86907	Lipie
+	173013	Lipie
+	173067	Lipowa
+	86919	Lipowa
+	86948	Lubliniec
+	86951	Lubomia
+	173054	Lubomia
+	173044	Lyski
+	86975	Lyski
+	88774	Łaziska
+	88775	Łaziska Górne
+	88776	Łazy
+	173058	Łazy
+	173068	Łękawica
+	88821	Łękawica
+	88780	Łobodno
+	88783	Łodygowice
+	173069	Łodygowice
+	173055	Marklowice
+	86997	Markłowice
+	87004	Mazańcowice
+	87016	Miasteczko Śląskie
+	87032	Miedźna
+	173033	Miedźna
+	87031	Miedzno
+	173014	Miedźno
+	87059	Międzybrodzie Bialskie
+	87039	Mierzęcice
+	172981	Mierzęcice
+	87044	Mikołów
+	87051	Milówka
+	173070	Milówka
+	87076	Mnich
+	87107	Mstów
+	173001	Mstów
+	202629	Mszana
+	87108	Mszana
+	87112	Murcki
+	87116	Mykanów
+	173002	Mykanów
+	87121	Mysłowice
+	87118	Myszków
+	87133	Nakło
+	87215	Nędza
+	173039	Nędza
+	87153	Niedobczyce
+	202625	Niegowa
+	173028	Niegowa
+	87160	Niegowonice
+	87223	Ochaby
+	87231	Ogrodzieniec
+	173059	Ogrodzieniec
+	173003	Olsztyn
+	87247	Olsztyn
+	87253	Olza
+	87258	Opatów
+	173015	Opatów
+	173025	Ornontowice
+	87269	Ornontowice
+	87271	Orzech
+	87273	Orzesze
+	87304	Ostrowy nad Okszą
+	87326	Ożarowice
+	173047	Ożarowice
+	87341	Paniówki
+	202773	Panki
+	87342	Panki
+	87357	Pawłowice
+	202630	Pawłowice
+	173023	Pawonków
+	87355	Pawonków
+	87366	Pewel Ślemieńska
+	87365	Pewel Wielka
+	87369	Piasek
+	87376	Piekary Śląskie
+	87379	Pielgrzymowice
+	87382	Pierściec
+	87384	Pietrowice Wielkie
+	173040	Pietrowice Wielkie
+	87385	Pietrzykowice
+	87388	Pilchowice
+	173008	Pilchowice
+	87390	Pilica
+	173060	Pilica
+	87395	Pisarzowice
+	173004	Poczesna
+	202626	Poczesna
+	87426	Pogórze
+	87422	Pogrzebień
+	87423	Pogwizdów
+	87779	Połomia
+	173016	Popów
+	87446	Porąbka
+	172986	Porąbka
+	87443	Poraj
+	173029	Poraj
+	87449	Poręba
+	87454	Potok Złoty
+	87793	Pruchna
+	87821	Przyborów
+	87826	Przyrów
+	173005	Przyrów
+	87827	Przystajń
+	173017	Przystajń
+	87829	Przyszowice
+	87838	Psary
+	172982	Psary
+	202631	Psary
+	173034	Pszczyna
+	87843	Pszczyna
+	87845	Pszów
+	87853	Puńców
+	87856	Pyskowice
+	87872	Racibórz
+	87882	Radlin
+	87889	Radostowice
+	87896	Radziechowy
+	173071	Radziechowy-Wieprz
+	87899	Radzionków
+	87906	Rajcza
+	173072	Rajcza
+	87913	Raszczyce
+	88038	Rędziny
+	173006	Rędziny
+	87948	Rogów
+	87945	Rogoźnik
+	87959	Rokitno Szlacheckie
+	87971	Ruda Śląska
+	87979	Rudnik
+	173041	Rudnik
+	87982	Rudniki
+	87983	Rudy
+	87984	Rudziczka
+	87985	Rudziniec
+	173009	Rudziniec
+	87991	Rybarzowice
+	87994	Rybnik
+	87997	Rycerka Dolna
+	87998	Rycerka Górna
+	88004	Rydułtowy
+	88325	Sączów
+	88052	Sarnów
+	88071	Siemianowice Śląskie
+	88089	Sieraków Śląski
+	88093	Siewierz
+	172983	Siewierz
+	88108	Skoczów
+	172992	Skoczów
+	88118	Skrzyszów
+	88830	Ślemień
+	173073	Ślemień
+	88337	Sławków
+	88324	Sól
+	88149	Sopotnia Wielka
+	88158	Sośnicowice
+	202632	Sośnicowice
+	88152	Sosnowiec
+	88171	Stanowice
+	88180	Starcza
+	173007	Starcza
+	88191	Starokrzepice
+	88218	Strumień
+	172993	Strumień
+	88223	Strzebiń
+	88235	Strzyżowice
+	88240	Studzionka
+	88268	Suszec
+	173035	Suszec
+	173048	Świerklaniec
+	88854	Świerklaniec
+	173045	Świerklany
+	88855	Świerklany Dolne
+	88856	Świerklany Górne
+	88867	Świętochłowice
+	88861	Świnna
+	173074	Świnna
+	88282	Syrynia
+	88295	Szczekociny
+	173061	Szczekociny
+	88297	Szczerbice
+	88303	Szczyrk
+	88364	Tarnowskie Góry
+	88386	Toszek
+	173010	Toszek
+	88392	Truskolasy
+	88406	Trzebinia
+	88427	Turza Śląska
+	88433	Tworków
+	88434	Tworóg
+	173049	Tworóg
+	88436	Tychy
+	88451	Ujsoły
+	173075	Ujsoły
+	88464	Ustroń
+	88638	Węgierska Górka
+	173076	Węgierska Górka
+	202633	Wielowieś
+	88510	Wielowieś
+	88513	Wieprz
+	88527	Wieszowa
+	88530	Wilamowice
+	172987	Wilamowice
+	88532	Wilcza
+	88538	Wilkowice
+	172988	Wilkowice
+	88547	Wisła
+	88651	Włodowice
+	173062	Włodowice
+	88569	Wodzisław Śląski
+	88576	Wojkowice
+	88581	Wola
+	88603	Wożniki
+	173024	Woźniki
+	173018	Wręczyca Wielka
+	88609	Wręczyca Wielka
+	88613	Wyry
+	173026	Wyry
+	88618	Wysoka
+	88662	Zabłocie
+	88870	Żabnica
+	88658	Zaborze
+	88659	Zabrze
+	88660	Zabrzeg
+	88689	Zamarski
+	88873	Żarki
+	173030	Żarki
+	88875	Żarki-Letnisko
+	173063	Żarnowiec
+	202634	Żarnowiec
+	88697	Zarzecze
+	202774	Zawady
+	88705	Zawiercie
+	88709	Zbrosławice
+	173050	Zbrosławice
+	88711	Zbytków
+	88721	Zebrzydowice
+	202635	Zebrzydowice
+	88885	Żernica
+	88890	Żory
+	88901	Żywiec
+18	Subcarpathia
+	85777	Adamówka
+	85778	Albigowa
+	85789	Babica
+	85796	Baligród
+	85806	Baranów Sandomierski
+	85825	Besko
+	85842	Białobrzegi
+	85857	Bieliny
+	85872	Bircza
+	85882	Blizne
+	86015	Błażowa
+	85898	Boguchwała
+	85905	Bojanów
+	85924	Borowa
+	85967	Brzeźnica
+	85970	Brzostek
+	85975	Brzóza Królewska
+	85976	Brzóza Stadnicka
+	85972	Brzozów
+	85974	Brzyska
+	85992	Bukowsko
+	86035	Chmielnik
+	86051	Chorkówka
+	86068	Chwałowice
+	86086	Cieszanów
+	86091	Cisna
+	86095	Cmolas
+	86104	Czarna
+	172759	Czarna
+	86120	Czaszyn
+	86127	Czermin
+	172794	Czermin
+	86146	Czudec
+	86247	Dębica
+	86250	Dębno
+	86257	Dębów
+	86255	Dębowiec
+	86258	Długie
+	86185	Domaradz
+	86204	Dubiecko
+	86207	Dukla
+	86211	Dydnia
+	86213	Dynów
+	86229	Dzików Stary
+	86228	Dzikowiec
+	86274	Fredropol
+	172807	Fredropol
+	86279	Frysztak
+	172840	Frysztak
+	202553	Gać
+	86289	Gać
+	172795	Gawłuszowice
+	202557	Gawłuszowice
+	86296	Giedlarowa
+	86428	Głogów Małopolski
+	202561	Głogów Małopolski
+	86433	Głuchów
+	86324	Golcowa
+	86413	Górki
+	86335	Gorliczyna
+	86416	Górno
+	86338	Gorzyce
+	172844	Gorzyce
+	202559	Gorzyce
+	86366	Grabownica Starzeńska
+	86403	Grębów
+	202560	Grębów
+	86377	Grodzisko Dolne
+	172784	Grodzisko Dolne
+	86378	Grodzisko Górne
+	86398	Grzęska
+	86406	Gwoźnica Górna
+	86438	Haczów
+	172756	Haczów
+	86441	Handzlówka
+	86442	Harasiuki
+	172800	Harasiuki
+	172787	Horyniec-Zdrój
+	86451	Horyniec-Zdrój
+	86453	Humniska
+	86454	Husów
+	86456	Hyżne
+	172824	Hyżne
+	172820	Iwierzyce
+	86464	Iwierzyce
+	86466	Iwonicz-Zdrój
+	172776	Iwonicz-Zdrój
+	86478	Jabłonica Polska
+	86479	Jabłonka
+	86490	Jagiełła
+	86508	Jarocin
+	172801	Jarocin
+	86511	Jarosław
+	86515	Jasienica Rosielna
+	172757	Jasienica Rosielna
+	86519	Jasionów
+	86539	Jaśliska
+	172783	Jaśliska
+	86530	Jasło
+	86532	Jawornik
+	86534	Jawornik Polski
+	172815	Jawornik Polski
+	172777	Jedlicze
+	86540	Jedlicze
+	86559	Jeżowe
+	172802	Jeżowe
+	172760	Jodłowa
+	86562	Jodłowa
+	86563	Jodłówka
+	86598	Kamień
+	172825	Kamień
+	172816	Kańczuga
+	86629	Kańczuga
+	86855	Kępie Żaleszańskie
+	86632	Kielanówka
+	86677	Kolbuszowa
+	172772	Kolbuszowa
+	86741	Kołaczyce
+	86685	Komańcza
+	172832	Komańcza
+	86747	Kończyce
+	86692	Konieczkowa
+	86702	Korczyna
+	172778	Korczyna
+	86711	Kosina
+	86761	Kraczkowa
+	86764	Kramarzówka
+	86767	Krasiczyn
+	172808	Krasiczyn
+	172826	Krasne
+	86769	Krasne
+	86778	Krempna
+	172768	Krempna
+	172779	Krościenko Wyżne
+	86786	Krościenko Wyżne
+	86782	Krosno
+	86803	Krzeczowice
+	86805	Krzemienica
+	86810	Krzeszów
+	172803	Krzeszów
+	172809	Krzywcza
+	86818	Krzywcza
+	86841	Kuryłówka
+	172785	Kuryłówka
+	172763	Laszki
+	86873	Laszki
+	86875	Lecka
+	86881	Lesko
+	172846	Lesko
+	86894	Leżajsk
+	86911	Lipnica
+	86930	Lubaczów
+	86937	Lubenia
+	172827	Lubenia
+	86969	Lutoryż
+	86970	Lutowiska
+	172754	Lutowiska
+	88777	Łańcut
+	88822	Łęki
+	88823	Łęki Dolne
+	88824	Łęki Górne
+	88827	Łętownia
+	88789	Łopuszka Wielka
+	172773	Majdan Królewski
+	86981	Majdan Królewski
+	86989	Manasterz
+	86995	Markowa
+	172791	Markowa
+	172810	Medyka
+	87013	Medyka
+	87033	Miejsce Piastowe
+	172780	Miejsce Piastowe
+	87035	Mielec
+	87054	Mirocin
+	87139	Narol
+	202554	Narol
+	87147	Niebieszczany
+	87148	Niebocko
+	87150	Niebylec
+	172841	Niebylec
+	87152	Niechobrz
+	87158	Niedźwiada
+	87165	Nienadowa
+	87169	Nisko
+	172804	Nisko
+	172774	Niwiska
+	87170	Niwiska
+	87171	Nowa Dęba
+	172845	Nowa Dęba
+	87174	Nowa Sarzyna
+	172786	Nowa Sarzyna
+	87190	Nowe Sioło
+	87199	Nowosielce
+	87200	Nowosielce-Gniewosz
+	87210	Nowy Żmigród
+	172769	Nowy Żmigród
+	172758	Nozdrzec
+	87211	Nozdrzec
+	87229	Odrzykoń
+	87239	Oleszyce
+	172788	Oleszyce
+	172847	Olszanica
+	87244	Olszanica
+	87275	Orły
+	172811	Orły
+	87272	Orzechówka
+	87288	Osiek Jasielski
+	172770	Osiek Jasielski
+	87308	Ostrów
+	87334	Padew Narodowa
+	172796	Padew Narodowa
+	87343	Pantalowice
+	87356	Pawłosiów
+	172764	Pawłosiów
+	172761	Pilzno
+	87391	Pilzno
+	87397	Piskorowice
+	87433	Polańczyk
+	87778	Połomia
+	87444	Poraż
+	87794	Pruchnik
+	87804	Przecław
+	87808	Przedmieście Dubieckie
+	87836	Przędzel
+	87812	Przemyśl
+	172812	Przemyśl
+	87816	Przeworsk
+	87823	Przybyszówka
+	87857	Pysznica
+	172836	Pysznica
+	87876	Racławice
+	87887	Radomyśl
+	172837	Radomyśl nad Sanem
+	87888	Radomyśl Wielki
+	172797	Radomyśl Wielki
+	87893	Radymno
+	87910	Rakszawa
+	172792	Rakszawa
+	87912	Raniżów
+	172775	Raniżów
+	87950	Rogóźno
+	87956	Rokietnica
+	172765	Rokietnica
+	87961	Ropczyce
+	172821	Ropczyce
+	87963	Rozbórz
+	172766	Roźwienica
+	202555	Roźwienica
+	87976	Rudna Mała
+	87977	Rudna Wielka
+	87981	Rudnik nad Sanem
+	172805	Rudnik nad Sanem
+	88009	Rymanów
+	172781	Rymanów
+	88020	Rzepedź
+	88024	Rzeszów
+	88049	Sanok
+	88329	Sędziszów Małopolski
+	172822	Sędziszów Małopolski
+	88066	Siedleczka
+	88068	Siedliska
+	88077	Sieniawa
+	172817	Sieniawa
+	88092	Sietesz
+	88114	Skołyszyn
+	172771	Skołyszyn
+	88343	Słotowa
+	88136	Sokolniki
+	88139	Sokołów Małopolski
+	172828	Sokołów Małopolski
+	172848	Solina
+	88147	Sonina
+	88157	Sośnica
+	88165	Stalowa Wola
+	88178	Stara Wieś
+	88186	Stare Miasto
+	172789	Stary Dzików
+	88210	Strachocina
+	88212	Straszydle
+	88236	Strzyżów
+	172842	Strzyżów
+	88238	Stubno
+	172813	Stubno
+	88859	Świlcza
+	172829	Świlcza
+	88359	Tarnobrzeg
+	88362	Tarnowiec
+	88393	Tryńcza
+	172818	Tryńcza
+	88394	Trzciana
+	88398	Trzcinica
+	88409	Trzebownisko
+	172830	Trzebownisko
+	88428	Turze Pole
+	172798	Tuszów Narodowy
+	202558	Tuszów Narodowy
+	88437	Tyczyn
+	172831	Tyczyn
+	88442	Tyrawa Wołoska
+	172833	Tyrawa Wołoska
+	88448	Uherce Mineralne
+	88453	Ulanów
+	172806	Ulanów
+	88460	Urzejowice
+	88465	Ustrzyki Dolne
+	172755	Ustrzyki Dolne
+	88470	Wadowice Górne
+	172799	Wadowice Górne
+	88492	Wesoła
+	88555	Wiązownica
+	172767	Wiązownica
+	88508	Wielkie Oczy
+	172790	Wielkie Oczy
+	88509	Wielopole Skrzyńskie
+	172823	Wielopole Skrzyńskie
+	88516	Wierzawice
+	88519	Wierzbna
+	88564	Wiśniowa
+	172843	Wiśniowa
+	88571	Wojaszówka
+	172782	Wojaszówka
+	88592	Wola Żarczycka
+	88627	Wólka Niedźwiedzka
+	88628	Wólka Pełkińska
+	88629	Wólka Podleśna
+	88630	Wólka Tanewska
+	88615	Wysoka
+	88619	Wysoka Głogowska
+	88620	Wysoka Strzyżowska
+	88669	Zagórz
+	172834	Zagórz
+	88671	Zagórzyce
+	88674	Zaklików
+	172838	Zaklików
+	88684	Zalesie
+	88687	Zaleszany
+	172839	Zaleszany
+	88695	Zarszyn
+	172835	Zarszyn
+	88696	Zarzecze
+	172819	Zarzecze
+	202556	Zarzecze
+	88718	Zdziechowice Drugie
+	88727	Zgłobień
+	88732	Zmiennica
+	88891	Żołynia
+	172793	Żołynia
+	88893	Żurawica
+	172814	Żurawica
+	88894	Żurawiczki
+	88898	Żyraków
+	172762	Żyraków
+16	Upper Silesia
+	85792	Baborów
+	172710	Baborów
+	85833	Biała
+	85864	Bierawa
+	85865	Bierdzany
+	85935	Branice
+	85958	Brzeg
+	85998	Byczyna
+	86037	Chmielowice
+	86065	Chróścice
+	86059	Chrościna
+	86064	Chrząstowice
+	172736	Chrząstowice
+	86089	Cisek
+	86115	Czarnowąsy
+	86236	Dąbrowa
+	86153	Dalachów
+	86259	Długomiłowice
+	86173	Dobrodzień
+	86177	Dobrzeń Wielki
+	86187	Domaszowice
+	86221	Dziergowice
+	86429	Głogówek
+	172744	Głogówek
+	86431	Głubczyce
+	172711	Głubczyce
+	86432	Głuchołazy
+	172723	Głuchołazy
+	86323	Gogolin
+	172717	Gogolin
+	86412	Górażdże
+	86343	Gorzów Śląski
+	172731	Gorzów Śląski
+	86373	Grodków
+	172706	Grodków
+	86470	Izbicko
+	172747	Izbicko
+	86502	Januszkowice
+	86552	Jemielnica
+	172748	Jemielnica
+	86591	Kamienica
+	86597	Kamiennik
+	202541	Kamiennik
+	86853	Kędzierzyn-Koźle
+	86635	Kietrz
+	172712	Kietrz
+	86653	Kluczbork
+	172714	Kluczbork
+	86680	Kolonowskie
+	172749	Kolonowskie
+	86688	Komprachcice
+	202542	Komprachcice
+	86703	Korfantów
+	172724	Korfantów
+	86757	Koźle
+	86766	Krapkowice
+	172718	Krapkowice
+	86840	Kup
+	172715	Lasowice Wielkie
+	202543	Lasowice Wielkie
+	86892	Leśnica
+	172750	Leśnica
+	86885	Lewin Brzeski
+	172707	Lewin Brzeski
+	86959	Lubrza
+	172745	Lubrza
+	86961	Lubsza
+	172708	Lubsza
+	88815	Łąka Prudnicka
+	88763	Łambinowice
+	172725	Łambinowice
+	88793	Łosiów
+	88797	Łubniany
+	202544	Łubniany
+	87097	Moszczanka
+	87114	Murów
+	172737	Murów
+	87134	Nakło
+	87136	Namysłów
+	172720	Namysłów
+	87164	Niemodlin
+	172738	Niemodlin
+	87214	Nysa
+	172726	Nysa
+	87238	Olesno
+	172732	Olesno
+	87246	Olszanka
+	172709	Olszanka
+	87262	Opole
+	87315	Otmuchów
+	172727	Otmuchów
+	87320	Ozimek
+	172739	Ozimek
+	87333	Paczków
+	172728	Paczków
+	87337	Pakosławice
+	172729	Pakosławice
+	87359	Pawłowiczki
+	202545	Pawłowiczki
+	87429	Pokój
+	172721	Pokój
+	87437	Polska Cerekiew
+	202546	Polska Cerekiew
+	87442	Popielów
+	172740	Popielów
+	87787	Praszka
+	172733	Praszka
+	87837	Prószków
+	172741	Prószków
+	87795	Prudnik
+	172746	Prudnik
+	87878	Racławice Śląskie
+	172734	Radłów
+	202539	Radłów
+	87915	Raszowa
+	87941	Reńska Wieś
+	172713	Reńska Wieś
+	87967	Rozwadza
+	172735	Rudniki
+	202540	Rudniki
+	88062	Sidzina
+	172705	Skarbimierz
+	88097	Skarbimierz Osiedle
+	88112	Skorogoszcz
+	88113	Skoroszyce
+	172730	Skoroszyce
+	88336	Sławięcice
+	88228	Strzelce Opolskie
+	172751	Strzelce Opolskie
+	88230	Strzeleczki
+	202547	Strzeleczki
+	88853	Świerczów
+	172722	Świerczów
+	88366	Tarnów Opolski
+	202548	Tarnów Opolski
+	88430	Tułowice
+	172742	Tułowice
+	172743	Turawa
+	202549	Turawa
+	88431	Twardawa
+	88450	Ujazd
+	172752	Ujazd
+	88473	Walce
+	202550	Walce
+	88643	Węgry
+	88558	Większyce
+	88542	Wilków
+	202551	Wilków
+	88598	Wołczyn
+	172716	Wołczyn
+	88701	Zawadzkie
+	172753	Zawadzkie
+	88719	Zdzieszowice
+	172719	Zdzieszowice
+	88740	Zębowice
+	202552	Zębowice
+28	Warmia-Masuria
+	85799	Banie Mazurskie
+	85807	Barciany
+	85809	Barczewo
+	85813	Bartoszyce
+	85835	Biała Piska
+	85874	Biskupiec
+	85877	Bisztynek
+	85936	Braniewo
+	173184	Bratian
+	86145	Czerwonka
+	86245	Dąbrówno
+	86172	Dobre Miasto
+	173189	Dobre Miasto
+	86214	Dywity
+	86216	Działdowo
+	86263	Dźwierzuty
+	173206	Dźwierzuty
+	86264	Elbląg
+	86265	Ełk
+	202679	Fijewo
+	86275	Frombork
+	173143	Frombork
+	86301	Gierłoż
+	86300	Gierzwałd
+	86302	Gietrzwałd
+	173190	Gietrzwałd
+	86305	Giżycko
+	173151	Godkowo
+	202669	Godkowo
+	86355	Gołdap
+	173212	Gołdap
+	86417	Górowo Iławeckie
+	173141	Górowo Iławeckie
+	173182	Grodziczno
+	202689	Grodziczno
+	86382	Gronowo Elbląskie
+	173152	Gronowo Elbląskie
+	86383	Gronowo Górne
+	173197	Grunwald
+	86472	Iława
+	86474	Iłowo -Osada
+	173148	Iłowo-Osada
+	173178	Janowiec Kościelny
+	202675	Janowiec Kościelny
+	173179	Janowo
+	202676	Janowo
+	86546	Jedwabno
+	173207	Jedwabno
+	86556	Jeziorany
+	173191	Jeziorany
+	86567	Jonkowo
+	173192	Jonkowo
+	173159	Kalinowo
+	202686	Kalinowo
+	86858	Kętrzyn
+	173170	Kętrzyn
+	86640	Kisielice
+	173166	Kisielice
+	173174	Kiwity
+	202677	Kiwity
+	173193	Kolno
+	202678	Kolno
+	86706	Korsze
+	173171	Korsze
+	86707	Kortowo
+	86728	Kowale Oleckie
+	173185	Kowale Oleckie
+	86738	Kozłowo
+	173180	Kozłowo
+	86791	Kruklanki
+	173162	Kruklanki
+	86842	Kurzętnik
+	173183	Kurzętnik
+	86879	Lelkowo
+	173144	Lelkowo
+	86899	Lidzbark
+	173149	Lidzbark
+	86900	Lidzbark Warmiński
+	86934	Lubawa
+	173167	Lubawa
+	86954	Lubomino
+	173175	Lubomino
+	173198	Łukta
+	202680	Łukta
+	87006	Małdyty
+	173199	Małdyty
+	173153	Markusy
+	202670	Markusy
+	87042	Mikołajki
+	202690	Mikołajki
+	173154	Milejewo
+	202671	Milejewo
+	87070	Miłakowo
+	173200	Miłakowo
+	173163	Miłki
+	202687	Miłki
+	87072	Miłomłyn
+	173201	Miłomłyn
+	87129	Młynary
+	173155	Młynary
+	87093	Morąg
+	173202	Morąg
+	87106	Mrągowo
+	202775	Mszanowo
+	87146	Nidzica
+	173181	Nidzica
+	87186	Nowe Miasto Lubawskie
+	87236	Olecko
+	173186	Olecko
+	87248	Olsztyn
+	87249	Olsztynek
+	173194	Olsztynek
+	87268	Orneta
+	173176	Orneta
+	87274	Orzysz
+	173203	Orzysz
+	87307	Ostróda
+	87353	Pasłęk
+	173156	Pasłęk
+	87351	Pasym
+	173208	Pasym
+	87374	Piecki
+	202681	Piecki
+	87380	Pieniężno
+	173145	Pieniężno
+	87398	Pisz
+	173204	Pisz
+	173146	Płoskinia
+	202672	Płoskinia
+	173150	Płośnica
+	202667	Płośnica
+	87773	Pozezdrze
+	173213	Pozezdrze
+	87791	Prostki
+	173160	Prostki
+	87848	Purda
+	202682	Purda
+	87939	Reszel
+	173172	Reszel
+	87965	Rozogi
+	173209	Rozogi
+	87969	Ruciane-Nida
+	173205	Ruciane-Nida
+	87996	Rybno
+	202668	Rybno
+	173157	Rychliki
+	202673	Rychliki
+	88011	Ryn
+	173164	Ryn
+	88332	Sępopol
+	173142	Sępopol
+	173177	Sorkwity
+	202683	Sorkwity
+	88163	Srokowo
+	173173	Srokowo
+	88184	Stare Juchy
+	173161	Stare Juchy
+	88199	Stawiguda
+	173195	Stawiguda
+	88267	Susz
+	173168	Susz
+	173196	Świątki
+	202684	Świątki
+	88276	Swiętajno
+	173187	Świętajno
+	173210	Świętajno
+	202685	Świętajno
+	88305	Szczytno
+	88377	Tolkmicko
+	173158	Tolkmicko
+	88641	Węgorzewo
+	173214	Węgorzewo
+	88498	Wielbark
+	173211	Wielbark
+	173188	Wieliczki
+	202688	Wieliczki
+	173147	Wilczęta
+	202674	Wilczęta
+	88611	Wydminy
+	173165	Wydminy
+	88688	Zalewo
+	173169	Zalewo
+32	West Pomerania
+	85798	Banie
+	85811	Barlinek
+	85817	Barwice
+	173367	Barwice
+	85844	Białogard
+	85848	Biały Bór
+	85856	Bielice
+	85868	Bierzwnik
+	85884	Bobolice
+	173361	Bobolice
+	85909	Boleszkowice
+	85922	Borne Sulinowo
+	173368	Borne Sulinowo
+	85950	Brojce
+	86019	Cedynia
+	173350	Cedynia
+	86024	Cerkwica
+	86040	Chociwel
+	173365	Chociwel
+	86048	Chojna
+	173351	Chojna
+	86056	Choszczno
+	86101	Czaplinek
+	173346	Czaplinek
+	86151	Człopa
+	86158	Darłowo
+	86252	Dębno
+	86168	Dobra
+	86176	Dobrzany
+	173366	Dobrzany
+	86181	Dolice
+	86193	Drawno
+	173343	Drawno
+	86195	Drawsko Pomorskie
+	86212	Dygowo
+	86230	Dziwnów
+	173355	Dziwnów
+	86325	Golczewo
+	173356	Golczewo
+	86326	Goleniów
+	173348	Goleniów
+	86361	Gościno
+	173360	Gościno
+	86390	Gryfice
+	173349	Gryfice
+	86391	Gryfino
+	173352	Gryfino
+	86395	Grzmiąca
+	86397	Grzybowo
+	86477	Ińsko
+	86587	Kalisz Pomorski
+	202732	Kalisz Pomorski
+	86601	Kamień Pomorski
+	173357	Kamień Pomorski
+	86612	Karlino
+	86613	Karnice
+	86665	Kobylanka
+	86742	Kołbaskowo
+	86746	Kołobrzeg
+	86716	Koszalin
+	86826	Krzęcin
+	86906	Lipiany
+	173363	Lipiany
+	88779	Łobez
+	173370	Łobez
+	88800	Łubowo
+	86993	Marianowo
+	87000	Maszewo
+	87066	Międzyzdroje
+	173358	Międzyzdroje
+	87037	Mielno
+	87040	Mieszkowice
+	87055	Mirosławiec
+	87092	Moryń
+	173353	Moryń
+	87095	Mosty
+	87105	Mrzeżyno
+	87124	Myślibórz
+	87192	Nowe Warpno
+	87194	Nowogard
+	87198	Nowogródek Pomorski
+	87293	Osina
+	87367	Pełczyce
+	173344	Pełczyce
+	87866	Płoty
+	87411	Pobierowo
+	87432	Polanów
+	173362	Polanów
+	87434	Police
+	87777	Połczyn-Zdrój
+	87805	Przecław
+	87810	Przelewice
+	87819	Przybiernów
+	87855	Pyrzyce
+	173364	Pyrzyce
+	88035	Rąbino
+	87891	Radowo Małe
+	87920	Recz
+	173345	Recz
+	87938	Resko
+	173371	Resko
+	87940	Rewal
+	88010	Rymań
+	88059	Sianów
+	88339	Sławno
+	88340	Sławoborze
+	88174	Stara Dąbrowa
+	88183	Stare Czarnowo
+	88189	Stargard
+	88203	Stepnica
+	88249	Suchań
+	88844	Świdwin
+	88858	Świerzno
+	88862	Świnoujście
+	88293	Szczecin
+	88294	Szczecinek
+	88400	Trzcińsko Zdrój
+	173354	Trzcińsko-Zdrój
+	88401	Trzebiatów
+	88420	Tuczno
+	173369	Tuczno
+	88435	Tychowo
+	173342	Tychowo
+	88463	Ustronie Morskie
+	88488	Wałcz
+	88479	Warnice
+	88642	Węgorzyno
+	173372	Węgorzyno
+	88496	Widuchowa
+	88525	Wierzchowo
+	88596	Wolin
+	173359	Wolin
+	88742	Złocieniec
+	173347	Złocieniec

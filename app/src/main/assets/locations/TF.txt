@@ -1,0 +1,11 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Adélie Land
+	162135	Dumont d'Urville Station
+02	Crozet Islands
+	162134	Alfred Faure
+03	Kerguelen Islands
+	162137	Port-aux-Français
+04	Saint-Paul and Amsterdam Islands
+	162136	Martin-de-Viviès
+05	Scattered Islands
+	162138	Tromelin

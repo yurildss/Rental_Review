@@ -1,0 +1,64 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BB	Bamingui-Bangoran
+	17296	Bamingui
+	17329	Ndélé
+BGF	Bangui
+	17298	Bangui
+BK	Basse-Kotto
+	17294	Alindao
+	17323	Kembé
+	17327	Mobaye
+HM	Haut-Mbomou
+	17331	Obo
+	17338	Zemio
+HK	Haute-Kotto
+	17313	Bria
+	17332	Ouadda
+KG	Kémo
+	164546	Dekoa
+	17337	Sibut
+LB	Lobaye
+	164548	Bobangui
+	17307	Boda
+	17308	Boganangone
+	17325	Mbaiki
+	17328	Mongoumba
+HS	Mambéré-Kadéï
+	17301	Berberati
+	17314	Carnot
+	17317	Gamboula
+MB	Mbomou
+	17297	Bangassou
+	17316	Gambo
+	17334	Ouango
+	17336	Rafai
+KB	Nana-Grébizi
+	17321	Kaga-Bandoro
+NM	Nana-Mambéré
+	17299	Baoro
+	17310	Bouar
+MP	Ombella-M'Poko
+	17303	Bimbo
+	17305	Boali
+	164547	Bossembélé
+	17315	Damara
+	164545	Yaloké
+UK	Ouaka
+	17295	Bambari
+	17318	Grimari
+	17319	Ippy
+	17324	Kouango
+AC	Ouham
+	17300	Batangafo
+	17309	Bossangoa
+	17311	Bouca
+	17320	Kabo
+OP	Ouham-Pendé
+	17306	Bocaranga
+	17312	Bozoum
+	17335	Paoua
+SE	Sangha-Mbaéré
+	17330	Nola
+VK	Vakaga
+	17304	Birao
+	17333	Ouanda-Djallé

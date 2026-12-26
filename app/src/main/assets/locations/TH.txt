@@ -1,0 +1,1091 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+37	Amnat Charoen
+	167062	Amnat
+	105179	Amnat Charoen
+	166969	Chanuman
+	166998	Hua Taphan
+	167137	Pathum Ratchawongsa
+	167138	Phana
+	167202	Senangkhanikhom
+15	Ang Thong
+	106380	Ang Thong
+	106419	Ban Thai Tan
+	106466	Chaiyo
+	167130	Pa Mok
+	106638	Pho Thong
+	167199	Sawaeng Ha
+	106754	Wiset Chaichan
+10	Bangkok
+	106422	Bang Bon
+	106424	Bang Kapi
+	106425	Bang Khae
+	106426	Bang Khen
+	106428	Bang Kho laen
+	106429	Bang Khun thain
+	106436	Bang Na
+	106441	Bang Phlat
+	106443	Bang Rak
+	106446	Bang Sue
+	106448	Bangkok
+	106449	Bangkok Noi
+	106450	Bangkok Yai
+	106456	Bueng Kum
+	106469	Chatu Chak
+	106480	Chom Thong
+	106489	Din Daeng
+	106492	Don Mueang
+	106494	Dusit
+	106500	Huai Khwang
+	106518	Khan Na Yao
+	106525	Khlong Sam Wa
+	106526	Khlong San
+	106527	Khlong Toei
+	106548	Lak Si
+	106554	Lat Krabang
+	106555	Lat Phrao
+	106569	Min Buri
+	106597	Nong Chok
+	106599	Nong Khaem
+	106613	Parthum Wan
+	106625	Phasi Charoen
+	106627	Phaya Thai
+	106642	Phra Khanong
+	106643	Phra Nakhon
+	106651	Pom Prap Sattru Phai
+	106654	Pra Wet
+	106663	Rat Burana
+	106665	Ratchathewi
+	106674	Sai Mai
+	106679	Samphanthawong
+	106687	Saphan Sung
+	106689	Sathon
+	106706	Suanluang
+	106716	Taling Chan
+	106730	Thawi Watthana
+	106732	Thon buri
+	106734	Thung khru
+	106741	Vadhana
+	106748	Wang Thong Lang
+	106756	Yan Nawa
+38	Bueng Kan
+	106205	Amphoe Seka
+	106455	Bueng Kan
+	166959	Bueng Khong Long
+	166960	Bung Khla
+	167132	Pak Khat
+	167153	Phon Charoen
+	106696	Seka
+	167215	Si Wilai
+	167219	So Phisai
+31	Buri Ram
+	166922	Ban Dan
+	166929	Ban Kruat
+	166933	Ban Mai Chaiyaphot
+	106458	Buri Ram
+	105279	Chaloem Phra Kiat
+	166967	Chamni
+	167000	Huai Rat
+	167008	Khaen Dong
+	167027	Khu Mueang
+	167044	Krasang
+	167053	Lahan Sai
+	167054	Lam Plai Mat
+	167092	Na Pho
+	106589	Nang Rong
+	167104	Non Din Daeng
+	167107	Non Suwan
+	167113	Nong Hong
+	106601	Nong Ki
+	105694	Pa Kham
+	167149	Phlapphla Chai
+	167165	Phutthaisong
+	106657	Prakhon Chai
+	106691	Satuek
+24	Chachoengsao
+	105233	Amphoe Bang Nam Priao
+	105236	Amphoe Bang Pakong
+	105408	Amphoe Khlong Khuean
+	166940	Ban Pho
+	106427	Bang Khla
+	106437	Bang Nam Priao
+	106439	Bang Pakong
+	106460	Chachoengsao
+	106523	Khlong Khuean
+	106623	Phanom Sarakham
+	167168	Plaeng Yao
+	105806	Ratchasan
+	167190	Sanam Chai Khet
+	106286	Tha Takiap
+18	Chai Nat
+	106463	Chai Nat
+	166995	Han Kha
+	105526	Manorom
+	105536	Mueang Chainat
+	167101	Noen Kham
+	167115	Nong Mamong
+	167193	Sankhaburi
+	167196	Sapphaya
+	167280	Wat Sing
+36	Chaiyaphum
+	148554	Bamnet Narong
+	148555	Chaiyaphum
+	148556	Kaeng Khro
+	148557	Kaset Sombun
+	148559	Phu Khiao
+22	Chanthaburi
+	105471	Amphoe Laem Sing
+	106467	Chanthaburi
+	105364	Kaeng Hang Maeo
+	105394	Khao Khitchakut
+	106529	Khlung
+	106547	Laem Sing
+	167073	Makham
+	167095	Na Yai Am
+	106653	Pong Nam Ron
+	106242	Soi Dao
+	106721	Tha Mai
+50	Chiang Mai
+	105305	Amphoe Chom Thong
+	106464	Chai Prakan
+	166972	Chiang Dao
+	106474	Chiang Mai
+	106479	Chom Thong
+	105324	Doi Lo
+	105326	Doi Saket
+	105327	Doi Tao
+	106495	Fang
+	105342	Galyani Vadhana
+	106496	Hang Dong
+	105348	Hot
+	167063	Mae Ai
+	167064	Mae Chaem
+	105506	Mae On
+	105510	Mae Rim
+	167070	Mae Taeng
+	167072	Mae Wang
+	167127	Omkoi
+	106608	Pai
+	105769	Phrao
+	167186	Samoeng Tai
+	106683	San Kamphaeng
+	106684	San Pa Tong
+	167189	San Sai Luang
+	167197	Saraphi
+	106361	Wiang Haeng
+57	Chiang Rai
+	105295	Amphoe Chiang Khong
+	105299	Amphoe Chiang Saen
+	106472	Chiang Khong
+	106475	Chiang Rai
+	106476	Chiang Saen
+	105325	Doi Luang
+	105433	Khun Tan
+	106562	Mae Chan
+	105501	Mae Fa Luang
+	167066	Mae Lao
+	106565	Mae Sai
+	167069	Mae Suai
+	106606	Pa Daet
+	105720	Phan
+	167145	Phaya Mengrai
+	106308	Thoeng
+	167282	Wiang Chai
+	106360	Wiang Chiang Rung
+	106362	Wiang Kaen
+	167283	Wiang Pa Pao
+20	Chon Buri
+	105186	Amphoe Ban Bueng
+	106385	Ban Bueng
+	106396	Ban Ko Lan
+	106416	Ban Talat Bueng
+	106432	Bang Lamung
+	166955	Bo Thong
+	106481	Chon Buri
+	167037	Ko Chan
+	106537	Ko Si Chang
+	167125	Nong Yai
+	106617	Pattaya
+	106620	Phan Thong
+	106621	Phanat Nikhom
+	106690	Sattahip
+	106699	Si Racha
+86	Chumphon
+	106403	Ban Nam Yuen
+	106484	Chumphon
+	167056	Lamae
+	106553	Lang Suan
+	105713	Pathio
+	167143	Phato
+	106204	Sawi
+	167238	Tha Sae
+	106318	Thung Tako
+46	Kalasin
+	105399	Amphoe Khao Wong
+	105670	Amphoe Nong Kung Si
+	166986	Don Chan
+	106501	Huai Mek
+	105355	Huai Phueng
+	106506	Kalasin
+	106507	Kamalasai
+	167010	Kham Muang
+	106520	Khao Wong
+	105423	Khong Chai
+	106543	Kuchinarai
+	167047	Kuchinarai
+	167089	Na Khu
+	167090	Na Mon
+	106602	Nong Kung Si
+	167175	Rong Kham
+	105820	Sahatsakhan
+	105828	Sam Chai
+	167221	Somdet
+	167234	Tha Khantho
+	106757	Yang Talat
+62	Kamphaeng Phet
+	105263	Bueng Samakkhi
+	106508	Kamphaeng Phet
+	106519	Khanu Woralaksaburi
+	167021	Khlong Khlung
+	105409	Khlong Lan
+	105449	Kosamphi Nakhon
+	106551	Lan Krabue
+	105712	Pang Sila Thong
+	167158	Phran Kratai
+	167181	Sai Ngam
+	167182	Thung Sai
+71	Kanchanaburi
+	106188	Amphoe Sangkhla Buri
+	106279	Amphoe Tha Muang
+	106452	Bo Phloi
+	105319	Dan Makham Tia
+	166999	Huai Krachao
+	106510	Kanchanaburi
+	167058	Lao Khwan
+	167120	Nong Prue
+	106624	Phanom Thuan
+	167183	Sai Yok
+	106685	Sangkhla Buri
+	106225	Si Sawat
+	106722	Tha Maka
+	106723	Tha Muang
+	106309	Thong Pha Phum
+40	Khon Kaen
+	105751	Amphoe Phon
+	166924	Ban Fang
+	166925	Ban Haet
+	106406	Ban Phai
+	166978	Chonnabot
+	106483	Chum Phae
+	105398	Khao Suan Kwang
+	105417	Khok Pho Chai
+	106531	Khon Kaen
+	167259	Khuean Ubolratana
+	106541	Kranuan
+	167074	Mancha Khiri
+	105638	Nam Phong
+	167106	Non Sila
+	167118	Nong Na Kham
+	167121	Nong Ruea
+	105681	Nong Song Hong
+	106639	Phon
+	167157	Phra Yuen
+	167162	Phu Pha Man
+	167164	Phu Wiang
+	106659	Pueai Noi
+	167185	Sam Sung
+	167203	Si Chomphu
+	167263	Waeng Noi
+	167264	Waeng Yai
+	106363	Wiang Kao
+81	Krabi
+	105442	Amphoe Ko Lanta
+	106381	Ao Luek Tai
+	106383	Ban Ao Nang
+	167016	Khao Phanom
+	105411	Khlong Thom
+	106534	Ko Lanta Yai
+	106540	Krabi
+	167055	Lam Thap
+	106605	Nuea Khlong
+	105789	Plai Phraya
+	106676	Saladan
+52	Lampang
+	106307	Amphoe Thoen
+	166963	Chae Hom
+	166994	Hang Chat
+	167039	Ko Kha
+	106549	Lampang
+	167067	Mae Mo
+	167068	Mae Phrik
+	167071	Mae Tha
+	167079	Mueang Pan
+	105642	Ngao
+	167220	Soem Ngam
+	167225	Sop Prap
+	106731	Thoen
+	106745	Wang Nuea
+51	Lamphun
+	105516	Amphoe Mae Tha
+	166926	Ban Hong
+	166947	Ban Thi
+	106550	Lamphun
+	105490	Li
+	106567	Mae Tha
+	106607	Pa Sang
+	167254	Thung Hua Chang
+	106364	Wiang Nong Long
+42	Loei
+	166973	Chiang Khan
+	166985	Dan Sai
+	166991	Erawan
+	106557	Loei
+	105611	Na Duang
+	167087	Na Haeo
+	167112	Nong Hin
+	167131	Pak Chom
+	105716	Pha Khao
+	106649	Phu Kradueng
+	105776	Phu Luang
+	167163	Phu Ruea
+	167235	Tha Li
+	106747	Wang Saphung
+16	Lop Buri
+	105269	Amphoe Chai Badan
+	166934	Ban Mi
+	167236	Ban Tha Luang
+	106461	Chai Badan
+	105415	Khok Charoen
+	167024	Khok Samrong
+	105475	Lam Sonthi
+	106560	Lop Buri
+	167116	Nong Muang
+	167144	Phatthana Nikhom
+	167177	Sa Bot
+	167244	Tha Wung
+58	Mae Hong Son
+	167034	Khun Yuam
+	106563	Mae Hong Son
+	167065	Mae La Noi
+	105512	Mae Sariang
+	105699	Pai
+	105711	Pang Mapha
+	106248	Sop Moei
+44	Maha Sarakham
+	166956	Borabue
+	166976	Chiang Yuen
+	166979	Chuen Chom
+	167003	Kae Dam
+	105373	Kantharawichai
+	106539	Kosum Phisai
+	105467	Kut Rang
+	106568	Maha Sarakham
+	167084	Na Chueak
+	167086	Na Dun
+	106628	Phayakkhaphum Phisai
+	106749	Wapi Pathum
+	167288	Yang Si Surat
+49	Mukdahan
+	166989	Don Tan
+	166990	Dong Luang
+	167013	Kham Cha-i
+	106574	Mukdahan
+	167099	Nikhom Kham Soi
+	105683	Nong Sung
+	167265	Wan Yai
+26	Nakhon Nayok
+	166936	Ban Na
+	106580	Nakhon Nayok
+	167128	Ongkharak
+	105706	Pak Phli
+73	Nakhon Pathom
+	106434	Bang Len
+	105335	Don Tum
+	167291	Kamphaeng Saen
+	105554	Mueang Nakhon Pathom
+	167097	Nakhon Chai Si
+	106581	Nakhon Pathom
+	167166	Sala Ya
+	106677	Sam Phran
+48	Nakhon Phanom
+	166938	Ban Phaeng
+	167088	Na Kae
+	105624	Na Thom
+	106577	Na Wa
+	106582	Nakhon Phanom
+	105755	Phon Sawan
+	167167	Pla Pak
+	167174	Renu Nakhon
+	167213	Si Songkhram
+	167242	Tha Uthen
+	106729	That Phanom
+	106350	Wangyang
+30	Nakhon Ratchasima
+	105421	Amphoe Khon Buri
+	105708	Amphoe Pak Thong Chai
+	106390	Ban Huai Thalaeng
+	166932	Ban Lueam
+	105257	Bua Lai
+	106454	Bua Yai
+	166965	Chakkarat
+	106477	Chok Chai
+	166980	Chum Phuang
+	106486	Dan Khun Thot
+	167001	Huai Thalaeng
+	167004	Kaeng Sanam Nang
+	106517	Kham Sakaesaeng
+	167012	Kham Thale So
+	106530	Khon Buri
+	105476	Lam Thamen Chai
+	167026	Mueang Khong
+	167081	Mueang Yang
+	106583	Nakhon Ratchasima
+	167103	Non Daeng
+	106592	Non Sung
+	106593	Non Thai
+	105659	Nong Bun Mak
+	106609	Pak Chong
+	106612	Pak Thong Chai
+	106635	Phimai
+	105765	Phra Thong Kham
+	167171	Prathai
+	167216	Sida
+	106234	Sikhio
+	106235	Sikhiu
+	106703	Soeng Sang
+	106708	Sung Noen
+	166966	Tha Chang
+	106306	Thepharak
+	167270	Wang Nam Khiao
+60	Nakhon Sawan
+	105374	Amphoe Kao Liao
+	105736	Amphoe Phayuha Khiri
+	166954	Banphot Phisai
+	166982	Chum Saeng
+	105312	Chum Ta Bong
+	106514	Kao Liao
+	167045	Krok Phra
+	106556	Lat Yao
+	105508	Mae Poen
+	105519	Mae Wong
+	106584	Nakhon Sawan
+	106594	Nong Bua
+	106618	Phaisali
+	106630	Phayuha Khiri
+	167230	Tak Fa
+	106715	Takhli
+	167240	Tha Tako
+80	Nakhon Si Thammarat
+	106317	Amphoe Thung Song
+	105225	Bang Khan
+	166962	Cha-uat
+	105278	Chaloem Phra Kiat
+	105284	Chang Klang
+	106470	Chawang
+	166971	Chian Yai
+	105309	Chulabhorn
+	166997	Hua Sai
+	105389	Khanom
+	167057	Lan Saka
+	167082	Na Bon
+	106585	Nakhon Si Thammarat
+	105688	Nopphitam
+	106611	Pak Phanang
+	167148	Phipun
+	105761	Phra Phrom
+	167160	Phrommalok
+	106669	Ron Phibun
+	106231	Sichon
+	106284	Tha Sala
+	106726	Tham Phannara
+	167246	Tham Phannara
+	106733	Thung Song
+	106320	Thung Yai
+55	Nan
+	105200	Ban Luang
+	105251	Bo Kluea
+	105276	Chaloem Phra Kiat
+	106473	Chiang Klang
+	105500	Mae Charim
+	105619	Na Muen
+	167091	Na Noi
+	106588	Nan
+	105779	Phu Phiang
+	167172	Pua
+	106192	Santi Suk
+	106246	Song Khwae
+	167243	Tha Wang Pha
+	167252	Thung Chang
+	167284	Wiang Sa
+96	Narathiwat
+	166921	Bacho
+	106414	Ban Su-ngai Pa Di
+	105283	Chanae
+	105301	Cho-airong
+	106590	Narathiwat
+	167176	Rueso
+	167210	Si Sakhon
+	106705	Su-ngai Kolok
+	106252	Su-ngai Padi
+	167226	Sukhirin
+	106714	Tak Bai
+	106660	Tanyong Mat
+	167262	Waeng
+	167290	Yi-ngo
+39	Nong Bua Lam Phu
+	106575	Na Klang
+	105626	Na Wang
+	106591	Non Sang
+	106697	Non Sung Plueai
+	106595	Nong Bua Lamphu
+	167228	Suwannakhuha
+43	Nong Khai
+	166993	Fao Rai
+	106600	Nong Khai
+	105748	Pho Tak
+	106640	Phon Charoen
+	105757	Phonphisai
+	105809	Rattanawapi
+	167178	Sakhrai
+	106686	Sangkhom
+	106698	Si Chiang Mai
+	106718	Tha Bo
+12	Nonthaburi
+	105223	Amphoe Bang Bua Thong
+	105246	Amphoe Bang Yai
+	106423	Bang Bua Thong
+	106431	Bang Kruai
+	106447	Bang Yai
+	106573	Nonthaburi
+	106610	Pak Kret
+	105824	Sai Noi
+13	Pathum Thani
+	106397	Ban Lam Luk Ka
+	106524	Khlong Luang
+	105473	Lam Luk Ka
+	105488	Lat Lum Kaeo
+	167123	Nong Suea
+	106614	Pathum Thani
+	167247	Thanyaburi
+94	Pattani
+	105376	Kapho
+	167023	Khok Pho
+	105503	Mae Lan
+	105522	Mai Kaen
+	167075	Mayo
+	106596	Nong Chik
+	167135	Panare
+	106616	Pattani
+	106673	Taluban
+	106321	Thung Yang Daeng
+	167289	Yarang
+	106758	Yaring
+S	Pattaya
+82	Phangnga
+	106393	Ban Khao Lak
+	106409	Ban Phru Nai
+	105378	Kapong
+	167035	Khura Buri
+	167040	Ko Yao
+	106622	Phang Nga
+	106264	Takua Pa
+	106265	Takua Thung
+	167245	Thai Mueang
+	167248	Thap Put
+93	Phatthalung
+	166949	Bang Kaeo
+	167014	Khao Chaison
+	167030	Khuan Khanun
+	167042	Kong Ra
+	167129	Pa Bon
+	105696	Pa Phayom
+	167133	Pak Phayun
+	106626	Phatthalung
+	106209	Si Banphot
+	106250	Srinagarindra
+	167231	Tamot
+56	Phayao
+	106471	Chiang Kham
+	166975	Chiang Muan
+	166983	Chun
+	106491	Dok Kham Tai
+	106561	Mae Chai
+	106629	Phayao
+	105774	Phu Kam Yao
+	105781	Phu Sang
+	106652	Pong
+67	Phetchabun
+	105262	Bueng Sam Phan
+	106482	Chon Daen
+	105395	Khao Kho
+	167061	Lom Kao
+	106558	Lom Sak
+	105636	Nam Nao
+	106603	Nong Phai
+	106631	Phetchabun
+	106229	Si Thep
+	167271	Wang Pong
+	106752	Wichian Buri
+76	Phetchaburi
+	106292	Amphoe Tha Yang
+	166930	Ban Laem
+	166931	Ban Lat
+	106459	Cha-am
+	105366	Kaeng Krachan
+	106521	Khao Yoi
+	167124	Nong Ya Plong
+	106632	Phetchaburi
+	106725	Tha Yang
+66	Phichit
+	105261	Amphoe Bueng Na Rang
+	106435	Bang Mun Nak
+	106457	Bueng Na Rang
+	105336	Dong Charoen
+	106634	Phichit
+	105745	Pho Prathap Chang
+	167152	Pho Thale
+	167184	Sak Lek
+	106717	Taphan Hin
+	106727	Thap Khlo
+	106329	Wachira Barami
+	106746	Wang Sai Phun
+65	Phitsanulok
+	105288	Amphoe Chat Trakan
+	106430	Bang Krathum
+	106444	Bang Rakam
+	106468	Chat Trakan
+	106586	Nakhon Thai
+	167102	Noen Maprang
+	106636	Phitsanulok
+	167161	Phrom Phiram
+	167274	Wang Thong
+	167278	Wat Bot
+14	Phra Nakhon Si Ayutthaya
+	105234	Amphoe Bang Pa-in
+	105632	Amphoe Nakhon Luang
+	105719	Amphoe Phak Hai
+	105760	Amphoe Phra Nakhon Si Ayutthaya
+	106341	Amphoe Wang Noi
+	106384	Ban Bang Kadi Pathum Thani
+	105213	Ban Phraek
+	106420	Bang Ban
+	106438	Bang Pa-in
+	105235	Bang Pahan
+	105242	Bang Sai
+	105487	Lat Bua Luang
+	105521	Maha Rat
+	106579	Nakhon Luang
+	105717	Phachi
+	106619	Phak Hai
+	106644	Phra Nakhon Si Ayutthaya
+	106207	Sena
+	106724	Tha Ruea
+	167900	Uthai
+	106744	Wang Noi
+54	Phrae
+	105494	Amphoe Long
+	106487	Den Chai
+	106559	Long
+	167117	Nong Muang Khai
+	106647	Phrae
+	106670	Rong Kwang
+	167222	Song
+	167227	Sung Men
+	106336	Wang Chin
+83	Phuket
+	105380	Amphoe Kathu
+	106386	Ban Chalong
+	106391	Ban Karon
+	106392	Ban Kata
+	106395	Ban Ko Kaeo
+	106399	Ban Mai Khao
+	106411	Ban Ratsada
+	106417	Ban Talat Nua
+	106418	Ban Talat Yai
+	106516	Kathu
+	106578	Nai Harn
+	106615	Patong
+	106650	Phuket
+	106666	Rawai
+	106295	Thalang
+	106753	Wichit
+25	Prachin Buri
+	166944	Ban Sang
+	106504	Kabin Buri
+	167085	Na Di
+	105794	Prachantakham
+	106655	Prachin Buri
+	167205	Si Maha Phot
+	106215	Si Mahosot
+77	Prachuap Khiri Khan
+	105244	Amphoe Bang Saphan
+	106177	Amphoe Sam Roi Yot
+	106445	Bang Saphan
+	166952	Bang Saphan Noi
+	106498	Hua Hin
+	106544	Kui Buri
+	106656	Prachuap Khiri Khan
+	106658	Pran Buri
+	106678	Sam Roi Yot
+	167249	Thap Sakae
+85	Ranong
+	167007	Kapoe
+	105451	Kra Buri
+	167051	La-un
+	106661	Ranong
+	106254	Suk Samran
+70	Ratchaburi
+	105194	Ban Kha
+	106410	Ban Pong
+	166942	Ban Pong
+	106440	Bang Phae
+	106478	Chom Bueng
+	106485	Damnoen Saduak
+	167134	Pak Tho
+	106641	Photharam
+	106664	Ratchaburi
+	106253	Suan Phueng
+	167279	Wat Phleng
+21	Rayong
+	105187	Amphoe Ban Chang
+	106387	Ban Chang
+	166927	Ban Khai
+	106408	Ban Phe
+	167266	Chum Saeng
+	105393	Khao Chamao
+	106532	Klaeng
+	167100	Nikhom Phatthana
+	167169	Pluak Daeng
+	106667	Rayong
+45	Roi Et
+	166920	At Samat
+	106413	Ban Selaphum
+	167150	Chai Wari
+	166968	Changhan
+	105289	Chaturaphak Phiman
+	166974	Chiang Khwan
+	106515	Kaset Wisai
+	106570	Moeiwadi
+	167080	Mueang Suang
+	167111	Nong Hi
+	167119	Nong Phok
+	167136	Pathum Rat
+	167142	Phanom Phrai
+	106637	Pho Chai
+	167154	Phon Sai
+	105756	Phon Thong
+	106668	Roi Et
+	167201	Selaphum
+	167212	Si Somdet
+	106712	Suwannaphum
+	106304	Thawatchaburi
+	106314	Thung Khao Luang
+	106742	Waeng
+27	Sa Kaeo
+	106382	Aranyaprathet
+	167015	Khao Chakan
+	167020	Khlong Hat
+	167025	Khok Sung
+	106671	Sa Kaeo
+	167229	Ta Phraya
+	106743	Wang Nam Yen
+	167273	Wang Sombun
+	167281	Watthana Nakhon
+47	Sakon Nakhon
+	166918	Akat Amnuai
+	106201	Amphoe Sawang Daen Din
+	166935	Ban Muang
+	166970	Charoen Sin
+	167011	Kham Ta Kla
+	105419	Khok Si Suphan
+	167048	Kusuman
+	167049	Kut Bak
+	105644	Nikhom Nam Un
+	167139	Phang Khon
+	167140	Phanna Nikhom
+	105753	Phon Na Kaeo
+	105778	Phu Phan
+	106675	Sakon Nakhon
+	106693	Sawang Daen Din
+	167223	Song Dao
+	106268	Tao Ngoi
+	167276	Wanon Niwat
+	167277	Waritchaphum
+11	Samut Prakan
+	106394	Ban Khlong Bang Sao Thong
+	166948	Bang Bo
+	166950	Bang Phli
+	166951	Bang Sao Thong
+	106646	Phra Pradaeng
+	167156	Phra Samut Chedi
+	106680	Samut Prakan
+74	Samut Sakhon
+	106405	Ban Phaeo
+	166939	Ban Phaeo
+	106542	Krathum Baen
+	106681	Samut Sakhon
+75	Samut Songkhram
+	166919	Amphawa
+	105227	Bang Khonthi
+	106682	Samut Songkhram
+19	Saraburi
+	106400	Ban Mo
+	105277	Chaloem Phra Kiat
+	166988	Don Phut
+	106505	Kaeng Khoi
+	167076	Muak Lek
+	167109	Nong Don
+	106598	Nong Khae
+	167122	Nong Saeng
+	106645	Phra Phutthabat
+	167195	Sao Hai
+	106688	Saraburi
+	167269	Wang Muang
+	106369	Wihan Daeng
+91	Satun
+	167028	Khuan Don
+	167029	Khuan Kalong
+	154915	Koh Lipe
+	105468	La-Ngu
+	105524	Manang
+	106692	Satun
+	106280	Tha Phae
+	167256	Thung Wa
+33	Si Sa Ket
+	105249	Benchalak
+	166958	Bueng Bun
+	167002	Huai Thap Than
+	106513	Kantharalak
+	167005	Kanthararom
+	105431	Khukhan
+	167033	Khun Han
+	167078	Mueang Chan
+	105635	Nam Kliang
+	105650	Non Khun
+	167146	Phayu
+	105747	Pho Si Suwan
+	106648	Phrai Bueng
+	105782	Phu Sing
+	167170	Prang Ku
+	105805	Rasi Salai
+	167209	Si Rattana
+	106700	Si Sa Ket
+	106236	Sila Lat
+	167261	Uthumphon Phisai
+	167268	Wang Hin
+	167287	Yang Chum Noi
+17	Sing Buri
+	106442	Bang Rachan
+	106503	In Buri
+	105382	Khai Bang Rachan
+	167159	Phrom Buri
+	106702	Sing Buri
+	106273	Tha Chang
+90	Songkhla
+	105617	Amphoe Na Mom
+	106398	Ban Mai
+	105228	Bang Klam
+	105282	Chana
+	106497	Hat Yai
+	105406	Khlong Hoi Khong
+	167031	Khuan Niang
+	167043	Krasae Sin
+	106576	Na Mom
+	167094	Na Thawi
+	106662	Ranot
+	105810	Rattaphum
+	167179	Saba Yoi
+	106672	Sadao
+	167198	Sathing Phra
+	167218	Singhanakhon
+	106704	Songkhla
+	167250	Thepha
+64	Sukhothai
+	105189	Amphoe Ban Dan Lan Hoi
+	105403	Amphoe Khiri Mat
+	106224	Amphoe Si Satchanalai
+	106388	Ban Dan Lan Hoi
+	106401	Ban Na
+	106522	Khiri Mat
+	167041	Kong Krailat
+	106695	Sawankhalok
+	167207	Si Nakhon
+	167211	Si Samrong
+	106701	Si Satchanalai
+	106707	Sukhothai
+	167255	Thung Saliam
+72	Suphan Buri
+	105323	Amphoe Doembang Nangbuat
+	106412	Ban Sam Chuk
+	105239	Bang Pla Ma
+	166984	Dan Chang
+	106490	Doembang Nangbuat
+	166987	Don Chedi
+	167126	Nong Ya Sai
+	167208	Si Prachan
+	167224	Song Phi Nong
+	106709	Suphan Buri
+	167258	U Thong
+84	Surat Thani
+	105270	Amphoe Chai Buri
+	105207	Ban Na Doem
+	106402	Ban Na San
+	166946	Ban Ta Khun
+	106462	Chai Buri
+	106465	Chaiya
+	106493	Don Sak
+	106511	Kanchanadit
+	167019	Khian Sa
+	106535	Ko Pha Ngan
+	105443	Ko Pha-ngan
+	106536	Ko Samui
+	106538	Koh Tao
+	166937	Na San
+	167141	Phanom
+	105770	Phrasaeng
+	106710	Surat Thani
+	167232	Tha Chana
+	167233	Tha Chang
+	106719	Tha Kham
+	106720	Tha Khanon
+	106751	Wiang Sa
+	106370	Wiphawadi
+32	Surin
+	166957	Buachet
+	166977	Chom Phra
+	166981	Chumphon Buri
+	167006	Kap Choeng
+	167036	Khwao Sinrin
+	105479	Lamduan
+	105651	Non Narai
+	105727	Phanom Dong Rak
+	105798	Prasat
+	167173	Rattanaburi
+	167188	Samrong Thap
+	167192	Sangkha
+	167194	Sanom
+	106218	Si Narong
+	167204	Sikhoraphum
+	106711	Surin
+	167241	Tha Tum
+63	Tak
+	106415	Ban Tak
+	166945	Ban Tak
+	106564	Mae Ramat
+	106566	Mae Sot
+	167239	Mae Tan
+	167155	Phop Phra
+	106713	Tak
+	167260	Umphang
+	167267	Wang Chao
+92	Trang
+	166996	Hat Samran
+	106502	Huai Yot
+	106512	Kantang
+	105629	Na Yong
+	105709	Palian
+	105807	Ratsada
+	167217	Sikao
+	106735	Trang
+	167275	Wang Wiset
+	167286	Yan Ta Khao
+23	Trat
+	105253	Amphoe Bo Rai
+	106453	Bo Rai
+	167017	Khao Saming
+	106528	Khlong Yai
+	167038	Ko Chang
+	106533	Ko Chang Tai
+	105441	Ko Kut
+	167052	Laem Ngop
+	106736	Trat
+34	Ubon Ratchathani
+	106202	Amphoe Sawang Wirawong
+	166961	Buntharik
+	106488	Det Udom
+	105331	Don Mot Daeng
+	167018	Khemarat
+	105424	Khong Chiam
+	167032	Khueang Nai
+	167050	Kut Khao Pun
+	167059	Lao Suea Kok
+	167077	Muang Sam Sip
+	167083	Na Chaluai
+	167093	Na Tan
+	167096	Na Yia
+	105634	Nam Khun
+	105640	Nam Yuen
+	106633	Phibun Mangsahan
+	167151	Pho Sai
+	167187	Samrong
+	106694	Sawang Wirawong
+	167206	Si Mueang Mai
+	106238	Sirindhorn
+	106267	Tan Sum
+	106316	Thung Si Udom
+	167257	Trakan Phuet Phon
+	106737	Ubon Ratchathani
+	106750	Warin Chamrap
+41	Udon Thani
+	105684	Amphoe Nong Wua So
+	106389	Ban Dung
+	166923	Ban Dung
+	106404	Ban Nong Wua So
+	106407	Ban Phan Don
+	166941	Ban Phue
+	166964	Chai Wan
+	167046	Ku Kaeo
+	106545	Kumphawapi
+	106546	Kut Chap
+	105630	Na Yung
+	106587	Nam Som
+	167105	Non Sa-at
+	167110	Nong Han
+	105680	Nong Saeng
+	106604	Nong Wua So
+	167147	Phen
+	105739	Phibun Rak
+	105793	Prachak Sinlapakhom
+	167191	Sang Khom
+	167214	Si That
+	167253	Thung Fon
+	106738	Udon Thani
+	167272	Wang Sam Mo
+61	Uthai Thani
+	105352	Amphoe Huai Khot
+	166943	Ban Rai
+	106499	Huai Khot
+	106552	Lan Sak
+	167108	Nong Chang
+	167114	Nong Kha Yang
+	167200	Sawang Arom
+	106728	Thap Than
+	106739	Uthai Thani
+53	Uttaradit
+	166928	Ban Khok
+	166992	Fak Tha
+	167098	Nam Pat
+	105740	Phichai
+	167060	Si Phanom Mat
+	167237	Tha Pla
+	167251	Thong Saen Khan
+	106323	Tron
+	106740	Uttaradit
+95	Yala
+	166953	Bannang Sata
+	106451	Betong
+	105361	Kabang
+	105457	Krong Pinang
+	167899	Mueang Raman
+	106297	Than To
+	167285	Yaha
+	106755	Yala
+35	Yasothon
+	167009	Kham Khuean Kaeo
+	167022	Kho Wang
+	105465	Kut Chum
+	105520	Maha Chana Chai
+	105698	Pa Tio
+	167180	Sai Mun
+	167898	Sam Yaek
+	106293	Thai Charoen
+	106759	Yasothon

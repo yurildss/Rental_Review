@@ -1,0 +1,52 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AZ	Abu Dhabi
+	12	Abu Dhabi
+	16	Al Ain City
+	19	Al Dhafra
+	163977	Al Raha
+	163976	Al Reem Island
+	26	Bani Yas City
+	11	Ghayathi
+	34	Khalifa City
+	17	Liwa Oasis
+	41	Mussafah
+	42	Muzayri‘
+	25	Ruwais
+	163975	Saadiyat Island
+	163974	Yas Island
+	49	Zayed City
+AJ	Ajman
+	14	Ajman
+	37	Manama
+	38	Masfut
+DU	Dubai
+	163967	Al Awir
+	163965	Al Barsha
+	163971	Bur Dubai
+	163972	Business Bay
+	163970	Deira
+	32	Dubai
+	163968	Dubai Marina
+	164336	Ḩattā
+	163969	Jebel Ali
+	163973	Jumeirah
+	163966	Naif
+FU	Fujairah
+	28	Dibba Al-Fujairah
+	30	Dibba Al-Fujairah
+	20	Fujairah
+RK	Ras Al Khaimah
+	43	Ras Al Khaimah
+SH	Sharjah
+	18	Al Batayih
+	13	Al Dhaid
+	22	Al Hamriyah
+	23	Al Madam
+	31	Dibba Al-Hisn
+	33	Kalba
+	36	Khor Fakkan
+	39	Milehah
+	40	Murbaḩ
+	46	Sharjah
+UQ	Umm Al Quwain
+	47	Umm AL Quwain

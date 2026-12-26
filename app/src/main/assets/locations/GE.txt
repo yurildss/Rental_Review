@@ -1,0 +1,130 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AB	Abkhazia
+	52054	Bich’vinta
+	52063	Dranda
+	52065	Gagra
+	52066	Gali
+	52067	Gantiadi
+	52073	Gudauta
+	164734	Gulripshi
+	52078	Kelasuri
+	52105	Och’amch’ire
+	52111	P’rimorsk’oe
+	52122	Sokhumi
+	52123	Stantsiya Novyy Afon
+	52130	Tqvarch'eli
+AJ	Adjara
+	52040	Akhaldaba
+	52053	Batumi
+	52058	Chakvi
+	52061	Dioknisi
+	52081	Khelvachauri
+	52084	Khulo
+	52085	Kobuleti
+	52093	Makhinjauri
+	52104	Ochkhamuri
+	52119	Shuakhevi
+	52134	Tsikhisdziri
+GU	Guria
+	164735	Chokhatauri
+	52091	Lanchkhuti
+	52102	Naruja
+	52108	Ozurgeti
+	52141	Urek’i
+IM	Imereti
+	52051	Baghdatis Munitsip’alit’et’i
+	52059	Chiat’ura
+	52088	K’alak’i Chiat’ura
+	52089	K’ulashi
+	52079	Kharagauli
+	52083	Khoni
+	52086	Kutaisi
+	52114	Sach’khere
+	52116	Samtredia
+	52118	Shorapani
+	164733	Terjola
+	52129	Tqibuli
+	52137	Tsqaltubo
+	52143	Vani
+	52144	Zestap’oni
+KA	Kakheti
+	52045	Akhmeta
+	164732	Dedoplistsqaro
+	52074	Gurjaani
+	52112	Kvareli
+	52090	Lagodekhi
+	52115	Sagarejo
+	52120	Sighnaghi
+	52127	Telavi
+	52135	Tsinandali
+	52136	Tsnori
+KK	Kvemo Kartli
+	52055	Bolnisi
+	52056	Bolnisis Munitsip’alit’et’i
+	52060	Didi Lilo
+	52062	Dmanisis Munitsip’alit’et’i
+	52068	Gardabani
+	52069	Gardabnis Munitsip’alit’et’i
+	52094	Manglisi
+	52095	Marneuli
+	52096	Marneulis Munitsip’alit’et’i
+	52113	Rust’avi
+	52101	Shaumiani
+	52140	T’et’ri Tsqaro
+	52128	Tetrits’q’alos Munitsip’alit’et’i
+	52138	Ts’alk’is Munitsip’alit’et’i
+	52133	Tsalka
+MM	Mtskheta-Mtianeti
+	52041	Akhalgori
+	164731	Dusheti
+	52064	Dzegvi
+	52072	Gudauri
+	52075	Java
+	52100	Mtskheta
+	52109	P’asanauri
+	52124	Step’antsminda
+	52145	Zhinvali
+RL	Racha-Lechkhumi and Kvemo Svaneti
+	52047	Ambrolauri
+	52048	Ambrolauris Munitsip’alit’et’i
+	52092	Lent’ekhi
+	52106	Oni
+	164736	Tsageri
+SZ	Samegrelo-Zemo Svaneti
+	52035	Abasha
+	52076	Jvari
+	52082	Khobi
+	52087	Kveda Chkhorots’q’u
+	52097	Mart’vili
+	52098	Mest’ia
+	52099	Mest’iis Munitsip’alit’et’i
+	52107	Orsant’ia
+	52110	P’ot’i
+	52117	Senak’i
+	52132	Tsalenjikha
+	52146	Zugdidi
+SJ	Samtskhe-Javakheti
+	52036	Adigeni
+	52037	Adigeni Municipality
+	52039	Akhaldaba
+	52042	Akhalk’alak’i
+	52043	Akhaltsikhe
+	52044	Akhaltsikhis Munitsip’alit’et’i
+	52050	Asp’indzis Munitsip’alit’et’i
+	52049	Aspindza
+	52052	Bakuriani
+	52057	Borjomi
+	52103	Ninotsminda
+	52131	Tsaghveri
+	52142	Vale
+SK	Shida Kartli
+	52038	Agara
+	52070	Gori
+	52071	Goris Munitsip’alit’et’i
+	165923	Kareli
+	52077	Kaspi
+	52080	Khashuri
+	52125	Surami
+	52139	Ts’khinvali
+TB	Tbilisi
+	52126	Tbilisi

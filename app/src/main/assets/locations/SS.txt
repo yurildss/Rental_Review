@@ -1,0 +1,26 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+EC	Central Equatoria
+	165933	Juba
+	165564	Yei
+EE	Eastern Equatoria
+	165568	Pajok
+	165572	Torit
+JG	Jonglei State
+	165934	Bor
+LK	Lakes
+	165571	Rumbek
+	104834	Yirol
+BN	Northern Bahr el Ghazal
+	165570	Aweil
+UY	Unity
+	165575	Bentiu
+	165573	Leer
+NU	Upper Nile
+	165565	Malakal
+WR	Warrap
+	165569	Gogrial
+	165567	Kuacjok
+	165574	Tonj
+BW	Western Bahr el Ghazal
+	165566	Wau
+EW	Western Equatoria

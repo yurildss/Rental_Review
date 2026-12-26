@@ -1,0 +1,28 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+02	Saint Andrew
+	31003	Calibishie
+	31008	Marigot
+	31017	Wesley
+	31018	Woodford Hill
+03	Saint David
+	31004	Castle Bruce
+	31012	Rosalie
+04	Saint George
+	31013	Roseau
+05	Saint John
+	31011	Portsmouth
+06	Saint Joseph
+	31014	Saint Joseph
+	31015	Salisbury
+07	Saint Luke
+	31009	Pointe Michel
+08	Saint Mark
+	31016	Soufrière
+09	Saint Patrick
+	31002	Berekua
+	31006	La Plaine
+10	Saint Paul
+	31007	Mahaut
+	31010	Pont Cassé
+11	Saint Peter
+	31005	Colihaut

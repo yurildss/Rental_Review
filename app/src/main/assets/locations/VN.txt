@@ -1,0 +1,515 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+44	An Giang
+	167913	An Minh
+	167914	An Phú
+	167942	Châu Phú
+	167943	Châu Thành
+	130185	Cho Dok
+	167953	Chợ Mới
+	130199	Dương Đông
+	167968	Giồng Riềng
+	167973	Gò Quao
+	130556	Hà Tiên
+	167978	Hòn Đất
+	130208	Huyện An Biên
+	130330	Huyện Kiên Hải
+	130564	Kiên Lương
+	130569	Long Xuyên
+	168039	Phú Tân
+	130588	Rạch Giá
+	165850	Tân Châu
+	168093	Tân Hiệp
+	168077	Tri Tôn
+	168108	Vĩnh Phong
+56	Bắc Ninh
+	130177	Bắc Giang
+	130179	Bắc Ninh
+	130186	Cung Kiệm
+	167966	Gia Bình
+	130354	Huyện Lục Ngạn
+	130441	Huyện Thuận Thành
+	130521	Huyện Yên Thế
+	168009	Lục Nam
+	168072	Tiên Du
+	168122	Yên Phong
+59	Cà Mau
+	130175	Bạc Liêu
+	130187	Cà Mau
+	167955	Cái Nước
+	168134	Đầm Dơi
+	130289	Huyện Giá Rai
+	130318	Huyện Hồng Dân
+	165851	Năm Căn
+	168070	Thới Bình
+CT	Cần Thơ
+	148322	Cần Thơ
+	148323	Cờ Đỏ
+	130205	Huyen Nga Nam
+	167998	Kế Sách
+	168002	Long Phú
+	168019	Mỹ Tú
+	168020	Mỹ Xuyên
+	168068	Phú Lộc
+	130592	Sóc Trăng
+	167947	Tân Hòa
+	148324	Thới Lai
+	130627	Vị Thanh
+	148325	Vĩnh Thạnh
+04	Cao Bằng
+	167925	Bảo Lạc
+	167927	Bảo Lâm
+	130183	Cao Bằng
+	168064	Đông Khê
+	167984	Hạ Lang
+	130206	Huyen Phuc Hoa
+	130444	Huyện Thông Nông
+	130466	Huyện Trà Lĩnh
+	168029	Nguyên Bình
+	168082	Trùng Khánh
+	167974	Trường Hà
+DN	Đà Nẵng
+	130195	Da Nang
+	168132	Đại Lộc
+	130563	Hội An
+	130529	Huyện Điện Bàn
+	130296	Huyện Hiệp Đức
+	130375	Huyện Nam Giang
+	130467	Huyện Trà My
+	168040	Khâm Đức
+	167963	Nam Phước
+	168036	Núi Thành
+	130596	Tam Kỳ
+	168074	Tiên Phước
+33	Đắk Lắk
+	130173	Buôn Ma Thuột
+	165852	Ea Drăng
+	167965	Ea Súp
+	130217	Huyện Buôn Đôn
+	168053	Sơn Hòa
+	130593	Sông Cầu
+	168050	Sông Hinh
+	130618	Tuy Hòa
+71	Điện Biên
+	130196	Dien Bien Phu
+	130365	Huyện Mường Nhé
+	168127	Na Son
+	130611	Thị Xã Mưòng Lay
+	168101	Tủa Chùa
+	168090	Tuần Giáo
+39	Đồng Nai
+	130172	Biên Hòa
+	130174	Bình Long
+	166303	Dong Nai
+	168135	Đồng Phú
+	130197	Đồng Xoài
+	130227	Huyện Bù Đốp
+	130256	Huyện Chơn Thành
+	130546	Huyện Định Quán
+	130319	Huyện Hớn Quản
+	130452	Huyện Thống Nhất
+	168003	Long Thành
+	168096	Tân Phú
+	130614	Thị Xã Phước Long
+	168084	Trảng Bom
+	168104	Trị An
+45	Đồng Tháp
+	130184	Cao Lãnh
+	167946	Châu Thành
+	167951	Chợ Gạo
+	130266	Huyện Cái Bè
+	130241	Huyện Cai Lậy
+	130340	Huyện Lai Vung
+	130443	Huyện Tháp Mười
+	168007	Lấp Vò
+	130574	Mỹ Tho
+	130589	Sa Dec
+	167971	Tân Hòa
+	168095	Tân Hồng
+	168097	Tân Phước 1
+	168060	Thanh Bình
+	130607	Thị Trấn Tân Thành
+	130610	Thị Xã Gò Công
+	168055	Tràm Chim
+	167970	Vĩnh Bình
+30	Gia Lai
+	167912	An Lão
+	167949	Chư Păh
+	167948	Chư Prông
+	167950	Chư Sê
+	168137	Đức Cơ
+	130298	Huyện Hoài Nhơn
+	130322	Huyện KBang
+	167988	Ia Grai
+	167997	Kông Chro
+	168013	Mang Yang
+	168038	Phù Mỹ
+	167996	Phú Túc
+	130583	Pleiku
+	130584	Qui Nhon
+	168099	Tây Sơn
+	168088	Tuy Phước
+	168109	Vĩnh Thạnh
+HN	Hà Nội
+	130201	Ba Đình
+	154453	Ba Vì
+	130412	Bắc Từ Liêm
+	130558	Cầu Giấy
+	154454	Chương Mỹ
+	154455	Đan Phượng
+	154456	Đông Anh
+	130586	Đống Đa
+	154457	Gia Lâm
+	130587	Hà Đông
+	130595	Hai Bà Trưng
+	166302	Hanoi
+	154458	Hoài Đức
+	154446	Hoàn Kiếm
+	154447	Hoàng Mai
+	154448	Long Biên
+	154459	Mê Linh
+	154460	Mỹ Đức
+	154449	Nam Từ Liêm
+	154461	Phú Xuyên
+	154462	Phúc Thọ
+	154463	Quốc Oai
+	154464	Sóc Sơn
+	154452	Sơn Tây
+	154450	Tây Hồ
+	154465	Thạch Thất
+	154466	Thanh Oai
+	154467	Thanh Trì
+	154451	Thanh Xuân
+	154468	Thường Tín
+	154469	Vân Đình
+23	Hà Tĩnh
+	167960	Cẩm Xuyên
+	167937	Can Lộc
+	168126	Đức Thọ
+	130557	Hà Tĩnh
+	130337	Huyện Kỳ Anh
+	130382	Huyện Nghi Xuân
+	168065	Thạch Hà
+HP	Hải Phòng
+	130188	Cát Bà
+	130562	Hải Dương
+	130200	Haiphong
+	130274	Huyện Cẩm Giàng
+	130286	Huyện Gia Lộc
+	130329	Huyện Kinh Môn
+	130438	Huyện Thanh Miện
+	167919	Kẻ Sặt
+	168023	Nam Sách
+	130609	Thị Xã Chí Linh
+SG	Hồ Chí Minh
+	130191	Cần Giờ
+	130189	Côn Sơn
+	130194	Củ Chi
+	130198	Dĩ An
+	168133	Đất Đỏ
+	130202	Ho Chi Minh City
+	168115	Hồ Tràm
+	130255	Huyện Châu Đức
+	130487	Huyện Tân Thành
+	130613	Thị Xã Phú Mỹ
+	130616	Thủ Dầu Một
+	130626	Vũng Tàu
+26	Huế
+	167911	A Lưới 2
+	130554	Huế
+	130379	Huyện Nam Đông
+	130395	Huyện Phong Điền
+	130399	Huyện Phú Lộc
+	130402	Huyện Phú Vang
+	168043	Quảng Điền
+66	Hưng Yên
+	168124	Ân Thi
+	168125	Đông Hưng
+	168073	Hoàng Hoa Thám
+	167980	Hưng Hà
+	130560	Hưng Yên
+	130331	Huyện Kiến Xương
+	130369	Huyện Mỹ Hào
+	167989	Khoái Châu
+	167993	Lương Bằng
+	168037	Quang Hưng
+	168047	Quỳnh Phụ
+	130605	Thái Bình
+	168062	Thái Thụy
+	168075	Tiền Hải
+	168110	Vũ Thư
+34	Khánh Hòa
+	130182	Cam Ranh
+	167961	Diên Khánh
+	167990	Khánh Sơn
+	167991	Khánh Vĩnh
+	130576	Nha Trang
+	130578	Phan Rang-Tháp Chàm
+	130612	Thị Xã Ninh Hòa
+	168112	Vạn Ninh
+01	Lai Châu
+	168056	Bình Lư
+	168015	Bum Tở
+	168058	Than Uyên
+35	Lâm Đồng
+	167929	Bắc Bình
+	167926	Bảo Lâm 1
+	130176	Bảo Lộc
+	167957	Cư Jút
+	168131	Đạ Tẻh
+	130632	Đam Rong
+	130633	Đinh Văn
+	168130	Đơn Dương
+	130634	Đưc Trọng
+	130630	Ðà Lạt
+	167975	Hàm Thuận
+	167976	Hàm Thuận Nam
+	130536	Huyện Đạ Huoai
+	130544	Huyện Đắk R’Lấp
+	130304	Huyện Hàm Tân
+	167995	Krông Nô
+	130567	La Gi
+	168087	Liên Hương
+	130579	Phan Thiết
+	168091	Tánh Linh
+09	Lạng Sơn
+	167933	Bắc Sơn
+	167918	Bình Gia
+	167940	Chi Lăng
+	168129	Đình Lập
+	167979	Hữu Lũng
+	130507	Huyện Vặn Quan
+	167938	Kỳ Lừa
+	130572	Lạng Sơn
+02	Lào Cai
+	167930	Bắc Hà
+	167928	Bảo Yên
+	167917	Bát Xát
+	168083	Hạnh Phúc
+	130418	Huyện Sa Pa
+	130497	Huyện Văn Yên
+	130571	Lào Cai
+	130568	Lao Chải
+	168010	Lục Yên
+	168014	Mù Cang Chải
+	168016	Mường Khương
+	130591	Sa Pa
+	168049	Si Ma Cai
+	168085	Trấn Yên
+	168102	Văn Bàn
+	168103	Văn Chấn
+	130628	Yên Bái
+22	Nghệ An
+	167962	Diễn Châu
+	167981	Hưng Nguyên
+	130212	Huyện Anh Sơn
+	130264	Huyện Con Cuông
+	130532	Huyện Đô Lương
+	130378	Huyện Nam Đàn
+	130385	Huyện Nghĩa Đàn
+	130413	Huyện Quỳ Châu
+	130436	Huyện Thanh Chương
+	130492	Huyện Tương Dương
+	130520	Huyện Yên Thành
+	167999	Mường Xén
+	168026	Nghi Lộc
+	168044	Quế Phong
+	168045	Quỳ Hợp
+	168046	Quỳnh Lưu
+	130622	Vinh
+	130629	Yên Vinh
+18	Ninh Bình
+	167920	Bình Mỹ
+	168086	Cổ Lễ
+	167986	Hải Hậu
+	130280	Huyện Duy Tiên
+	130287	Huyện Giao Thủy
+	130297	Huyện Hoa Lư
+	130326	Huyện Kim Bảng
+	130370	Huyện Mỹ Lộc
+	130390	Huyện Nho Quan
+	130437	Huyện Thanh Liêm
+	130526	Huyện Ý Yên
+	130575	Nam Định
+	168024	Nam Trực
+	168028	Nghĩa Hưng
+	130577	Ninh Bình
+	167992	Phát Diệm
+	130582	Phủ Lý
+	168004	Vĩnh Trụ
+	168114	Vụ Bản
+	168117	Yên Khánh
+	168121	Yên Mô
+68	Phú Thọ
+	167922	Bình Nguyên
+	167939	Cao Phong
+	168128	Đoan Hùng
+	167983	Hạ Hòa
+	130559	Hòa Bình
+	130275	Huyện Cẩm Khê
+	130338	Huyện Kỳ Sơn
+	130484	Huyện Tân Lạc
+	168006	Lạc Thủy
+	167910	Lâm Thao
+	168005	Lương Sơn
+	168054	Tam Dương
+	168057	Tam Đảo
+	168059	Thanh Ba
+	130615	Thị xã Phú Thọ
+	130623	Việt Trì
+	130625	Vĩnh Yên
+	168118	Yên Lạc
+	168119	Yên Lập
+29	Quảng Ngãi
+	167921	Bình Sơn
+	168031	Bờ Y
+	130216	Huyện Ba Tơ
+	130542	Huyện Đắk Glei
+	130543	Huyện Đắk Hà
+	130545	Huyện Đắk Tô
+	130552	Huyện Đức Phổ
+	130321	Huyện Ia H'Drai
+	130348	Huyện Lý Sơn
+	130359	Huyện Minh Long
+	130424	Huyện Sơn Hà
+	130426	Huyện Sơn Tây
+	130427	Huyện Sơn Tịnh
+	130565	Kon Tum
+	167994	Măng Đen
+	168018	Mộ Đức
+	168027	Nghĩa Hành
+	130585	Quảng Ngãi
+	168048	Sa Thầy
+	168080	Trà Bồng
+	168100	Tư Nghĩa
+13	Quảng Ninh
+	130192	Cẩm Phả
+	130193	Cẩm Phả Mines
+	167956	Cô Tô
+	130561	Hạ Long
+	130214	Huyện Ba Chẽ
+	130222	Huyện Bình Liêu
+	130541	Huyện Đầm Hà
+	130534	Huyện Đông Triều
+	130299	Huyện Hoành Bồ
+	130458	Huyện Tiên Yên
+	130494	Huyện Vân Đồn
+	130573	Móng Cái
+	167985	Quảng Hà
+	130602	Thành Phố Uông Bí
+25	Quảng Trị
+	167936	Cam Lộ
+	168089	Đồng Lê
+	130631	Ðông Hà
+	167967	Gio Linh
+	130527	Huyện Đa Krông
+	130316	Huyện Hải Lăng
+	130408	Huyện Quảng Trạch
+	167982	Khe Sanh
+	130566	Kwang Binh
+	168008	Lệ Thủy
+	168042	Quảng Ninh
+	168078	Triệu Phong
+	168106	Vĩnh Linh
+05	Sơn La
+	167934	Bắc Yên
+	130367	Huyện Mộc Châu
+	130398	Huyện Phù Yên
+	130416	Huyện Quỳnh Nhai
+	168011	Mai Sơn
+	168017	Mường La
+	130594	Sơn La
+	168051	Sông Mã
+	168061	Thuận Châu
+	168116	Yên Châu
+37	Tây Ninh
+	167935	Bến Cầu
+	167958	Cần Đước
+	130190	Cần Giuộc
+	167964	Dương Minh Châu
+	168138	Đông Thành
+	167972	Gò Dầu
+	168139	Hậu Nghĩa
+	130240	Huyện Bến Lức
+	130306	Huyện Hòa Thành
+	130368	Huyện Mộc Hóa
+	130488	Huyện Tân Thạnh
+	130472	Huyện Trảng Bàng
+	130581	Phú Khương
+	167945	Tầm Vu
+	130620	Tân An
+	168092	Tân Châu
+	168094	Tân Hưng
+	168098	Tân Trụ
+	130621	Tây Ninh
+	168066	Thạnh Hóa
+	168071	Thủ Thừa
+	168105	Vĩnh Hưng
+69	Thái Nguyên
+	130178	Bắc Kạn
+	167954	Chợ Đồn
+	130213	Huyện Ba Bể
+	168022	Na Rì
+	168030	Ngân Sơn
+	167924	Phủ Thông
+	130606	Thái Nguyên
+21	Thanh Hóa
+	167916	Bá Thước
+	130181	Bỉm Sơn
+	167987	Hậu Lộc
+	130276	Huyện Cẩm Thủy
+	130533	Huyện Đông Sơn
+	130301	Huyện Hà Trung
+	130364	Huyện Mường Lát
+	130404	Huyện Quan Hóa
+	130405	Huyện Quan Sơn
+	130409	Huyện Quảng Xương
+	130439	Huyện Thiệu Hóa
+	168000	Linh Sơn
+	168025	Nga Sơn
+	168032	Ngọc Lặc
+	168033	Như Thanh
+	168034	Như Xuân
+	168035	Nông Cống
+	130597	Thanh Hóa
+	168069	Thọ Xuân
+	168063	Thường Xuân
+	168079	Triệu Sơn
+	168107	Vĩnh Lộc
+	168123	Yên Định
+07	Tuyên Quang
+	167931	Bắc Mê
+	167932	Bắc Quang
+	167941	Chiêm Hoá
+	168136	Đồng Văn
+	130555	Hà Giang
+	167977	Hàm Yên
+	130345	Huyện Lâm Bình
+	130511	Huyện Xín Mần
+	130519	Huyện Yên Sơn
+	168021	Nà Hang
+	168041	Quang Bình
+	168052	Sơn Dương
+	130619	Tuyên Quang
+	168113	Vị Xuyên
+	168120	Yên Minh
+49	Vĩnh Long
+	130635	Ấp Tân Ngãi
+	167915	Ba Tri
+	130180	Bến Tre
+	167923	Bình Đại
+	168012	Cái Nhum
+	167959	Cầu Kè
+	167952	Chợ Lách
+	167969	Giồng Trôm
+	130265	Huyện Càng Long
+	130273	Huyện Cầu Ngang
+	130428	Huyện Tam Bình
+	130468	Huyện Trà Ôn
+	168001	Long Hồ
+	167944	Phú Túc
+	168067	Thạnh Phú
+	168076	Tiểu Cần
+	168081	Trà Cú
+	130617	Trà Vinh
+	168111	Trung Thành
+	130624	Vĩnh Long

@@ -1,0 +1,168 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+011	Ādaži
+	66885	Carnikava
+002	Aizkraukle
+	66870	Aizkraukle
+	66904	Jaunjelgava
+	66913	Koknese
+	66933	Nereta
+	66945	Pļaviņas
+	66963	Skrīveri
+007	Alūksne
+	66875	Alūksne
+111	Augšdaugava
+	66900	Ilūkste
+015	Balvi
+	66880	Baltinava
+	66881	Balvi
+	66952	Rugāji
+	66986	Viļaka
+016	Bauska
+	66882	Bauska
+	66898	Iecava
+	66938	Pilsrundāle
+	66982	Vecumnieki
+022	Cēsis
+	66888	Cēsis
+	66924	Līgatne
+	66943	Priekuļi
+	66967	Stalbe
+	66981	Vecpiebalga
+DGV	Daugavpils
+	66891	Daugavpils
+112	Dienvidkurzemes
+	66871	Aizpute
+	66896	Grobiņa
+	66920	Lieģi
+	66934	Nīca
+	66944	Pāvilosta
+	66942	Priekule
+	66951	Rucava
+	66975	Vaiņode
+026	Dobele
+	66877	Auce
+	66892	Dobele
+	66972	Tērvete
+	66988	Zelmeņi
+033	Gulbene
+	66897	Gulbene
+042	Jēkabpils
+	66872	Aknīste
+	66908	Jēkabpils
+	66914	Krustpils
+	66985	Viesīte
+041	Jelgava
+	66937	Ozolnieki
+	66973	Tīreļi
+JEL	Jelgava
+	66906	Jelgava
+JUR	Jūrmala
+	66909	Jūrmala
+052	Ķekava
+	66878	Baldone
+	66879	Baloži
+	66992	Ķekava
+047	Krāslava
+	66889	Dagda
+	66915	Krāslava
+050	Kuldīga
+	66874	Alsunga
+	66916	Kuldīga
+	66962	Skrunda
+LPX	Liepāja
+	66911	Karosta
+	66919	Liepāja
+054	Limbaži
+	66869	Ainaži
+	66873	Aloja
+	66921	Limbaži
+	66956	Salacgrīva
+	66966	Staicele
+056	Līvāni
+	66925	Līvāni
+058	Ludza
+	66887	Cibla
+	66917	Kārsava
+	66923	Ludza
+	66989	Zilupe
+059	Madona
+	66886	Cesvaine
+	66990	Ērgļi
+	66922	Lubāna
+	66926	Madona
+	66980	Varakļāni
+062	Mārupe
+	66930	Mārupe
+	66940	Piņķi
+067	Ogre
+	66899	Ikšķile
+	66907	Jumprava
+	66991	Ķegums
+	66918	Lielvārde
+	66935	Ogre
+068	Olaine
+	66936	Olaine
+073	Preiļi
+	66868	Aglona
+	66902	Jaunaglona
+	66941	Preiļi
+	66947	Riebiņi
+	66983	Vecvārkava
+077	Rēzekne
+	66987	Viļāni
+REZ	Rēzekne
+	66953	Rēzekne
+RIX	Riga
+	66883	Bolderaja
+	66890	Daugavgrīva
+	66903	Jaunciems
+	66928	Mežaparks
+	66948	Riga
+080	Ropaži
+	66895	Garkalne
+	66950	Ropaži
+	66974	Ulbroka
+	66979	Vangaži
+087	Salaspils
+	66957	Salaspils
+088	Saldus
+	66884	Brocēni
+	66958	Saldus
+089	Saulkrasti
+	66959	Saulkrasti
+091	Sigulda
+	66901	Inčukalns
+	66929	Mālpils
+	66961	Sigulda
+094	Smiltene
+	66876	Ape
+	66946	Rauna
+	66964	Smiltene
+097	Talsi
+	66893	Dundaga
+	66949	Roja
+	66955	Sabile
+	66968	Stende
+	66970	Talsi
+	66976	Valdemārpils
+099	Tukums
+	66894	Engure
+	66905	Jaunpils
+	66910	Kandava
+	66965	Smārde
+	66971	Tukums
+101	Valka
+	66977	Valka
+113	Valmiera
+	66912	Kocēni
+	66927	Mazsalaca
+	66931	Mūrmuiža
+	66932	Naukšēni
+	66954	Rūjiena
+	66960	Seda
+	66969	Strenči
+	66978	Valmiera
+VEN	Ventspils
+	66984	Ventspils
+106	Ventspils
+	66939	Piltene

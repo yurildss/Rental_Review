@@ -1,0 +1,31 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Christ Church Nichola Town
+	65176	Nicola Town
+N	Nevis
+02	Saint Anne Sandy Point
+	65178	Sandy Point Town
+03	Saint George Basseterre
+	165144	Basseterre
+04	Saint George Gingerland
+	65172	Market Shop
+05	Saint James Windward
+	65175	Newcastle
+06	Saint John Capisterre
+	65170	Dieppe Bay Town
+07	Saint John Figtree
+	65171	Fig Tree
+K	Saint Kitts
+08	Saint Mary Cayon
+	65167	Cayon
+09	Saint Paul Capisterre
+	65177	Saint Paul’s
+10	Saint Paul Charlestown
+	65168	Charlestown
+11	Saint Peter Basseterre
+	65174	Monkey Hill
+12	Saint Thomas Lowland
+	65169	Cotton Ground
+13	Saint Thomas Middle Island
+	65173	Middle Island
+15	Trinity Palmetto Point
+	65179	Trinity

@@ -1,0 +1,29 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Saint-Benoît
+	155014	Bras-Panon
+	155015	La Plaine-des-Palmistes
+	155016	Saint-André
+	155017	Saint-Benoît
+	155018	Sainte-Rose
+	155019	Salazie
+02	Saint-Denis
+	155020	Saint-Denis
+	155021	Sainte-Marie
+	155022	Sainte-Suzanne
+03	Saint-Paul
+	155024	La Possession
+	155023	Le Port
+	155027	Les Trois-Bassins
+	155025	Saint-Leu
+	155026	Saint-Paul
+04	Saint-Pierre
+	155029	Cilaos
+	155030	Entre-Deux
+	155031	L'Étang-Salé
+	155037	Le Tampon
+	155028	Les Avirons
+	155032	Petite-Île
+	155033	Saint-Joseph
+	155034	Saint-Louis
+	155035	Saint-Philippe
+	155036	Saint-Pierre

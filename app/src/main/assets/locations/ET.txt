@@ -1,0 +1,195 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AA	Addis Ababa
+	38587	Addis Ababa
+AF	Afar
+	38589	Administrative Zone 2
+	38590	Administrative Zone 3
+	38595	Asaita
+	38729	Āwash
+	38624	Dubti
+	38637	Gewanē
+	38691	Semera
+AM	Amhara
+	38585	Abomsa
+	38586	Addiet Canna
+	38722	Ādīs Zemen
+	164697	Āykel
+	38598	Bahir Dar
+	38600	Batī
+	38604	Bichena
+	38608	Burē
+	164690	Chagni
+	38610	Dabat
+	164689	Dangila
+	38611	Debark’
+	38612	Debre Birhan
+	38613	Debre Mark’os
+	38614	Debre Sīna
+	38615	Debre Tabor
+	38616	Debre Werk’
+	38619	Dejen
+	164702	Dembech’a
+	38621	Dessie
+	38631	Finote Selam
+	38642	Gondar
+	38664	Kemisē
+	38667	Kombolcha
+	38671	Lalibela
+	164696	Mersa
+	164705	Metemma
+	164688	Mot’a
+	164694	Nefas Mewch’a
+	38686	North Shewa Zone
+	38688	North Wollo Zone
+	38689	Robīt
+	164691	Sek’ot’a
+	38701	South Gondar Zone
+	38702	South Wollo Zone
+	38708	Wag Hemra Zone
+	164680	Weldiya
+	38712	Were Īlu
+	38713	Werota
+BE	Benishangul-Gumuz
+	38596	Asosa
+	164704	Bambesi
+	164708	Mambuk
+	38679	Metekel
+55	Central Ethiopia
+	38592	Alaba Special Wereda
+	38609	Butajīra
+	38645	Guraghe Zone
+	38648	Hadiya Zone
+	38652	Hosa’ina
+	38670	K’olīto
+	38663	Kembata Alaba Tembaro Zone
+	38718	Yem
+DD	Dire Dawa
+	38622	Dire Dawa
+GA	Gambela
+	38588	Administrative Zone 1
+	38632	Gambēla
+HA	Harari
+	38650	Harar
+OR	Oromia
+	164709	‘Alem T’ēna
+	38723	Ādīs ‘Alem
+	38724	Āgaro
+	164682	Arsi Negele
+	38594	Arsi Zone
+	38726	Āsasa
+	38727	Āsbe Teferī
+	164679	Āsela
+	164699	Bale Robe
+	38601	Bedelē
+	38602	Bedēsa
+	164695	Bek’ojī
+	38605	Bishoftu
+	164681	Burayu
+	38617	Deder
+	38620	Dembī Dolo
+	38623	Dodola
+	38626	East Harerghe Zone
+	38627	East Shewa Zone
+	38628	East Wellega Zone
+	38630	Fichē
+	38633	Gebre Guracha
+	38646	Gēdo
+	38635	Gelemso
+	38636	Genet
+	38638	Gimbi
+	38639	Ginir
+	38640	Goba
+	164710	Gobēsa
+	38643	Gorē
+	164701	Guder
+	38644	Guji Zone
+	38654	Hāgere Hiywet
+	38649	Hagere Maryam
+	38656	Hīrna
+	38653	Huruta
+	38657	Illubabor Zone
+	164700	Īteya
+	38660	Jimma
+	38661	Jimma Zone
+	38665	Kibre Mengist
+	38666	Kofelē
+	38682	Mēga
+	164684	Mek’ī
+	38677	Mendī
+	38678	Metahāra
+	38680	Metu
+	164703	Mī’ēso
+	38681	Mojo
+	38684	Nazrēt
+	164685	Negēlē
+	38685	Nejo
+	164678	Nek’emtē
+	38687	North Shewa Zone
+	164707	Sagurē
+	38690	Sebeta
+	38692	Sendafa
+	38693	Shakiso
+	38694	Shambu
+	38695	Shashamane
+	38699	Sirre
+	38706	Tulu Bolo
+	38709	Waliso
+	164698	Welench’ītī
+	38711	Wenjī
+	38714	West Harerghe Zone
+	38715	West Wellega Zone
+	38717	Yabēlo
+	38720	Ziway
+SI	Sidama
+	38655	Hāgere Selam
+	38651	Hawassa
+	38672	Leku
+	38698	Sidama Zone
+	38710	Wendo
+	38719	Yirga ‘Alem
+SO	Somali
+	38591	Afder Zone
+	164692	Degeh Bur
+	38618	Degehabur Zone
+	164687	Gode
+	38641	Gode Zone
+	164711	Hartīshēk
+	38659	Jijiga
+	164693	Kebri Dahar
+	38673	Liben zone
+	38697	Shinile Zone
+	165921	Warder
+56	South Ethiopia
+	38593	Arba Minch
+	38725	Āreka
+	38599	Bako
+	38606	Bodītī
+	38625	Dīla
+	38629	Felege Neway
+	38634	Gedeo Zone
+	38647	Gīdolē
+	38662	Jinka
+	38668	Konso
+	38674	Lobuni
+	38700	Sodo
+	38707	Turmi
+	38716	Wolayita Zone
+SW	Southwest Ethiopia Peoples
+	38603	Bench Maji Zone
+	38607	Bonga
+	38683	Mīzan Teferī
+	38696	Sheka Zone
+	38705	Tippi
+TI	Tigray
+	38721	Ādīgrat
+	164683	Adwa
+	164686	Alamata
+	38597	Axum
+	164706	Idaga Hamus
+	38658	Inda Silasē
+	164712	Intich’o
+	38669	Korem
+	38675	Maych’ew
+	38676	Mek'ele
+	38703	Southeastern Tigray Zone
+	38704	Southern Tigray Zone

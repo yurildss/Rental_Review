@@ -1,0 +1,177 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AN	Andijan
+	129894	Andijon
+	129895	Andijon Tumani
+	129897	Asaka
+	129898	Asaka Tumani
+	129899	Baliqchi Tumani
+	129908	Bo‘z Tumani
+	129910	Buloqboshi Tumani
+	129937	Izboskan Tumani
+	129938	Jalolkuduk Tumani
+	129946	Khŭjaobod Tumani
+	165707	Kuyganyor
+	129956	Marhamat
+	129957	Marhamat Tumani
+	129971	Oltinkŭl Tumani
+	165700	Oyim
+	129973	Pakhtaobod Tumani
+	129976	Paxtaobod
+	165701	Poytug‘
+	129987	Qo‘rg‘ontepa
+	165699	Qorasuv
+	129990	Qŭrghontepa Tumani
+	129996	Shahrikhon Tumani
+	129998	Shahrixon
+	130012	Ulug‘nor Tumani
+	130018	Xo‘jaobod
+BU	Bukhara
+	129909	Bukhara
+	129925	Galaosiyo
+	129926	Gazli
+	129927	Ghijduwon
+	129942	Karakul’
+	129950	Kogon
+	129968	Olot
+	129978	Peshku Tumani
+	129984	Qorako’l
+	129985	Qorovulbozor
+	129993	Romiton
+	129999	Shofirkon
+	130016	Wobkent
+	130017	Wobkent Tumani
+FA	Fergana
+	129903	Beshariq
+	129923	Fergana
+	129932	Hamza
+	129948	Kirguli
+	129955	Marg‘ilon
+	165704	Navbahor
+	129969	Oltiariq
+	129986	Qo‘qon
+	129988	Quva
+	129989	Quvasoy
+	165714	Ravon
+	129992	Rishton
+	130000	Shohimardon
+	130004	So‘x Tumani
+	130008	Toshloq
+	165716	Uchko‘prik
+	165718	Vodil
+	130019	Yangi Marg‘ilon
+	130025	Yaypan
+	165723	Yozyovon
+JI	Jizzakh
+	129919	Dashtobod
+	129922	Dŭstlik
+	129924	Gagarin
+	129939	Jizzax
+	129975	Paxtakor
+	165717	Usmat Shaharchasi
+	165724	Zafarobod Shaharchasi
+	130027	Zomin
+QR	Karakalpakstan
+	129902	Beruniy
+	129944	Kegeyli Shahar
+	129947	Khŭjayli
+	129954	Manghit
+	129959	Mŭynoq
+	129963	Novyy Turtkul’
+	129964	Nukus
+	129970	Oltinko‘l
+	165709	Oqmang‘it
+	165710	Qanliko‘l
+	165711	Qorao‘zak
+	165713	Qozonketkan
+NG	Namangan
+	129917	Chortoq
+	129918	Chust
+	129933	Haqqulobod
+	129952	Kosonsoy
+	129960	Namangan
+	129980	Pop
+	130009	To‘rqao‘rg‘on
+	130007	Toshbuloq
+	130011	Uchqŭrghon Shahri
+	130015	Uychi
+	130021	Yangiqo‘rg‘on
+NW	Navoiy
+	165705	Beshrabot
+	165706	Konimex
+	129961	Navoiy
+	129965	Nurota
+	129983	Qiziltepa
+	130022	Yangirabot
+QA	Qashqadaryo
+	129904	Beshkent
+	129916	Chiroqchi
+	129931	G‘uzor
+	129949	Kitob
+	129951	Koson
+	129958	Muborak
+	129981	Qarshi
+	165712	Qorashina
+	129997	Shahrisabz
+	165720	Yangi Mirishkor
+	129962	Yangi Nishon
+SA	Samarqand
+	129911	Bulung’ur
+	129912	Charxin
+	129913	Chelak
+	129920	Dahbed
+	129935	Ishtixon
+	129940	Jomboy
+	129941	Juma
+	129943	Kattaqo‘rg‘on
+	165708	Loyish Shaharchasi
+	129972	Oqtosh
+	165703	Payariq Shahri
+	129977	Payshanba
+	129995	Samarkand
+	165715	Toyloq Qishlog’i
+	130014	Urgut
+	165725	Ziyodin Shaharchasi
+SI	Sirdaryo
+	129928	Guliston
+	130003	Sirdaryo
+	130023	Yangiyer
+SU	Surxondaryo
+	129906	Boysun
+	129921	Denov
+	130002	Sho‘rchi
+	130006	Tirmiz
+TK	Tashkent
+	129901	Bektemir
+	130005	Tashkent
+TO	Tashkent
+	129896	Angren
+	129900	Bekobod
+	129907	Bo‘ka
+	129914	Chinoz
+	129915	Chirchiq
+	129930	G‘azalkent
+	129936	Iskandar
+	129953	Kyzyldzhar
+	129966	Ohangaron
+	129967	Olmaliq
+	129974	Parkent
+	129979	Piskent
+	129982	Qibray
+	129994	Salor
+	130010	Tŭytepa
+	130028	Ŭrtaowul
+	130020	Yangiobod
+	130024	Yangiyŭl
+	130026	Zafar
+XO	Xorazm
+	129905	Boghot Tumani
+	129929	Gurlan
+	129934	Hazorasp
+	129945	Khiwa
+	165702	Pitnak
+	129991	Qŭshkŭpir
+	130001	Shovot
+	130013	Urganch
+	165719	Xonqa
+	165721	Yangiariq
+	165722	Yangibozor

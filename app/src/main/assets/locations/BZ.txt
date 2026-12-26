@@ -1,0 +1,20 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BZ	Belize
+	16133	Belize City
+	16143	San Pedro
+CY	Cayo
+	16134	Belmopan
+	16135	Benque Viejo el Carmen
+	16142	San Ignacio
+	16145	Valley of Peace
+CZL	Corozal
+	16136	Corozal
+OW	Orange Walk
+	16138	Hopelchén
+	16139	Orange Walk
+	16144	Shipyard
+SC	Stann Creek
+	16137	Dangriga
+	16140	Placencia
+TOL	Toledo
+	16141	Punta Gorda

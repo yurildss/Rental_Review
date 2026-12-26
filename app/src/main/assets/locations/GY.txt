@@ -1,0 +1,25 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BA	Barima-Waini
+	53826	Mabaruma
+CU	Cuyuni-Mazaruni
+	53822	Bartica
+DE	Demerara-Mahaica
+	53823	Georgetown
+	53827	Mahaica Village
+EB	East Berbice-Corentyne
+	53830	New Amsterdam
+	53833	Skeldon
+ES	Essequibo Islands-West Demerara
+	53831	Parika
+	53834	Vreed-en-Hoop
+MA	Mahaica-Berbice
+	53828	Mahaicony Village
+	53832	Rosignol
+PM	Pomeroon-Supenaam
+	53821	Anna Regina
+PT	Potaro-Siparuni
+	53829	Mahdia
+UD	Upper Demerara-Berbice
+	53825	Linden
+UT	Upper Takutu-Upper Essequibo
+	53824	Lethem

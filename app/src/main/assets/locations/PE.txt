@@ -1,0 +1,509 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AMA	Amazonas
+	80572	Bagua Grande
+	166917	Bagua Grande
+	80582	Cajaruro
+	80602	Chachapoyas
+	166880	Chachapoyas
+	80632	Condorcanqui
+	80689	La Peca
+	80781	Provincia de Bagua
+	80784	Provincia de Bongará
+	80857	Provincia de Luya
+	80885	Provincia de Rodríguez de Mendoza
+ANC	Áncash
+	80564	Asuncion
+	80594	Caraz
+	166891	Caraz
+	167874	Carhuaz
+	166878	Carhuaz
+	80593	Carlos Fermin Fitzcarrald
+	80615	Chimbote
+	166906	Chimbote
+	80628	Coishco
+	80656	Huaraz
+	80658	Huarmey
+	166890	Huarmey
+	80766	Pomabamba
+	166903	Pomabamba
+	80770	Provincia de Aija
+	80776	Provincia de Antonio Raymondi
+	80782	Provincia de Bolognesi
+	80797	Provincia de Casma
+	80816	Provincia de Corongo
+	80837	Provincia de Huaraz
+	80838	Provincia de Huari
+	80861	Provincia de Mariscal Luzuriaga
+	80871	Provincia de Pallasca
+	80883	Provincia de Recuay
+	80894	Provincia de Sihuas
+	80919	Puerto Santa
+	81017	Yauya
+	81018	Yungay
+	166915	Yungay
+APU	Apurímac
+	80554	Abancay
+	166872	Abancay
+	166874	Andahuaylas
+	167873	Andahuaylas
+	80775	Provincia de Antabamba
+	80779	Provincia de Aymaraes
+	80817	Provincia de Cotabambas
+	80825	Provincia de Grau
+	80984	Talavera
+ARE	Arequipa
+	80555	Acarí
+	80561	Arequipa
+	166875	Arequipa
+	166877	Camaná
+	80588	Camaná
+	80598	Ccolo
+	80619	Chivay
+	80627	Cocachacra
+	80634	Cotahuasi
+	80655	Huarancante
+	80657	Huarichancara
+	80673	Jatun Orcochiri
+	80677	Jayune
+	80704	Llongasora
+	80705	Lluta
+	80717	Mollendo
+	80733	Orcopampa
+	80795	Provincia de Caravelí
+	80798	Provincia de Castilla
+	80800	Provincia de Caylloma
+	80812	Provincia de Condesuyos
+	80845	Provincia de Islay
+	80851	Provincia de La Unión
+	80914	Pucara
+	80923	Punta de Bombón
+	81012	Vizcachane
+	81020	Yura
+AYA	Ayacucho
+	80568	Ayacucho
+	166886	Ayacucho
+	80570	Ayna
+	80633	Coracora
+	166900	Coracora
+	167877	Huanta
+	166889	Huanta
+	80755	Paucar Del Sara Sara
+	80792	Provincia de Cangallo
+	80830	Provincia de Huanca Sancos
+	80850	Provincia de La Mar
+	80856	Provincia de Lucanas
+	80895	Provincia de Sucre
+	80908	Provincia de Víctor Fajardo
+	80907	Provincia de Vilcas Huamán
+	80924	Puquio
+	80951	San Miguel
+	80985	Tambo
+CAJ	Cajamarca
+	80573	Bambamarca
+	166885	Bambamarca
+	80580	Cajabamba
+	166876	Cajabamba
+	80581	Cajamarca
+	80600	Celendín
+	166879	Celendín
+	80623	Chota
+	166882	Chota
+	165437	Contumazá
+	166884	Contumazá
+	80678	Jaén
+	80786	Provincia de Cajamarca
+	80819	Provincia de Cutervo
+	80847	Provincia de Jaén
+	80886	Provincia de San Ignacio
+	80891	Provincia de Santa Cruz
+	167883	San Ignacio
+	165438	San Miguel de Pallaques
+CAL	Callao
+	80587	Callao
+CUS	Cusco
+	80560	Anta
+	80579	Cahuanuyo
+	80584	Calca
+	80586	Callanca
+	80597	Ccaquiracunca
+	80599	Ccuntuma
+	80607	Checacupe
+	80608	Checca
+	80613	Chignayhua
+	80617	Chinchero
+	80629	Combapata
+	80631	Conchopata
+	80635	Cullcuyre
+	80636	Cusco
+	80661	Huayna Alcalde
+	80676	Jayobamba
+	80696	Langui
+	80700	Layo
+	80702	Lima Pampa
+	80709	Maranganí
+	167879	Maras
+	80723	Mosoc Cancha
+	80724	Mosoc Llacta
+	80731	Ollantaytambo
+	80735	Oropesa
+	80748	Pampamarca
+	80750	Pangoa
+	80763	Pisac
+	80769	Provincia de Acomayo
+	80774	Provincia de Anta
+	80788	Provincia de Calca
+	80790	Provincia de Canas
+	80791	Provincia de Canchis
+	80808	Provincia de Chumbivilcas
+	80874	Provincia de Paruro
+	80877	Provincia de Paucartambo
+	80882	Provincia de Quispicanchis
+	80926	Qquea
+	80928	Queromarca
+	165432	Quillabamba
+	80960	Santa Ana
+	80968	Santo Tomas
+	80975	Sicuani
+	80993	Tinta
+	81000	Tungasuca
+	81004	Urcos
+	81005	Urubamba
+	166913	Urubamba
+	81015	Yanaoca
+	165433	Yauri
+HUV	Huancavelica
+	80651	Huancavelica
+	166887	Huancavelica
+	80662	Huaytara
+	80749	Pampas
+	80768	Provincia de Acobamba
+	80773	Provincia de Angaraes
+	80799	Provincia de Castrovirreyna
+	80810	Provincia de Churcampa
+	80903	Provincia de Tayacaja
+HUC	Huanuco
+	80558	Ambo
+	166873	Ambo
+	80646	Huacaybamba
+	80665	Huánuco
+	80699	Lauricocha
+	80703	Llata
+	80821	Provincia de Dos de Mayo
+	80828	Provincia de Huamalíes
+	80842	Provincia de Huánuco
+	80859	Provincia de Marañón
+	80869	Provincia de Pachitea
+	80917	Puerto Inca
+	80952	San Miguel de Cauri
+	80992	Tingo María
+	81014	Yanacancha
+	81016	Yarowilca
+ICA	Ica
+	80616	Chincha Alta
+	166881	Chincha Alta
+	80667	Ica
+	166892	Ica
+	80706	Los Aquijes
+	80714	Minas de Marcona
+	166896	Nasca
+	80729	Nazca
+	80747	Palpa
+	166899	Palpa
+	80752	Paracas
+	166901	Pisco
+	80764	Pisco
+	80935	Río Grande
+	80943	San Clemente
+	80949	San Juan Bautista
+	80964	Santiago
+	80978	Subtanjalla
+	81009	Villa Tupac Amaru
+JUN	Junín
+	80556	Acolla
+	80591	Carhuamayo
+	80604	Chanchamayo
+	80625	Chupaca
+	167876	Concepción
+	80652	Huancayo
+	166888	Huancayo
+	80659	Huasahuasi
+	80663	Huayucachi
+	167878	Jauja
+	80685	Junín
+	80688	La Oroya
+	166914	La Oroya
+	80713	Mazamari
+	80720	Morococha
+	80734	Orcotuna
+	80758	Perené
+	80761	Pilcomay
+	80809	Provincia de Chupaca
+	80811	Provincia de Concepción
+	80846	Provincia de Jauja
+	80848	Provincia de Junín
+	80940	San Agustin
+	80946	San Jerónimo
+	80954	San Pedro de Cajas
+	80956	San Ramón
+	80970	Satipo
+	166908	Satipo
+	80974	Sicaya
+	80991	Tarma
+	166911	Tarma
+LAL	La Libertad
+	80562	Ascope
+	80595	Cascas
+	166869	Cascas
+	80609	Chepen
+	80611	Chicama
+	167875	Chocope
+	80644	Guadalupe
+	80649	Huamachuco
+	166916	Huamachuco
+	80682	Julcan
+	80697	Laredo
+	80715	Moche
+	80736	Otuzco
+	166897	Otuzco
+	80741	Pacanga
+	80742	Pacasmayo
+	167881	Paiján
+	80783	Provincia de Bolívar
+	80868	Provincia de Pacasmayo
+	80876	Provincia de Pataz
+	80904	Provincia de Trujillo
+	80931	Quiruvilca
+	80936	Salaverry
+	80955	San Pedro de Lloc
+	80965	Santiago de Cao
+	80966	Santiago de Chuco
+	166907	Santiago de Chuco
+	80998	Trujillo
+	81010	Viru
+LAM	Lambayeque
+	80612	Chiclayo
+	80621	Chongoyape
+	80641	Eten
+	80642	Ferreñafe
+	80675	Jayanca
+	80694	Lambayeque
+	80716	Mochumí
+	80718	Monsefú
+	80728	Mórrope
+	80725	Motupe
+	80732	Olmos
+	80739	Oyotún
+	80760	Picsi
+	80762	Pimentel
+	80804	Provincia de Chiclayo
+	80823	Provincia de Ferreñafe
+	80853	Provincia de Lambayeque
+	80915	Pueblo Nuevo
+	80932	Reque
+	80948	San José
+	80972	Saña
+	80963	Santa Rosa
+	81001	Túcume
+LIM	Lima
+	80563	Asentamiento Humano Nicolas de Pierola
+	80574	Barranca
+	80585	Caleta de Carquín
+	80603	Chancay
+	80614	Chilca
+	80622	Chosica
+	80647	Huacho
+	80648	Hualmay
+	80654	Huaral
+	80660	Huaura
+	80671	Imperial
+	80672	Independencia
+	80708	Mala
+	80712	Matucana
+	80730	Nuevo Imperial
+	80738	Oyon
+	80753	Paramonga
+	80754	Pativilca
+	80787	Provincia de Cajatambo
+	80793	Provincia de Canta
+	80836	Provincia de Huaral
+	80840	Provincia de Huarochirí
+	80910	Provincia de Yauyos
+	80930	Quilmaná
+	80933	Ricardo Palma
+	80942	San Bartolo
+	80950	San Luis
+	80958	San Vicente de Cañete
+	167882	San Vicente de Cañete
+	80962	Santa María
+	80971	Sayán
+	80980	Supe
+	80920	Supe Puerto
+	81003	Urb. Santo Domingo
+	81013	Végueta
+LOR	Loreto
+	147944	Andoas
+	147941	Borja
+	147949	Caballococha
+	147947	Cape Pantoja
+	165434	Contamana
+	147952	Indiana
+	147940	Iquitos
+	147945	Jeberos
+	147946	Jenaro Herrera
+	147948	Lagunas
+	147942	Nauta
+	147953	Punchana
+	147954	Requena
+	147955	San Antonio del Estrecho
+	147950	San Lorenzo
+	80953	San Pablo
+	147951	Tamshiyacu
+	147956	Yurimaguas
+MDD	Madre de Dios
+	80666	Iberia
+	80858	Provincia de Manú
+	80898	Provincia de Tahuamanú
+	80918	Puerto Maldonado
+	80939	Salvación
+	80987	Tambopata
+MOQ	Moquegua
+	80670	Ilo
+	80719	Moquegua
+	166894	Moquegua
+	80743	Pacocha
+	80824	Provincia de General Sánchez Cerro
+	80844	Provincia de Ilo
+	80996	Torata
+LMA	Municipalidad Metropolitana de Lima
+	160102	Barranco
+	160106	Jesús María
+	160103	La Molina
+	80701	Lima
+	160108	Lince
+	160107	Magdalena del Mar
+	160101	Miraflores
+	160105	Pueblo Libre
+	160104	San Borja
+	80945	San Isidro
+	80967	Santiago de Surco
+PAS	Pasco
+	80601	Cerro de Pasco
+	80605	Chaupimarca
+	167880	Oxapampa
+	80756	Paucartambo
+	80820	Provincia de Daniel Carrión
+	80867	Provincia de Oxapampa
+	80875	Provincia de Pasco
+	80994	Tinyahuarco
+	81008	Villa Rica
+PIU	Piura
+	80567	Ayabaca
+	80577	Bernal
+	80578	Buenos Aires
+	80596	Catacaos
+	80624	Chulucanas
+	80638	El Alto
+	80650	Huancabamba
+	80686	La Breita
+	80687	La Huaca
+	80691	La Unión
+	80698	Las Lomas
+	80727	Máncora
+	80711	Marcavelica
+	80721	Morropon
+	80746	Paita
+	166898	Paita
+	80765	Piura
+	166902	Piura
+	80778	Provincia de Ayabaca
+	80831	Provincia de Huancabamba
+	80927	Querecotillo
+	80937	Salinera Colán
+	80938	Salitral
+	80973	Sechura
+	80979	Sullana
+	166909	Sullana
+	80983	Talara
+	80986	Tambo Grande
+	81007	Vice
+PUN	Puno
+	80566	Atuncolla
+	80569	Ayaviri
+	80571	Azángaro
+	80637	Desaguadero
+	80639	El Collao
+	80645	Hacienda Huancane
+	165436	Huancané
+	80669	Ilave
+	80683	Juli
+	166883	Juli
+	167884	Juliaca
+	80684	Juliaca
+	80690	La Rinconada
+	80695	Lampa
+	80707	Macusani
+	81023	Nuñoa
+	80780	Provincia de Azángaro
+	80794	Provincia de Carabaya
+	80832	Provincia de Huancané
+	80854	Provincia de Lampa
+	80863	Provincia de Melgar
+	80889	Provincia de Sandia
+	80922	Puno
+	166904	Puno
+	80941	San Antonio De Putina
+	80961	Santa Lucía
+	80988	Taquile
+	81019	Yunguyo
+SAM	San Martín
+	80575	Bellavista
+	80606	Chazuta
+	80664	Huicungo
+	80679	Jepelacio
+	80681	Juanjuí
+	80693	Lamas
+	166893	Lamas
+	80726	Moyobamba
+	166895	Moyobamba
+	80759	Picota
+	80827	Provincia de Huallaga
+	80860	Provincia de Mariscal Cáceres
+	80884	Provincia de Rioja
+	80934	Rioja
+	80969	Saposoa
+	80976	Sisa
+	80977	Soritor
+	80981	Tabalosos
+	80989	Tarapoto
+	166905	Tarapoto
+	80995	Tocache
+	81002	Uchiza
+TAC	Tacna
+	80583	Calana
+	80590	Candarave
+	80618	Chipispaya
+	80626	Chuquitira
+	80668	Ilabaya
+	80680	Jorge Basadre
+	80901	Provincia de Tarata
+	80921	Pujocucho
+	80929	Quilahuani
+	80982	Tacna
+	166910	Tacna
+	80990	Tarata
+	80997	Totoral
+TUM	Tumbes
+	167872	Aguas Verdes
+	80751	Papayal
+	80813	Provincia de Contralmirante Villar
+	80912	Provincia de Zarumilla
+	80999	Tumbes
+	166912	Tumbes
+	81021	Zarumilla
+	81022	Zorritos
+UCA	Ucayali
+	165435	Aguaytía
+	80565	Atalaya
+	80589	Campoverde
+	80913	Pucallpa
+	80925	Purus

@@ -1,0 +1,1142 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AB	Abia
+	76744	Aba
+	174201	Aba North
+	174202	Aba South
+	76769	Amaigbo
+	76779	Arochukwu
+	76799	Bende
+	174451	Ikwuano
+	174474	Isiala-Ngwa North
+	174475	Isiala-Ngwa South
+	174478	Isuikwuato
+	174608	Obi Ngwa
+	174631	Ohafia
+	77057	Ohafia-Ifigh
+	174672	Osisioma Ngwa
+	174748	Ugwunagbo
+	174751	Ukwa East
+	174752	Ukwa West
+	174754	Umu-Nneochi
+	77125	Umuahia
+	174755	Umuahia North
+	174756	Umuahia South
+FC	Abuja Federal Capital Territory
+	174204	Abaji
+	76749	Abuja
+	174210	Abuja Municipal
+	153367	Asokoro
+	153362	Bamburu
+	160138	Bwari
+	153366	Garki
+	153364	Gwagwalada
+	153363	Gwarinpa
+	153371	Jikwoyi
+	153368	Karu
+	153369	Kubwa
+	76990	Kuje
+	153370	Kurunduma
+	76997	Kwali
+	77014	Madala
+	153365	Maitama
+	153373	Wuse
+	153372	Zuba
+AD	Adamawa
+	174323	Demsa
+	174372	Fufore
+	76876	Ganye
+	174386	Girei
+	76885	Gombi
+	174395	Guyuk
+	76904	Holma
+	174404	Hong
+	174489	Jada
+	76962	Jimeta
+	174551	Lamurde
+	77013	Madagali
+	174561	Maiha
+	77027	Mayo-Belwa
+	174573	Michika
+	77035	Mubi
+	174582	Mubi North
+	174583	Mubi South
+	77041	Ngurore
+	77046	Numan
+	174712	Shelleng
+	174721	Song
+	77114	Toungo
+	77146	Yola
+	174782	Yola North
+	174783	Yola South
+AK	Akwa Ibom
+	161602	Abak
+	161603	Eastern Obolo
+	76858	Eket
+	161604	Esit Eket
+	161605	Essien Udim
+	76865	Esuk Oron
+	161606	Etim Ekpo
+	161607	Etinan
+	161608	Ibeno
+	161609	Ibesikpo Asutan
+	161610	Ibiono-Ibom
+	161611	Ika
+	161612	Ikono
+	161613	Ikot Abasi
+	76937	Ikot Ekpene
+	161614	Ini
+	76955	Itu
+	161615	Mbo
+	161616	Mkpat-Enin
+	161617	Nsit-Atai
+	161618	Nsit-Ibom
+	161619	Nsit-Ubium
+	161620	Obot Akara
+	161621	Okobo
+	161622	Onna
+	161623	Oron
+	161624	Oruk Anam
+	161625	Udung-Uko
+	161626	Ukanafun
+	161627	Uruan
+	161628	Urue-Offong/Oruko
+	77129	Uyo
+AN	Anambra
+	165308	Abagana
+	174219	Aguata
+	76759	Agulu
+	174244	Anambra East
+	174245	Anambra West
+	174246	Anaocha
+	76781	Atani
+	76785	Awka
+	174264	Awka North
+	174265	Awka South
+	174266	Ayamelum
+	174326	Dunukofia
+	174345	Ekwusigo
+	76863	Enugu-Ukwu
+	174416	Idemili North
+	174417	Idemili South
+	76920	Igbo-Ukwu
+	76924	Ihiala
+	174597	Njikoka
+	77043	Nkpor
+	77044	Nnewi
+	174601	Nnewi North
+	174602	Nnewi South
+	174622	Ogbaru
+	77068	Onitsha
+	174655	Onitsha North
+	174656	Onitsha South
+	174667	Orumba North
+	174668	Orumba South
+	174682	Oyi
+	77083	Ozubulu
+	77120	Uga
+	165322	Umunze
+	77128	Uruobo-Okija
+BA	Bauchi
+	174243	Alkaleri
+	76786	Azare
+	76796	Bauchi
+	174291	Bogoro
+	76810	Boi
+	76818	Bununu
+	174314	Damban
+	76835	Darazo
+	76836	Dass
+	76843	Dindima
+	76844	Disina
+	76871	Gabarin
+	174377	Gamawa
+	174378	Ganjuwa
+	174385	Giade
+	76897	Gwaram
+	174483	Itas/Gadau
+	174492	Jama'are
+	76978	Kari
+	174518	Katagum
+	174527	Kirfi
+	77005	Lame
+	77015	Madara
+	77031	Misau
+	174595	Ningi
+	77095	Sade
+	174715	Shira
+	174728	Tafawa-Balewa
+	174739	Toro
+	174766	Warji
+	77140	Yamrat
+	77141	Yanda Bayo
+	77147	Yuli
+	77148	Zadawa
+	174787	Zaki
+	77150	Zalanga
+BY	Bayelsa
+	76770	Amassoma
+	174299	Brass
+	174340	Ekeremor
+	174533	Kolokuma/Opokuma
+	174591	Nembe
+	174623	Ogbia
+	174702	Sagbama
+	174722	Southern Ijaw
+	77116	Twon-Brass
+	77145	Yenagoa
+BE	Benue
+	174212	Ado
+	174218	Agatu
+	76767	Aliade
+	174251	Apa
+	76811	Boju
+	174306	Buruku
+	149066	Gboko
+	174392	Guma
+	174400	Gwer East
+	174401	Gwer West
+	76922	Igbor
+	174520	Katsina-Ala
+	174535	Konshisha
+	174546	Kwande
+	174555	Logo
+	77021	Makurdi
+	174606	Obi
+	77049	Ochobo
+	174621	Ogbadibo
+	174635	Ohimini
+	174637	Oju
+	174642	Okpokwu
+	77077	Otukpa
+	174673	Otukpo
+	77110	Takum
+	174735	Tarka
+	77121	Ugbokpo
+	174750	Ukum
+	174759	Ushongo
+	174763	Vandeikya
+	77142	Yandev
+	77149	Zaki Biam
+BO	Borno
+	174203	Abadam
+	174256	Askira/Uba
+	76793	Bama
+	174281	Bayo
+	76801	Benisheikh
+	76808	Biu
+	76814	Bornu Yassu
+	174311	Chibok
+	76825	Damasak
+	76827	Damboa
+	76842	Dikwa
+	76874	Gamboru
+	174389	Gubio
+	174396	Guzamala
+	76901	Gwoza
+	174403	Hawul
+	174494	Jere
+	174503	Kaga
+	174508	Kala/Balge
+	174534	Konduga
+	76991	Kukawa
+	174548	Kwaya Kusar
+	174557	Mafa
+	77016	Magumeri
+	77018	Maiduguri
+	77024	Marte
+	77030	Miringa
+	174578	Mobbar
+	77033	Monguno
+	77040	Ngala
+	174592	Nganzai
+	77101	Shaffa
+	77103	Shani
+	77113	Tokombere
+	77117	Uba
+	77138	Wuyo
+	77139	Yajiwa
+CR	Cross River
+	174207	Abi
+	174229	Akamkpa
+	76761	Akankpa
+	174236	Akpabuyo
+	174269	Bakassi
+	174283	Bekwarra
+	174284	Biase
+	174292	Boki
+	76821	Calabar
+	174308	Calabar South
+	174307	Calabar-Municipal
+	174363	Etung
+	76873	Gakem
+	76931	Ikang
+	174447	Ikom
+	174605	Obanliku
+	174612	Obubra
+	174613	Obudu
+	174618	Odukpani
+	174627	Ogoja
+	77122	Ugep
+	174777	Yakurr
+	174778	Yala
+DE	Delta
+	165309	Aboh
+	76748	Abraka
+	76756	Agbor
+	174249	Aniocha North
+	174250	Aniocha South
+	76780	Asaba
+	76813	Bomadi
+	76820	Burutu
+	174358	Ethiope East
+	174359	Ethiope West
+	174440	Ika North East
+	174441	Ika South
+	174480	Isoko North
+	174481	Isoko South
+	165315	Issele-Uku
+	76996	Kwale
+	174589	Ndokwa East
+	174590	Ndokwa West
+	77047	Obiaruku
+	77056	Ogwashi-Uku
+	174641	Okpe
+	77071	Orerokpe
+	174670	Oshimili North
+	174671	Oshimili South
+	165318	Otor-Udu
+	165319	Ozoro
+	77086	Patani
+	77099	Sapele
+	174745	Udu
+	77123	Ughelli
+	174746	Ughelli North
+	174747	Ughelli South
+	174753	Ukwuani
+	77126	Umunede
+	174761	Uvwie
+	77133	Warri
+	174767	Warri North
+	174768	Warri South
+	174769	Warri South West
+EB	Ebonyi
+	76745	Abakaliki
+	76754	Afikpo
+	174215	Afikpo
+	174328	Ebonyi
+	174216	Edda
+	76852	Effium
+	174367	Ezza North
+	174368	Ezza South
+	76867	Ezza-Ohu
+	174450	Ikwo
+	174472	Ishielu
+	76954	Isieke
+	174485	Ivo
+	174487	Izzi
+	174633	Ohaozara
+	174634	Ohaukwu
+	174654	Onicha
+	165317	Onueke
+ED	Edo
+	76757	Agenebode
+	174231	Akoko-Edo
+	76782	Auchi
+	76800	Benin City
+	174338	Egor
+	76859	Ekpoma
+	174352	Esan Central
+	174353	Esan North East
+	174354	Esan South East
+	174355	Esan West
+	174360	Etsako Central
+	174361	Etsako East
+	174362	Etsako West
+	76916	Igarra
+	174433	Igueben
+	174448	Ikpoba-Okha
+	76944	Illushi
+	174658	Oredo
+	174660	Orhionmwon
+	174674	Ovia North East
+	174675	Ovia South West
+	174676	Owan East
+	174677	Owan West
+	77104	Siluko
+	77118	Ubiaja
+	174749	Uhunmwonde
+	77127	Uromi
+EK	Ekiti
+	76752	Ado-Ekiti
+	174226	Aiyekire (Gbonyin)
+	76777	Aramoko-Ekiti
+	174333	Efon
+	76853	Efon-Alaaye
+	174342	Ekiti East
+	174343	Ekiti South West
+	174344	Ekiti West
+	174348	Emure
+	76860	Emure-Ekiti
+	174419	Ido-Osi
+	76913	Ifaki
+	76917	Igbara-Odo
+	76923	Igede-Ekiti
+	174438	Ijero
+	76930	Ijero-Ekiti
+	174445	Ikere
+	76934	Ikere-Ekiti
+	174446	Ikole
+	157075	Ilawe-Ekiti
+	174455	Ilejemeje
+	76950	Ipoti
+	174468	Irepodun/Ifelodun
+	76953	Ise-Ekiti
+	174471	Ise/Orun
+	174577	Moba
+	77058	Oke Ila
+	77066	Omuo-Ekiti
+	174681	Oye
+	157076	Oye-Ekiti
+EN	Enugu
+	76750	Adani
+	165310	Agbani
+	76762	Ake-Eze
+	76764	Aku
+	76768	Amagunze
+	174248	Aninri
+	76784	Awgu
+	76855	Eha Amufu
+	76861	Enugu
+	174349	Enugu East
+	174350	Enugu North
+	174351	Enugu South
+	76862	Enugu-Ezike
+	76866	Ete
+	174365	Ezeagu
+	174430	Igbo-Etiti
+	174431	Igbo-Eze North
+	174432	Igbo-Eze South
+	76933	Ikem
+	174473	Isi-Uzo
+	77028	Mberubu
+	174598	Nkanu East
+	174599	Nkanu West
+	77045	Nsukka
+	77048	Obolo-Eke (1)
+	174636	Oji-River
+	77069	Opi
+	174744	Udenu
+	77119	Udi
+	165320	Umulona
+	174762	Uzo-Uwani
+GO	Gombe
+	76763	Akko
+	165311	Bajoga
+	174272	Balanga
+	76794	Bara
+	76802	Billiri
+	76823	Dadiya
+	76839	Deba
+	76846	Dukku
+	174373	Funakaye
+	76877	Garko
+	76884	Gombe
+	76903	Hinna
+	76968	Kafarati
+	76973	Kaltungo
+	76993	Kumo
+	174545	Kwami
+	77037	Nafada
+	77088	Pindiga
+	174717	Shongom
+	174779	Yamaltu/Deba
+IM	Imo
+	174208	Aboh-Mbaise
+	174221	Ahiazu-Mbaise
+	165312	Dikenafai
+	174339	Ehime-Mbano
+	174366	Ezinihitte
+	174414	Ideato North
+	174415	Ideato South
+	174434	Ihitte/Uboma
+	76925	Iho
+	174443	Ikeduru
+	174476	Isiala Mbano
+	174482	Isu
+	174572	Mbaitoli
+	174594	Ngor-Okpala
+	174596	Njaba
+	174600	Nkwerre
+	174603	Nwangele
+	174610	Obowo
+	77055	Oguta
+	174632	Ohaji/Egbema
+	77062	Okigwe
+	174758	Onuimo
+	77073	Orlu
+	77074	Orodo
+	174664	Orsu
+	174665	Oru East
+	174666	Oru West
+	77078	Owerri
+	174679	Owerri North
+	174680	Owerri West
+	174678	Owerri-Municipal
+	165321	Umundugba
+JI	Jigawa
+	174262	Auyo
+	76788	Babura
+	76806	Birnin Kudu
+	76807	Birniwa
+	174300	Buji
+	76848	Dutse
+	76872	Gagarawa
+	174379	Garki
+	76892	Gumel
+	174394	Guri
+	174398	Gwaram
+	174402	Gwiwa
+	76902	Hadejia
+	174490	Jahun
+	76969	Kafin Hausa
+	174521	Kaugama
+	76981	Kazaure
+	174528	Kiri Kasamma
+	76985	Kiyawa
+	174560	Maigatari
+	174563	Malam Madori
+	77022	Mallammaduri
+	174574	Miga
+	77091	Ringim
+	174697	Roni
+	77097	Samamiya
+	174723	Sule-Tankarkar
+	174737	Taura
+	174780	Yankwashi
+KD	Kaduna
+	76772	Anchau
+	174288	Birnin-Gwari
+	76819	Burumburum
+	174312	Chikun
+	76849	Dutsen Wai
+	174387	Giwa
+	76905	Hunkuyi
+	174428	Igabi
+	174442	Ikara
+	174488	Jaba
+	174493	Jema'a
+	76965	Kachia
+	76966	Kaduna
+	174500	Kaduna North
+	174501	Kaduna South
+	76967	Kafanchan
+	174504	Kagarko
+	76970	Kagoro
+	76972	Kajuru
+	174522	Kaura
+	174507	Kauru
+	174537	Kubau
+	174538	Kudan
+	76989	Kujama
+	77009	Lere
+	174569	Makarfi
+	77023	Mando
+	174698	Sabon-Gari
+	77098	Saminaka
+	174707	Sanga
+	77105	Soba
+	77106	Sofo-Birnin-Gwari
+	174789	Zango-Kataf
+	77151	Zaria
+KN	Kano
+	174228	Ajingi
+	174241	Albasu
+	174268	Bagwai
+	174282	Bebeji
+	174285	Bichi
+	174303	Bunkure
+	174313	Dala
+	174315	Dambatta
+	76828	Dan Gora
+	174320	Dawakin Kudu
+	174321	Dawakin Tofa
+	174324	Doguwa
+	174369	Fagge
+	174375	Gabasawa
+	174380	Garko
+	174381	Garum Mallam
+	76880	Gaya
+	174384	Gezawa
+	174540	Ghari
+	174397	Gwale
+	174399	Gwarzo
+	174499	Kabo
+	76977	Kano
+	174513	Kano Municipal
+	174515	Karaye
+	174526	Kibiya
+	174529	Kiru
+	174539	Kumbotso
+	174541	Kura
+	174556	Madobi
+	174562	Makoda
+	174576	Minjibir
+	174587	Nasarawa
+	174690	Rano
+	174694	Rimin Gado
+	174696	Rogo
+	174711	Shanono
+	174724	Sumaila
+	174730	Takai
+	174734	Tarauni
+	174738	Tofa
+	174741	Tsanyawa
+	174742	Tudun Wada
+	174757	Ungogo
+	174765	Warawa
+	174772	Wudil
+KT	Katsina
+	174270	Bakori
+	174278	Batagarawa
+	174279	Batsari
+	174280	Baure
+	174287	Bindawa
+	174310	Charanchi
+	174316	Dan Musa
+	174318	Dandume
+	76831	Danja
+	76833	Dankama
+	76837	Daura
+	174327	Dutsi
+	76850	Dutsin-Ma
+	174371	Faskari
+	76870	Funtua
+	76887	Gora
+	174462	Ingawa
+	76960	Jibia
+	76961	Jikamshi
+	174502	Kafur
+	174505	Kaita
+	76976	Kankara
+	174512	Kankia
+	76979	Katsina
+	174542	Kurfi
+	174544	Kusada
+	174559	Mai'adua
+	174564	Malumfashi
+	174566	Mani
+	77026	Mashi
+	174571	Matazu
+	174584	Musawa
+	174693	Rimi
+	77093	Ruma
+	77094	Runka
+	174700	Sabuwa
+	174701	Safana
+	174706	Sandamu
+	77131	Wagini
+	174788	Zango
+KE	Kebbi
+	174242	Aliero
+	174253	Arewa-Dandi
+	76778	Argungu
+	174261	Augie
+	76791	Bagudo
+	76798	Bena
+	76803	Bin Yauri
+	76805	Birnin Kebbi
+	174304	Bunza
+	76822	Dabai
+	76824	Dakingari
+	174317	Dandi
+	174370	Fakai
+	76891	Gulma
+	76896	Gwandu
+	76959	Jega
+	174509	Kalgo
+	76974	Kamba
+	76975	Kangiwa
+	76983	Kende
+	174531	Koko/Besse
+	77017	Mahuta
+	77019	Maiyama
+	174593	Ngaski
+	174703	Sakaba
+	77102	Shanga
+	174725	Suru
+	77134	Wasagu
+	174770	Wasagu/Danko
+	174781	Yauri
+	77153	Zuru
+KO	Kogi
+	76747	Abocho
+	174211	Adavi
+	76753	Adoru
+	165307	Ajaokuta
+	76774	Ankpa
+	174276	Bassa
+	76816	Bugana
+	76840	Dekina
+	76854	Egbe
+	174410	Ibaji
+	76909	Icheu
+	76910	Idah
+	174429	Igalamela-Odolu
+	174439	Ijumu
+	76951	Isanlu-Itedoijowa
+	76964	Kabba
+	174498	Kabba/Bunu
+	174530	Kogi
+	76988	Koton-Karfe
+	77011	Lokoja
+	174580	Mopa-Muro
+	174619	Ofu
+	77052	Ogaminana
+	174628	Ogori/Magongo
+	77054	Ogurugu
+	174639	Okehi
+	77061	Okene
+	174645	Olamaboro
+	174649	Omala
+	174775	Yagba East
+	174776	Yagba West
+KW	Kwara
+	76760	Ajasse Ipo
+	174254	Asa
+	174275	Baruten
+	76809	Bode Saadu
+	174332	Edu
+	174341	Ekiti
+	76899	Gwasero
+	174426	Ifelodun
+	76946	Ilorin
+	174458	Ilorin East
+	174459	Ilorin South
+	174460	Ilorin West
+	174466	Irepodun
+	174477	Isin
+	76958	Jebba
+	76971	Kaiama
+	77001	Lafiagi
+	174581	Moro
+	77051	Offa
+	174638	Oke-Ero
+	77063	Okuta
+	77065	Omu-Aran
+	174686	Oyun
+	77087	Patigi
+	77109	Suya
+	77143	Yashikera
+LA	Lagos
+	153687	Abule Egba
+	153665	Agege
+	174227	Ajeromi-Ifelodun
+	153661	Alimosho
+	153672	Amuwo-Odofin
+	76775	Apapa
+	76789	Badagry
+	153677	Bariga
+	76851	Ebute Ikorodu
+	153686	Ebute Metta
+	76857	Ejirin
+	76864	Epe
+	153666	Eti-Osa
+	153680	Festac
+	153674	Ibeju-Lekki
+	153682	Idimu
+	153671	Ifako-Ijaiye
+	153681	Igando
+	153679	Ijora
+	76932	Ikeja
+	153663	Ikorodu
+	153683	Ipaja
+	165302	Irewe
+	153664	Isheri-Olofin
+	174536	Kosofe
+	77002	Lagos
+	153662	Lagos Island
+	174550	Lagos Mainland
+	153673	Lekki
+	77020	Makoko
+	153668	Mushin
+	153684	Ogba
+	153667	Ojo
+	153688	Ojodu Berger
+	153685	Ojota
+	153670	Oshodi-Isolo
+	153675	Shomolu
+	153669	Surulere
+	153676	Victoria Island
+	153678	Yaba
+NA	Nasarawa
+	174240	Akwanga
+	174263	Awe
+	76815	Buga
+	76845	Doma
+	174517	Karu
+	174523	Keana
+	76982	Keffi
+	174532	Kokona
+	77000	Lafia
+	77038	Nasarawa
+	174588	Nasarawa-Eggon
+	174607	Obi
+	174740	Toto
+	77132	Wamba
+NI	Niger
+	174217	Agaie
+	174220	Agwara
+	76783	Auna
+	76787	Babana
+	76790	Badeggi
+	76795	Baro
+	174286	Bida
+	76812	Bokani
+	174296	Borgu
+	174298	Bosso
+	174309	Chanchaga
+	76847	Duku
+	174329	Edati
+	174383	Gbako
+	174393	Gurara
+	76907	Ibeto
+	174519	Katcha
+	76986	Konkwesso
+	76987	Kontagora
+	76994	Kusheriki
+	76995	Kuta
+	77007	Lapai
+	174554	Lavun
+	174558	Magama
+	174568	Mariga
+	174570	Mashegu
+	77029	Minna
+	174579	Mokwa
+	174585	Munya
+	165316	New Bussa
+	77039	New Shagunnu
+	174687	Paikoro
+	174689	Rafi
+	174692	Rijau
+	174716	Shiroro
+	77108	Suleja
+	174727	Tafa
+	77112	Tegina
+	77124	Ukata
+	77135	Wawa
+	174773	Wushishi
+	77152	Zungeru
+OG	Ogun
+	76746	Abeokuta
+	174205	Abeokuta North
+	174206	Abeokuta South
+	76751	Ado Odo
+	174213	Ado-Odo/Ota
+	174364	Ewekoro
+	76912	Idi Iroko
+	76914	Ifo
+	174435	Ijebu East
+	174436	Ijebu North
+	174437	Ijebu North East
+	76926	Ijebu-Ife
+	76927	Ijebu-Igbo
+	76929	Ijebu-Ode
+	165306	Ijoko
+	174444	Ikenne
+	76940	Ilaro
+	76947	Imeko
+	174461	Imeko-Afon
+	76949	Iperu
+	174463	Ipokia
+	76952	Isara
+	174604	Obafemi-Owode
+	174614	Odeda
+	174617	Odogbolu
+	174630	Ogun waterside
+	77080	Owode
+	174691	Remo North
+	174709	Shagamu
+	174334	Yewa North
+	174335	Yewa South
+ON	Ondo
+	76755	Agbabu
+	174232	Akoko North East
+	174233	Akoko North West
+	174234	Akoko South East
+	174235	Akoko South West
+	76765	Akure
+	174238	Akure North
+	174239	Akure South
+	174356	Ese-Odo
+	76911	Idanre
+	174425	Ifedore
+	76915	Ifon
+	174453	Ilaje
+	76939	Ilare
+	174454	Ile-Oluji-Okeigbo
+	174464	Irele
+	77050	Ode
+	174615	Odigbo
+	174640	Okitipupa
+	77067	Ondo
+	174652	Ondo East
+	174653	Ondo West
+	77070	Ore
+	174669	Ose
+	77079	Owo
+OS	Osun
+	174224	Aiyedade
+	174225	Aiyedire
+	76776	Apomu
+	174257	Atakumosa East
+	174258	Atakumosa West
+	174294	Boluwaduro
+	174297	Boripe
+	174330	Ede North
+	174331	Ede South
+	174337	Egbedore
+	76856	Ejigbo
+	76881	Gbongan
+	165313	Ibokun
+	174420	Ife Central
+	174421	Ife East
+	174422	Ife North
+	174423	Ife South
+	174424	Ifedayo
+	174427	Ifelodun
+	76928	Ijebu-Jesa
+	76935	Ikire
+	76936	Ikirun
+	174452	Ila
+	76938	Ila Orangun
+	76941	Ile-Ife
+	76942	Ilesa
+	174456	Ilesha East
+	174457	Ilesha West
+	76945	Ilobu
+	76948	Inisa
+	165314	Ipetumodu
+	174467	Irepodun
+	174469	Irewole
+	174479	Isokan
+	76956	Iwo
+	77032	Modakeke
+	174611	Obokun
+	174616	Odo-Otin
+	77059	Oke Mesi
+	174644	Ola-oluwa
+	174646	Olorunda
+	77064	Olupona
+	174662	Oriade
+	174663	Orolu
+	77075	Osogbo
+	77076	Otan Ayegbaju
+	77081	Oyan
+OY	Oyo
+	174214	Afijio
+	76758	Ago Are
+	174230	Akinyele
+	76766	Alapa
+	174259	Atiba
+	174260	Atisbo
+	174336	Egbeda
+	76868	Fiditi
+	76906	Ibadan
+	174405	Ibadan North
+	174406	Ibadan North East
+	174407	Ibadan North West
+	174408	Ibadan South East
+	174409	Ibadan South West
+	174411	Ibarapa Central
+	174412	Ibarapa East
+	174413	Ibarapa North
+	174418	Ido
+	165304	Igangan
+	76918	Igbeti
+	76919	Igbo-Ora
+	76921	Igboho
+	174465	Irepo
+	165301	Iseyin
+	174484	Itesiwaju
+	174486	Iwajowa
+	174506	Kajola
+	76984	Kisi
+	174549	Lagelu
+	77004	Lalupon
+	174624	Ogbomosho North
+	174625	Ogbomosho South
+	77053	Ogbomoso
+	174626	Ogo Oluwa
+	77060	Okeho
+	174647	Olorunsogo
+	174648	Oluyole
+	174651	Ona-Ara
+	174659	Orelope
+	174661	Ori Ire
+	77072	Orita Eruwa
+	77082	Oyo
+	174684	Oyo East
+	174685	Oyo West
+	77096	Saki
+	174704	Saki East
+	174705	Saki West
+	174726	Surulere
+PL	Plateau
+	76771	Amper
+	174274	Barikin Ladi
+	174277	Bassa
+	174293	Bokkos
+	76817	Bukuru
+	76841	Dengi
+	76963	Jos
+	174495	Jos East
+	174496	Jos North
+	174497	Jos South
+	174510	Kanam
+	174511	Kanke
+	76999	Kwolla
+	77006	Langtang
+	174552	Langtang North
+	174553	Langtang South
+	174565	Mangu
+	174575	Mikang
+	77084	Pankshin
+	77085	Panyam
+	174688	Qua'an Pan
+	174695	Riyom
+	174713	Shendam
+	77130	Vom
+	174771	Wase
+	77144	Yelwa
+RI	Rivers
+	148541	Abalama
+	148542	Abonnema
+	174209	Abua/Odual
+	148543	Ahoada
+	174222	Ahoada East
+	174223	Ahoada West
+	174237	Akuku Toru
+	174247	Andoni
+	174255	Asari-Toru
+	174295	Bonny
+	148544	Bori
+	148545	Buguma
+	148546	Chokocho
+	174322	Degema
+	165305	Degema Hulk
+	148547	Elele
+	174346	Eleme
+	174347	Emohua
+	174357	Etche
+	174388	Gokana
+	174449	Ikwerre
+	174525	Khana
+	174609	Obio/Akpor
+	148548	Obonoma
+	174620	Ogba/Egbema/Ndoni
+	174629	Ogu/Bolo
+	174643	Okrika
+	148549	Omoku
+	174650	Omuma
+	148550	Onne
+	148551	Opobo
+	174657	Opobo/Nkoro
+	174683	Oyigbo
+	148552	Port Harcourt
+	148553	Rumuokoro
+	174729	Tai
+SO	Sokoto
+	76804	Binji
+	174290	Bodinga
+	76830	Dange
+	174319	Dange-Shuni
+	174376	Gada
+	76875	Gandi
+	76889	Goronyo
+	174390	Gudu
+	76895	Gwadabawa
+	76943	Illela
+	174470	Isa
+	174524	Kebbe
+	174547	Kware
+	77090	Rabah
+	174699	Sabon Birni
+	174710	Shagari
+	174718	Silame
+	77107	Sokoto
+	174719	Sokoto North
+	174720	Sokoto South
+	77111	Tambuwal
+	174733	Tangaza
+	174743	Tureta
+	174764	Wamako
+	77137	Wurno
+	174774	Yabo
+TA	Taraba
+	174252	Ardo-Kola
+	76792	Baissa
+	174273	Bali
+	76797	Beli
+	174325	Donga
+	174382	Gashaka
+	76879	Gassol
+	76883	Gembu
+	76908	Ibi
+	76957	Jalingo
+	174516	Karim-Lamido
+	174543	Kurmi
+	77008	Lau
+	77036	Mutum Biyu
+	77092	Riti
+	174708	Sardauna
+	174731	Takum
+	174760	Ussa
+	77136	Wukari
+	174784	Yorro
+	174790	Zing
+YO	Yobe
+	174267	Bade
+	174305	Bursari
+	76826	Damaturu
+	76832	Dankalwa
+	76834	Dapchi
+	165303	Daura
+	76869	Fika
+	174374	Fune
+	76878	Gashua
+	76882	Geidam
+	76886	Goniri
+	76888	Gorgoram
+	76890	Gujba
+	174391	Gulani
+	76900	Gwio Kura
+	174491	Jakusko
+	174514	Karasuwa
+	76992	Kumagunnam
+	77003	Lajere
+	77012	Machina
+	174586	Nangere
+	77042	Nguru
+	77089	Potiskum
+	174736	Tarmua
+	174785	Yunusari
+	174786	Yusufari
+ZA	Zamfara
+	76773	Anka
+	174271	Bakura
+	174289	Birnin Magaji
+	174301	Bukkuyum
+	174302	Bungudu
+	76829	Dan Sadau
+	76893	Gummi
+	76894	Gusau
+	76980	Kaura Namoda
+	76998	Kwatarkwashi
+	174567	Maradun
+	77025	Maru
+	77034	Moriki
+	77100	Sauri
+	174714	Shinkafi
+	174732	Talata Mafara
+	77115	Tsafe
+	174791	Zurmi

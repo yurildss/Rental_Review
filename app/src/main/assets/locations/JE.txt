@@ -1,0 +1,64 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Grouville
+	154101	Vingtaine de la Rocque
+	154099	Vingtaine de la Rue
+	154100	Vingtaine de Longueville
+	154098	Vingtaine des Marais
+02	St Brelade
+	154105	Vingtaine de la Moye
+	154102	Vingtaine de Noirmont
+	154104	Vingtaine des Quennevais
+	154103	Vingtaine du Coin
+03	St Clement
+	154106	Grande Vingtaine
+	154108	Vingtaine de Samarès
+	154107	Vingtaine du Rocquier
+04	St Helier
+	154111	Vingtaine de Bas du Mont au Prêtre
+	154112	Vingtaine de Haut du Mont au Prêtre
+	154109	Vingtaine de la Ville
+	154113	Vingtaine du Mont à l'Abbé
+	154114	Vingtaine du Mont Cochon
+	154110	Vingtaine du Rouge Bouillon
+05	St John
+	154116	Vingtaine de Hérupe
+	154117	Vingtaine du Douet
+	154115	Vingtaine du Nord
+06	St Lawrence
+	154119	Vingtaine Bas de la Vallée
+	154120	Vingtaine du Coin Hatain
+	154121	Vingtaine du Coin Motier
+	154122	Vingtaine du Coin Tourgis Nord
+	154123	Vingtaine du Coin Tourgis Sud
+07	St Martin
+	154125	Vingtaine de Faldouet
+	154126	Vingtaine de la Quéruée
+	154124	Vingtaine de Rozel
+	154128	Vingtaine du Fief de la Reine
+08	St Mary
+	154130	Vingtaine du Nord
+	154129	Vingtaine du Sud
+09	St Ouen
+	154133	Cueillette de Grantez
+	154136	Cueillette de Léoville
+	154134	Cueillette de Millais
+	154135	Cueillette de Vinchelez
+	154132	Grande Cueillette
+	154131	Petite Cueillette
+10	St Peter
+	154138	Grande Vingtaine
+	154139	Vingtaine des Augerez
+	154140	Vingtaine du Coin Varin
+	154137	Vingtaine du Douet
+11	St Saviour
+	154146	Vingtaine de la Grande Longueville
+	154141	Vingtaine de la Petite Longueville
+	154143	Vingtaine de Maufant
+	154144	Vingtaine de Sous la Hougue
+	154145	Vingtaine des Pigneaux
+12	Trinity
+	154151	Vingtaine de la Croiserie
+	154147	Vingtaine de la Ville-à-l'Évêque
+	154148	Vingtaine de Rozel
+	154150	Vingtaine des Augrès
+	154149	Vingtaine du Rondin

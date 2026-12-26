@@ -1,0 +1,147 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AKN	Akranes
+	135162	Akranes
+AKU	Akureyri
+	135163	Akureyri
+SFA	Árborg
+	135210	Selfoss
+ARN	Árneshreppur
+ASA	Ásahreppur
+	135229	Ásahreppur
+BLA	Bláskógabyggð
+	135164	Bláskógabyggð
+BOL	Bolungarvík
+BOG	Borgarbyggð
+	135161	Akrahreppur
+	135165	Borgarbyggð
+	135166	Borgarfjarðarhreppur
+	135167	Borgarnes
+1	Capital
+DAB	Dalabyggð
+	135169	Dalabyggð
+DAV	Dalvíkurbyggð
+	135170	Dalvík
+	135171	Dalvíkurbyggð
+7	Eastern
+EOM	Eyja- og Miklaholtshreppur
+	135174	Eyja- og Miklaholtshreppur
+EYF	Eyjafjarðarsveit
+	135175	Eyjafjarðarsveit
+FJL	Fjallabyggð
+	135176	Fjallabyggð
+	135212	Siglufjörður
+FJD	Fjarðabyggð
+	135168	Breiðdalshreppur
+	135173	Eskifjörður
+	135177	Fjarðabyggð
+	135203	Neskaupstaður
+	135207	Reyðarfjörður
+FLR	Fljótsdalshreppur
+	135178	Fljótsdalshreppur
+FLA	Flóahreppur
+	135180	Flóahreppur
+GAR	Garðabær
+	135228	Álftanes
+	135181	Garðabær
+GOG	Grímsnes- og Grafningshreppur
+	135184	Grímsnes- og Grafningshreppur
+GRN	Grindavík
+	135183	Grindavík
+GRU	Grundarfjörður
+GRY	Grýtubakkahreppur
+	135185	Grýtubakkahreppur
+HAF	Hafnarfjörður
+	135186	Hafnarfjörður
+HRG	Hörgársveit
+	135192	Hörgársveit
+SHF	Hornafjörður
+	135191	Höfn
+HRU	Hrunamannahreppur
+	135188	Hrunamannahreppur
+HUG	Húnabyggð
+HUV	Húnaþing vestra
+	135193	Húnaþing Vestra
+HVA	Hvalfjarðarsveit
+	135189	Hvalfjarðarsveit
+HVE	Hveragerði
+	135190	Hveragerði
+ISA	Ísafjörður
+	135230	Ísafjarðarbær
+	135231	Ísafjörður
+KAL	Kaldrananeshreppur
+KJO	Kjósarhreppur
+	135196	Kjósarhreppur
+KOP	Kópavogur
+	135197	Kópavogur
+LAN	Langanesbyggð
+	135198	Langanesbyggð
+MOS	Mosfellsbær
+	135200	Mosfellsbaer
+MUL	Múlaþing
+	135172	Egilsstaðir
+	135179	Fljótsdalshérað
+MYR	Mýrdalshreppur
+	135202	Mýrdalshreppur
+NOR	Norðurþing
+	135194	Húsavík
+6	Northeastern
+5	Northwestern
+SOL	Ölfus
+	135234	Þorlákshöfn
+RGE	Rangárþing eystra
+RGY	Rangárþing ytra
+	165925	Hella
+RHH	Reykhólahreppur
+	135204	Reykhólahreppur
+RKN	Reykjanesbær
+	135182	Garður
+	135195	Keflavík
+	135205	Reykjanesbær
+	135208	Sandgerði
+RKV	Reykjavík
+	135206	Reykjavík
+SEL	Seltjarnarnes
+	135211	Seltjarnarnes
+SKF	Skaftárhreppur
+	135213	Skaftárhreppur
+SKG	Skagabyggð
+	135214	Skagabyggð
+SKR	Skagafjörður
+	135209	Sauðárkrókur
+	135222	Sveitarfélagið Skagafjörður
+SSS	Skagaströnd
+SOG	Skeiða- og Gnúpverjahreppur
+	135215	Skeiða- og Gnúpverjahreppur
+SKO	Skorradalshreppur
+	135216	Skorradalshreppur
+SNF	Snæfellsbær
+	135232	Ólafsvík
+	135218	Snæfellsbær
+8	Southern
+2	Southern Peninsula
+STR	Strandabyggð
+	135219	Strandabyggð
+STY	Stykkishólmur
+	135187	Helgafellssveit
+	135220	Stykkishólmur
+SDV	Súðavík
+SDN	Suðurnesjabær
+SBT	Svalbardsstrandarhreppur
+	135221	Svalbarðsstrandarhreppur
+TAL	Tálknafjarðarhreppur
+	135224	Tálknafjarðarhreppur
+TJO	Tjörneshreppur
+	135223	Tjörneshreppur
+VEM	Vestmannaeyjar
+	135225	Vestmannaeyjabær
+	135226	Vestmannaeyjar
+VER	Vesturbyggð
+SVG	Vogar
+	135227	Vogar
+VOP	Vopnafjarðarhreppur
+3	Western
+4	Westfjords
+THG	Þingeyjarsveit
+	135199	Laugar
+	135217	Skútustaðahreppur
+	135233	Þingeyjarsveit

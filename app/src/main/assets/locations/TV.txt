@@ -1,0 +1,18 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+FUN	Funafuti
+	108993	Alapi Village
+	108995	Fakaifou Village
+	108996	Funafuti
+NMG	Nanumanga
+	109001	Toga Village
+NMA	Nanumea
+NIT	Niutao Island Council
+	108997	Kulia Village
+	108998	Niulakita
+NUI	Nui
+	109000	Tanrake Village
+NKF	Nukufetau
+	108999	Savave Village
+NKL	Nukulaelae
+VAI	Vaitupu
+	108994	Asau Village

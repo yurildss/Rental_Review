@@ -1,0 +1,45 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Agana Heights
+	160257	Agana Heights Village
+02	Asan-Maina
+	160258	Asan-Maina Village
+03	Barrigada
+	160259	Barrigada Village
+04	Chalan Pago-Ordot
+	160260	Chalan Pago-Ordot Village
+05	Dededo
+	160261	Dededo Village
+06	Hågat
+	160262	Agat Village
+12	Hagåtña
+	160269	Hagåtña
+	160268	Hagåtña Village
+08	Inarajan (Inalåhan)
+	160263	Inarajan Village
+10	Mangilao
+	160265	Adacao
+	160266	Mangilao Village
+09	Merizo (Malesso)
+	160264	Merizo Village
+11	Mongmong-Toto-Maite
+	160267	Mongmong-Toto-Maite Village
+13	Piti
+	160270	Piti Village
+14	Santa Rita (Sånta Rita-Sumai)
+	160271	Apra Harbor
+	160272	Santa Rita Village
+15	Sinajana
+	160273	Sinajana Village
+16	Talofofo (Talo'fo'fo)
+	160274	Talofofo Village
+17	Tamuning
+	160276	Apotgan
+	160275	Tamuning
+	160277	Tamuning-Tumon-Harmon Village
+07	Umatac (Humåtak)
+18	Yigo
+	160279	Anao
+	160278	Chaguian
+	160280	Yigo Village
+19	Yona
+	160281	Yona Village

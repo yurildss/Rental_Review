@@ -1,0 +1,20 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+02	Eastern
+	154920	Ituʻau
+	154921	Maʻoputasi
+	154924	Saʻole
+	154923	Sua
+	154922	Vaifanua
+03	Manuʻa
+	154928	Faleasao
+	154929	Fitiuta
+	154925	Ofu
+	154926	Olosega
+	154927	Tau
+05	Rose
+04	Swains
+01	Western
+	154916	Lealataua
+	154917	Leasina
+	154918	Tualatai
+	154919	Tualauta

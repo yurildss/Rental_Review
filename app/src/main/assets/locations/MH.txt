@@ -1,0 +1,53 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ALL	Ailinglaplap
+	160070	Ailinglaplap
+ALK	Ailuk
+	160071	Ailuk
+ARN	Arno
+	160072	Arno
+AUR	Aur
+	160073	Aur
+KIL	Bikini & Kili
+	160074	Bikini
+	160081	Kili
+EBO	Ebon
+	160077	Ebon
+ENI	Enewetak & Ujelang
+	160078	Enewetak
+	160092	Ujelang
+JAB	Jabat
+	160079	Jabat
+JAL	Jaluit
+	160080	Jabor
+KWA	Kwajalein
+	160076	Ebeye
+LAE	Lae
+	160082	Lae
+LIB	Lib
+	160083	Lib
+LIK	Likiep
+	160084	Likiep
+MAJ	Majuro
+	160075	Delap-Uliga-Djarrit
+MAL	Maloelap
+	160090	Taroa
+MEJ	Mejit
+	160085	Mejit
+MIL	Mili
+	160086	Mili
+NMK	Namdrik
+	160087	Namdrik
+NMU	Namu
+	160088	Namu
+L	Ralik
+T	Ratak
+RON	Rongelap
+	160089	Rongelap
+UJA	Ujae
+	160091	Ujae
+UTI	Utrik
+	160093	Utrik
+WTH	Wotho
+	160094	Wotho
+WTJ	Wotje
+	160095	Wotje

@@ -1,0 +1,4476 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ABR	Abra
+	81264	Angad
+	81534	Bangued
+	81770	Boliney
+	81824	Bucay
+	144788	Bucloc
+	82007	Calaba
+	82335	Daguioman
+	82370	Danglas
+	145214	La Paz
+	144816	Lacub
+	82973	Lagangilang
+	82976	Lagayan
+	144821	Langiden
+	144823	Licuan
+	83102	Licuan
+	83191	Luba
+	144830	Malibcong
+	83482	Manabo
+	84079	Peñarrubia
+	144841	Pidigan
+	144852	Sal-Lapadan
+	144853	San Isidro
+	146071	San Quintin
+	144856	San Ramon
+	144866	Tayum
+	144867	Tineg
+	144873	Tubo
+	85302	Villaviciosa
+AGN	Agusan del Norte
+	81153	Agay
+	81280	Anticala
+	81442	Balangbalang
+	81521	Bancasi
+	81533	Bangonay
+	81592	Basag
+	144396	Buenavista
+	81925	Butuan
+	81937	Cabadbaran
+	82060	Caloc-an
+	82264	Comagascas
+	82316	Culit
+	82410	Del Pilar
+	145182	Dinapigui
+	145183	Divilican
+	82628	Guinabsan
+	82778	Jabonga
+	82784	Jagupit
+	82904	Kinabhangan
+	82918	Kitcharao
+	82955	La Union
+	144446	Las Nieves
+	144449	Libertad
+	83183	Los Angeles
+	83492	Manapa
+	83612	Matabao
+	83783	Nasipit
+	84280	Punta
+	145299	San Pablo
+	84634	Sanghan
+	144497	Santa Ana
+	144503	Santiago
+	84940	Tagcatong
+	85188	Tubay
+	85226	Tungao
+AGS	Agusan del Sur
+	81415	Bah-Bah
+	81591	Basa
+	145387	Batasan Bata
+	81668	Bayugan
+	81734	Binucayan
+	81892	Bunawan
+	82224	Causwagan
+	145456	City of San Jose del Monte
+	145459	Concepcion
+	82308	Cuevas
+	145474	Dinalongan
+	82612	Guadalupe
+	144441	La Paz
+	83034	Lapinigan
+	83184	Los Arcos
+	83649	Maygatasan
+	84043	Patin-ay
+	84178	Prosperidad
+	84421	Salvacion
+	144488	San Francisco
+	145045	San Luis
+	84674	Santa Josefa
+	144499	Santa Maria
+	145723	Santa Monica
+	84768	Sibagat
+	84820	Sinubong
+	144514	Talacogon
+	84961	Talacogon
+	144521	Trento
+	85178	Trento
+	85282	Veruela
+	145783	Vizal San Pablo
+AKL	Aklan
+	81232	Altavas
+	81245	Ambulong
+	81301	Aquino
+	81306	Aranas Sur
+	81310	Arcangel
+	81430	Balabag
+	81462	Balete
+	81522	Banga
+	81613	Batan
+	81807	Brgy. Bachaw Norte Kalibo
+	81808	Brgy. Bulwang Numancia
+	81809	Brgy. Mabilo New Washington
+	81810	Brgy. Nalook kalibo
+	81811	Brgy. New Buswang Kalibo
+	81812	Brgy. Tinigao Kalibo
+	81914	Buruanga
+	82058	Calizo
+	82211	Caticlan
+	82235	Cayanguan
+	82300	Cortez
+	82495	Dungon
+	82537	Feliciano
+	82590	Gibong
+	82637	Guinoaliuan
+	82709	Ibajay
+	154475	Kalibo
+	82850	Kalibo (poblacion)
+	82988	Lalab
+	154476	Lezo
+	83075	Libacao
+	83129	Linabuan
+	83130	Linabuan Sur
+	83245	Lupo
+	83308	Madalag
+	83376	Makato
+	83387	Malabonot
+	83415	Malay
+	83434	Malinao
+	83452	Maloco
+	83522	Manika
+	83530	Manoc-Manoc
+	83546	Manup
+	83710	Morales
+	83736	Nabas
+	83758	Naili
+	83760	Naisud
+	83813	New Washington
+	83831	Numancia
+	83839	Ochanado
+	83854	Ondoy
+	83954	Panayacan
+	84148	Polo
+	85004	Tambac
+	85035	Tangalan
+	85207	Tugas
+	85255	Unidos
+	85318	Yapak
+ALB	Albay
+	81125	Aanislag
+	81287	Anuling
+	81299	Apud
+	81352	Bacacay
+	81411	Bagumbayan
+	81432	Balading
+	81468	Baligang
+	81473	Balinad
+	81495	Balogo
+	81513	Banag
+	81532	Bangkirohan
+	81569	Barayong
+	81576	Bariw
+	81597	Bascaron
+	81604	Basicao Coastal
+	81614	Batana
+	81694	Bigaa
+	81721	Binitayan
+	81725	Binodegahan
+	81787	Bonga
+	81819	Buang
+	81837	Buga
+	81902	Burabod
+	81930	Buyo
+	81975	Cabognon
+	81998	Cagmanaba
+	82079	Camalig
+	82304	Cotmon
+	82382	Daraga
+	82528	Estancia
+	82638	Guinobatan
+	82682	Herrera
+	82764	Iraya
+	82811	Joroan
+	82815	Jovellar
+	82961	Labnig
+	82968	Lacag
+	83018	Lanigay
+	83061	Legaspi
+	83093	Libog
+	83094	Libon
+	83104	Ligao
+	83296	Macabugos
+	83354	Mahaba
+	83385	Malabog
+	83427	Malidong
+	83431	Malilipot
+	83437	Malinao
+	83507	Manga
+	83526	Manito
+	83547	Maonon
+	83597	Masaraway
+	83606	Maslog
+	83613	Matacon
+	83640	Mauraro
+	83674	Miliroc
+	83720	Muladbucad
+	83732	Naagas
+	83877	Padang
+	83999	Pantao
+	84060	Pawa
+	84119	Pio Duran
+	84143	Polangui
+	84160	Ponso
+	84330	Rapu-Rapu
+	84390	Sagpon
+	84392	Sagrada Familia
+	84419	Salvacion
+	84436	San Agustin
+	84442	San Andres
+	84446	San Antonio
+	84595	San Rafael
+	84607	San Roque
+	84860	Sugcad
+	84891	Tabaco
+	84930	Tagas
+	84946	Tagoytoy
+	85126	Tinago
+	85130	Tinampo
+	85149	Tiwi
+	85295	Villahermosa
+ANT	Antique
+	81129	Abiera
+	81273	Anini-y
+	81331	Aurelliana
+	81354	Bacalan
+	81570	Barbaza
+	81677	Belison
+	81739	Bitadtun
+	81844	Bugasong
+	82074	Caluya
+	82220	Catungan
+	82312	Culasi
+	82503	Egaña
+	82649	Guisijan
+	82677	Hamtic
+	82713	Idio
+	82797	Jarigue
+	83332	Magdalena
+	83388	Malabor
+	83962	Pandan
+	84047	Patnongon
+	84052	Patria
+	84080	Piape I
+	84583	San Pedro
+	84601	San Remigio
+	84756	Sebaste
+	84757	Semirara
+	84770	Sibalom
+	85095	Tibiao
+	85138	Tinogboc
+	85151	Tobias Fornier
+	85257	Union
+	85275	Valderrama
+APA	Apayao
+	144793	Calanasan
+	144795	Conner
+	144801	Flora
+	144810	Kabugao
+	144829	Luna
+	144845	Pudtol
+	144857	Santa Marcela
+AUR	Aurora
+	145371	Baler
+	81974	Cabog
+	82192	Casiguran
+	145472	Dilasag
+	154486	Dinalungan
+	145476	Dingalan
+	145477	Dipaculao
+	145556	Maria Aurora
+	144280	San Luis
+	84863	Suklayin
+	85251	Umiray
+14	Autonomous Region in Muslim Mindanao
+	81449	Balas
+	81542	Bankaw
+	81631	Bato Bato
+	81657	Bayanga
+	81790	Bongued
+	81818	Buan
+	81826	Budta
+	81876	Buliok
+	81879	Bulit
+	82302	Cotabato
+	82329	Dado
+	82358	Damatulan
+	82436	Dinaig
+	82439	Dinganen
+	82825	Kabasalan
+	82847	Kalbugan
+	83121	Limbo
+	83150	Litayan
+	83190	Lu-uk
+	83252	Luuk Datan
+	83324	Maganoy
+	83802	New Batu Batu
+	83892	Pagatin
+	83946	Panadtaban
+	83963	Pandan Niog
+	84146	Polloc
+	84322	Ramain
+	84901	Tablas
+	84928	Taganak
+	84978	Talipaw
+	85168	Tongouson
+BAS	Basilan
+	154487	Akbar
+	154488	Al-Barka
+	144631	Balas
+	81675	Begang
+	83003	City of Lamitan
+	82262	Colonia
+	82643	Guiong
+	154489	Hadji Mohammad Ajul
+	154490	Hadji Muhtamad
+	144530	Isabela
+	144599	Lantawan
+	144584	Maluso
+	83463	Maluso
+	84654	Santa Clara
+	84758	Semut
+	144732	Sumisip
+	144734	Tablas
+	154492	Tabuan-Lasa
+	84954	Tairan Camp
+	144750	Tipo-Tipo
+	144754	Tuburan
+	154493	Ungkaya Pukan
+BAN	Bataan
+	81135	Abucay
+	81385	Bagac
+	81498	Balsic
+	81506	Balut
+	81517	Banawang
+	81964	Cabcaben
+	82076	Camachile
+	81441	City of Balanga
+	82437	Dinalupihan
+	82680	Hermosa
+	82687	Hilotongan
+	83118	Limay
+	83269	Mabayo
+	83586	Mariveles
+	83849	Okiot
+	83857	Orani
+	83859	Orion
+	84367	Sabang
+	84755	Saysain
+BTN	Batanes
+	81598	Basco
+	82774	Itbayat
+	82776	Ivana
+	83359	Mahatao
+	84375	Sabtang
+	85274	Uyugan
+BTG	Batangas
+	81151	Aga
+	81162	Agoncillo
+	81221	Alitagtag
+	81237	Alupay
+	81244	Ambulong
+	81340	Aya
+	81390	Bagalangit
+	81436	Balagtasin
+	81455	Balayan
+	81459	Balele
+	154494	Balete
+	81467	Balibago
+	81483	Balitoc
+	81514	Banalo
+	81540	Banilad
+	81615	Batangas
+	81640	Bauan
+	81664	Baybayin
+	81702	Bilaran
+	81704	Bilog-Bilog
+	81733	Binubusan
+	81767	Bolboc
+	81775	Bolo
+	81795	Boot
+	81839	Bugaan
+	81862	Bulacnin
+	81896	Bungahan
+	82012	Calaca
+	82027	Calantas
+	82036	Calatagan
+	82067	Calubcub Dos
+	82307	Cuenca
+	82400	Dayapan
+	82674	Haligue
+	82705	Hukay
+	82707	Ibaan
+	82728	Ilihan
+	82751	Inicbulan
+	82793	Janopol
+	82906	Kinalaglagan
+	82984	Laiya
+	83036	Lapolapo
+	83051	Laurel
+	83063	Lemery
+	83073	Lian
+	83082	Libato
+	154495	Lipa
+	83146	Lipa City
+	83147	Lipahan
+	83158	Lobo
+	83204	Lucsuhin
+	83218	Lumbangan
+	83241	Luntal
+	83275	Mabini
+	83297	Macalamcam A
+	83355	Mahabang Parang
+	83382	Malabanan
+	83407	Malaruhatan
+	83465	Malvar
+	83555	Mapulo
+	83611	Mataasnakahoy
+	83615	Matala
+	83623	Mataywanac
+	83628	Matingain
+	83637	Maugat West
+	83718	Mozon
+	83722	Mulauin
+	83784	Nasugbu
+	83883	Padre Garcia
+	83909	Palahanan Uno
+	83972	Pangao
+	83996	Pansol
+	84002	Pantay Na Matanda
+	84068	Payapa
+	84102	Pinagsibaan
+	84138	Poctol
+	84176	Prinza
+	84262	Pulangbato
+	84293	Putol
+	84305	Quilo-quilo
+	154497	Rosario
+	84435	Sampiro
+	84459	San Carlos
+	84465	San Diego
+	154498	San Jose
+	154499	San Juan
+	154500	San Luis
+	84571	San Nicolas
+	84578	San Pascual
+	84590	San Pedro One
+	84653	Santa Clara
+	84698	Santa Rita Aplaya
+	84707	Santa Teresita
+	84727	Santo Niño
+	84731	Santo Tomas
+	84738	Santor
+	84781	Sico Uno
+	84809	Sinala
+	84817	Sinisian
+	84844	Solo
+	84888	Taal
+	84963	Talaga
+	84965	Talahib Payap
+	84966	Talahiban I
+	84967	Talaibon
+	84984	Talisay
+	85028	Tanauan
+	85074	Taysan
+	85136	Tingloy
+	85144	Tipaz
+	85169	Toong
+	85176	Tranca
+	85220	Tumalim
+	85236	Tuy
+	85314	Wawa
+BEN	Benguet
+	81243	Ambuclao
+	81248	Amlimay
+	81250	Ampusungan
+	144768	Atok
+	81327	Atok
+	81375	Baculongan
+	81409	Baguio
+	81426	Bakun
+	81529	Bangao
+	144780	Bayabas
+	81764	Bokod
+	81851	Buguias
+	81864	Bulalacao
+	82349	Dalipey
+	82355	Dalupirip
+	82557	Gambang
+	82775	Itogon
+	144809	Kabayan
+	82867	Kapangan
+	82897	Kibungan
+	82953	La Trinidad
+	83156	Loacan
+	83528	Mankayan
+	83771	Nangalisan
+	83791	Natubleng
+	84372	Sablan
+	144848	Sablan
+	84641	Santa Ana
+	84918	Tacadang
+	85170	Topdac
+	144871	Tuba
+	85191	Tublay
+	85205	Tuding
+05	Bicol
+BIL	Biliran
+	81228	Almeria
+	81437	Balagui
+	81703	Biliran
+	81894	Bunga
+	81977	Cabucgayan
+	82001	Caibiran
+	82155	Caraycaray
+	82309	Culaba
+	154501	Kawayan
+	83585	Maripipi
+	83793	Naval
+	85201	Tucdao
+BOH	Bohol
+	81126	Abaca
+	81136	Abucayan
+	81169	Aguining
+	81193	Alburquerque
+	144114	Anibongan
+	81279	Antequera
+	144117	Babag
+	81358	Baclayon
+	81386	Bagacay
+	81471	Balilihan
+	144122	Balutakay
+	81681	Biabas
+	81690	Bien Unido
+	81697	Biking
+	81701	Bilar
+	81763	Bohol
+	81794	Bood
+	81849	Bugsoc
+	144141	Bukid
+	81981	Cabul-an
+	82031	Calape
+	82057	Calituban
+	82082	Camambugan
+	82106	Candabong
+	82111	Candijay
+	82115	Canhaway
+	82117	Canjulao
+	82119	Canmaya Diot
+	82213	Catigbian
+	82221	Catungawan Sur
+	144156	Cogon
+	82258	Cogtong
+	82293	Corella
+	82334	Dagohoy
+	82394	Dauis
+	82403	De la Paz
+	144166	Del Pilar
+	82432	Dimiao
+	82449	Doljo
+	82469	Duero
+	82525	Estaca
+	144172	Gabi
+	82570	Garcia Hernandez
+	82587	Giawang
+	82633	Guindulman
+	82697	Hinlayagan Ilaud
+	82740	Inabanga
+	82782	Jagna
+	82791	Jandayan Norte
+	82803	Jetafe
+	82942	La Hacienda
+	144199	La Union
+	83108	Lila
+	83157	Loay
+	83159	Loboc
+	83165	Lombog
+	83175	Loon
+	144212	Luna
+	83280	Mabini
+	144218	Mabuhay
+	144228	Mahayag
+	144231	Malinao
+	83578	Maribojoc
+	83645	Mayana
+	83756	Nahawan
+	144254	New Baclayon
+	144256	New Bohol
+	83826	Nueva Fuerza
+	83828	Nueva Vida Sur
+	144263	Pag-asa
+	83955	Panaytayon
+	83979	Panglao
+	84108	Pinayagan Norte
+	84388	Sagbayan
+	144277	San Antonio
+	144278	San Ignacio
+	84502	San Isidro
+	144279	San Isidro
+	144282	San Miguel
+	144283	San Pedro
+	144284	San Rafael
+	84606	San Roque
+	144290	Santo Niño
+	84761	Sevilla
+	84783	Sierra Bullones
+	84788	Sikatuna
+	84846	Songculan
+	84892	Tabalong
+	84935	Tagbilaran City
+	144307	Tagum
+	84952	Tagum Norte
+	84974	Talibon
+	144310	Talisay
+	144313	Tambo
+	85037	Tangnan
+	85066	Tawala
+	85096	Tibigan
+	85146	Tipolo
+	85174	Totolan
+	85179	Trinidad
+	85241	Ubay
+	85279	Valle Hermoso
+	144332	Wines
+BUK	Bukidnon
+	81148	Adtugan
+	81160	Aglayan
+	81182	Alae
+	81189	Alanib
+	81469	Balila
+	81526	Bangahan
+	81558	Bantuanon
+	81593	Basak
+	81845	Bugcaon
+	81916	Busdi
+	81948	Cabangahan
+	81950	Cabanglasan
+	82011	Calabugao
+	82104	Canayan
+	82193	Casisang
+	82301	Cosina
+	82338	Dagumba-an
+	82351	Dalirig
+	82352	Dalorong
+	82356	Dalwangan
+	82361	Damilag
+	82365	Damulog
+	82367	Dancagan
+	82451	Dologon
+	82458	Don Carlos
+	82484	Dumalaguing
+	82671	Halapitan
+	82734	Imbatug
+	82737	Impalutao
+	82747	Indulang
+	82830	Kabulohan
+	82834	Kadingilan
+	82852	Kalilangan
+	82856	Kalugmanan
+	82893	Kibangay
+	82894	Kibawe
+	82898	Kibureau
+	82902	Kimanuit
+	82914	Kisolon
+	82916	Kitaotao
+	82919	Kitobo
+	143974	Kulaman
+	82940	La Fortuna
+	82952	La Roxas
+	82982	Laguitas
+	83024	Lantapan
+	143988	Liberty
+	83095	Libona
+	83096	Liboran
+	83128	Linabo
+	83138	Lingating
+	83141	Lingion
+	83151	Little Baguio
+	83222	Lumbayao
+	83247	Lurugan
+	83336	Maglamin
+	83366	Mailag
+	83418	Malaybalay
+	83459	Maluko
+	83473	Mambatangan
+	83485	Managok
+	83532	Manolo Fortich
+	144030	Manuel Roxas
+	83561	Maramag
+	83668	Miaray
+	83785	Natalungan
+	144040	New Iloilo
+	83731	NIA Valencia
+	84157	Pongol
+	84162	Pontian
+	144072	Rotunda
+	84402	Salawagan
+	84409	Salimbalan
+	84430	Sampagar
+	84619	San Vicente
+	84635	Sankanan
+	84790	Silae
+	84877	Sumilao
+	84879	Sumpong
+	84968	Talakag
+	144101	Teresita
+	85098	Ticala-an
+BUL	Bulacan
+	81175	Akle
+	145350	Angat
+	81398	Bagong Barrio
+	145365	Balagtas
+	81452	Balasing
+	145375	Baliuag
+	81758	Bocaue
+	81861	Bulacan
+	81874	Bulihan
+	81885	Bulualto
+	81920	Bustos
+	82072	Calumpang
+	82073	Calumpit
+	82088	Camias
+	144414	City of Cabadbaran
+	83454	City of Malolos
+	83664	City of Meycauayan
+	82315	Culianin
+	82364	Dampol
+	145473	Diliman Primero
+	82467	Doña Remedios Trinidad
+	82620	Guiguinto
+	82662	Guyong
+	82995	Lambakin
+	83101	Liciada
+	83163	Loma de Gato
+	83351	Maguinao
+	83496	Manatal
+	83583	Marilao
+	83593	Masalipit
+	145566	Meycauayan
+	83819	Niugan
+	83822	Norzagaray
+	83835	Obando
+	83965	Pandi
+	84004	Pantubig
+	84009	Paombong
+	84104	Pinambaran
+	84263	Pulilan
+	84265	Pulo
+	84266	Pulong Gubat
+	84267	Pulong Sampalok
+	144492	San Isidro
+	84523	San Jose del Monte
+	84564	San Miguel
+	145695	San Rafael
+	145699	San Roque
+	145719	Santa Maria
+	84774	Sibul
+	84872	Sulucan
+	85061	Tartaro
+	85264	Upig
+CAG	Cagayan
+	81137	Abulug
+	145099	Accusilian
+	81149	Afusing Centro
+	81158	Aggugaddah
+	81178	Alabug
+	81190	Alannay
+	81222	Allacapan
+	81252	Amulung
+	81292	Aparri
+	81329	Atulayan
+	81338	Awallan
+	145121	Baggao
+	81406	Bagu
+	81489	Ballesteros
+	81634	Battung
+	144643	Bayanga
+	81709	Binalan
+	81740	Bitag Grande
+	81850	Buguey
+	81953	Cabaritan East
+	81970	Cabiraoan
+	82025	Calantac
+	82028	Calaoagan
+	145159	Calayan
+	82061	Calog Norte
+	82077	Camalaniugan
+	82138	Capissayan Sur
+	82162	Carig
+	82188	Casambalangan
+	82207	Catayauan
+	82345	Dalaoig
+	82389	Dassun
+	144689	Dinaig
+	82446	Divisoria
+	82448	Dodan
+	82508	Enrile
+	82529	Estefania
+	82551	Gadu
+	82558	Gammad
+	82573	Gattaran
+	82607	Gonzaga
+	82619	Guiddam
+	82722	Iguig
+	82760	Iraga
+	144532	Kabasalan
+	145215	Lal-lo
+	82992	Lallayug
+	83020	Lanna
+	83032	Lapi
+	83043	Larion Alto
+	83046	Lasam
+	144570	Lumba-a-Bayabao
+	83291	Mabuttal East
+	83311	Maddarulug Norte
+	83317	Magalalag
+	83350	Maguilling
+	83509	Manga
+	83642	Maxingal
+	83724	Mungo
+	144602	Municipality of Tongkil
+	83735	Nabannagan West
+	83768	Namuac
+	83790	Nattapian
+	83879	Paddaya
+	83908	Palagao Norte
+	144625	Panadtaban
+	84054	Pattao
+	145266	Peñablanca
+	84077	Peñablanca
+	84082	Piat
+	84303	Quibal
+	145277	Rizal
+	145301	San Vicente
+	145302	Sanchez Mira
+	145304	Santa Ana
+	145305	Santa Cruz
+	84695	Santa Praxedes
+	145313	Santo Niño
+	84840	Solana
+	144729	Sultan Sumagka
+	84949	Taguing
+	85049	Tapel
+	145327	Tuao
+	85212	Tuguegarao
+	85231	Tupang
+	85243	Ugac Sur
+02	Cagayan Valley
+	81143	Accusilian
+	81982	Cabulay
+	83281	Mabini
+	83325	Magapit
+	83326	Magapit Aguiguican
+	84098	Pilig
+	84326	Ramos West
+	84810	Sinamar
+	85180	Tuao
+40	Calabarzon
+CAN	Camarines Norte
+	81191	Alayao
+	81543	Banocboc
+	81601	Basiad
+	81608	Basud
+	81632	Batobalane
+	82008	Calabaca
+	82033	Calasgasan
+	82135	Capalonga
+	82331	Daet
+	82336	Daguit
+	82472	Dugongan
+	82629	Guinacotan
+	82655	Gumaus
+	82736	Imelda
+	82812	Jose Pañganiban
+	82962	Labo
+	83041	Larap
+	83207	Lugui
+	83211	Luklukan
+	83411	Malasugui
+	83412	Malatap
+	83480	Mampurog
+	83659	Mercedes
+	83910	Palali
+	83936	Pambuhan
+	84012	Paracale
+	84371	Sabang Indan
+	84623	San Vicente
+	84664	Santa Elena
+	84701	Santa Rosa Sur
+	84980	Talisay
+	84997	Talubatib
+	85107	Tigbinan
+	85211	Tugos
+	85216	Tulay na Lupa
+	85304	Vinzons
+CAS	Camarines Sur
+	81164	Agos
+	81171	Agupit
+	81290	Apad
+	81341	Ayugan
+	81345	Baao
+	81416	Bahay
+	81448	Balaogan
+	81453	Balatan
+	81486	Baliuag Nuevo
+	81560	Bao
+	81625	Bato
+	81672	Beberon
+	81714	Binanwanaan
+	81776	Bolo
+	81782	Bombon
+	81854	Buhi
+	81859	Bula
+	81887	Buluang
+	81903	Buracan
+	81985	Cabusao
+	81990	Cadlan
+	82009	Calabanga
+	82080	Camaligan
+	82100	Canaman
+	82141	Capucnasan
+	82150	Caramoan
+	82153	Caranan
+	82156	Caraycayon
+	82198	Castillo
+	82200	Catabangan
+	82223	Causip
+	82310	Culacling
+	82321	Curry
+	82354	Dalupaon
+	82406	Del Gallego
+	82412	Del Rosario
+	82471	Dugcal
+	82535	Fabrica
+	82553	Gainza
+	82556	Gambalidio
+	82569	Garchitorena
+	82572	Gatbo
+	82589	Gibgos
+	82604	Goa
+	82623	Guijalo
+	82688	Himaao
+	82703	Hobo
+	82742	Inapatan
+	82765	Iriga City
+	82854	Kaliliog
+	82907	Kinalansan
+	82979	Lagonoy
+	83092	Libmanan
+	83097	Liboro
+	83188	Lourdes
+	83194	Lubigan
+	83243	Lupi
+	83244	Lupi Viejo
+	83254	Maagnas
+	83327	Magarao
+	83414	Malawag
+	83476	Mambulo
+	83533	Manquiring
+	83589	Marupit
+	83608	Masoli
+	83672	Milaor
+	83676	Minalabac
+	83737	Nabua
+	83740	Naga
+	83788	Nato
+	83837	Ocampo
+	83842	Odicon
+	83920	Palestina
+	83930	Palsong
+	83939	Pamplona
+	84011	Parabcan
+	84026	Pasacao
+	84057	Paulba
+	84063	Pawili
+	84097	Pili
+	84112	Pinit
+	154481	Presentacion
+	84317	Quitang
+	84320	Ragay
+	84389	Sagnay
+	84391	Sagrada
+	84398	Sagurong
+	84412	Salingogan
+	84414	Salogon
+	84478	San Fernando
+	84517	San Jose
+	84537	San Lucas
+	84599	San Ramon
+	84676	Santa Justina
+	84706	Santa Teresita
+	84720	Santo Domingo
+	84822	Sinuknipan
+	84826	Sipocot
+	84830	Siruma
+	85010	Tambo
+	85054	Tara
+	85057	Tariric
+	85102	Tigaon
+	85127	Tinalmud
+	85128	Tinambac
+	85133	Tinawagan
+CAM	Camiguin
+	81785	Bonbon
+	82206	Catarman
+	82635	Guinisiliban
+	154502	Guinsiliban
+	83363	Mahinog
+	83472	Mambajao
+	84386	Sagay
+	85233	Tupsan
+	85322	Yumbing
+CAP	Capiz
+	81150	Ag-ambulong
+	81322	Asturga
+	81421	Bailan
+	81602	Basiao
+	81700	Bilao
+	81713	Binantocan
+	81777	Bolo
+	81898	Bungsuan
+	81911	Burias
+	82133	Capaga
+	82194	Cassanayan
+	82256	Cogon
+	82306	Cuartero
+	82326	Da-an Sur
+	82360	Damayan
+	82373	Dao
+	82379	Dapdapan
+	82475	Dulangan
+	82483	Dumalag
+	82491	Dumarao
+	82497	Duran
+	82588	Gibato
+	82702	Hipona
+	82754	Intampilan
+	82777	Ivisan
+	82781	Jaena
+	82788	Jamindan
+	82970	Lacaron
+	83021	Lanot
+	83168	Lono
+	83169	Lonoy
+	83203	Lucero
+	83262	Maayon
+	83451	Malocloc
+	83478	Mambusao
+	83518	Mangoso
+	83527	Manjoy
+	83609	Masonogan
+	83667	Mianay
+	83953	Panay
+	83991	Panitan
+	84024	Parion
+	84059	Pawa
+	154503	Pilar
+	84161	Pontevedra
+	84173	President Roxas
+	84363	Roxas City
+	84642	Santa Angel
+	84745	Sapian
+	84769	Sibaguan
+	84786	Sigma
+	84913	Tabuc Pontevedra
+	84992	Talon
+	85047	Tapas
+	85123	Timpas
+13	Caraga
+	82126	Cantapoy
+	82405	Del Carmen Surigao del Norte
+	82434	Dinagat Islands
+	83164	Lombocan
+	84882	Surigao
+	84975	Taligaman
+CAT	Catanduanes
+	81391	Bagamanoc
+	81566	Baras
+	154505	Bato
+	81963	Cabcab
+	82151	Caramoran
+	82592	Gigmoto
+	83489	Manamrag
+	83960	Pandan
+	154506	Pandan
+	83970	Panganiban
+	82062	San Andres
+	84443	San Andres
+	154507	San Miguel
+	85192	Tubli
+	85288	Viga
+	85305	Virac
+CAV	Cavite
+	81205	Alfonso
+	81208	Aliang
+	81239	Amadeo
+	81288	Anuling
+	81370	Bacoor
+	81482	Balite Segundo
+	81512	Banaba
+	81618	Batas
+	81691	Biga
+	81741	Bitangan
+	81875	Bulihan
+	82175	Carmona
+	82227	Cavite City
+	82387	Dasmariñas
+	82575	General Emilio Aguinaldo
+	154483	General Mariano Alvarez
+	82584	General Trias
+	82661	Guyam Malaki
+	82672	Halayhay
+	82738	Imus
+	82746	Indang
+	82800	Javalera
+	82863	Kanluran
+	82889	Kawit
+	82890	Kaytitinga
+	83212	Luksuhin
+	83225	Lumil
+	83322	Magallanes
+	83353	Maguyam
+	83380	Malabag
+	83395	Malainen Luma
+	83512	Mangas
+	83516	Manggahan
+	83560	Maragondon
+	83614	Matagbak
+	83658	Mendez
+	83757	Naic
+	83824	Noveleta
+	83913	Palangue
+	84003	Pantijan No 2
+	84014	Paradahan
+	84033	Pasong Kawayan Primero
+	84055	Patuto
+	84290	Puting Kahoy
+	84357	Rosario
+	84369	Sabang
+	84792	Silang
+	84932	Tagaytay
+	85044	Tanza
+	85083	Taywanak Ilaya
+	85091	Ternate
+	154485	Trece Martires
+	85215	Tulay
+CEB	Cebu
+	81146	Adlaon
+	81166	Agsungot
+	81197	Alcantara
+	81198	Alcoy
+	81201	Alegria
+	81229	Aloguinsan
+	81231	Alpaco
+	81275	Anonang
+	81293	Apas
+	81312	Argao
+	81323	Asturias
+	81328	Atop-atop
+	81357	Bachauan
+	81381	Badian
+	81394	Bagay
+	81422	Bairan
+	81439	Balamban
+	81536	Banhigan
+	81553	Bantayan
+	81574	Barili
+	81599	Basdiot
+	81622	Bateria
+	81643	Baud
+	81644	Baugo
+	81673	Becerril
+	81685	Biasong
+	81723	Binlod
+	81745	Biton
+	81746	Bitoon
+	81761	Bogo
+	81774	Boljoon
+	81784	Bonbon
+	81796	Borbon
+	81803	Botigues
+	81815	Buagsong
+	81820	Buanoy
+	81842	Bugas
+	81869	Bulasa
+	81941	Cabalawan
+	82048	Calero
+	82051	Calidñgan
+	82069	Calumboyan
+	82085	Cambanay
+	82096	Campusong
+	82099	Can-asujan
+	82124	Cansuje
+	82125	Cantao-an
+	82157	Carcar
+	82166	Carmelo
+	82170	Carmen
+	82189	Casay
+	82215	Catmon
+	82216	Catmondaan
+	82233	Cayang
+	82238	Cebu City
+	84981	City of Talisay
+	82253	Cogan
+	82254	Cogon
+	82257	Cogon Cruz
+	82261	Colonia
+	82269	Compostela
+	82281	Consolacion
+	82285	Consuelo
+	82291	Cordova
+	82327	Daanbantayan
+	82343	Dalaguete
+	82362	Damolog
+	82366	Danao
+	82461	Doong
+	82488	Dumanjog
+	154508	Dumanjug
+	82506	El Pardo
+	82518	Esperanza
+	82549	Gabi
+	82595	Ginatilan
+	82610	Guadalupe
+	82618	Guibodangan
+	82632	Guindarohan
+	82651	Guiwanon
+	82666	Hagdan
+	82667	Hagnaya
+	82685	Hilantagaan
+	82691	Himensulan
+	82729	Ilihan
+	82744	Inayagan
+	82779	Jaclupan
+	82789	Jampang
+	82795	Japitan
+	82820	Kabac
+	82832	Kabungahan
+	82865	Kaongkod
+	82883	Kauit
+	82926	Kotkot
+	82927	Kuanos
+	83007	Lanao
+	83009	Lanas
+	83014	Langob
+	83016	Langtad
+	83031	Lapaz
+	83037	Lapu-Lapu City
+	83070	Lepanto
+	83111	Liloan
+	83149	Lipayran
+	83162	Logon
+	83206	Lugo
+	83236	Lunas
+	83250	Lut-od
+	83293	Macaas
+	83314	Madridejos
+	83329	Magay
+	83390	Malabuyoc
+	83422	Malbug
+	83423	Malhiao
+	83441	Malingin
+	83500	Mancilang
+	154509	Mandaue
+	83504	Mandaue City
+	83654	Maño
+	83536	Mantalongon
+	83565	Maravilla
+	83580	Maricaban
+	83590	Masaba
+	83643	Maya
+	83656	Medellin
+	83684	Minglanilla
+	83687	Minolos
+	83691	Moalboal
+	83705	Montaneza
+	154510	Naga
+	83759	Nailong
+	83829	Nugas
+	83836	Obong
+	83838	Ocaña
+	83840	Ocoy
+	83865	Oslob
+	83869	Owak
+	83904	Pajo
+	83949	Panalipan
+	83975	Pangdan
+	83995	Panognawan
+	84039	Patao
+	84070	Paypay
+	84075	Perrelos
+	84093	Pilar
+	84106	Pinamungajan
+	84165	Poro
+	84288	Putat
+	84354	Ronda
+	84365	Saavedra
+	84427	Samboan
+	154512	San Fernando
+	84489	San Francisco
+	84602	San Remigio
+	84627	Sandayong Sur
+	84632	Sangat
+	84667	Santa Fe
+	84671	Santa Filomena
+	84693	Santa Nino
+	154513	Santander
+	84708	Santander Poblacion
+	84771	Sibonga
+	84795	Sillon
+	84799	Simala
+	84837	Sogod
+	84866	Sulangan
+	84903	Tabogon
+	84904	Tabon
+	84908	Tabonok
+	84914	Tabuelan
+	84917	Tabunok
+	84955	Tajao
+	84971	Talangnan
+	85013	Tambongon
+	85036	Tangke
+	85052	Tapilon
+	85053	Tapon
+	85079	Taytayan
+	85080	Tayud
+	85124	Tinaan
+	85134	Tindog
+	85141	Tinubuan
+	85157	Toledo
+	85165	Tominhao
+	85189	Tubigagmanoc
+	85197	Tubod-dugoan
+	154515	Tuburan
+	85203	Tudela
+	85234	Tutay
+	85246	Uling
+	85258	Union
+03	Central Luzon
+	81266	Angat
+	81349	Babo-Pangulo
+	81434	Balagtas
+	81485	Baliuag
+	81621	Batasan Bata
+	81692	Biga
+	81699	Bilad
+	81747	Bituñgol
+	81755	Bobon Second
+	81893	Bundoc
+	82232	Cawayan Bugtong
+	82267	Communal
+	82427	Diliman Primero
+	82526	Estacion
+	82617	Gueset
+	83264	Mababanaba
+	83279	Mabini
+	83520	Manibaug Pasig
+	83531	Manogpi
+	83934	Pamatawan
+	84010	Papaya
+	84440	San Alejandro
+	84476	San Felipe Old
+	84626	San Vincente
+	84704	Santa Teresa First
+	84717	Santo Cristo
+	84970	Talang
+	85310	Vizal San Pablo
+07	Central Visayas
+15	Cordillera Administrative
+	81294	Apayao
+	81924	Butigui
+	82639	Guinsadan
+	82855	Kalinga
+	83055	Laya
+	83717	Mountain
+	84084	Pidigan
+	84600	San Ramon
+	84889	Tabaan
+	84994	Taloy
+	85082	Tayum
+NCO	Cotabato
+	144333	Alamada
+	154519	Aleosan
+	81242	Amas
+	154520	Antipas
+	154521	Arakan
+	81403	Bagontapay
+	81407	Baguer
+	81493	Balogo
+	81516	Banawa
+	144343	Banisilan
+	81582	Barongis
+	144347	Batasan
+	81639	Bau
+	81682	Bialong
+	81871	Bulatukan
+	144916	Carmen
+	143966	City of Kidapawan
+	82468	Dualing
+	143954	Kabacan
+	82838	Kalaisan
+	82913	Kisante
+	143990	Libungan
+	83110	Liliongan
+	144003	M'Lang
+	144009	Magpet
+	144014	Makilala
+	83399	Malamote
+	83408	Malasila
+	83435	Malinao
+	83449	Malitubog
+	83541	Manuangan
+	144031	Marbel
+	144033	Matalam
+	144035	Midsayap
+	83804	New Cebu
+	83872	Paatan
+	83891	Pagangan
+	84044	Patindeguen
+	144059	Pigcawayan
+	144061	Pikit
+	154530	President Roxas
+	84278	Punolu
+	84396	Saguing
+	84416	Salunayan
+	85160	Tomado
+	144106	Tulunan
+	85266	Upper San Mateo
+11	Davao
+	81261	Andili
+	81262	Andop
+	81438	Balagunan
+	81563	Baracatan
+	81603	Basiawan
+	81623	Batiano
+	81684	Biao
+	81716	Bincoñgan
+	81961	Cabayangan
+	81969	Cabinuangan
+	82086	Cambanugoy
+	82270	Compostela Valley
+	82493	Dumlan
+	82547	Gabi
+	82606	Goma
+	82684	Hiju Maco
+	82720	Ignit
+	82866	Kapalong
+	83125	Limot
+	83133	Linao
+	83143	Linoan
+	83287	Mabuhay
+	83315	Maduao
+	83349	Magugpo Poblacion
+	83436	Malinao
+	83523	Manikling
+	83808	New Leyte
+	83812	New Visayas
+	83985	Panikian
+	84441	San Alfonso
+	84749	Sarangani
+	84803	Simod
+	84883	Surup
+	84887	Suz-on
+	84956	Takub
+	84964	Talagutong
+	85067	Tawan tawan
+	85094	Tibanbang
+	85163	Tombongon
+	85217	Tuli
+COM	Davao de Oro
+	81347	Babag
+	81549	Bantacan
+	81665	Baylo
+	81895	Bungabon
+	154516	Compostela
+	82305	Cuambog
+	82851	Kaligutan
+	154517	Laak
+	83277	Mabini
+	144981	Mabini
+	144219	Maco
+	83338	Magnaga
+	83495	Manat
+	145046	Maragusan
+	83626	Matiao
+	144246	Mawab
+	144249	Monkayo
+	144250	Montevista
+	144251	Nabunturan
+	144255	New Bataan
+	83811	New Sibonga
+	83964	Pandasan
+	144270	Pantukan
+	84028	Pasian
+	144286	San Vicente
+	84941	Tagdanua
+	84943	Tagnanan
+	85050	Tapia
+	85093	Tibagon
+DAV	Davao del Norte
+	81203	Alejal
+	81271	Anibongan
+	144116	Asuncion
+	81330	Aumbay
+	154532	Braulio E. Dujali
+	81825	Buclad
+	82097	Camudmud
+	144151	Carmen
+	154533	Carmen
+	82255	Cogon
+	144157	Concepcion
+	82294	Corocotan
+	82411	Del Pilar
+	144171	Esperanza
+	82550	Gabuyan
+	82657	Gupitan
+	144955	Kapalong
+	144192	Katipunan
+	82908	Kinamayan
+	144197	La Libertad
+	144198	La Paz
+	83098	Libuganon
+	83116	Limao
+	83119	Limbaan
+	83239	Lungaog
+	83328	Magatos
+	83471	Mambago
+	83487	Manaloal
+	83775	Nanyo
+	83803	New Bohol
+	144257	New Corella
+	83886	Pag-asa
+	83894	Pagsabangan
+	83926	Palma Gil
+	144266	Panabo
+	144274	Samal
+	84434	Sampao
+	154534	San Isidro
+	154535	Santo Tomas
+	145072	Tagum
+	154536	Talaingod
+	84991	Talomo
+	85011	Tambo
+	144327	Tubod
+	85206	Tuganay
+DAS	Davao del Sur
+	81321	Astorga
+	81507	Balutakay
+	144124	Bansalan
+	82296	Coronon
+	82328	Dacudao
+	82396	Davao
+	144932	Digos
+	82450	Dolo
+	82621	Guihing Proper
+	82654	Gumalang
+	144944	Hagonoy
+	82743	Inawayan
+	144958	Kiblawan
+	82972	Lacson
+	83047	Lasang
+	144224	Magsaysay
+	144989	Magsaysay
+	83393	Malagos
+	144995	Malalag
+	83484	Managa
+	145006	Matanao
+	83632	Matti
+	83801	New Baclayon
+	145027	Padada
+	145052	Santa Cruz
+	144287	Santa Cruz
+	84811	Sinawilan
+	84812	Sinayawan
+	84829	Sirib
+	145066	Sulop
+	84926	Tagakpan
+	85003	Tamayong
+	85027	Tamugan
+	85184	Tuban
+	85245	Ula
+	85315	Wañgan
+	85316	Wines
+DVO	Davao Occidental
+	81445	Balangonan
+	144893	Basiawan
+	144898	Biao
+	81768	Bolila
+	81852	Buhangin
+	81858	Bukid
+	81927	Butulan
+	81984	Caburan
+	144926	Culaman
+	82311	Culaman
+	144934	Don Marcelino
+	144184	Jose Abad Santos
+	82846	Kalbay
+	82848	Kalian
+	82909	Kinangan
+	82969	Lacaron
+	82983	Lais
+	83038	Lapuan
+	144983	Mabuhay
+	83445	Malita
+	144997	Malita
+	83517	Mangili
+	83830	Nuing
+	83977	Pangian
+	84277	Pung-Pang
+	145042	San Antonio
+	145044	San Isidro
+	145048	San Pedro
+	145053	Santa Maria
+	145055	Santo Niño
+	145058	Sarangani
+	84858	Sugal
+	145074	Talagutong
+	85040	Tanlad
+	85182	Tubalan
+DAO	Davao Oriental
+	81374	Baculin
+	144884	Baganga
+	144888	Banaybanay
+	81561	Baon
+	81633	Batobato
+	81743	Bitaogan
+	144903	Boston
+	144915	Caraga
+	144917	Cateel
+	82395	Davan
+	84784	Governor Generoso
+	82724	Ilangay
+	82814	Jovellar
+	82905	Kinablangan
+	82954	La Union
+	83210	Lukatan
+	144979	Lupon
+	83253	Luzon
+	83335	Magdug
+	83357	Mahanob
+	145002	Manay
+	145008	Mati
+	83651	Mayo
+	83772	Nangan
+	84156	Pondaguitan
+	84496	San Ignacio
+	154537	San Isidro
+	85015	Tamisan
+	145083	Tarragona
+	85078	Taytayan
+	85097	Tiblawan
+DIN	Dinagat Islands
+	144388	Basilisa
+	144403	Cagdianao
+	144425	Dinagat
+	144451	Libjo
+	144453	Loreto
+	154538	San Jose
+	144522	Tubajon
+EAS	Eastern Samar
+	81236	Alugan
+	81318	Arteche
+	81443	Balangiga
+	81444	Balangkayan
+	81798	Borongan
+	81960	Cabay
+	82098	Can-Avid
+	82377	Dapdap
+	82452	Dolores
+	82579	General MacArthur
+	82597	Giporlos
+	82650	Guiuan
+	82681	Hernani
+	82700	Hipadpad
+	148104	Jipapad
+	82990	Lalauigan
+	154539	Lawaan
+	83155	Llorente
+	83538	Mantang
+	83607	Maslog
+	83648	Maydolong
+	83653	Maypangdan
+	83660	Mercedes
+	83798	Nena
+	83858	Oras
+	84308	Quinapundan
+	84406	Salcedo
+	84467	San Eduardo
+	84533	San Julian
+	84592	San Policarpo
+	84865	Sulangan
+	84868	Sulat
+	84925	Taft
+08	Eastern Visayas
+	148046	Calape
+	148131	Calbayog
+	148078	Cavite
+	148137	Ipil
+	148088	Lubi
+	148009	Pangdan
+	148087	Pinangumhan
+	148092	San Policarpio
+	147993	Siguinon
+	148081	Tibur
+GUI	Guimaras
+	81337	Avila
+	81828	Buenavista
+	81952	Cabano
+	82043	Calaya
+	82277	Concordia
+	82283	Constancia
+	82499	East Valencia
+	82586	Getulio
+	82810	Jordan
+	82951	La Paz
+	83161	Locmayan
+	83712	Morobuan
+	83827	Nueva Valencia
+	83856	Oracon
+	84125	Piña
+	84417	Salvacion
+	146066	San Lorenzo
+	84703	Santa Teresa
+	154540	Sibunag
+IFU	Ifugao
+	154541	Aguinaldo
+	154542	Alfonso Lista
+	154543	Asipulo
+	81408	Baguinge
+	144774	Banaue
+	81759	Bocos
+	82678	Hapao
+	144805	Hingyon
+	144806	Hungduan
+	144812	Kiangan
+	144818	Lagawe
+	144820	Lamut
+	144833	Mayoyao
+	144844	Potia
+	144869	Tinoc
+01	Ilocos
+	82663	Hacienda
+	82730	Ilioilio
+	83425	Malibong East
+	83902	Paitan Este
+	83907	Palacpalac
+	83919	Paldit
+	84397	Sagunto
+	84493	San Gabriel First
+ILN	Ilocos Norte
+	145786	Adams
+	81346	Baay
+	145806	Bacarra
+	145811	Badoc
+	145823	Bangui
+	82524	Banna
+	81580	Barong
+	81698	Bil-Loca
+	145860	Burgos
+	82059	Callaguip
+	145887	Carasi
+	81610	City of Batac
+	145905	Currimao
+	82397	Davila
+	145914	Dingras
+	145921	Dumalneg
+	145944	Laoag
+	83290	Mabusag
+	145982	Marcos
+	83743	Nagbacalan
+	146001	Nueva Era
+	83880	Padong
+	83895	Pagsanahan Norte
+	146006	Pagudpud
+	146014	Paoay
+	146018	Pasuquin
+	146022	Piddig
+	146024	Pinili
+	84304	Quiling
+	154544	San Nicolas
+	146088	Sarrat
+	146092	Solsona
+	84915	Tabug
+	146131	Vintar
+ILS	Ilocos Sur
+	145794	Alilem
+	81223	Allangigan Primero
+	145820	Banayoyo
+	145828	Bantay
+	154545	Burgos
+	81972	Cabittaogan
+	81980	Cabugao
+	82064	Calongbuyan
+	145883	Caoayan
+	82210	Caterman
+	145898	Cervantes
+	145881	City of Candon
+	145902	City of Vigan
+	82266	Comillas Norte
+	82386	Darapidap
+	82541	Fuerte
+	145926	Galimuyod
+	145928	Gregorio del Pilar
+	145948	Lidlidda
+	83240	Lungog
+	83272	Mabilbila Sur
+	145970	Magsingal
+	145986	Nagbukel
+	145995	Narvacan
+	84023	Parioc Segundo
+	84051	Patpata Segundo
+	84255	Pudoc
+	84256	Pudoc North
+	84287	Puro Pinget
+	84309	Quinarayan
+	146038	Quirino
+	154546	Salcedo
+	146053	San Emilio
+	146054	San Esteban
+	146061	San Ildefonso
+	144854	San Juan
+	146073	San Vicente
+	146075	Santa
+	146077	Santa Catalina
+	154547	Santa Cruz
+	146079	Santa Lucia
+	146080	Santa Maria
+	146083	Santiago
+	146084	Santo Domingo
+	146089	Sigay
+	146090	Sinait
+	146097	Sugpon
+	84884	Suso
+	146100	Suyo
+	84900	Tablac
+	146103	Tagudin
+	85020	Tamorong
+	146129	Vigan
+ILI	Iloilo
+	81127	Abaca
+	81128	Abangay
+	81130	Abilay
+	81152	Aganan
+	81159	Aglalana
+	81174	Ajuy
+	81211	Alibunan
+	81219	Alimodian
+	81220	Alimono
+	154548	Anilao
+	81277	Anoring
+	81324	Atabayan
+	81382	Badiangan
+	81383	Badlan
+	81451	Balasan
+	81465	Balibagan Oeste
+	154549	Banate
+	81520	Bancal
+	81583	Barotac Nuevo
+	81584	Barotac Viejo
+	81611	Batad
+	81651	Bay-ang
+	81659	Bayas
+	81706	Binabaan
+	81718	Bingawan
+	81726	Binon-an
+	81769	Bolilao
+	81780	Bolong
+	81838	Buga
+	81905	Buray
+	81931	Buyuan
+	81957	Cabatuan
+	81967	Cabilao
+	81968	Cabilauan
+	81978	Cabugao
+	81987	Cadagmayan Norte
+	81996	Cagbang
+	82055	Calinog
+	82164	Carles
+	82165	Carmelo
+	82274	Concepcion
+	82402	De la Paz
+	82440	Dingle
+	82470	Dueñas
+	82487	Dumangas
+	82513	Ermita
+	82527	Estancia
+	82548	Gabi
+	82596	Gines-Patay
+	82608	Granada
+	82627	Guimbal
+	82641	Guinticgan
+	82715	Igang
+	82716	Igbaras
+	82717	Igbon
+	82718	Igcocolo
+	82732	Iloilo
+	82783	Jaguimitan
+	82786	Jalaud
+	82787	Jamabalod
+	82792	Janiuay
+	82802	Jayubó
+	82805	Jibao-an
+	82827	Kabilauan
+	82998	Lambunao
+	83022	Lantangan
+	83054	Lawigan
+	83060	Leganes
+	154550	Lemery
+	83066	Leon
+	83088	Libertad
+	83260	Maasin
+	154551	Maasin
+	83403	Malangabang
+	83419	Malayo-an
+	83553	Mapili
+	83579	Maribong
+	83666	Miagao
+	83675	Mina
+	83703	Monpon
+	83777	Napnapan
+	154552	New Lucena
+	83868	Oton
+	83905	Pakiad
+	84031	Pasil
+	84034	Passi
+	84058	Pavia
+	84136	Platagata
+	84155	Polopina
+	84158	Ponong
+	84169	Pototan
+	84307	Quinagaringan
+	84312	Quipot
+	84451	San Antonio
+	84466	San Dionisio
+	84469	San Enrique
+	84511	San Joaquin
+	154553	San Joaquin
+	154554	San Miguel
+	84594	San Rafael
+	84611	San Salvador
+	84643	Santa Barbara
+	84711	Santiago
+	84748	Sara
+	84867	Sulangan
+	84990	Talokgañgan
+	85007	Tambalisa
+	85059	Tarong
+	85105	Tigbauan
+	85118	Tigum
+	85147	Tiring
+	85150	Tiwi
+	85177	Trapiche
+	154556	Tubungan
+	85224	Tumcon Ilawod
+	85252	Ungca
+	85327	Zarraga
+ISA	Isabela
+	81138	Abut
+	81209	Alibago
+	81214	Alicia
+	145106	Alicia
+	145111	Angadanan
+	81278	Antagan Segunda
+	144378	Aurora
+	81360	Bacnor East
+	81401	Bagong Tanza
+	81525	Bangad
+	81546	Banquero
+	81588	Barucboc Norte
+	81612	Batal
+	145138	Benito Soliven
+	81719	Binguang
+	81884	Bulu
+	154557	Burgos
+	145150	Cabagan
+	81951	Cabannungan Second
+	154558	Cabatuan
+	82014	Calamagui East
+	82053	Calinaoan Malasin
+	145167	Cauayan
+	145169	Cordon
+	82317	Cullalabo del Sur
+	82383	Daragutan
+	145175	Delfin Albano
+	82414	Diamantina
+	82417	Dibuluan
+	82418	Dicabisagan
+	82419	Dicamay
+	154559	Dinapigue
+	154560	Divilacan
+	82501	Echague
+	145190	Echague (town)
+	82502	Eden
+	82523	Esperanza East
+	82542	Furao
+	145198	Gamu
+	82561	Ganapi
+	82568	Gappal
+	145206	Ilagan
+	145211	Jones
+	145223	Luna
+	154561	Luna
+	145227	Maconacon
+	145236	Mallig
+	83460	Maluno Sur
+	83494	Manaring
+	83600	Masaya Sur
+	83604	Masipi West
+	83678	Minallo
+	83679	Minanga Norte
+	83680	Minante II
+	83688	Minuri
+	83719	Mozzozzin Sur
+	83730	Muñoz East
+	83749	Nagrumbuan
+	145255	Naguilian
+	145261	Palanan
+	83969	Pangal Sur
+	84114	Pinoma
+	145269	Quezon
+	154562	Quirino
+	84318	Ragan Norte
+	84323	Ramon
+	145274	Ramon (municipal capital)
+	145275	Ramos West
+	145276	Reina Mercedes
+	145279	Roxas
+	84413	Salinungan Proper
+	84438	San Agustin
+	145284	San Agustin
+	84457	San Bernardo
+	145289	San Guillermo
+	154563	San Isidro
+	145290	San Isidro
+	145295	San Manuel
+	145296	San Mariano
+	145686	San Mateo
+	145297	San Mateo
+	84574	San Pablo
+	145300	San Pedro
+	84628	Sandiat Centro
+	154564	Santa Maria
+	145311	Santiago
+	154565	Santiago City
+	154566	Santo Tomas
+	84782	Siempre Viva
+	84794	Sillawit
+	84800	Simanu Sur
+	84802	Simimbaan
+	84814	Sindon
+	84850	Soyung
+	145331	Tumauini
+	85244	Ugad
+	85319	Yeban Norte
+KAL	Kalinga
+	81154	Agbannawag
+	144773	Balbalan
+	83152	Liwan
+	144828	Lubuagan
+	144839	Pasil
+	144843	Pinukpuk
+	144479	Rizal
+	144846	Rizal
+	144860	Tabuk
+	144865	Tanudan
+	144868	Tinglayan
+LUN	La Union
+	81142	Acao
+	145788	Agoo
+	145802	Aringay
+	145808	Bacnotan
+	145812	Bagulin
+	81420	Bail
+	145814	Balaoan
+	145822	Bangar
+	145837	Bauang
+	154567	Burgos
+	81926	Butubut Norte
+	145866	Caba
+	82129	Cantoria
+	82177	Caronoan West
+	82297	Corrooy
+	82339	Dagup
+	82363	Damortis
+	82675	Halog West
+	82739	Inabaan Sur
+	83068	Leones East
+	83154	Lloren
+	154568	Luna
+	145957	Luna
+	83249	Luzong Sur
+	83301	Macalva Norte
+	154569	Naguilian
+	145990	Naguilian
+	83766	Namboongan
+	83834	Oaqui
+	84022	Paringao
+	84069	Payocpoc Sur
+	146033	Pugo
+	84338	Rimus
+	84340	Rissing
+	154570	Rosario
+	84471	San Eugenio
+	154571	San Fernando
+	146058	San Fernando Poblacion
+	146059	San Gabriel
+	146063	San Juan
+	154572	San Juan
+	146085	Santo Tomas
+	154573	Santo Tomas
+	146087	Santol
+	84856	Subusub
+	146096	Sudipen
+	146122	Tubao
+LAG	Laguna
+	81184	Alaminos
+	81297	Aplaya
+	81647	Bautista
+	81650	Bay
+	81749	Biñan
+	81945	Cabanbanan
+	81986	Cabuyao
+	82018	Calamba
+	82042	Calauan
+	82070	Calumpang
+	82225	Cavinti
+	82244	Cigaras
+	82399	Dayap
+	82536	Famy
+	82673	Halayhayin
+	82831	Kabulusan
+	82845	Kalayaan
+	82869	Kapatalan
+	83109	Liliw
+	83185	Los Baños
+	83209	Luisiana
+	83217	Lumbang
+	83284	Mabitac
+	145231	Magdalena
+	83374	Majayjay
+	83469	Mamatid
+	83596	Masapang
+	83599	Masaya
+	83639	Maulawin
+	83745	Nagcarlan
+	83871	Paagahan
+	83885	Paete
+	83897	Pagsanjan
+	83906	Pakil
+	83978	Pangil
+	84088	Pila
+	84268	Pulong Santa Cruz
+	84348	Rizal
+	84494	San Gregorio
+	84575	San Pablo
+	154577	San Pablo
+	84586	San Pedro
+	84596	San Rafael
+	84659	Santa Cruz
+	154579	Santa Cruz
+	154580	Santa Maria
+	84699	Santa Rosa
+	84712	Santiago
+	84716	Santisimo Rosario
+	84816	Siniloan
+	85284	Victoria
+	145780	Victoria
+LAN	Lanao del Norte
+	81365	Bacolod
+	81470	Balili
+	81585	Baroy
+	81799	Boroon
+	82350	Dalipuga
+	82424	Digkilaan
+	82431	Dimayon
+	82727	Iligan City
+	82843	Kalanganan
+	82868	Kapatagan
+	82886	Kauswagan
+	82922	Kolambugan
+	82987	Lala
+	83019	Lanipao
+	83035	Lapining
+	83131	Linamon
+	154664	Magsaysay
+	83365	Maigo
+	83481	Mamungan
+	83537	Mantampay
+	83562	Maranding
+	83572	Margos
+	83575	Maria Cristina
+	83633	Matungao
+	83723	Munai
+	83797	Nañgka
+	154665	Nunungan
+	83950	Panalo-on
+	154666	Pantao Ragat
+	84000	Pantao-Ragat
+	84001	Pantar
+	154667	Poona Piagapo
+	84333	Rebe
+	84351	Rogongon
+	84423	Salvador
+	84740	Sapad
+	82176	Sultan Naga Dimaporo
+	84922	Tacub
+	84945	Tagoloan
+	154669	Tangcal
+	85196	Tubod
+LAS	Lanao del Sur
+	154670	Amai Manabilang
+	81356	Bacayawan
+	144614	Bacolod Grande
+	144615	Bacolod-Kalawi
+	144630	Balabagan
+	144632	Balindong
+	144642	Bayang
+	144645	Binidayan
+	144650	Buadiposo-Buntong
+	81817	Bualan
+	144656	Bubong
+	81891	Bumbaran
+	144673	Butig
+	144675	Calanogas
+	83567	City of Marawi
+	144691	Ditsaan-Ramain
+	144694	Ganassi
+	144542	Kapai
+	154671	Kapatagan
+	154672	Lumba-Bayabao
+	83216	Lumbac
+	154673	Lumbaca-Unayan
+	144572	Lumbatan
+	144573	Lumbayanague
+	144577	Madalum
+	144578	Madamba
+	144579	Maguing
+	144583	Malabang
+	144587	Marantao
+	144589	Marogong
+	144592	Masiu
+	144597	Mulondo
+	144620	Pagayawan
+	84061	Pawak
+	144700	Piagapo
+	144601	Picong
+	154675	Picong
+	144704	Poon-a-Bayabao
+	154676	Poona Bayabao
+	144705	Pualas
+	144710	Saguiaran
+	154677	Sultan Dumalondong
+	154678	Tagoloan
+	144740	Tamparan
+	144746	Taraka
+	144752	Tubaran
+	144755	Tugaya
+	85272	Uyaan
+	144763	Wao
+LEY	Leyte
+	81140	Abuyog
+	81186	Alangalang
+	81192	Albuera
+	81348	Babatngon
+	81435	Balagtas
+	81480	Balinsacayao
+	148089	Balite
+	81491	Balocawehay
+	81496	Balugo
+	81555	Bantiqui
+	81567	Baras
+	81589	Barugo
+	81609	Basud
+	148187	Basud
+	154679	Bato
+	81662	Baybay
+	81705	Bilwang
+	81742	Bitanjuan
+	81846	Bugho
+	81904	Burauen
+	81922	Butazon
+	81936	Cabacuñgan
+	82068	Calubian
+	82114	Canhandugan
+	82140	Capoocan
+	82161	Caridad
+	82163	Carigara
+	82284	Consuegra
+	82313	Culasian
+	82332	Dagami
+	82462	Doos
+	82474	Dulag
+	82545	Gabas
+	82594	Ginabuyan
+	148086	Gubang
+	82631	Guindapunan
+	82686	Hilongos
+	82694	Hindang
+	82701	Hipasngo
+	148051	Inangatan
+	148095	Inopacan
+	82769	Isabel
+	82798	Jaro
+	82801	Javier
+	82819	Julita
+	82833	Kabuynan
+	82859	Kampokpok
+	82860	Kananya
+	82900	Kilim
+	82947	La Paz
+	82993	Lamak
+	148197	Lao
+	83072	Leyte
+	83078	Libas
+	83090	Liberty
+	83114	Lim-oo
+	83123	Limon
+	83292	MacArthur
+	148076	Mahagnao
+	83358	Mahaplag
+	83430	Malilinao
+	148148	Margen
+	83598	Masarayao
+	148093	Matag-ob
+	83617	Matalom
+	83630	Matlang
+	83652	Mayorga
+	83662	Merida
+	83746	Naghalin
+	83860	Ormoc
+	83916	Palaroo
+	83922	Palhi
+	83927	Palo
+	83929	Palompon
+	83947	Panalanoy
+	84035	Pastrana
+	84064	Pawing
+	84105	Pinamopoan
+	84132	Plaridel
+	84141	Polahongon
+	84258	Puerto Bello
+	154680	San Isidro
+	154681	San Miguel
+	84587	San Pedro
+	84621	San Vicente
+	154682	Santa Fe
+	84694	Santa Paz
+	84787	Siguinon
+	84893	Tabango
+	148206	Tabing
+	84907	Tabonoc
+	84909	Tabontabon
+	84920	Tacloban
+	84938	Tagbubungang Diot
+	154683	Tanauan
+	85158	Tolosa
+	85209	Tugbong
+	85225	Tunga
+	85248	Umaganhan
+	85277	Valencia
+	85294	Villaba
+MGN	Maguindanao del Norte
+	81339	Awang
+	81424	Baka
+	144637	Barira
+	81751	Blinsung
+	144649	Bongued
+	81843	Bugasan
+	144669	Buldon
+	143933	Cotabato City
+	82330	Dadus
+	82353	Dalumangcob
+	144684	Datu Blah T. Sinsuat
+	144685	Datu Odin Sinsuat
+	82500	Edcor
+	82564	Gang
+	144533	Kabuntalan
+	82878	Katidtuan
+	82882	Katuli
+	82932	Kulempang
+	82967	Labuñgan
+	144567	Litayan
+	83378	Makir
+	144593	Matanog
+	83621	Mataya
+	154684	Northern Kabuntalan
+	83833	Nuyo
+	144663	Parang
+	84107	Pinaring
+	84337	Rimpeso
+	84741	Sapadun
+	84804	Simuay
+	144727	Sultan Kudarat
+	154685	Sultan Mastura
+	84988	Talitay
+	85019	Tamontaka
+	85048	Tapayan
+	85064	Taviran
+	144761	Upi
+MGS	Maguindanao del Sur
+	144608	Ampatuan
+	81379	Badak
+	81392	Bagan
+	81590	Barurao
+	144672	Buluan
+	82347	Dalican
+	82357	Damabalas
+	154692	Datu Abdullah Sangki
+	154693	Datu Anggal Midtimbang
+	154694	Datu Hoffer Ampatuan
+	143938	Datu Montawal
+	144686	Datu Paglas
+	144687	Datu Piang
+	154695	Datu Salibo
+	154696	Datu Saudi-Ampatuan
+	154697	Datu Unsay
+	82422	Digal
+	154698	General Salipada K. Pendatun
+	154699	Guindulungan
+	82714	Idtig
+	82884	Kauran
+	82915	Kitango
+	82917	Kitapak
+	83057	Layog
+	154700	Mamasapano
+	154701	Mangudadatu
+	83673	Mileb
+	144607	Pagalungan
+	144619	Pagatin
+	144622	Paglat
+	83901	Paitan
+	144626	Pandag
+	84085	Pidsandawan
+	154702	Rajah Buayan
+	84428	Sambuluan
+	84754	Satan
+	144719	Shariff Aguak
+	154703	Shariff Saydona Mustapha
+	144726	South Upi
+	144730	Sultan sa Barongis
+	144736	Talayan
+	85051	Tapikan
+	85229	Tungol
+MAD	Marinduque
+	81440	Balanacan
+	81728	Bintacay
+	81752	Boac
+	154686	Buenavista
+	81929	Buyabod
+	82002	Caigangan
+	82401	Daykitin
+	82571	Gasan
+	82757	Ipil
+	83056	Laylay
+	83079	Libas
+	83424	Malibago
+	83602	Masiga
+	83693	Mogpog
+	84661	Santa Cruz
+	85114	Tigui
+	85116	Tiguion
+	85172	Torrijos
+	85320	Yook
+MAS	Masbate
+	81315	Armenia
+	81317	Aroroy
+	81363	Bacolod
+	81388	Bagahanlad
+	81460	Baleno
+	81499	Balucawi
+	81503	Balud
+	81524	Bangad
+	81586	Barra
+	81637	Batuan
+	81833	Buenavista
+	81881	Bulo
+	81918	Busing
+	81971	Cabitan
+	82013	Calachuchi
+	82120	Canomoy
+	82202	Cataingan
+	82228	Cawayan
+	82250	Claveria
+	82378	Dapdap
+	82429	Dimasalang
+	82522	Esperanza
+	82676	Hamoraon
+	83023	Lantangan
+	83122	Limbuhan
+	83234	Luna
+	83285	Mabiton
+	83340	Magsalangi
+	83421	Malbug
+	83443	Malinta
+	83503	Mandaon
+	83584	Marintoc
+	83601	Masbate
+	83650	Mayngaran
+	83665	Miaga
+	83671	Milagros
+	83692	Mobo
+	83704	Monreal
+	83734	Nabangig
+	83780	Naro
+	83867	Osmeña
+	83912	Palanas
+	83982	Panguiranan
+	84062	Pawican
+	84076	Peña
+	154688	Pio V. Corpus
+	84129	Placer
+	84168	Potot
+	84286	Puro
+	84335	Recodo
+	154689	San Fernando
+	84508	San Jacinto
+	84579	San Pascual
+	84585	San Pedro
+	85106	Tigbaw
+	85219	Tumalaytay
+	85247	Umabay
+	85269	Usab
+	85270	Uson
+	154691	Uson
+41	Mimaropa
+MSC	Misamis Occidental
+	154704	Aloran
+	81389	Bagakay
+	154705	Baliangao
+	81791	Bonifacio
+	154706	Calamba
+	82246	Clarin
+	154707	Concepcion
+	82428	Dimaluna
+	154708	Don Victoriano Chiongbian
+	82807	Jimenez
+	83013	Langcangan
+	83030	Lapase
+	83178	Lopez Jaena
+	83862	Oroquieta
+	83870	Ozamiz City
+	83941	Pan-an
+	154709	Panaon
+	83968	Pangabuan
+	84110	Pines
+	84133	Plaridel
+	84744	Sapang Dalaga
+	84806	Sinacaban
+	84819	Sinonoc
+	84895	Tabid
+	85038	Tangub
+	85204	Tudela
+	85256	Unidos
+MSR	Misamis Oriental
+	81172	Agusan
+	81234	Alubijid
+	81255	Anakan
+	81270	Ani-e
+	81296	Aplaya
+	81419	Baikingon
+	81475	Balingasag
+	81478	Balingoan
+	81488	Baliwagan
+	81587	Barra
+	81693	Biga
+	81722	Binitinan
+	81731	Binuangan
+	81779	Bolo Bolo
+	81848	Bugo
+	81994	Cagayan de Oro
+	82110	Candiis
+	154711	Claveria
+	82287	Consuelo
+	82464	Dorsalanam
+	82507	El Salvador
+	82593	Gimampang
+	154712	Gingoog
+	82598	Gitagum
+	82692	Hinapalanan
+	82721	Igpit
+	82752	Initao
+	82753	Inobulan
+	82799	Jasaan
+	82822	Kabalantian
+	82896	Kibonsod
+	82903	Kimaya
+	154713	Kinoguitan
+	82977	Lagindingan
+	82978	Lagonglong
+	154714	Laguindingan
+	83087	Libertad
+	83172	Looc
+	83186	Lourdes
+	83205	Lugait
+	83223	Lumbia
+	83235	Lunao
+	83256	Maanas
+	154715	Magsaysay
+	83439	Malinaw
+	83474	Mambayaan
+	83490	Mananum
+	83502	Mandangoa
+	83539	Manticao
+	83557	Maputi
+	83576	Mariano
+	83610	Mat-i
+	83619	Matangad
+	83657	Medina
+	83686	Minlagas
+	83696	Molugan
+	83709	Moog
+	83733	Naawan
+	83776	Napalitan
+	83855	Opol
+	84053	Patrocinio
+	84282	Punta Silum
+	84403	Salay
+	84552	San Martin
+	84841	Solana
+	84859	Sugbongkogon
+	84880	Sungai
+	84902	Taboc
+	154717	Tagoloan
+	84985	Talisayan
+	85073	Taypano
+	85109	Tignapalan
+	85190	Tubigan
+	85230	Tuod
+	85298	Villanueva
+MOU	Mountain Province
+	144778	Barlig
+	144779	Bauko
+	144781	Besao
+	81680	Betwagan
+	144786	Bontoc
+	144791	Butigui
+	144803	Guinsadan
+	83697	Monamon
+	144836	Natonin
+	144838	Paracelis
+	144847	Sabangan
+	144849	Sadanga
+	84377	Sadsadan
+	144851	Sagada
+	144863	Tadian
+00	National Capital Region (Metro Manila)
+	81399	Bagong Pagasa
+	161629	Caloocan
+	82407	Del Monte
+	161630	Las Piñas
+	161631	Makati
+	161632	Mandaluyong
+	161633	Manila
+	161634	Marikina
+	161635	Muntinlupa
+	161636	Parañaque
+	161637	Pasig
+	161638	Pateros
+	161639	Quezon City
+	165441	San Juan
+	161640	Taguig
+	161641	Valenzuela
+18	Negros Island Region
+NEC	Negros Occidental
+	81165	Agpangi
+	81170	Aguisan
+	81180	Alacaygan
+	81199	Alegria
+	81212	Alicante
+	81216	Alijis
+	81218	Alim
+	81263	Andres Bonifacio
+	81302	Araal
+	81307	Aranda
+	81319	Asia
+	81326	Atipuluhan
+	154718	Bacolod
+	81366	Bacolod City
+	81378	Bacuyangan
+	81396	Bago City
+	81404	Bagroy
+	81412	Bagumbayan
+	81487	Baliwagan
+	81683	Biao
+	81710	Binalbagan
+	81727	Binonga
+	81757	Bocana
+	81765	Bolanon
+	81829	Buenavista
+	81841	Bugang
+	81863	Bulad
+	81870	Bulata
+	81889	Buluangan
+	81915	Busay
+	81935	Cabacungan
+	81938	Cabadiangan
+	81946	Cabanbanan
+	81989	Cadiz
+	82019	Calampisauan
+	82030	Calape
+	82038	Calatrava
+	82081	Camalobalo
+	82083	Camandag
+	82084	Camangcamang
+	82091	Camindangan
+	82092	Camingawan
+	82113	Candoni
+	82116	Caningay
+	82121	Canroma
+	82122	Cansilayan
+	82123	Cansolungon
+	82130	Canturay
+	82139	Capitan Ramon
+	82146	Carabalan
+	82160	Caridad
+	82174	Carmen Grande
+	82184	Cartagena
+	154720	Cauayan
+	82236	Cayhagan
+	82241	Cervantes
+	82243	Chambrey
+	84979	City of Talisay
+	82252	Codcod
+	82259	Colipapa
+	82272	Concepcion
+	82286	Consuelo
+	82348	Daliciasao
+	82368	Dancalan
+	82415	Dian-ay
+	154721	Don Salvador Benedicto
+	82465	Dos Hermanas
+	82477	Dulao
+	84750	Enrique B. Magalona
+	82514	Escalante
+	82533	Eustaquio Lopez
+	82611	Guadalupe
+	82625	Guiljungan
+	82642	Guintubhan
+	82664	Hacienda Refugio
+	82665	Hacienda Santa Rosa
+	82670	Haguimit
+	82689	Himamaylan
+	82690	Himaya
+	82696	Hinigaran
+	154723	Hinoba-an
+	82719	Igmaya-an
+	82731	Ilog
+	82733	Imbang
+	82745	Inayauan
+	154724	Isabela
+	82796	Japitan
+	82824	Kabankalan
+	82853	Kaliling
+	82934	Kumalisquis
+	82936	La Carlota
+	82937	La Castellana
+	82941	La Granja
+	82989	Lalagsan
+	83059	Lañgub
+	83135	Linaon
+	83228	Luna
+	83257	Maao
+	83276	Mabini
+	83323	Magallon Cadre
+	83470	Mambagatan
+	83486	Manalad
+	83493	Manapla
+	83529	Manlucahoc
+	83535	Mansilingan
+	83559	Maquiling
+	83568	Marawis
+	83581	Maricalom
+	83592	Masaling
+	83682	Minapasoc
+	83689	Minuyan
+	83690	Miranda
+	83694	Moises Padilla
+	83708	Montilla
+	83726	Murcia
+	83738	Nabulao
+	83774	Nangka
+	83778	Napoles
+	83787	Nato
+	83810	New Pandanon
+	83843	Odiong
+	83848	Ogtongon
+	83861	Orong
+	83875	Pacol
+	83911	Palampas
+	84015	Paraiso
+	84045	Patique
+	84049	Patonan
+	84067	Payao
+	154725	Pontevedra
+	84179	Prosperidad
+	84272	Pulupandan
+	84274	Punao
+	84297	Quezon
+	84346	Rizal
+	84383	Sagang
+	84385	Sagasa
+	154726	Sagay
+	84400	Salamanca
+	84460	San Carlos
+	154727	San Enrique
+	84527	San Juan
+	84772	Sibucao
+	154728	Silay
+	84825	Sipalay
+	84852	Suay
+	84874	Sumag
+	84910	Tabu
+	84960	Talaban
+	84989	Taloc
+	85017	Tamlang
+	85108	Tiglauigan
+	85121	Tiling
+	85139	Tinongan
+	85152	Toboso
+	85173	Tortosa
+	85238	Tuyum
+	85240	Ualog
+	85278	Valladolid
+	85286	Victorias
+	85287	Viejo Daan Banua
+	85307	Vista Alegre
+	85309	Vito
+	85321	Yubo
+NER	Negros Oriental
+	81131	Abis
+	81187	Alangilan
+	81188	Alangilanan
+	81246	Amdos
+	81247	Amio
+	154730	Amlan
+	81276	Anopog
+	81298	Apoya
+	81342	Ayungon
+	81344	Azagra
+	81369	Bacong
+	81405	Bagtic
+	81423	Bais
+	81428	Bal-os
+	81457	Balayong
+	81492	Balogo
+	81539	Banilad
+	81594	Basak
+	81596	Basay
+	81661	Bayawan
+	154731	Bindoy
+	81772	Bolisong
+	81783	Bonawon
+	81882	Bulod
+	81947	Cabangahan
+	82095	Campoyo
+	82103	Canauay
+	82118	Canlaon
+	82187	Casala-an
+	82212	Caticugan
+	82390	Datagon
+	82393	Dauin
+	82481	Dumaguete
+	82614	Guba
+	82622	Guihulñgan
+	82683	Hibaiyo
+	82794	Jantianon
+	82806	Jimalalud
+	82818	Jugno
+	82861	Kandabong
+	82943	La Libertad
+	83263	Maayong Tubig
+	83274	Mabinay
+	83389	Malabugas
+	83394	Malaiba
+	83453	Maloh
+	83462	Malusay
+	83466	Malway
+	83488	Manalongon
+	83525	Maninihon
+	154732	Manjuyod
+	83540	Mantiquil
+	83644	Mayabon
+	83647	Mayapusi
+	83655	McKinley
+	83744	Nagbalaye
+	83762	Nalundan
+	83773	Nangka
+	83823	Novallas
+	83884	Padre Zamora
+	154733	Pamplona
+	84065	Payabon
+	84113	Pinokawan
+	84150	Polo
+	154734	San Jose
+	84629	Sandolot
+	154735	Santa Catalina
+	84765	Siaton
+	84777	Sibulan
+	84789	Silab
+	84911	Tabuan
+	85006	Tambalan
+	85009	Tambo
+	85016	Tamiso
+	85026	Tampocon
+	85032	Tandayag
+	85039	Tanjay
+	85072	Tayasan
+	85115	Tiguib
+	85132	Tinaogan
+	85276	Valencia
+	85280	Vallehermoso
+	85325	Zamboanguita
+10	Northern Mindanao
+NSA	Northern Samar
+	81224	Allen
+	81274	Anito
+	81736	Biri
+	81754	Bobon
+	81847	Bugko
+	81973	Cabadiangan
+	81992	Cagamotan
+	82142	Capul
+	154736	Catarman
+	82218	Catubig
+	82512	Erenas
+	82555	Gamay
+	82817	Jubasan
+	83028	Laoang
+	83033	Lapinig
+	83044	Las Navas
+	83052	Lavezares
+	83176	Lope de Vega
+	83379	Makiwalo
+	83550	Mapanas
+	83701	Mondragon
+	83799	Nenita
+	83914	Palanit
+	83915	Palapag
+	83937	Pambujan
+	83981	Pangpang
+	84050	Patong
+	84144	Polañge
+	154737	Rosario
+	84420	Salvacion
+	84447	San Antonio
+	84452	San Antonio
+	154738	San Isidro
+	154739	San Jose
+	84609	San Roque
+	154740	San Vicente
+	84797	Silvino Lobos
+	85283	Victoria
+	154741	Victoria
+	85306	Viriato
+NUE	Nueva Ecija
+	81155	Agbannawag
+	145343	Aliaga
+	81233	Alua
+	81402	Bagong-Sikat
+	81490	Baloc
+	81497	Baloy
+	81523	Bangad
+	81624	Batitang
+	81687	Bibiclat
+	81689	Bicos
+	145400	Bongabon
+	81877	Buliran
+	81878	Buliran Segundo
+	81901	Bunol
+	145418	Cabanatuan
+	81944	Cabanatuan City
+	145422	Cabiao
+	82006	Calaba
+	82022	Calancuasan Norte
+	82075	Cama Juan
+	145444	Carmen
+	145445	Carranglan
+	82226	Cavite
+	145450	Cawayan Bugtong
+	145452	City of Gapan
+	83918	City of Palayan
+	82288	Conversion
+	145466	Cuyapo
+	82423	Digdig
+	82510	Entablado
+	82531	Estrella
+	145484	Gabaldon
+	145485	Gapan
+	145487	General Mamerto Natividad
+	145488	General Tinio
+	145493	Guimba
+	145500	Jaen
+	145506	Laur
+	83053	Lawang Kupang
+	83065	Lennec
+	145509	Licab
+	83106	Ligaya
+	145514	Llanera
+	145520	Lupao
+	83302	Macapsing
+	83303	Macarse
+	83304	Macatbong
+	83348	Magtangol
+	83428	Maligaya
+	83483	Manacsac
+	83515	Mangga
+	83549	Mapalad
+	83566	Marawa
+	83634	Maturanoc
+	145573	Muñoz
+	83748	Nagpandayan
+	145576	Nampicuan
+	83815	Nieves
+	83874	Paco Roman
+	83903	Paitan Norte
+	83932	Palusapis
+	83942	Panabingan
+	145600	Pantabangan
+	145603	Papaya
+	84025	Parista
+	145607	Peñaranda
+	84081	Pias
+	84127	Piñahan
+	84164	Porais
+	84276	Puncan
+	84292	Putlod
+	154742	Quezon
+	84321	Rajal Norte
+	145632	Rizal
+	154743	Rizal
+	84381	Sagana
+	84422	Salvacion I
+	145643	San Alejandro
+	145644	San Andres
+	84445	San Anton
+	154744	San Antonio
+	84461	San Casimiro
+	84464	San Cristobal
+	145661	San Felipe Old
+	145663	San Francisco
+	145667	San Isidro
+	154746	San Jose
+	145678	San Leonardo
+	145685	San Mariano
+	154747	Santa Rosa
+	145730	Santo Cristo
+	154748	Santo Domingo
+	84729	Santo Rosario
+	145738	Santo Rosario
+	84743	Sapang Buho
+	84780	Siclong
+	84843	Soledad
+	84890	Tabacao
+	84906	Tabon
+	84912	Tabuating
+	145766	Talavera
+	145768	Talugtug
+	85070	Tayabo
+	85119	Tikiw
+	85166	Tondod
+	85293	Villa Isla
+	145785	Zaragoza
+NUV	Nueva Vizcaya
+	145105	Alfonso Castañeda
+	81226	Almaguer North
+	145109	Ambaguio
+	145114	Aritao
+	145119	Bagabag
+	81395	Baggabag B
+	145127	Bambang
+	81528	Banganan
+	145136	Bayombong
+	81676	Belance
+	81729	Bintawan
+	81786	Bone South
+	81880	Buliwao
+	81917	Busilak
+	145176	Diadi
+	145187	Dupax del Norte
+	145188	Dupax del Sur
+	82711	Ibung
+	82748	Ineangan
+	145212	Kasibu
+	145213	Kayapa
+	83267	Mabasa
+	83409	Malasin
+	144623	Paitan
+	154749	Quezon
+	84411	Salinas
+	145285	San Antonio
+	154750	Santa Fe
+	145323	Solano
+	85242	Uddiawan
+	145338	Villaverde
+MDC	Occidental Mindoro
+	81133	Abra de Ilog
+	81145	Adela
+	81210	Alibug
+	81350	Babug
+	81400	Bagong Sikat
+	81545	Banos
+	81564	Barahan
+	81620	Batasan
+	81744	Bitin
+	81934	Cabacao
+	81976	Cabra
+	82056	Calintaan
+	82090	Caminauit
+	82679	Harrison
+	82766	Irirum
+	82938	La Curva
+	83105	Ligaya
+	83173	Looc
+	83192	Lubang
+	83330	Magbay
+	83345	Magsaysay
+	83429	Maliig
+	83477	Mamburao
+	83511	Mangarine
+	83841	Odala
+	83873	Paclolo
+	83931	Paluan
+	84343	Rizal
+	84373	Sablayan
+	84437	San Agustin
+	84462	San Celestio
+	84509	San Joaquin
+	84588	San Pedro
+	84650	Santa Catalina Norte
+	84663	Santa Cruz
+	84677	Santa Lucia
+	84702	Santa Teresa
+	84934	Tagbak
+	85034	Tangal
+	85071	Tayaman
+	85120	Tilik
+	85183	Tuban
+	85291	Vigo
+	85313	Wawa
+MDR	Oriental Mindoro
+	81272	Anilao
+	81295	Apitong
+	81333	Aurora
+	81362	Baco
+	81454	Balatero
+	81504	Balugo
+	81548	Bansud
+	81655	Bayanan
+	81669	Bayuin
+	145394	Biga
+	81865	Bulalacao
+	82020	Calamundingan
+	82029	Calapan
+	82127	Cantel
+	82131	Canubing No 2
+	82230	Cawayan
+	82476	Dulangan
+	82532	Estrella
+	82534	Evangelista
+	82603	Gloria
+	82957	Labasan
+	83071	Leuteboro
+	83213	Lumangbayan
+	83398	Malamig
+	83447	Malitbog
+	83457	Maluanluan
+	83497	Manaul
+	83534	Mansalay
+	83591	Masaguisi
+	83638	Mauhao
+	83747	Nagiba
+	83792	Naujan
+	83844	Odiong
+	83935	Pambisan
+	83983	Pangulayan
+	84101	Pinagsabangan
+	84103	Pinamalayan
+	84140	Pola
+	84259	Puerto Galera
+	84306	Quinabigan
+	84364	Saaban
+	84370	Sabang
+	84382	Sagana
+	84405	Salcedo
+	84453	San Aquilino
+	84549	San Mariano
+	84616	San Teodoro
+	145706	San Vincente
+	84646	Santa Brigida
+	84687	Santa Maria
+	84746	Sapol
+	84834	Socorro
+	84875	Sumagui
+	84897	Tabinay
+	84919	Tacligan
+	85012	Tambong
+	85117	Tiguisan
+	85285	Victoria
+PLW	Palawan
+	81132	Aborlan
+	81173	Agutaya
+	81204	Alemanguan
+	81206	Algeciras
+	81300	Apurawan
+	81303	Araceli
+	81304	Aramawayan
+	81305	Aramayuan
+	81377	Bacungan
+	81418	Baheli
+	81429	Balabac
+	81581	Barong Barong
+	81617	Batarasa
+	154752	Brooke's Point
+	81888	Buluang
+	81900	Bunog
+	81913	Burirao
+	154753	Busuanga
+	81995	Cagayancillo
+	82039	Calatugas
+	82149	Caramay
+	82185	Caruray
+	82191	Casian
+	82278	Conduaga
+	82295	Coron
+	154754	Culion
+	82325	Cuyo
+	82490	Dumaran
+	82505	El Nido
+	82511	Eraan
+	82636	Guinlo
+	82759	Ipilan
+	82761	Irahuan
+	82762	Iraray
+	82772	Isugod
+	154755	Kalayaan
+	82963	Labog
+	83115	Limanancong
+	154756	Linapacan
+	154757	Magsaysay
+	83781	Narra
+	83800	New Agutaya
+	83866	Osmeña
+	83945	Panacan
+	83948	Panalingaan
+	83957	Pancol
+	84072	Pañgobilian
+	83992	Panitian
+	83993	Panlaitan
+	84167	Port Barton
+	84260	Puerto Princesa
+	84273	Punang
+	154758	Quezon
+	84329	Ransang
+	84339	Rio Tuba
+	154759	Rizal
+	154760	Roxas
+	84362	Roxas
+	84418	Salvacion
+	84567	San Miguel
+	84620	San Vicente
+	154761	San Vicente
+	84751	Saraza
+	154762	Sofronio Española
+	84853	Suba
+	84905	Tabon
+	84937	Tagbita
+	84939	Tagburos
+	84953	Tagusao
+	85062	Tarusan
+	85077	Taytay
+	85137	Tiniguiban
+	85221	Tumarbong
+PAM	Pampanga
+	81144	Acli
+	145351	Angeles
+	81268	Angeles City
+	81291	Apalit
+	81309	Arayat
+	81311	Arenas
+	81367	Bacolor
+	81417	Bahay Pare
+	81450	Balas
+	81466	Balibago
+	81500	Balucuc
+	81760	Bodega
+	81836	Buensuseso
+	81867	Bulaon
+	82023	Calangain
+	82026	Calantas
+	82050	Calibutbut
+	82105	Candaba
+	82107	Candating
+	145455	City of San Fernando
+	82318	Culubasa
+	82409	Del Pilar
+	82540	Floridablanca
+	82613	Guagua
+	82659	Gutad
+	83049	Laug
+	83187	Lourdes
+	83193	Lubao
+	83266	Mabalacat City
+	83294	Macabebe
+	83318	Magalang
+	83337	Magliman
+	83442	Malino
+	83461	Malusac
+	83506	Mandili
+	145549	Manibaug Pasig
+	83552	Mapaniqui
+	83558	Maquiapo
+	83595	Masantol
+	83663	Mexico
+	83677	Minalin
+	83958	Pandacaqui
+	83994	Panlinlang
+	84056	Pau
+	84118	Pio
+	84163	Porac
+	84171	Prado Siongco
+	84270	Pulung Santol
+	84271	Pulungmasle
+	84401	Salapungan
+	84454	San Basilio
+	145680	San Luis
+	154764	San Luis
+	84581	San Patricio
+	84610	San Roque Dau
+	84615	San Simon
+	84638	Santa Ana
+	145707	Santa Ana
+	84697	Santa Rita
+	145724	Santa Rita
+	145728	Santa Teresa First
+	145729	Santiago
+	154765	Santo Tomas
+	84762	Sasmuan
+	84957	Tal I Mun Doc
+	145765	Talang
+	85086	Telabastagan
+	85311	Vizal Santo Niño
+PAN	Pangasinan
+	81161	Agno
+	145790	Aguilar
+	81179	Alac
+	154766	Alaminos
+	145793	Alcala
+	81230	Aloleng
+	81241	Amagbagan
+	81256	Anambongan
+	145799	Anda
+	81267	Angatel
+	81286	Anulid
+	81320	Asingan
+	81353	Bacag
+	81359	Bacnar
+	81372	Bactad Proper
+	81376	Bacundao Weste
+	81476	Balingasay
+	81479	Balingueo
+	81494	Balogo
+	145818	Balungao
+	81509	Baluyot
+	81527	Bangan-Oda
+	145824	Bani
+	81544	Banog Sur
+	81556	Bantog
+	81565	Barangobong
+	81578	Baro
+	81606	Basing
+	145834	Basista
+	81616	Bataquil
+	145838	Bautista
+	145839	Bayambang
+	81658	Bayaoas
+	81688	Bical Norte
+	81707	Binabalian
+	145844	Binalonan
+	81717	Binday
+	145846	Binmaley
+	81756	Bobonan
+	81762	Bogtong
+	81766	Bolaoit
+	145850	Bolinao
+	81771	Bolingit
+	81778	Bolo
+	81806	Boñgalon
+	81802	Botao
+	81827	Bued
+	81835	Buenlag
+	145858	Bugallon
+	81883	Bulog
+	154767	Burgos
+	81932	Caabiangan
+	81940	Cabalaoangan
+	81942	Cabalitian
+	81983	Cabungan
+	145872	Calasiao
+	82047	Calepaan
+	82063	Calomboyan
+	82066	Calsib
+	82078	Camaley
+	82101	Canan Norte
+	82102	Canaoalan
+	82136	Capandanan
+	82143	Capulaan
+	82152	Caramutan
+	82178	Carot
+	82183	Carriedo
+	82186	Carusucan
+	82201	Catablan
+	82217	Cato
+	82219	Catuday
+	82234	Cayanga
+	82237	Cayungnan
+	145901	City of Urdaneta
+	145907	Dagupan
+	145910	Dasol
+	82416	Diaz
+	82426	Dilan
+	82456	Domalanoan
+	82459	Don Pedro
+	82463	Dorongan Punta
+	82466	Doyong
+	82479	Dulig
+	82494	Dumpay
+	82504	Eguia
+	82515	Esmeralda
+	82574	Gayaman
+	82624	Guiling
+	82646	Guiset East
+	145932	Hacienda
+	145934	Ilioilio
+	145936	Infanta
+	82771	Isla
+	82959	Labayug
+	82960	Labney
+	145940	Labrador
+	82974	Lagasit
+	82981	Laguit Centro
+	145943	Laoac
+	83069	Lepa
+	83080	Libas
+	145949	Lingayen
+	83142	Linmansangan
+	83160	Lobong
+	83167	Longos
+	83181	Loqueb Este
+	83196	Lucap
+	83202	Lucero
+	83237	Lunec
+	83271	Mabilao
+	83278	Mabini
+	83295	Macabuboni
+	83300	Macalong
+	83305	Macayug
+	83347	Magtaking
+	83381	Malabago
+	83400	Malanay
+	145974	Malasiqui
+	83413	Malawa
+	145976	Malibong East
+	145977	Manaoag
+	145978	Mangaldan
+	145979	Mangatarem
+	145980	Mapandan
+	83554	Mapolopolo
+	83627	Maticmatic
+	83685	Minien East
+	83750	Nagsaing
+	83752	Naguelguel
+	83753	Naguilayan
+	83761	Nalsian Norte
+	83764	Nama
+	83769	Nancalobasaan
+	145996	Natividad
+	83794	Navatat
+	83814	Nibaliw Central
+	83816	Nilombot
+	83817	Ninoy
+	83850	Olea
+	146007	Paitan Este
+	146008	Palacpalac
+	83921	Palguyod
+	83973	Pangapisan
+	83974	Pangascasan
+	83980	Pangpang
+	84029	Pasibi West
+	84041	Patayac
+	84109	Pindangan Centro
+	84139	Pogonsili
+	84147	Polo
+	84152	Polong
+	84153	Polong Norte
+	146029	Pozorrubio
+	84257	Puelay
+	84311	Quintong
+	84327	Ranao
+	146044	Rosales
+	84374	Sablig
+	84393	Sagud-Bahley
+	84429	Samon
+	154769	San Carlos
+	146056	San Fabian
+	146060	San Gabriel First
+	154770	San Jacinto
+	154771	San Manuel
+	154772	San Nicolas
+	84589	San Pedro Apartado
+	144855	San Quintin
+	84636	Sanlibo
+	154773	Santa Barbara
+	154774	Santa Maria
+	154775	Santo Tomas
+	146091	Sison
+	84847	Sonquil
+	146094	Sual
+	84873	Sumabnit
+	84993	Talospatang
+	84995	Taloy
+	85002	Tamayo
+	85033	Tandoc
+	85041	Tanolong
+	146111	Tayug
+	85085	Tebag East
+	85088	Telbang
+	85100	Tiep
+	85153	Toboy
+	85154	Tobuan
+	85155	Tococ East
+	85156	Tocok
+	85162	Tombod
+	85167	Tondol
+	85171	Toritori
+	85249	Umanday Centro
+	146124	Umingan
+	85261	Unzad
+	146126	Urbiztondo
+	146127	Urdaneta
+	85273	Uyong
+	146130	Villasis
+QUE	Quezon
+	81141	Abuyon
+	81157	Agdangan
+	81176	Alabat
+	81325	Atimonan
+	81332	Aurora
+	81343	Ayusan Uno
+	81414	Bagupaye
+	81554	Bantilan
+	81559	Banugao
+	81696	Bignay Uno
+	81708	Binahaan
+	81715	Binay
+	81735	Binulasan
+	81800	Bosdak
+	154776	Buenavista
+	81855	Bukal
+	81856	Bukal Sur
+	81897	Bungoy
+	81906	Burdeos
+	81955	Cabatang
+	81959	Cabay
+	81999	Cagsiay
+	82041	Calauag
+	82052	Calilayan
+	82087	Cambuga
+	82093	Camohaguin
+	82094	Camp Flora
+	82108	Candelaria
+	82144	Capuluan
+	82190	Casay
+	82195	Castañas
+	82199	Casuguran
+	82203	Catanauan
+	82276	Concepcion Ibaba
+	82333	Dagatan
+	82435	Dinahican
+	154777	Dolores
+	82577	General Luna
+	82581	General Nakar
+	154778	Guinayangan
+	82630	Guinayangan Fourth District of Quezon
+	82648	Guisguis
+	82653	Gumaca
+	82656	Gumian
+	82704	Hondagua
+	82708	Ibabang Tayuman
+	154779	Infanta
+	82768	Isabang
+	82790	Janagdong
+	154780	Jomalig
+	82873	Karligan
+	82901	Kiloloran
+	82910	Kinatakutan
+	82971	Lacdayan
+	82991	Lalig
+	83177	Lopez
+	83198	Lucban
+	83201	Lucena
+	83248	Lusacan
+	83289	Mabunga
+	83299	Macalelon
+	83316	Madulao
+	83372	Mainit Norte
+	83383	Malabanban Norte
+	83426	Malicboy
+	83438	Malinao Ilaya
+	83467	Mamala
+	83514	Mangero
+	83556	Mapulot
+	83564	Marao
+	83594	Masalukot Uno
+	83635	Mauban
+	83706	Montecillo
+	83721	Mulanay
+	83882	Padre Burgos
+	83893	Pagbilao
+	83898	Pagsañgahan
+	83900	Paiisa
+	83987	Panikihan
+	83997	Pansoy
+	84007	Panukulan
+	84038	Patabog
+	84046	Patnanungan
+	84074	Perez
+	84122	Pitogo
+	154781	Plaridel
+	84145	Polillo
+	84177	Progreso
+	84264	Pulo
+	154782	Quezon
+	84313	Quipot
+	84331	Real
+	84431	Sampaloc
+	154783	San Andres
+	154784	San Antonio
+	84484	San Francisco
+	154785	San Francisco
+	84501	San Isidro
+	84569	San Narciso
+	84624	San Vicente
+	84651	Santa Catalina Sur
+	84652	Santa Cecilia
+	84752	Sariaya
+	84796	Silongin
+	84933	Tagbacan Ibaba
+	154786	Tagkawayan
+	84942	Tagkawayan Sabang
+	84958	Tala
+	84976	Talipan
+	85068	Tayabas
+	85069	Tayabas Ibaba
+	85092	Tiaong
+	85110	Tignoan
+	85213	Tuhian
+	85260	Unisan
+	85323	Yuni
+QUI	Quirino
+	145101	Aglipay
+	145153	Cabarroguis
+	145181	Diffun
+	82480	Dumabato
+	145229	Maddela
+	145254	Nagtipunan
+	145281	Saguday
+RIZ	Rizal
+	81269	Angono
+	81281	Antipolo
+	81397	Bagombong
+	81568	Baras
+	154787	Baras
+	81712	Binangonan
+	82003	Cainta
+	82158	Cardona
+	82384	Daraitan
+	82652	Gulod
+	82785	Jalajala
+	83402	Malanday
+	83416	Malaya
+	83713	Morong
+	83796	Navotas
+	84099	Pililla
+	84116	Pinugay
+	84279	Punta
+	84316	Quisao
+	84350	Rodriguez
+	154788	San Mateo
+	85030	Tanay
+	154789	Taytay
+	85089	Teresa
+ROM	Romblon
+	81156	Agcogon
+	81181	Alad
+	154790	Alcantara
+	154791	Banton
+	82004	Cajidiocan
+	82005	Cajimos
+	154792	Calatrava
+	82271	Concepcion
+	154793	Concepcion
+	82289	Corcuera
+	82376	Dapawan
+	82447	Dobdoban
+	82516	España
+	82538	Ferrol
+	82546	Gabawan
+	83008	Lanas
+	83085	Libertad
+	83124	Limon
+	83171	Looc
+	83334	Magdiwang
+	83845	Odiongan
+	83988	Panique
+	84048	Pato-o
+	84281	Punta
+	84352	Romblon
+	154794	San Agustin
+	154795	San Andres
+	154796	San Fernando
+	154797	San Jose
+	154798	Santa Fe
+	154799	Santa Maria
+	84921	Taclobo
+	85024	Tampayan
+	85164	Tomingad
+	85210	Tugdan
+SAR	Sarangani
+	81177	Alabel
+	81484	Baliton
+	81814	Buadtasan
+	81912	Burias
+	82346	Daliao
+	82601	Glan
+	82602	Glan Padidu
+	82725	Ilaya
+	82828	Kablalan
+	82857	Kamanga
+	82870	Kapatan
+	82881	Katubao
+	82891	Kiamba
+	82920	Kiupo
+	143971	Kling
+	83214	Lumatil
+	83215	Lumazal
+	83226	Lumuyon
+	83227	Lun Pequeño
+	83259	Maasim
+	83268	Mabay
+	83352	Maguling
+	83373	Maitum
+	83401	Malandag
+	83406	Malapatan
+	83420	Malbang
+	144025	Malungon
+	83683	Mindupok
+	83763	Nalus
+	83984	Pangyan
+	84885	Suyan
+	85001	Taluya
+	85008	Tambilil
+	85084	Tañgo
+	85140	Tinoto
+	144108	Tuyan
+SIG	Siquijor
+	82509	Enrique Villanueva
+	154800	Larena
+	83058	Lazi
+	154801	Maria
+	154802	San Juan
+	84827	Siquijor
+12	Soccsksargen
+	81595	Basak
+	81619	Batasan
+	81638	Batutitik
+	81660	Bayasong
+	81816	Bual
+	81822	Buawan
+	82359	Damawato
+	82482	Dumaguil
+	82496	Dunguan
+	82599	Glad
+	82839	Kalamangog
+	82841	Kalandagan
+	82924	Kolumbug
+	82965	Labu-o
+	83120	Limbalod
+	83127	Limulan
+	83134	Linao
+	83255	Maan
+	83283	Mabini
+	83405	Malapag
+	83464	Maluñgun
+	83508	Manga
+	83569	Marbel
+	83577	Mariano Marcos
+	83629	Matiompong
+	83681	Minapan
+	83864	Osias
+	84100	Pimbalayan
+	84410	Salimbao
+	84433	Sampao
+	84747	Sapu Padidu
+	85237	Tuyan
+SOR	Sorsogon
+	81134	Abucay
+	81167	Aguada
+	81368	Bacon
+	81387	Bagacay
+	81573	Barcelona
+	81805	Boton
+	81853	Buhatan
+	81866	Bulan
+	81890	Bulusan
+	81921	Butag
+	81966	Cabiguan
+	81988	Caditaan
+	82145	Capuy
+	82182	Carriedo
+	154803	Casiguran
+	82196	Castilla
+	82319	Cumadcad
+	82369	Dangcalan
+	82460	Donsol
+	82544	Gabao
+	82616	Gubat
+	82658	Guruyan
+	82767	Irosin
+	82816	Juban
+	82985	Lajong
+	83298	Macalaya
+	83321	Magallanes
+	83631	Matnog
+	83698	Monbon
+	83847	Ogod
+	83863	Osiao
+	154804	Pilar
+	84175	Prieto Diaz
+	84289	Putiao
+	84341	Rizal
+	84368	Sabang
+	84680	Santa Magdalena
+	84724	Santo Niño
+	84848	Sorsogon
+	84861	Sugod
+	85271	Utabi
+SCO	South Cotabato
+	154805	Banga
+	81823	Buayan
+	81857	Bukay Pait
+	82179	Carpenter Hill
+	82239	Cebuano
+	143972	City of Koronadal
+	144369	Colongolo
+	82260	Colongulo
+	82279	Conel
+	143945	General Santos
+	82600	Glamang
+	82640	Guinsang-an
+	82823	Kabalen
+	82876	Katangawan
+	82911	Kipalbig
+	82921	Klinan
+	82986	Lake Sebu
+	82994	Lamba
+	82997	Lambontong
+	82999	Lamian
+	83004	Lampari
+	83005	Lampitak
+	83040	Lapuz
+	83077	Libas
+	83089	Liberty
+	83132	Linan
+	83238	Lunen
+	83456	Maltana
+	83543	Manuel Roxas
+	83806	New Iloilo
+	144044	Norala
+	83923	Palian
+	83925	Palkan
+	84016	Paraiso
+	84149	Polo
+	144064	Polomolok
+	84360	Rotonda
+	144078	San Miguel
+	144079	San Vicente
+	144080	Santo Niño
+	144084	Sebu
+	84798	Silway 7
+	84818	Sinolon
+	84869	Sulit
+	144088	Surallah
+	144090	T'boli
+	154806	T'Boli
+	144097	Tampakan
+	144098	Tantangan
+	85090	Teresita
+	85125	Tinagacan
+	144107	Tupi
+	85265	Upper Klinan
+SLE	Southern Leyte
+	81254	Anahawan
+	154807	Bontoc
+	82695	Hingatungan
+	82698	Hinunangan
+	82699	Hinundayan
+	82710	Ibarra
+	82712	Ichon
+	83076	Libagon
+	154808	Liloan
+	148073	Limasawa
+	83261	Maasin
+	154809	Maasin
+	83307	Macrohon
+	83448	Malitbog
+	154810	Padre Burgos
+	148091	Pasay
+	84115	Pintuyan
+	84399	Saint Bernard
+	154811	San Francisco
+	154812	San Juan
+	84605	San Ricardo
+	84791	Silago
+	154813	Sogod
+	85161	Tomas Oppus
+19999	Special Geographic Area
+	82605	Gocoton
+	154522	Kadayangan
+	154523	Kapalawan
+	154524	Ligawasan
+	154525	Malidegao
+	83440	Malingao
+	83498	Manaulanan
+	154527	Nabalawag
+	83832	Nunguan
+	154528	Old Kaabakan
+	84073	Pedtad
+	154531	Tugunan
+SUK	Sultan Kudarat
+	81413	Bagumbayan
+	81557	Bantogon
+	81748	Biwang
+	81750	Blingkong
+	81919	Busok
+	144091	City of Tacurong
+	82263	Columbio
+	82337	Daguma
+	82372	Dansuli
+	82473	Dukay
+	154814	Esperanza
+	82565	Gansing
+	82773	Isulan
+	82840	Kalamansig
+	82871	Kapaya
+	82872	Kapingkong
+	82877	Katico
+	82928	Kudanding
+	82929	Kulaman
+	82980	Laguilayan
+	82996	Lambayong
+	143985	Lebak
+	83251	Lutayan
+	83368	Maindang
+	83444	Malisbeng
+	83468	Mamali
+	144032	Mariano Marcos
+	83807	New Lagao
+	83809	New Panay
+	83820	Noling
+	144051	Palimbang
+	83933	Pamantingan
+	144066	President Quirino
+	84269	Puloypuloy
+	84285	Puricay
+	84319	Ragandang
+	84378	Sadsalan
+	84633	Sangay
+	144083	Sañgay
+	154815	Senator Ninoy Aquino
+	84950	Taguisa
+	85005	Tambak
+	85018	Tamnag
+	85087	Telafas
+	85175	Tran
+	85214	Tuka
+	85296	Villamor
+SLU	Sulu
+	81260	Andalan
+	81289	Anuling
+	81531	Bangkal
+	144635	Banguingui
+	144639	Bato Bato
+	81646	Baunu-Timbangan
+	81649	Bawison
+	81730	Binuang
+	81821	Buansa
+	154816	Hadji Panglima Tahil
+	144529	Indanan
+	144531	Jolo
+	82836	Kagay
+	82837	Kajatian
+	82842	Kalang
+	144538	Kalingalan Caluang
+	82858	Kambing
+	82862	Kanlagay
+	82864	Kansipati
+	82874	Karungdong
+	82930	Kulase
+	82931	Kulay-Kulay
+	82935	Kungtad
+	83000	Laminusa
+	83015	Langpas
+	83048	Latung
+	144569	Lugus
+	144575	Luuk
+	83356	Mahala
+	144581	Maimbung
+	83542	Manubul
+	83588	Marsada
+	144591	Marunggas
+	83636	Mauboh
+	144598	Municipality of Indanan
+	144600	Municipality of Pangutaran
+	144604	New Panamao
+	144606	Old Panamao
+	154817	Omar
+	83944	Panabuan
+	154818	Panamao
+	83959	Pandakan
+	144658	Pandami
+	144659	Pandan Niog
+	83967	Pang
+	154819	Panglima Estino
+	144662	Pangutaran
+	154820	Parang
+	84021	Parian Dakula
+	144667	Pata
+	145264	Pata
+	144697	Patikul
+	84071	Payuhan
+	84275	Punay
+	144720	Siasi
+	84801	Simbahan
+	84824	Sionogan
+	84894	Tabiauan
+	144737	Talipao
+	144738	Talipaw
+	144744	Tapul
+	85228	Tunggol
+SUN	Surigao del Norte
+	154821	Alegria
+	144380	Bacuag
+	154822	Burgos
+	82134	Capalayan
+	144415	Claver
+	144421	Dapa
+	82404	Del Carmen
+	154823	General Luna
+	82591	Gigaquit
+	82758	Ipil
+	83081	Libas
+	144458	Luna
+	83286	Mabua
+	83370	Mainit
+	83433	Malimono
+	154824	Pilar
+	154825	Placer
+	144487	San Benito
+	154826	San Francisco
+	154827	San Isidro
+	144501	Santa Monica
+	84690	Santa Monica
+	154828	Sison
+	144508	Socorro
+	84835	Socorro
+	144509	Surigao City
+	144510	Tagana-an
+	144516	Talisay
+	154829	Tubod
+	85259	Union
+SUR	Surigao del Sur
+	81147	Adlay
+	81240	Amaga
+	81308	Aras-asan
+	144379	Bacolod
+	144386	Barobo
+	144389	Bayabas
+	81652	Bayabas
+	81695	Bigaan
+	81737	Bislig
+	144420	Bislig
+	82000	Cagwait
+	82128	Cantilan
+	154830	Carmen
+	82181	Carrascal
+	82299	Cortes
+	82560	Gamut
+	82693	Hinatuan
+	83025	Lanuza
+	83074	Lianga
+	83140	Lingig
+	83189	Loyola
+	83265	Mabahin
+	83313	Madrid
+	83582	Marihatag
+	83986	Panikian
+	144485	San Agustin
+	144495	San Miguel
+	154832	San Miguel
+	84936	Tagbina
+	84944	Tago
+	85031	Tandag
+	85099	Tidman
+	85101	Tigao
+	85254	Unidad
+TAR	Tarlac
+	81227	Almendras
+	81238	Amacalan
+	81251	Amucao
+	81257	Anao
+	81316	Arminia
+	81351	Bacabac
+	81371	Bacsay
+	81425	Bakulong
+	81447	Balaoang
+	81456	Balayang
+	81477	Balingcanaway
+	81481	Balite
+	81508	Balutu
+	81510	Bamban
+	81562	Baquero Norte
+	145396	Bobon Second
+	81834	Buenlag
+	81868	Bularit
+	145412	Bundoc
+	81962	Cabayaoasan
+	81991	Cafe
+	82044	Calayaan
+	82049	Calibungan
+	82054	Calingcuan
+	82089	Camiling
+	82137	Capas
+	82265	Comillas
+	154833	Concepcion
+	82323	Cut-cut Primero
+	82489	Dumarais
+	82530	Estipona
+	82585	Gerona
+	145501	La Paz
+	154834	La Paz
+	83010	Lanat
+	83166	Lomboy
+	83270	Mabilang
+	83273	Mabilog
+	83391	Malacampa
+	83458	Maluid
+	83479	Mamonit
+	83548	Mapalacsiao
+	83622	Matayumtayum
+	83646	Mayantoc
+	83699	Moncada
+	83711	Moriones
+	83716	Motrico
+	83765	Nambalan
+	83770	Nancamarinan
+	83878	Padapada
+	83956	Pance
+	83966	Pando
+	83990	Paniqui
+	84283	Pura
+	84325	Ramos
+	84463	San Clemente
+	154835	San Jose
+	84532	San Juan de Mata
+	154836	San Manuel
+	145690	San Nicolas
+	145703	San Vicente
+	84672	Santa Ignacia
+	84673	Santa Ines West
+	84675	Santa Juliana
+	145736	Santo Niño
+	84742	Sapang
+	84815	Sinilian First
+	84864	Sula
+	84962	Talaga
+	85056	Tariji
+	85058	Tarlac City
+	85131	Tinang
+	85281	Vargas
+	154837	Victoria
+	85292	Villa Aglipay
+TAW	Tawi-Tawi
+	81427	Bakung
+	81472	Balimbing
+	144636	Bankaw
+	81789	Bongao
+	144653	Buan
+	81993	Cagayan
+	144674	Cagayan de Tawi-Tawi
+	82923	Kolape
+	83017	Languyan
+	83042	Larap
+	83107	Ligayan
+	83174	Lookan
+	144576	Luuk Datan
+	83544	Manuk Mangkaw
+	154838	Mapun
+	144603	New Batu Batu
+	144661	Panglima Sugala
+	84020	Parangan
+	84630	Sanga-Sanga
+	84739	Sapa
+	144715	Sapa-Sapa
+	154839	Sibutu
+	84805	Simunul
+	84833	Sitangkai
+	144725	South Ubian
+	144741	Tandubas
+	85063	Taungoh
+	144751	Tongouson
+	85223	Tumbagaan
+	144759	Turtle Islands
+	85253	Ungus-Ungus
+WSA	Western Samar
+	81225	Almagro
+	81600	Basey
+	82032	Calape
+	82045	Calbayog City
+	82046	Calbiga
+	82208	Catbalogan
+	82385	Daram
+	82563	Gandara
+	82645	Guirang
+	148099	Hinabangan
+	82804	Jiabong
+	83282	Mabini
+	83392	Malaga
+	83396	Malajog
+	147997	Marabut
+	148070	Matuguinao
+	83715	Motiong
+	83779	Napuro
+	83896	Pagsanghan
+	83976	Pangdan
+	85317	Paranas
+	84126	Piña
+	148101	Pinabacdao
+	84366	Sabang
+	84510	San Joaquin
+	84512	San Jorge
+	84522	San Jose de Buan
+	84591	San Policarpio
+	84613	San Sebastian
+	84612	San Sebastian
+	84682	Santa Margarita
+	154841	Santa Rita
+	84722	Santo Niño
+	154842	Santo Niño
+	84793	Silanga
+	84929	Tagapul-an
+	84969	Talalora
+	85055	Tarangnan
+	85129	Tinambacan
+	85235	Tutubigan
+	85299	Villareal
+	85328	Zumarraga
+06	Western Visayas
+ZMB	Zambales
+	81253	Amuñgan
+	81674	Beddeng
+	81686	Biay
+	81773	Bolitoc
+	81804	Botolan
+	81872	Bulawin
+	81949	Cabangan
+	154843	Candelaria
+	82197	Castillejos
+	82647	Guisguis
+	82706	Iba
+	83145	Liozon
+	83148	Lipay
+	83197	Lucapon
+	83386	Malabon
+	83455	Maloma
+	83475	Mambog
+	83603	Masinloc
+	83852	Olongapo
+	83917	Palauig
+	145592	Pamatawan
+	83951	Panan
+	84137	Poblacion San Felipe
+	84284	Porac
+	84404	Salaza
+	145641	San Agustin
+	154844	San Antonio
+	84475	San Felipe
+	145679	San Lorenzo
+	84547	San Marcelino
+	154845	San Narciso
+	145709	Santa Cruz
+	145712	Santa Fe
+	84854	Subic
+	84996	Taltal
+	85239	Uacon
+ZAN	Zamboanga del Norte
+	82380	Baliguian
+	82147	Caracal
+	82381	Dapitan
+	82420	Dicayong
+	82444	Dipolog
+	82445	Disod
+	154847	Godod
+	82660	Gutalac
+	82726	Ilaya
+	82763	Irasan
+	84159	Jose Dalman
+	82844	Kalawit
+	82880	Katipunan
+	82912	Kipit
+	154849	La Libertad
+	82958	Labason
+	83012	Langatian
+	154850	Leon B. Postigo
+	83067	Leon Postigo
+	83113	Liloy
+	83136	Linay
+	83137	Lingasan
+	83144	Lintangan
+	83417	Malayal
+	83505	Mandih
+	83545	Manukan
+	154851	Mutia
+	83851	Olingan
+	84040	Patawag
+	154852	Piñan
+	84142	Polanco
+	154853	President Manuel A. Roxas
+	154854	Rizal
+	84415	Salug
+	84759	Seres
+	154855	Sergio Osmeña Sr.
+	84763	Siari
+	84767	Siayan
+	84773	Sibuco
+	154856	Sibutad
+	84779	Sibutao
+	84813	Sindangan
+	84823	Siocon
+	84828	Siraway
+	85025	Tampilisan
+	85122	Timonan
+ZAS	Zamboanga del Sur
+	81335	Aurora
+	81433	Balagon
+	81666	Bayog
+	81732	Binuatan
+	81781	Bolong
+	81899	Bunguiao
+	81943	Cabaluay
+	82010	Calabasa
+	82314	Culianan
+	82322	Curuan
+	82371	Danlugan
+	82430	Dimataling
+	154859	Dinas
+	82478	Dulian
+	82485	Dumalinao
+	82492	Dumingag
+	82498	East Migpulao
+	82615	Gubaan
+	82634	Guiniculalay
+	82644	Guipos
+	82813	Josefina
+	82835	Kagawasan
+	82849	Kalian
+	82933	Kumalarang
+	82956	Labangan
+	82966	Labuan
+	154860	Lakewood
+	83001	Lamisahan
+	83011	Landang Laum
+	83039	Lapuyan
+	83062	Legrada
+	83117	Limaong
+	83126	Limpapa
+	83220	Lumbayan
+	83224	Lumbog
+	83360	Mahayag
+	83432	Malim
+	83519	Mangusu
+	83521	Manicahan
+	83573	Margosatubig
+	83661	Mercedes
+	83669	Midsalip
+	83695	Molave
+	83727	Muricay
+	83728	Muti
+	83887	Pagadian
+	84006	Panubigan
+	154861	Pitogo
+	84310	Quinipot
+	84324	Ramon Magsaysay
+	84328	Rancheria Payau
+	84334	Recodo
+	84349	Robonkon
+	84379	Sagacad
+	154862	San Miguel
+	154863	San Pablo
+	84631	Sangali
+	84778	Sibulao
+	84821	Sinubong
+	154864	Sominot
+	84876	Sumalig
+	84896	Tabina
+	84931	Tagasilay
+	84959	Talabaan
+	84999	Taluksangay
+	85014	Tambulig
+	85065	Tawagan
+	85103	Tigbao
+	85112	Tigtabon
+	85113	Tiguha
+	85143	Tiparak
+	85159	Tolosa
+	85202	Tucuran
+	154866	Vincenzo A. Sagun
+	85308	Vitali
+	85324	Zamboanga
+09	Zamboanga Peninsula
+	82245	City of Isabela
+ZSI	Zamboanga Sibugay
+	81213	Alicia
+	81635	Batu
+	81928	Buug
+	82344	Dalangin
+	82398	Dawa-Dawa
+	82408	Del Monte
+	82442	Diplahan
+	82443	Dipolo
+	82566	Ganyangan
+	82735	Imelda
+	82756	Ipil
+	82826	Kabasalan
+	82887	Kawayan
+	82939	La Dicha
+	83029	Laparay
+	83288	Mabuhay
+	83404	Malangas
+	83700	Monching
+	83853	Olutanga
+	83928	Palomoc
+	84066	Payao
+	84760	Sergio Osmeña Sr
+	84766	Siay
+	84951	Taguitic
+	85000	Talusan
+	85111	Tigpalay
+	85148	Titay
+	85227	Tungawan

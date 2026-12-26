@@ -1,0 +1,291 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+10	Abai
+	165928	Aksuat
+	65627	Ayagoz
+	65681	Kalbatau
+	65705	Kurchatov
+	65774	Semey
+	65822	Urzhar
+11	Akmola
+	65596	Akkol
+	65597	Akkol’
+	65600	Aksu
+	65619	Astrakhanka
+	65624	Atbasar
+	65632	Balkashino
+	65647	Bestobe
+	65657	Būrabay
+	65665	Derzhavīnsk
+	65672	Egindiköl
+	65676	Esil
+	65698	Kokshetau
+	65703	Krasnogorskiy
+	65720	Makinsk
+	65781	Shantobe
+	65784	Shchuchinsk
+	65787	Shortandy
+	65796	Stepnogorsk
+	65797	Stepnyak
+	65830	Yermentau
+	65832	Zavodskoy
+	165157	Zerenda
+	65840	Zhaqsy
+	65847	Zholymbet
+15	Aktobe
+	65605	Aktobe
+	65636	Batamshinskiy
+	65638	Bayganin
+	65674	Embi
+	65687	Kandyagash
+	65697	Khromtau
+	65725	Martuk
+	65779	Shalqar
+	65788	Shubarkuduk
+	65790	Shubarshi
+	65808	Temir
+	65831	Yrghyz
+19	Almaty
+	65631	Bakanas
+	65656	Burunday
+	65661	Chemolgan
+	165155	Chundzha
+	65675	Esik
+	65694	Kegen
+	65715	Lepsi
+	65726	Matay
+	165153	Narynkol
+	65742	Otegen Batyra
+	65746	Pervomayka
+	65689	Qonaev
+	165151	Shelek
+	65801	Talghar
+	65818	Turgen
+	65852	Ülken
+	65823	Ushtobe
+75	Almaty
+	65607	Almaty
+71	Astana
+	65737	Astana
+23	Atyrau
+	165152	Akkistau
+	65598	Akkol’
+	65625	Atyrau
+	65635	Balykshi
+	65639	Bayshonas
+	65667	Dossor
+	65684	Inderbor
+	65719	Makhambet
+	65722	Maloye Ganyushkino
+	65723	Maqat
+	65729	Miyaly
+	65751	Qaraton
+	65759	Qulsary
+	65778	Shalkar
+63	East Kazakhstan
+	65850	Altai
+	65608	Altayskiy
+	65613	Aqtoghay
+	65621	Asūbulaq
+	65626	Auezov
+	65643	Belogorskīy
+	65645	Belousovka
+	65651	Borodulikha
+	65682	Glubokoye
+	65706	Kurchum
+	65721	Maleyevsk
+	65738	Ognevka
+	65749	Priisk Boko
+	65753	Qaraūyl
+	65761	Ridder
+	65782	Shar
+	65785	Shemonaikha
+	65798	Suykbulak
+	65821	Tūghyl
+	65824	Ust-Kamenogorsk
+	65853	Ūst’-Talovka
+	65833	Zaysan
+	65835	Zhalghyztobe
+	65838	Zhanga Buqtyrma
+	65845	Zhezkent
+31	Jambyl
+	65610	Aqbaqay
+	65680	Georgiyevka
+	65683	Granitogorsk
+	65692	Karatau
+	65696	Khantaū
+	65717	Lugovoy
+	65718	Lugovoye
+	65728	Merke
+	65730	Moyynkum
+	65733	Mynaral
+	65743	Oytal
+	65766	Sarykemer
+	65663	Shu
+	65791	Shyghanaq
+	65803	Taraz
+	65839	Zhangatas
+33	Jetisu
+	65633	Balpyk Bī
+	65668	Druzhba
+	165927	Karabulak
+	65763	Sarkand
+	65767	Saryozek
+	65800	Taldykorgan
+	65807	Tekeli
+	165158	Zhansugurov
+	65841	Zharkent
+35	Karaganda
+	65594	Abay
+	65595	Abay Qalasy
+	65601	Aksu-Ayuly
+	65602	Aktas
+	65603	Aktau
+	65606	Aktogay
+	65609	Aqadyr
+	65612	Aqshataū
+	65614	Aqtoghay Aūdany
+	65623	Atasū
+	65634	Balqash
+	166304	Botakara
+	65666	Dolinka
+	65690	Karagandy
+	65711	Kīevka
+	65699	Koktal
+	65707	Kushoky
+	65709	Kyzylzhar
+	65731	Moyynty
+	65735	Novodolinskiy
+	65741	Osakarovka
+	65748	Prigorodnoye
+	65750	Priozersk
+	65752	Qarazhal
+	65754	Qarqaraly
+	65768	Saryshaghan
+	65770	Sayaq
+	65776	Shakhan
+	65777	Shakhtinsk
+	65783	Shashūbay
+	65789	Shubarköl
+	65794	Soran
+	65810	Temirtau
+	65814	Tokarevka
+	65825	Verkhniye Kayrakty
+	65836	Zhambyl
+	65842	Zharyk
+	65846	Zhezqazghan
+39	Kostanay
+	165154	Amangeldi
+	65616	Arkalyk
+	165159	Äūlīeköl
+	65628	Ayat
+	65652	Borovskoy
+	65679	Fyodorovka
+	65691	Karasu
+	65701	Komsomolets
+	65702	Kostanay
+	65716	Lisakovsk
+	65740	Ordzhonikidze
+	65755	Qashar
+	65760	Qusmuryn
+	65762	Rudnyy
+	65813	Tobol
+	65815	Torghay
+	65816	Troyebratskiy
+	65671	Zhitikara
+43	Kyzylorda
+	65615	Aral
+	65629	Ayteke Bi
+	165148	Baikonur
+	65642	Belköl
+	65669	Dzhalagash
+	65708	Kyzylorda
+	65757	Qazaly
+	65773	Sekseūil
+	65780	Shalqīya
+	65792	Shīeli
+	65804	Tasböget
+	65811	Terenozek
+	65827	Yanykurgan
+	65848	Zhosaly
+47	Mangystau
+	65604	Aktau
+	65641	Baūtīno
+	65648	Beyneu
+	65678	Fort-Shevchenko
+	65732	Munayshy
+	65851	Ömirzaq
+	65772	Sayötesh
+	65786	Shetpe
+	65806	Taūshyq
+	65829	Yeraliyev
+	65837	Zhanaozen
+	65844	Zhetibay
+59	North Kazakhstan
+	65649	Birlestik
+	65650	Bishkul
+	65654	Bulayevo
+	65710	Kzyltu
+	65736	Novoishimskiy
+	65747	Petropavl
+	65775	Sergeyevka
+	65793	Smirnovo
+	65799	Taiynsha
+	65802	Talshik
+	65812	Timiryazevo
+	65826	Volodarskoye
+	65828	Yavlenka
+55	Pavlodar
+	65599	Aksu
+	65637	Bayanaul
+	65644	Belogor’ye
+	65673	Ekibastuz
+	65685	Irtyshsk
+	65686	Kalkaman
+	65713	Leninskiy
+	65727	Mayqayyng
+	65744	Pavlodar
+	65756	Qashyr
+	65843	Zhelezinka
+79	Shymkent
+61	Turkistan
+	65617	Arys
+	65618	Ashchysay
+	65620	Asyqata
+	65622	Atakent
+	65640	Bayzhansay
+	65646	Belyye Vody
+	65660	Chayan
+	65664	Chulakkurgan
+	65688	Kantagi
+	65695	Kentau
+	65700	Kokterek
+	65712	Lenger
+	65714	Leninskoye
+	65734	Myrzakent
+	65758	Qogham
+	65764	Saryaghash
+	65769	Sastobe
+	65659	Shardara
+	65809	Temirlanovka
+	65817	Turar Ryskulov
+	65819	Turkistan
+	65820	Tyul’kubas
+	65834	Zhabagly
+	165150	Zhetysay
+62	Ulytau
+	165149	Satpayev
+27	West Kazakhstan
+	65611	Aqsay
+	65655	Burlin
+	65658	Chapaev
+	65677	Fedorovka
+	165156	Karatobe
+	65693	Kaztalovka
+	65704	Krūgloozernoe
+	65739	Oral
+	65745	Peremetnoe
+	65771	Saykhin
+	65662	Shyngyrlau
+	65805	Tasqala
+	65849	Zhänibek
+	65670	Zhympity

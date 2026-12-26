@@ -1,0 +1,19 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+DEV	Devonshire
+	153518	Devonshire
+HA	Hamilton
+	153515	Hamilton
+PAG	Paget
+	153516	Paget
+PEM	Pembroke
+SGE	Saint George's
+	153514	St. George's
+	153517	Tucker’s Town
+SAN	Sandys
+	153513	Somerset
+SMI	Smith's
+	153512	Flatts
+SOU	Southampton
+	153511	Southampton
+WAR	Warwick
+	153510	Warwick

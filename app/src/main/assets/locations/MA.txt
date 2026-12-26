@@ -1,0 +1,308 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AGD	Agadir-Ida-Ou-Tanane
+	67046	Agadir
+	67063	Aourir
+HAO	Al Haouz
+	67205	Setti Fatma
+HOC	Al Hoceïma
+	67056	Al Hoceïma
+	67085	Bni Bouayach
+	67202	Senada
+	67240	Targuist
+AOU	Aousserd (EH)
+ASZ	Assa-Zag (EH-partial)
+	67047	Agadir Melloul
+	67048	Agadir-Ida-ou-Tnan
+	67065	Arazane
+	67068	Argana
+	67084	Bigoudine
+	67102	Chtouka-Ait-Baha
+	67137	Inezgane-Ait Melloul
+	67185	Ouijjane
+	67194	Reggada
+	67223	Tadrart
+	67224	Tafraout
+	67225	Taghazout
+	67227	Taliouine
+	67231	Tamri
+	67233	Tanalt
+	67241	Taroudannt
+	67243	Tarsouat
+	67244	Tata
+	67259	Tiznit
+AZI	Azilal
+	67072	Azilal
+	67096	Bzou
+	67105	Demnate
+BEM	Béni Mellal
+	67077	Beni Mellal
+	67111	El Ksiba
+	67143	Kasba Tadla
+	67210	Sidi Jaber
+	67266	Zawyat ech Cheïkh
+05	Béni Mellal-Khénifra
+BES	Benslimane
+	67079	Benslimane
+	67094	Bouznika
+BER	Berkane
+	67051	Ahfir
+	67157	Madagh
+	67198	Saidia
+BRR	Berrechid
+	67081	Berrechid
+BOD	Boujdour (EH)
+BOM	Boulemane
+	67059	Almis Marmoucha
+	67169	Missour
+	67228	Talzemt
+CAS	Casablanca
+	67098	Casablanca
+06	Casablanca-Settat
+	67082	Berrechid Province
+	67110	El Jadid
+	67113	El-Jadida
+	67162	Mediouna
+	67170	Mohammedia
+	67174	Nouaceur
+	67204	Settat Province
+	67206	Sidi Bennour
+	67265	Zawyat an Nwaçer
+CHE	Chefchaouen
+	67100	Chefchaouen
+	67106	Derdara
+	67230	Tamorot
+CHI	Chichaoua
+CHT	Chtouka-Ait Baha
+12	Dakhla-Oued Ed-Dahab (EH)
+08	Drâa-Tafilalet
+	67114	Errachidia
+	67140	Jebel Tiskaouine
+	67165	Mhamid
+	67178	Ouarzazate
+	67196	Reçani
+	67256	Tinghir Province
+	67264	Zagora
+DRI	Driouch
+	67166	Midar
+HAJ	El Hajeb
+	67109	El Hajeb
+JDI	El Jadida
+	67071	Azemmour
+	165189	Bir Jdid
+	67091	Boulaouane
+	67188	Oulad Frej
+	67215	Sidi Smai’il
+KES	El Kelâa des Sraghna
+	67212	Sidi Rahhal
+ERR	Errachidia
+	67061	Aoufous
+	67067	Arfoud
+	67142	Jorf
+ESM	Es-Semara (EH-partial)
+ESI	Essaouira
+	67116	Essaouira
+	67221	Smimou
+	67229	Tamanar
+FAH	Fahs-Anjra
+FES	Fès
+03	Fès-Meknès
+	67092	Boulemane
+	67118	Fes
+	67123	Fès al Bali
+	67125	Ghouazi
+	67132	Ifrane
+	67163	Meknes
+	67172	Moulay-Yacoub
+	67179	Oued Amlil
+	67189	Oulad Tayeb
+	67200	Sefrou
+	67226	Tahla
+	67237	Taounate
+	67245	Taza
+	67261	Tmourghout
+FIG	Figuig
+FQH	Fquih Ben Salah
+	67055	Al Fqih Ben Çalah
+	67103	Dar Ould Zidouh
+GUE	Guelmim
+10	Guelmim-Oued Noun (EH-partial)
+	67070	Assa-Zag
+	67126	Guelmim
+	67232	Tan-Tan
+GUF	Guercif
+	67128	Guercif
+	67129	Guercif
+IFR	Ifrane
+	67076	Aïn Leuh
+	67074	Azrou
+INE	Inezgane-Ait Melloul
+	165185	Ait Melloul
+	67136	Inezgane
+	165186	Lqoliaa
+JRA	Jerada
+	67075	Aïn Beni Mathar
+KEN	Kénitra
+	67066	Arbaoua
+	67130	Had Kourt
+	67146	Kenitra
+	67147	Kenitra Province
+	67149	Khemisset
+	67191	Oulmes
+	67207	Sidi Bousber
+	67213	Sidi Redouane
+	67217	Sidi-Kacem
+	67219	Skhirate-Temara
+	67222	Souq Larb’a al Gharb
+	67249	Teroual
+KHE	Khémisset
+	67252	Tiflet
+KHN	Khénifra
+	67050	Aguelmous
+	67073	Azilal Province
+	67121	Fquih Ben Salah
+	67131	Ifrane
+	67138	Isseksi
+	67139	Itzer
+	67148	Kerrouchen
+	67150	Khenifra
+	67152	Khouribga Province
+	67176	Ouaoula
+	67254	Timoulilt
+KHO	Khouribga
+	67090	Boujniba
+	67151	Khouribga
+	67181	Oued Zem
+02	L'Oriental
+	67080	Berkane
+	67087	Bouarfa
+	67107	Driouch
+	67108	El Aïoun
+	67119	Figuig
+	67141	Jerada
+	67173	Nador
+	67186	Oujda-Angad
+LAA	Laâyoune (EH)
+11	Laâyoune-Sakia El Hamra (EH-partial)
+	67052	Akhfennir
+	67239	Tarfaya
+LAR	Larache
+	67153	Ksar El Kebir
+MDF	M’diq-Fnideq
+	67120	Fnidek
+	67160	Martil
+MAR	Marrakech
+	67159	Marrakesh
+07	Marrakesh-Safi
+MED	Médiouna
+	67258	Tit Mellil
+MEK	Meknès
+MID	Midelt
+	67133	Imilchil
+	67167	Midelt
+	67168	Midelt
+MOH	Mohammadia
+MOU	Moulay Yacoub
+NAD	Nador
+	67054	Al Aaroui
+	165187	Beni Enzar
+	67201	Selouane
+	67260	Tiztoutine
+	67267	Zaïo
+	165188	Zeghanghane
+NOU	Nouaceur
+	67093	Bouskoura
+OUA	Ouarzazate
+	67177	Ouarzazate
+	67246	Taznakht
+	67247	Telouet
+OUD	Oued Ed-Dahab (EH)
+OUZ	Ouezzane
+	67095	Brikcha
+	67183	Ouezzane
+	67270	Zoumi
+OUJ	Oujda-Angad
+	165184	Oujda
+RAB	Rabat
+	67193	Rabat
+04	Rabat-Salé-Kénitra
+REH	Rehamna
+SAF	Safi
+	67044	Abadou
+	67045	Adassil
+	67057	Al-Haouz
+	67086	Bouabout
+	67101	Chichaoua
+	67144	Kelaa-Des-Sraghna
+	67158	Marrakech
+	67187	Oukaïmedene
+	67195	Rehamna
+	67197	Safi
+	67236	Taouloukoult
+	67251	Tidili Mesfioua
+	67253	Timezgadiouine
+	67263	Youssoufia
+	67268	Zerkten
+SAL	Salé
+	67199	Salé
+SEF	Sefrou
+	67083	Bhalil
+SET	Settat
+	67203	Settat
+SIB	Sidi Bennour
+	67175	Oualidia
+SIF	Sidi Ifni
+	67208	Sidi Ifni
+	67209	Sidi Ifni
+SIK	Sidi Kacem
+	67161	Mechraa Bel Ksiri
+	67211	Sidi Kacem
+SIL	Sidi Slimane
+	67214	Sidi Slimane
+	67216	Sidi Yahia El Gharb
+SKH	Skhirate-Témara
+	67218	Skhirate
+	67248	Temara
+09	Souss-Massa
+TNT	Tan-Tan (EH-partial)
+TNG	Tanger-Assilah
+	67235	Tangier
+01	Tanger-Tétouan-Al Hoceïma
+	67058	Al-Hoceima
+	67069	Asilah
+	67097	Cap Negro II
+	67099	Chefchaouen
+	67117	Fahs-Anjra
+	67135	Imzouren
+	67155	Larache
+	67156	M'Diq-Fnideq
+	67184	Ouezzane Province
+	67234	Tanger-Assilah
+	67250	Tetouan
+	67257	Tirhanimîne
+TAO	Taounate
+	67088	Bouarouss
+	67124	Galaz
+	67171	Moulay Bouchta
+	67192	Ourtzagh
+TAI	Taourirt
+	67104	Debdou
+	67238	Taourirt
+TAF	Tarfaya (EH-partial)
+TAR	Taroudannt
+	67062	Aoulouz
+	67190	Oulad Teïma
+	67242	Taroudant
+TAT	Tata
+TAZ	Taza
+	67053	Aknoul
+TET	Tétouan
+	67180	Oued Laou
+	67269	Zinat
+TIN	Tinghir
+	67060	Alnif
+	67145	Kelaat Mgouna
+	67255	Tinghir
+TIZ	Tiznit
+YUS	Youssoufia
+ZAG	Zagora
+	67049	Agdz

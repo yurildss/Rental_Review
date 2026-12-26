@@ -1,0 +1,1283 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+23	Aichi
+	63223	Aisai-shi
+	63237	Ama-gun
+	63246	Anjō-shi
+	63305	Chiryū
+	63307	Chita
+	63382	Gamagōri
+	63433	Handa
+	63453	Hekinan
+	63542	Ichinomiya
+	63573	Inazawa
+	63576	Inuyama
+	63598	Ishiki
+	63624	Iwakura
+	63711	Kanie
+	63723	Kariya
+	63745	Kasugai
+	63811	Kitanagoya
+	63816	Kiyosu-shi
+	63835	Komaki
+	63896	Kōnan
+	63850	Kozakai-chō
+	63875	Kuroda
+	64017	Miyoshi-shi
+	64063	Nagakute-shi
+	64078	Nagoya
+	64152	Nishio
+	64158	Nisshin-shi
+	64715	Ōbu
+	64197	Okazaki-shi
+	64218	Owariasahi-shi
+	64304	Seto
+	64345	Shinshiro
+	64372	Sobue
+	64410	Tahara
+	64420	Takahama
+	64450	Taketoyo
+	64568	Tōkai-shi
+	64493	Tokoname
+	64522	Toyoake
+	64524	Toyohama
+	64525	Toyohashi
+	64527	Toyokawa
+	64534	Toyota-shi
+	64560	Tsushima
+	64562	Tsushima-shi
+	64662	Yatomi-shi
+05	Akita
+	63233	Akita
+	63318	Daisen
+	63432	Hanawa
+	63675	Kakunodatemachi
+	63751	Katagami
+	63780	Kazuno Shi
+	63798	Kitaakita-shi
+	64137	Nikaho-shi
+	64168	Noshiro
+	64719	Ōdate
+	64185	Oga
+	64736	Ōmagari
+	64299	Semboku-shi
+	64430	Takanosu
+	64482	Tennō
+	64674	Yokote
+	64698	Yurihonjō
+	64701	Yuzawa
+02	Aomori
+	63249	Aomori
+	63394	Goshogawara
+	63408	Hachinohe
+	63491	Hirakawa
+	63497	Hirosaki
+	63876	Kuroishi
+	63983	Misawa
+	64054	Mutsu
+	64055	Mutsu-shi
+	64098	Namioka
+	64333	Shimokizukuri
+	64520	Towada Shi
+	64541	Tsugaru
+12	Chiba
+	63213	Abiko
+	63258	Asahi-shi
+	63293	Chiba
+	63314	Chōshi-shi
+	63375	Funabashi-shi
+	63381	Futtsu
+	63441	Hasaki
+	63520	Honchō
+	63537	Ichihara
+	63539	Ichikawa Shi
+	63578	Inzai-shi
+	63603	Isumi
+	63677	Kamagaya Shi
+	63702	Kamogawa
+	63739	Kashiwa
+	63754	Katori-shi
+	63760	Katsuura
+	63762	Katsuura-shi
+	63787	Kimitsu
+	63793	Kisarazu
+	63932	Matsudo Shi
+	63966	Minamibōsō Shi
+	64022	Mobara
+	64069	Nagareyama
+	64107	Narashino-shi
+	64108	Narita
+	64112	Narutō
+	64163	Noda
+	64712	Ōami
+	64713	Ōamishirasato-shi
+	64724	Ōhara
+	64204	Omigawa
+	64268	Sakura
+	64275	Sambu-gun
+	64279	Sanmu
+	64295	Sawara
+	64357	Shiroi
+	64362	Shisui
+	64373	Sodegaura-shi
+	64404	Sōsa-shi
+	64474	Tateyama
+	64566	Tōgane
+	64508	Tomisato-shi
+	64598	Urayasu-shi
+	64629	Yachimata
+	64631	Yachiyo-shi
+	64703	Yōkaichiba
+	64690	Yotsukaidō
+38	Ehime
+	63529	Hōjō
+	63560	Imabari-shi
+	63636	Iyo
+	63774	Kawanoechō
+	63783	Kihoku-chō
+	63925	Masaki-chō
+	63941	Matsuyama-shi
+	64131	Niihama
+	64770	Ōzu
+	64245	Saijō
+	64297	Seiyo-shi
+	64322	Shikoku-chūō Shi
+	64575	Tōon-shi
+	64613	Uwajima
+	64667	Yawatahama-shi
+18	Fukui
+	63257	Asahi
+	63276	Awara-shi
+	63329	Echizen-shi
+	63363	Fukui-shi
+	63763	Katsuyama
+	63924	Maruoka
+	63955	Mikuni
+	64176	Obama
+	64177	Obama-shi
+	64726	Ōi-gun
+	64209	Ono
+	64236	Sabae
+	64259	Sakai-shi
+	64444	Takefu
+	64553	Tsuruga
+40	Fukuoka
+	63239	Amagi
+	63263	Asakura Shi
+	63290	Buzen
+	63298	Chikugo Shi
+	63302	Chikushino-shi
+	63325	Dazaifu-shi
+	63365	Fukuoka
+	63372	Fukutsu Shi
+	63551	Iizuka
+	63614	Itoshima-shi
+	63676	Kama Shi
+	63708	Kanda
+	63744	Kasuga Shi
+	63776	Kawasaki
+	63808	Kitakyushu
+	63823	Koga
+	63879	Kurume
+	63907	Maebaru-chūō
+	64005	Miyama Shi
+	64007	Miyata
+	64008	Miyawaka Shi
+	64044	Munakata-shi
+	64084	Nakama
+	64147	Nishifukuma
+	64174	Nōgata
+	64189	Ogōri-shi
+	64730	Ōkawa
+	64745	Ōmuta
+	64207	Onga-gun
+	64749	Ōnojō
+	64287	Sasaguri
+	64303	Setakamachi-takayanagi
+	64318	Shiida
+	64340	Shingū
+	165114	Sue
+	64408	Tagawa
+	64468	Tanushimarumachi-toyoki
+	64543	Tsuiki
+	64588	Ukiha Shi
+	64589	Umi
+	64648	Yame Shi
+	64650	Yanagawa
+	64689	Yoshitomi
+	64696	Yukuhashi
+07	Fukushima
+	63224	Aizu-wakamatsu Shi
+	63323	Date-shi
+	63370	Fukushima
+	63377	Funehikimachi-funehiki
+	63513	Hobaramachi
+	63572	Inawashiro
+	63597	Ishikawa
+	63621	Iwaki
+	63806	Kitakata
+	63899	Kōriyama
+	63900	Kōriyama Shi
+	63950	Miharu
+	63962	Minami-Sōma
+	64039	Motomiya
+	64097	Namie
+	64127	Nihonmatsu
+	64353	Shirakawa Shi
+	64402	Sōma
+	64381	Sukagawa
+	64461	Tamura
+	64652	Yanagawamachi-saiwaichō
+21	Gifu
+	63332	Ena-shi
+	63384	Gero
+	63386	Gifu-shi
+	63402	Gōdo
+	63398	Gujō
+	63442	Hashima
+	63455	Hida
+	63664	Kaizu-shi
+	63668	Kakamigahara-shi
+	63710	Kani-shi
+	63729	Kasamatsuchō
+	63977	Mino
+	63979	Minokamo
+	63989	Mitake
+	64018	Mizuho-shi
+	64019	Mizunami
+	64041	Motosu-shi
+	64091	Nakatsugawa
+	64723	Ōgaki-shi
+	64298	Seki-shi
+	64415	Tajimi
+	64442	Takayama Shi
+	64469	Tarui
+	64491	Toki
+	64640	Yamagata-shi
+10	Gunma
+	63217	Agatsuma-gun
+	63247	Annaka
+	63350	Fujioka
+	63588	Isesaki
+	63709	Kanekomachi
+	63790	Kiryū
+	63908	Maebashi
+	63946	Midori
+	64088	Nakanojōmachi
+	64170	Numata
+	64737	Ōmamachō-ōmama
+	64757	Ōta
+	64258	Sakai-nakajima
+	64312	Shibukawa
+	64436	Takasaki
+	64456	Tamamura
+	64472	Tatebayashi
+	64506	Tomioka
+	64684	Yoshii
+34	Hiroshima
+	63230	Aki-takata Shi
+	63335	Etajima-shi
+	63337	Fuchū-shi
+	63338	Fuchūchō
+	63373	Fukuyama
+	63449	Hatsukaichi
+	63459	Higashihiroshima Shi
+	63499	Hiroshima
+	63575	Innoshima
+	63712	Kannabechō-yahiro
+	63868	Kure
+	63948	Mihara
+	63998	Miyajima
+	64013	Miyoshi
+	64747	Ōno-hara
+	64212	Onomichi
+	64760	Ōtake
+	64347	Shin’ichi
+	64368	Shōbara
+	64445	Takehara
+01	Hokkaidō
+	63211	Abashiri
+	63225	Akabira
+	63259	Asahikawa
+	63264	Ashibetsu
+	63285	Bibai
+	63309	Chitose
+	63322	Date
+	63326	Ebetsu
+	63333	Eniwa-shi
+	63356	Fukagawa
+	63378	Furano-shi
+	63416	Hakodate
+	63516	Hokuto
+	63519	Hokuto-shi
+	63521	Honchō
+	63594	Ishikari
+	63595	Ishikari-shi
+	63626	Iwamizawa
+	63628	Iwanai
+	63691	Kamiiso
+	63692	Kamikawa
+	63800	Kitahiroshima
+	63809	Kitami
+	63851	Ktiami Shi
+	63886	Kushiro
+	63917	Makubetsu
+	63951	Mikasa
+	64024	Mombetsu
+	64038	Motomachi
+	64049	Muroran
+	165115	Nakashibetsu
+	64117	Nayoro
+	64120	Nemuro
+	64145	Niseko Town
+	64161	Noboribetsu
+	64180	Obihiro
+	64215	Otaru
+	64217	Otofuke
+	64224	Rebun Gun
+	64227	Rishiri Gun
+	64228	Rishiri Town
+	64230	Rumoi
+	64285	Sapporo
+	64310	Shibetsu
+	64311	Shibetsu Shi
+	64329	Shimo-furano
+	64354	Shiraoi
+	64365	Shizunai-furukawachō
+	64386	Sunagawa
+	64451	Takikawa
+	64565	Tōbetsu
+	64501	Tomakomai
+	64607	Utashinai
+	64619	Wakkanai
+	64668	Yoichi
+	64704	Yūbari
+28	Hyōgo
+	63220	Aioi
+	63228	Akashi
+	63238	Amagasaki Shi
+	63256	Asago-shi
+	63267	Ashiya
+	63275	Awaji Shi
+	63367	Fukura
+	63478	Himeji
+	63608	Itami
+	63671	Kakogawa Shi
+	63672	Kakogawachō-honmachi
+	63724	Kariya
+	63726	Kasai Shi
+	63765	Katō Shi
+	63772	Kawanishi
+	63820	Kobe
+	63953	Miki
+	63954	Miki Shi
+	63965	Minamiawaji Shi
+	64148	Nishinomiya Shi
+	64149	Nishinomiya-hama
+	64156	Nishiwaki
+	64208	Ono
+	64276	Sanda Shi
+	64277	Sandachō
+	64288	Sasayama
+	64289	Sasayama-shi
+	64352	Shirahamachō-usazakiminami
+	64363	Shisō-shi
+	64384	Sumoto
+	64418	Taka-gun
+	64433	Takarazuka
+	64435	Takasago Shi
+	64466	Tanba-shi
+	64477	Tatsuno-shi
+	64478	Tatsunochō-tominaga
+	64531	Toyooka
+	64627	Yabu
+	64647	Yamazakichō-nakabirose
+	64658	Yashiro
+	64678	Yonedacho Sendo
+08	Ibaraki
+	63244	Ami
+	63281	Bandō
+	63300	Chikusei
+	63317	Daigo
+	63331	Edosaki
+	63354	Fujishiro
+	63376	Funaishikawa
+	63504	Hitachi
+	63505	Hitachi-Naka
+	63506	Hitachi-ota
+	63509	Hitachiōmiya-shi
+	63510	Hitachiōta-shi
+	63515	Hokota-shi
+	63570	Inashiki
+	63592	Ishige
+	63601	Ishioka
+	63606	Itako
+	63620	Iwai
+	63631	Iwase
+	63653	Jōsō-shi
+	63698	Kamisu-shi
+	63727	Kasama
+	63728	Kasama-shi
+	63738	Kashima-shi
+	63749	Kasumigaura
+	63759	Katsuta
+	63802	Kitaibaraki
+	63824	Koga
+	63826	Koga-shi
+	63914	Makabe
+	63990	Mito
+	63993	Mitsukaidō
+	64032	Moriya
+	64081	Naka
+	64082	Naka-gun
+	64093	Namegata
+	64714	Ōarai
+	64202	Okunoya
+	64205	Omitama-shi
+	64742	Ōmiya
+	64233	Ryūgasaki
+	64255	Sakai
+	64271	Sakuragawa
+	64332	Shimodate
+	64337	Shimotsuma-shi
+	64419	Takahagi
+	64510	Tomobe
+	64515	Toride
+	64540	Tsuchiura-shi
+	64545	Tsukuba
+	64546	Tsukuba-shi
+	64547	Tsukubamirai
+	64603	Ushiku
+	64706	Yūki
+	64707	Yūki-shi
+17	Ishikawa
+	63420	Hakui
+	63422	Hakusan Shi
+	63657	Kaga Shi
+	63660	Kahoku Shi
+	63706	Kanazawa
+	63837	Komatsu
+	63938	Matsutō
+	64099	Nanao Shi
+	64165	Nomi Shi
+	64166	Nonoichi
+	64394	Suzu
+	64539	Tsubata
+	64556	Tsurugi-asahimachi
+	64615	Wajima Shi
+03	Iwate
+	63406	Hachimantai
+	63430	Hanamaki
+	63541	Ichinohe
+	63544	Ichinoseki
+	63634	Iwate-gun
+	63678	Kamaishi
+	63804	Kitakami
+	63854	Kuji
+	64000	Miyako
+	64021	Mizusawa
+	64030	Morioka
+	64140	Ninohe
+	64721	Ōfunato
+	64755	Ōshū
+	64765	Ōtsuchi
+	64226	Rikuzentakata-shi
+	64364	Shizukuishi
+	64453	Takizawa-shi
+	64573	Tōno
+	64636	Yamada
+37	Kagawa
+	63460	Higashikagawa Shi
+	63718	Kan’onji Shi
+	63719	Kan’onjichō
+	63921	Marugame
+	63992	Mitoyo Shi
+	64260	Sakaide Shi
+	64261	Sakaidechō
+	64283	Sanuki-shi
+	64317	Shido
+	64406	Tadotsu
+	64427	Takamatsu
+	64514	Tonoshō
+	64710	Zentsūji Shi
+46	Kagoshima
+	63222	Aira Shi
+	63235	Akune
+	63242	Amami
+	63428	Hamanoichi
+	63485	Hioki
+	63535	Ibusuki
+	63540	Ichikikushikino Shi
+	63553	Ijūin
+	63580	Isa Shi
+	63641	Izumi
+	63658	Kagoshima
+	63667	Kajiki
+	63713	Kanoya
+	63732	Kaseda-shirakame
+	63789	Kirishima Shi
+	63829	Kokubu-matsuki
+	63847	Koseda
+	63849	Koshima
+	63873	Kurio
+	63883	Kushikino
+	63918	Makurazaki
+	63967	Minamikyushu Shi
+	63969	Minamisatsuma Shi
+	64006	Miyanoura
+	64073	Nagata
+	64119	Naze
+	64150	Nishinoomote
+	64733	Ōkuchi-shinohara
+	64291	Satsumasendai
+	64314	Shibushi
+	64374	Soo Shi
+	64375	Sueyoshichō-ninokata
+	64470	Tarumizu
+	64693	Yudomari
+14	Kanagawa
+	63272	Atsugi
+	63279	Ayase Shi
+	63296	Chigasaki
+	63327	Ebina Shi
+	63352	Fujisawa
+	63411	Hadano
+	63418	Hakone
+	63451	Hayama
+	63495	Hiratsuka
+	63586	Isehara
+	63680	Kamakura
+	63775	Kawasaki
+	63963	Minamiashigara
+	63968	Minamirinkan
+	63996	Miura
+	64142	Ninomiya
+	64183	Odawara
+	64727	Ōiso
+	64243	Sagamihara-shi
+	64642	Yamakita
+	64644	Yamato-shi
+	64670	Yokohama
+	64672	Yokosuka
+	64695	Yugawara
+	64708	Zama
+	64711	Zushi Shi
+39	Kōchi
+	148213	Aki
+	148257	Geisei
+	148276	Hidaka
+	148305	Ino
+	148289	Kitagawa
+	148317	Kōchi
+	148300	Kōnan
+	148280	Kuroshio
+	148227	Mihara
+	148215	Motoyama
+	148314	Muroto
+	148270	Nahari
+	148245	Nakamura
+	148231	Nakatosa
+	148302	Nankoku
+	148271	Niyodogawa
+	148266	Ochi
+	148262	Ōkawa
+	148218	Ōtoyo
+	148223	Ōtsuki
+	148255	Sakawa
+	148273	Shimanto
+	148308	Sukumo
+	148318	Susaki
+	148232	Tano
+	148320	Tosa
+	148319	Tosashimizu
+	148296	Tōyō
+	148221	Tsuno
+	148258	Umaji
+	148248	Usa
+	148282	Yasuda
+	148230	Yusuhara
+43	Kumamoto
+	63240	Amakusa Gun
+	63241	Amakusa Shi
+	63253	Arao Shi
+	63269	Aso-shi
+	63511	Hitoyoshi
+	63522	Hondomachi-hondo
+	63525	Honmachi
+	63687	Kamiamakusa Shi
+	63784	Kikuchi
+	63901	Kōshi Shi
+	63859	Kumamoto
+	63931	Matsubase
+	63959	Minamata
+	64769	Ōzu
+	64457	Tamana
+	64580	Uekimachi-mōno
+	64587	Uki Shi
+	64602	Ushibukamachi
+	64609	Uto
+	64637	Yamaga Shi
+	64664	Yatsushiro Shi
+26	Kyōto
+	63254	Arashiyama
+	63277	Ayabe
+	63361	Fukuchiyama-shi
+	63654	Jōyō Shi
+	63683	Kameoka
+	63689	Kamigyō-ku
+	63817	Kizugawa-shi
+	63891	Kyōtanabe Shi
+	63892	Kyōtango-shi
+	63890	Kyoto
+	63912	Maizuru
+	63913	Maizuru-shi
+	64011	Miyazu
+	64043	Mukō Shi
+	64068	Nagaokakyō Shi
+	64102	Nantan-shi
+	64463	Tanabe
+	64584	Uji
+	64665	Yawata
+24	Mie
+	63501	Hisai-motomachi
+	63546	Iga-shi
+	63567	Inabe
+	63584	Ise
+	63685	Kameyama
+	63767	Kawage
+	63840	Komono
+	63861	Kumano
+	63888	Kuwana
+	63942	Matsuzaka-shi
+	64057	Nabari
+	64219	Owase
+	64323	Shima
+	64396	Suzuka
+	64485	Toba
+	64535	Tsu
+	64581	Ueno-ebisumachi
+	64669	Yokkaichi-shi
+04	Miyagi
+	63379	Furukawa
+	63462	Higashimatsushima
+	63599	Ishinomaki
+	63629	Iwanuma
+	63673	Kakuda
+	63781	Kesennuma
+	63828	Kogota
+	63870	Kurihara
+	63923	Marumori
+	63937	Matsushima
+	64116	Natori Shi
+	64732	Ōkawara
+	64206	Onagawa Chō
+	64752	Ōsaki
+	64225	Rifu
+	64300	Sendai
+	64348	Shiogama
+	64359	Shiroishi
+	64407	Tagajō Shi
+	64503	Tome Shi
+	64509	Tomiya
+	64622	Wakuya
+	64625	Watari
+	64626	Watari-gun
+	64649	Yamoto
+45	Miyazaki
+	63328	Ebino-shi
+	63527	Hyūga-shi
+	63818	Kobayashi
+	63884	Kushima
+	64003	Miyakonojō
+	64009	Miyazaki
+	64125	Nichinan
+	64159	Nobeoka
+	64252	Saito-shi
+	64429	Takanabe
+	64551	Tsuma
+20	Nagano
+	148287	Achi
+	148214	Agematsu
+	148279	Anan
+	148259	Aoki
+	148261	Asahi
+	63280	Azumino
+	148293	Chikuhoku
+	63299	Chikuma Shi
+	63303	Chino
+	148225	Fujimi
+	63419	Hakuba
+	148274	Hara
+	148286	Hiraya
+	63526	Hotaka
+	63547	Iida
+	148236	Iijima
+	63549	Iiyama
+	148290	Iizuna
+	148284	Ikeda
+	148267	Ikusaka
+	63565	Ina
+	63693	Kamimaruko
+	148237	Karuizawa
+	148288	Kawakami
+	148264	Kijimadaira
+	148217	Kiso
+	148281	Kitaaiki
+	63833	Komagane
+	63841	Komoro
+	148252	Matsukawa
+	63935	Matsumoto
+	148256	Minamiaiki
+	148228	Minamimaki
+	148235	Minamiminowa
+	148254	Minowa
+	148247	Mitsushima
+	148265	Miyada
+	148291	Miyota
+	64064	Nagano
+	148238	Nagawa
+	148263	Nagiso
+	148224	Nakagawa
+	148243	Nakajō
+	64086	Nakano
+	148297	Neba
+	148240	Nozawaonsen
+	148233	Obuse
+	148303	Ogawa
+	64193	Okaya
+	148251	Ōkuwa
+	64734	Ōmachi
+	64735	Ōmachi
+	148241	Omi
+	148260	Ōshika
+	148250	Ōtaki
+	148242	Otari
+	148275	Sakae
+	148216	Sakaki
+	64266	Saku
+	148239	Sakuho
+	148294	Sanada
+	148277	Shimojō
+	148272	Shimosuwa
+	148278	Shinano
+	64349	Shiojiri
+	64390	Suwa
+	157043	Suwa gun
+	64392	Suzaka
+	148226	Takagi
+	148222	Takamori
+	148283	Takayama
+	148285	Tateshina
+	64476	Tatsuno
+	148244	Togari
+	64571	Tōmi
+	148268	Toyooka
+	64533	Toyoshina
+	64578	Ueda
+	148220	Urugi
+	148219	Yamagata
+	148234	Yamanouchi
+	148229	Yasuoka
+	148253	Yawata
+42	Nagasaki
+	63362	Fukuechō
+	63397	Gotō Shi
+	63487	Hirado
+	63557	Iki Shi
+	63581	Isahaya
+	63939	Matsuura
+	63970	Minamishimabara-shi
+	64071	Nagasaki
+	64182	Obita
+	64743	Ōmura
+	64247	Saikai-shi
+	64290	Sasebo Shi
+	64325	Shimabara
+	64490	Togitsu
+	64561	Tsushima Shi
+	64591	Unzen-shi
+29	Nara
+	63389	Gojō
+	63390	Gojō-shi
+	63391	Gose
+	63415	Haibara-akanedai
+	63530	Hōryūji
+	63558	Ikoma
+	165118	Kanmaki
+	63733	Kashiba-shi
+	63735	Kashihara-shi
+	63755	Katsuragi
+	64106	Nara-shi
+	64273	Sakurai
+	64479	Tawaramoto
+	64483	Tenri
+	64577	Uda Shi
+	64645	Yamatokōriyama-shi
+	64646	Yamatotakada-shi
+	64687	Yoshino-chō
+15	Niigata
+	63216	Agano Shi
+	63251	Arai
+	63392	Gosen
+	63610	Itoigawa
+	63651	Jōetsu
+	63682	Kameda-honchō
+	63699	Kamo
+	63742	Kashiwazaki
+	63915	Maki
+	63972	Minamiuonuma Shi
+	63994	Mitsuke
+	64042	Muikamachi
+	64045	Murakami Shi
+	64046	Muramatsu
+	64056	Myoko-shi
+	64066	Nagaoka
+	64129	Niigata
+	64135	Niitsu-honchō
+	64191	Ojiya
+	64232	Ryōtsu-minato
+	64238	Sado Shi
+	64278	Sanjō Shi
+	64308	Shibata
+	64351	Shiozawa
+	64361	Shirone
+	64378	Suibara
+	64412	Tainai
+	64488	Tochio-honchō
+	64569	Tōkamachi
+	64537	Tsubame
+	64538	Tsubame Shi
+	64592	Uonuma
+	64683	Yoshida-kasugachō
+44	Ōita
+	63283	Beppu
+	63288	Bungo-ōno Shi
+	63287	Bungo-Takada-shi
+	63472	Hiji
+	63502	Hita
+	63813	Kitsuki
+	63863	Kunisaki-shi
+	64089	Nakatsu
+	64728	Ōita
+	64248	Saiki
+	64443	Takedamachi
+	64449	Taketa-shi
+	64544	Tsukawaki
+	64549	Tsukumi-shi
+	64550	Tsukumiura
+	64559	Tsurusaki
+	64601	Usa Shi
+	64605	Usuki
+	64694	Yufu-shi
+33	Okayama
+	63227	Akaiwa Shi
+	63262	Asakuchi Shi
+	63286	Bizen Shi
+	63531	Ibara
+	63701	Kamogatachō-kamogata
+	63730	Kasaoka
+	63865	Kurashiki
+	63920	Maniwa-shi
+	63957	Mimasaka-shi
+	64133	Niimi
+	64195	Okayama
+	64306	Setouchi Shi
+	64398	Sōja
+	64399	Sōja Shi
+	64422	Takahashi
+	64459	Tamano
+	64563	Tsuyama
+47	Okinawa
+	63292	Chatan
+	63387	Ginowan Shi
+	63400	Gushikawa
+	63493	Hirara
+	63590	Ishigaki
+	63596	Ishikawa
+	63612	Itoman
+	63757	Katsuren-haebaru
+	64002	Miyakojima Shi
+	64076	Nago
+	64079	Naha
+	64083	Nakagami-gun
+	165119	Nakagusuku
+	64100	Nanjō
+	165111	Nishihara
+	64200	Okinawa
+	64504	Tomigusuku
+	64596	Urasoe Shi
+	64600	Uruma Shi
+	165112	Yaese
+	165110	Yomitan
+	165121	Yonabaru
+	64677	Yonakuni
+27	Ōsaka
+	63321	Daitō
+	63320	Daitō Shi
+	63343	Fujiidera-shi
+	63405	Habikino-shi
+	63435	Hannan
+	63471	Higashiōsaka Shi
+	63489	Hirakata
+	63533	Ibaraki
+	63534	Ibaraki Shi
+	63554	Ikeda
+	63640	Izumi
+	63643	Izumi Shi
+	63646	Izumiōtsu
+	63644	Izumisano
+	63655	Kadoma
+	63665	Kaizuka
+	63734	Kashihara
+	63741	Kashiwara-shi
+	63753	Katano Shi
+	63766	Kawachi-nagano Shi
+	63795	Kishiwada
+	63929	Matsubara
+	63976	Minoh
+	63987	Mishima-gun
+	64029	Moriguchi
+	64123	Neyagawa
+	64214	Osaka
+	64751	Ōsaka-sayama Shi
+	64256	Sakai
+	64301	Sennan Shi
+	64307	Settsu Shi
+	64319	Shijonawate Shi
+	64379	Suita
+	64417	Tajiri
+	64425	Takaishi
+	64440	Takatsuki
+	64512	Tondabayashi Shi
+	64513	Tondabayashichō
+	64529	Toyonaka
+	64654	Yao
+	64655	Yao-shi
+41	Saga
+	63562	Imari Shi
+	63563	Imarichō-kō
+	63717	Kanzaki Shi
+	63721	Karatsu
+	63736	Kashima
+	63999	Miyaki-gun
+	64188	Ogi-shi
+	64239	Saga
+	64447	Takeo
+	64454	Taku Shi
+	64518	Tosu Shi
+	64599	Ureshino Shi
+11	Saitama
+	63218	Ageo Shi
+	63219	Ageoshimo
+	63260	Asaka
+	63294	Chichibu
+	63345	Fujimi-shi
+	63346	Fujimino Shi
+	63358	Fukaya-shi
+	63360	Fukiage-fujimi
+	63401	Gyōda
+	63437	Hannō
+	63439	Hanyū
+	63446	Hasuda
+	63448	Hatogaya-honchō
+	63457	Hidaka-shi
+	63464	Higashimatsuyama Shi
+	63475	Hiki-gun
+	63523	Honjō
+	63579	Iruma-shi
+	63635	Iwatsuki
+	63688	Kamifukuoka
+	63747	Kasukabe
+	63768	Kawagoe
+	63770	Kawaguchi
+	63778	Kazo
+	63792	Kisai
+	63810	Kitamoto Shi
+	63822	Kodamachō-kodamaminami
+	63844	Kōnosu
+	63848	Koshigaya Shi
+	63856	Kuki-shi
+	63857	Kukichūō
+	63858	Kumagaya Shi
+	63872	Kurihashi
+	165113	Matsubushi
+	63944	Menuma
+	63982	Misato Shi
+	64036	Morohongō
+	64136	Niiza-shi
+	64187	Ogawa
+	64725	Ōi
+	64198	Okegawa
+	64754	Ōsato-gun
+	64250	Saitama
+	64251	Saitama-shi
+	64253	Sakado
+	64293	Satte
+	64296	Sayama
+	64320	Shiki
+	64335	Shimotoda
+	64355	Shiraoka
+	64370	Shōbu
+	64400	Sōka
+	64401	Sōka Shi
+	64377	Sugito
+	64489	Toda-shi
+	64495	Tokorozawa
+	64555	Tsurugashima-shi
+	64621	Wako
+	64624	Warabi-shi
+	64656	Yashio
+	64681	Yono
+	64682	Yorii
+	64685	Yoshikawa
+25	Shiga
+	63470	Higashiōmi-shi
+	63476	Hikone
+	63482	Hino
+	63799	Kitahama
+	63895	Kōka-shi
+	63843	Konan-shi
+	63881	Kusatsu
+	63910	Maibara
+	63958	Minakuchichō-matoba
+	64034	Moriyama
+	64059	Nagahama
+	64740	Ōmihachiman
+	64764	Ōtsu-shi
+	64229	Rittō-shi
+	64438	Takashima
+	64659	Yasu-shi
+	64692	Youkaichi
+32	Shimane
+	63403	Gōtsu Shi
+	63404	Gōtsuchō
+	63423	Hamada
+	63494	Hiratachō
+	63648	Izumo
+	63927	Masuda
+	63933	Matsue
+	64717	Ōda Shi
+	64718	Ōdachō-ōda
+	64590	Unnan Shi
+	64660	Yasugi Shi
+	64661	Yasugichō
+22	Shizuoka
+	63270	Atami
+	63340	Fuji Shi
+	63342	Fujieda Shi
+	63347	Fujinomiya
+	63368	Fukuroi
+	63396	Gotenba Shi
+	63425	Hamakita
+	63426	Hamamatsu
+	63452	Heda
+	63616	Itō
+	63632	Iwata
+	63638	Izu
+	63650	Izunokuni-shi
+	63669	Kakegawa
+	63705	Kanaya
+	63786	Kikugawa-shi
+	63845	Kosai
+	63916	Makinohara Shi
+	63985	Mishima
+	64028	Mori
+	64172	Numazu-shi
+	64203	Omaezaki-shi
+	64768	Ōyama
+	64244	Sagara
+	64327	Shimada
+	64330	Shimoda
+	64366	Shizuoka
+	64388	Susono
+	64634	Yaizu
+09	Tochigi
+	63266	Ashikaga
+	63349	Fujioka
+	63561	Imaichi
+	63694	Kaminokawa
+	63715	Kanuma
+	63720	Karasuyama
+	63878	Kuroiso
+	63926	Mashiko
+	63945	Mibu
+	64026	Mooka
+	64027	Mooka-shi
+	64037	Motegi
+	165116	Nasu
+	64113	Nasukarasuyama
+	64115	Nasushiobara-shi
+	64138	Nikkō
+	64762	Ōtawara
+	64222	Oyama
+	64270	Sakura-shi
+	64281	Sano
+	64336	Shimotsuke-shi
+	64467	Tanuma
+	64487	Tochigi-shi
+	64586	Ujiie
+	64611	Utsunomiya
+	64632	Yaita
+36	Tokushima
+	63245	Anan Shi
+	63274	Awa-shi
+	63556	Ikedachō
+	63593	Ishii
+	63704	Kamojimachō-jōgejima
+	63761	Katsuura Gun
+	63838	Komatsushima Shi
+	63839	Komatsushimachō
+	63956	Mima Shi
+	64015	Miyoshi Shi
+	64016	Miyoshi-gun
+	64110	Naruto-shi
+	64111	Narutochō-mitsuishi
+	64497	Tokushima
+	64618	Wakimachi
+	64688	Yoshinogawa Shi
+13	Tokyo
+	63215	Adachi Ku
+	63231	Akiruno-shi
+	63232	Akishima-shi
+	63252	Arakawa Ku
+	63289	Bunkyō-ku
+	63311	Chiyoda-ku
+	63312	Chōfu
+	63315	Chūō Ku
+	63330	Edogawa Ku
+	63336	Fuchū-shi
+	63380	Fussa
+	63410	Hachiōji
+	63429	Hamura-shi
+	63461	Higashikurume-shi
+	63458	Higashimurayama
+	63468	Higashiyamato
+	63483	Hino
+	63569	Inagi-shi
+	63605	Itabashi-ku
+	63615	Itsukaichi
+	63697	Kamirenjaku
+	63758	Katsushika Ku
+	63797	Kita-ku
+	63815	Kiyose-shi
+	63821	Kodaira-shi
+	63827	Koganei-shi
+	63830	Kokubunji
+	63832	Komae-shi
+	63903	Kōtō-ku
+	63864	Kunitachi-shi
+	63905	Machida
+	63943	Meguro-ku
+	63974	Minato-ku
+	63988	Mitaka-shi
+	64051	Musashimurayama-shi
+	64052	Musashino
+	64087	Nakano-ku
+	64122	Nerima-ku
+	64146	Nishitōkyō
+	64738	Ōme
+	64739	Ōme-shi
+	64758	Ōta-ku
+	64302	Setagaya-ku
+	64316	Shibuya-ku
+	64338	Shinagawa-ku
+	64342	Shinjuku-ku
+	64376	Suginami-ku
+	64383	Sumida-ku
+	64405	Tachikawa-shi
+	64414	Taitō-ku
+	64455	Tama-shi
+	64465	Tanashichō
+	64500	Tokyo
+	64517	Toshima-ku
+	64597	Urayasu
+31	Tottori
+	63867	Kurayoshi-shi
+	64262	Sakaiminato
+	64519	Tottori-shi
+	64676	Yonago Shi
+16	Toyama
+	63364	Fukumitsu
+	63480	Himi Shi
+	63481	Himimachi
+	63564	Imizu Shi
+	63690	Kamiichi
+	63874	Kurobe-shi
+	64095	Namerikawa
+	64103	Nanto Shi
+	64154	Nishishinminato
+	64173	Nyūzen
+	64220	Oyabe
+	64431	Takaoka
+	64432	Takaoka Shi
+	64511	Tonami Shi
+	64521	Toyama Shi
+	64594	Uozu
+	64663	Yatsuomachi-higashikumisaka
+30	Wakayama
+	63255	Arida Shi
+	63388	Gobō
+	63444	Hashimoto
+	63618	Iwade
+	63662	Kainan
+	63788	Kinokawa Shi
+	63904	Kōya
+	63973	Minato
+	64339	Shingū
+	165117	Shirahama
+	64464	Tanabe-shi
+	64616	Wakayama
+06	Yamagata
+	63466	Higashine
+	63695	Kaminoyama
+	64047	Murayama
+	64061	Nagai
+	64105	Nanyō Shi
+	64178	Obanazawa
+	64241	Sagae
+	64264	Sakata
+	64343	Shinjō
+	165120	Shonai
+	64424	Takahata
+	64480	Tendō
+	64557	Tsuruoka
+	64638	Yamagata
+	64679	Yonezawa
+	64700	Yuza
+35	Yamaguchi
+	63413	Hagi
+	63473	Hikari
+	63474	Hikari Shi
+	63514	Hōfu
+	63623	Iwakuni Shi
+	63852	Kudamatsu
+	63975	Mine Shi
+	64074	Nagato
+	64190	Ogōri-shimogō
+	64211	Onoda
+	64284	Sanyōonoda Shi
+	64334	Shimonoseki Shi
+	64371	Shūnan Shi
+	64499	Tokuyama
+	64576	Ube
+	64641	Yamaguchi Shi
+	64653	Yanai Shi
+19	Yamanashi
+	63316	Chūō-shi
+	63334	Enzan
+	63339	Fuefuki-shi
+	63341	Fuji-yoshida Shi
+	63344	Fujikawaguchiko
+	63355	Fujiyoshida
+	63517	Hokuto
+	63518	Hokuto-shi
+	63583	Isawa
+	63661	Kai-shi
+	63893	Kōfu
+	63902	Kōshū-shi
+	63961	Minami Alps-shi
+	64143	Nirasaki
+	64766	Ōtsuki
+	64235	Ryūō
+	64552	Tsuru-shi
+	64582	Uenohara
+	64643	Yamanashi-shi

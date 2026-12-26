@@ -1,0 +1,22 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Noord
+09	Oranjestad
+	160400	Alto Vista
+	160398	Moco
+	160395	Noord
+	160396	Oranjestad
+	160399	Palm Beach
+	160397	Paradera
+	160394	Pos Chiquito
+	160401	San Nicolas
+	160404	Santa Cruz
+	160405	Savaneta
+	160402	Tanki Leendert
+	160403	Washington
+03	Oranjestad East
+02	Oranjestad West
+04	Paradera
+05	San Nicolaas Noord
+06	San Nicolaas Zuid
+07	Santa Cruz
+08	Savaneta

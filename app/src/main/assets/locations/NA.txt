@@ -1,0 +1,65 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ER	Erongo
+	76626	Arandis
+	76633	Henties Bay
+	76636	Karibib
+	76648	Omaruru
+	76659	Otjimbingwe
+	76666	Swakopmund
+	76667	Swakopmund Constituency
+	76670	Usakos
+	76671	Walvis Bay
+HA	Hardap
+	76627	Aranos
+	76634	Hoachanas
+	76643	Maltahöhe
+	76644	Mariental
+	76663	Rehoboth
+KA	Karas
+	76629	Bethanie
+	76635	Karasburg
+	76639	Keetmanshoop
+	76642	Lüderitz
+	76655	Oranjemund
+	76668	Tses
+	76672	Warmbad
+KE	Kavango East
+	76664	Rundu
+KW	Kavango West
+	165930	Nkurenkuru
+KH	Khomas
+	76638	Katutura
+	76673	Windhoek
+KU	Kunene
+	76630	Epupa Constituency
+	76640	Khorixas
+	76641	Khorixas Constituency
+	76653	Opuwo
+	76654	Opuwo Constituency
+	76662	Outjo
+	76665	Sesfontein Constituency
+OW	Ohangwena
+	165300	Eenhana
+	76657	Oshikango
+OH	Omaheke
+	76631	Gobabis
+OS	Omusati
+	76646	Okahao
+	76651	Ongandjera
+	76661	Outapi
+ON	Oshana
+	76650	Ondangwa
+	76652	Ongwediva
+	76656	Oshakati
+OT	Oshikoto
+	76649	Omuthiya
+	76669	Tsumeb
+OD	Otjozondjupa
+	76632	Grootfontein
+	76645	Okahandja
+	76647	Okakarara
+	76658	Otavi
+	76660	Otjiwarongo
+CA	Zambezi
+	76628	Bagani
+	76637	Katima Mulilo

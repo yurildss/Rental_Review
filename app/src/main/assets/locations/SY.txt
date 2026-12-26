@@ -1,0 +1,162 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+HA	Al-Hasakah
+	104940	Ad Darbāsīyah
+	104957	Al Ḩasakah
+	104950	Al Mālikīyah
+	104955	Al Qāmishlī
+	104960	Al-Malikiyah
+	104967	Amude
+RA	Al-Raqqah
+	104964	Al-Thawrah
+	104969	Ar Raqqah
+	104971	Ar-Raqqah
+	104981	Ath Thawrah
+	105055	Tall Abyaḑ
+	105062	Tell Abyad
+HL	Aleppo
+	105079	‘Afrīn
+	105080	‘Ayn al ‘Arab
+	104943	Afrin
+	104944	Al Atārib
+	104945	Al Bāb
+	104958	Al-Bab
+	104966	Aleppo
+	104974	As Safīrah
+	104983	Azaz
+	104992	Dayr Ḩāfir
+	105006	I‘zāz
+	105010	Jarābulus
+	105019	Kafr Şaghīr
+	105022	Khanāşir
+	105027	Manbij
+	105028	Manbij District
+	105034	Mount Simeon
+	105038	Nubl
+	105072	Şūrān
+	105064	Tādif
+	105056	Tall Rif‘at
+SU	As-Suwayda
+	104977	As-Suwayda
+	104978	As-Suwayda District
+	105069	Şalākhid
+	105068	Şalkhad
+	105043	Salkhad District
+	105049	Shahbā
+	105048	Shahba District
+DI	Damascus
+	104988	Damascus
+DR	Daraa
+	104956	Al Ḩarāk
+	104949	Al Muzayrīb
+	104963	Al-Sanamayn
+	104984	Aş Şanamayn
+	104979	Ash Shaykh Miskīn
+	104986	Buşrá ash Shām
+	165578	Dā‘il
+	104990	Dar‘ā
+	104996	Ghabāghib
+	105003	Inkhil
+	105004	Izra
+	105005	Izra‘
+	105014	Jāsim
+	105037	Nawá
+	105073	Ţafas
+	105061	Tasīl
+DY	Deir ez-Zor
+	104948	Al Mayādīn
+	105066	Ālbū Kamāl
+	104993	Deir ez-Zor
+	104997	Hajīn
+	105051	Subaykhān
+HM	Hama
+	104962	Al-Salamiyah
+	104975	As Salamīyah
+	104976	As Suqaylibīyah
+	105075	Ḩalfāyā
+	104998	Hama
+	105076	Ḩamāh
+	105018	Kafr Zaytā
+	105030	Maşyāf
+	105029	Masyaf District
+	105036	Mūrak
+	105050	Souran
+	105057	Tall Salḩab
+	105074	Ţayyibat al Imām
+	105063	Tremseh
+HI	Homs
+	104946	Al Ghanţū
+	104951	Al Qaryatayn
+	104953	Al Quşayr
+	104961	Al-Rastan
+	104970	Ar Rastan
+	105000	Hisya
+	105001	Homs
+	105016	Kafr Lāhā
+	105035	Mukharram al Fawqānī
+	105067	Şadad
+	105052	Tadmur
+	105053	Tadmur District
+	105058	Tallbīsah
+	105059	Tallkalakh
+ID	Idlib
+	104942	Ad Dānā
+	104973	Arīḩā
+	104972	Armanāz
+	104985	Binnish
+	104989	Darkūsh
+	104999	Harem
+	105078	Ḩārim
+	105002	Idlib
+	105012	Jisr al-Shughur
+	105013	Jisr ash Shughūr
+	105017	Kafr Takhārīm
+	105020	Kafranbel
+	105023	Khān Shaykhūn
+	105031	Ma‘arratmişrīn
+	105026	Maarrat al-Nu'man
+	105044	Salqīn
+	105046	Saraqib
+	105045	Sarmīn
+	105054	Taftanāz
+LA	Latakia
+	104959	Al-Haffah
+	165577	Burj Islām
+	105007	Jablah
+	105008	Jableh
+	105021	Kassab
+	105024	Latakia
+	105025	Latakia District
+	105039	Qardaha
+	105071	Şlinfah
+QU	Quneitra
+	104952	Al Qunayţirah
+RD	Rif Dimashq
+	105081	‘Irbīn
+	104947	Al Kiswah
+	104954	Al Quţayfah
+	104965	Al-Zabadani
+	104968	An Nabk
+	104980	At Tall
+	104982	Az Zabadānī
+	104995	Dārayyā
+	104991	Dayr al ‘Aşāfīr
+	104994	Douma
+	105077	Ḩarastā
+	105009	Jaramānā
+	105011	Jayrūd
+	105032	Ma‘lūlā
+	105033	Medaya
+	105041	Qārah
+	105040	Qaţanā
+	165576	Şaḩnāyā
+	105070	Şaydnāyā
+	105065	Yabrūd
+	165579	Zākīyah
+TA	Tartus
+	104941	Ad Duraykīsh
+	165580	Ash Shaykh Badr
+	104987	Bāniyās
+	105015	Kaff al-Jaa
+	105042	Safita
+	105047	Satita
+	105060	Tartouss

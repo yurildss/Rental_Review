@@ -1,0 +1,69 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AL	Aileu
+	106830	Aileu
+	106854	Lequidoe
+	106868	Remexio
+AN	Ainaro
+	106831	Ainaro
+	106846	Hato-Udo
+BA	Baucau
+	106834	Baguia
+	106836	Baucau
+	106837	Baukau
+	106852	Laga
+	106866	Quelicai
+	106877	Vemasse
+	106878	Venilale
+BO	Bobonaro
+	106859	Maliana
+CO	Cova Lima
+	106843	Fatumean
+	106844	Fohorem
+	106863	Maucatar
+	106871	Suai
+	106872	Tilomar
+DI	Dili
+	106833	Atauro Island
+	106839	Cristo Rei
+	106840	Dili
+	106864	Metinaro
+ER	Ermera
+	106841	Ermera Villa
+	106845	Gleno
+	106847	Hatulia
+	106855	Letefoho
+	106867	Railaco
+LA	Lautém
+	106848	Iliomar
+	106853	Lautem
+	106857	Lospalos
+	106858	Luro
+	106874	Tutuala
+LI	Liquiçá
+	106838	Bazartete
+	106856	Likisá
+	106862	Maubara
+MT	Manatuto
+	106835	Barique
+	106849	Laclo
+	106850	Laclubar
+	106860	Manatuto
+	106861	Manatutu
+	106870	Soibada
+MF	Manufahi
+	106832	Alas
+	106842	Fatuberliu
+	106869	Same
+	106873	Turiscai
+OE	Oecusse
+	160123	Citrana
+	160124	Nitibe
+	160126	Oe Silo
+	160122	Pante Macassar
+	160125	Passabe
+VI	Viqueque
+	106851	Lacluta
+	106865	Ossu
+	106875	Uatocarabau
+	106876	Uatolari
+	106879	Viqueque

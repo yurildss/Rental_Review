@@ -1,5 +1,7 @@
 package com.example.rentalreview.service.module
 
+import com.example.rentalreview.network.BundledGeoService
+import com.example.rentalreview.network.GeoApiService
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
 import com.example.rentalreview.service.UploadImageService
@@ -22,4 +24,7 @@ abstract class ServiceModule {
 
     @Binds
     abstract fun provideUploadImageService(impl: UploadImageImpl): UploadImageService
+
+    @Binds
+    abstract fun provideGeoApiService(impl: BundledGeoService): GeoApiService
 }

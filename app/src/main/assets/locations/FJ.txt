@@ -1,0 +1,45 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Ba
+	39133	Ba
+	39140	Lautoka
+	39144	Nadi
+02	Bua
+03	Cakaudrove
+C	Central
+	39145	Naitasiri
+	39146	Namosi
+	39149	Rewa
+	39150	Serua
+	39152	Tailevu
+E	Eastern
+	39137	Kadavu
+	39139	Lau
+	39142	Lomaiviti
+04	Kadavu
+05	Lau
+	164720	Tubou
+06	Lomaiviti
+	39141	Levuka
+07	Macuata
+	39138	Labasa
+08	Nadroga-Navosa
+	164719	Sigatoka
+09	Naitasiri
+	164717	Nasinu
+10	Namosi
+N	Northern
+	39135	Bua
+	39136	Cakaudrove
+	39143	Macuata
+11	Ra
+	165922	Vaileka
+12	Rewa
+	164718	Lami
+	39151	Suva
+R	Rotuma
+13	Serua
+14	Tailevu
+W	Western
+	39134	Ba Province
+	39147	Nandronga and Navosa
+	39148	Ra

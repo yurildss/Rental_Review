@@ -1,0 +1,24 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Guyane
+	162109	Apatou
+	162110	Awala-Yalimapo
+	162111	Camopi
+	162112	Cayenne
+	162113	Grand-Santi
+	162114	Iracoubo
+	162115	Kourou
+	162116	Macouria
+	162117	Mana
+	162118	Maripasoula
+	162119	Matoury
+	162120	Montsinéry-Tonnegrande
+	162121	Ouanary
+	162122	Papaichton
+	162123	Régina
+	162124	Remire-Montjoly
+	162125	Roura
+	162126	Saint-Élie
+	162127	Saint-Georges
+	162128	Saint-Laurent-du-Maroni
+	162129	Saül
+	162130	Sinnamary

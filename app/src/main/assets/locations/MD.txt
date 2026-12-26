@@ -1,0 +1,111 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AN	Anenii Noi
+	67271	Anenii Noi
+	67337	Varniţa
+BA	Bălți
+	67280	Bălţi
+BS	Basarabeasca
+	67272	Basarabeasca
+BD	Bender
+	67273	Bender
+BR	Briceni
+CA	Cahul
+	67281	Cahul
+	67305	Giurgiuleşti
+CL	Călărași
+	67294	Călăraşi
+CT	Cantemir
+	67283	Cantemir
+	67339	Vişniovca
+CS	Căușeni
+	67295	Căuşeni
+	67286	Chiţcani
+CU	Chișinău
+	67285	Chisinau
+	67288	Ciorescu
+	67292	Cricova
+	165190	Durleşti
+	67327	Sîngera
+	67326	Stăuceni
+	67336	Vadul lui Vodă
+	67338	Vatra
+CM	Cimișlia
+	67287	Cimişlia
+CR	Criuleni
+	67293	Criuleni
+DO	Dondușeni
+	67276	Briceni
+	67298	Donduşeni
+DR	Drochia
+	67299	Drochia
+DU	Dubăsari
+	67289	Cocieri
+	67335	Ustia
+ED	Edineț
+	67301	Edineţ
+FA	Fălești
+	67303	Fălești
+FL	Florești
+	67302	Floreşti
+	67304	Ghindești
+	67313	Mărculeşti
+GA	Gagauzia
+	67279	Bugeac
+	67284	Ceadîr-Lunga
+	67290	Comrat
+	67340	Vulcăneşti
+GL	Glodeni
+	67306	Glodeni
+HI	Hîncești
+	67296	Dancu
+	67308	Hînceşti
+IA	Ialoveni
+	67309	Ialoveni
+LE	Leova
+	67310	Iargara
+	160063	Leova
+NI	Nisporeni
+	67314	Nisporeni
+OC	Ocnița
+	67315	Ocniţa
+	67317	Otaci
+OR	Orhei
+	67316	Orhei
+RE	Rezina
+	67319	Rezina
+	67322	Saharna
+RI	Rîșcani
+	67321	Rîşcani
+SI	Sîngerei
+	67274	Bilicenii Vechi
+	67275	Biruinţa
+	67328	Sîngerei
+SD	Șoldănești
+	67341	Şoldăneşti
+SO	Soroca
+	67324	Soroca
+SV	Ștefan Vodă
+	67342	Ştefan Vodă
+ST	Strășeni
+	67278	Bucovăţ
+	67325	Strășeni
+TA	Taraclia
+	67329	Taraclia
+	67333	Tvardița
+TE	Telenești
+	67312	Mîndreşti
+	67330	Teleneşti
+SN	Transnistria
+	67282	Camenca
+	67291	Crasnoe
+	67297	Dnestrovsc
+	67300	Dubăsari
+	67307	Hryhoriopol
+	67311	Maiac
+	67318	Pervomaisc
+	67320	Rîbniţa
+	67323	Slobozia
+	67331	Tiraspol
+	67332	Tiraspolul Nou
+UN	Ungheni
+	67334	Ungheni

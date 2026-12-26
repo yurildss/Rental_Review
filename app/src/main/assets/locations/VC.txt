@@ -1,0 +1,17 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Charlotte
+	130030	Biabou
+	130031	Byera Village
+	130033	Georgetown
+06	Grenadines
+	130037	Port Elizabeth
+02	Saint Andrew
+	130036	Layou
+03	Saint David
+	130032	Chateaubelair
+04	Saint George
+	165726	Calliaqua
+	130034	Kingstown
+	130035	Kingstown Park
+05	Saint Patrick
+	130029	Barrouallie

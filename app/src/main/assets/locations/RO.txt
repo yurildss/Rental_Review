@@ -1,0 +1,8293 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AB	Alba
+	89874	Abrud
+	95626	abrud
+	89875	Abrud-Sat
+	89907	Aiud
+	95106	Aiud
+	89908	Aiudul de Sus
+	89910	Alba Iulia
+	95107	Alba Iulia
+	89911	Albac
+	90837	Albac
+	89937	Almașu Mare
+	90857	Almașu Mare
+	89992	Arieșeni
+	90892	Arieșeni
+	90006	Avram Iancu
+	175001	Avram Iancu
+	90032	Baia de Arieș
+	95456	Baia de Arieș
+	90504	Bălcaciu
+	90545	Bărăbanț
+	90109	Berghin
+	90968	Berghin
+	90132	Biia
+	90143	Bistra
+	90995	Bistra
+	90156	Blaj
+	95114	Blaj
+	90161	Blândiana
+	91005	Blândiana
+	90159	Blidești
+	90344	Bucerdea-Grânoasă
+	91125	Bucerdea-Grânoasă
+	90350	Bucium
+	91129	Bucium
+	91540	Câlnic
+	93791	Câlnic
+	93796	Câmpeni
+	95503	Câmpeni
+	90614	Cenade
+	91281	Cenade
+	91289	Cergău
+	90625	Cergău Mare
+	90626	Cergău Mic
+	90642	Ceru-Băcăinți
+	91299	Ceru-Băcăinți
+	90649	Cetatea de Baltă
+	91305	Cetatea de Baltă
+	90746	Ciugud
+	91367	Ciugud
+	90750	Ciumbrud
+	90759	Ciuruleasa
+	91377	Ciuruleasa
+	92821	Comuna Râmetea
+	91516	Crăciunelu de Jos
+	93751	Crăciunelu de Jos
+	91495	Cricău
+	93717	Cricău
+	93765	Cugir
+	95501	Cugir
+	93780	Cut
+	175002	Cut
+	91601	Daia Română
+	93889	Daia Română
+	93947	Dobra
+	91668	Doștat
+	94008	Doștat
+	91825	Fărău
+	94268	Fărău
+	94151	Feisa
+	94157	Feneș
+	91829	Galda de Jos
+	94276	Galda de Jos
+	91965	Gârbova
+	94483	Gârbova
+	91971	Gârda de Sus
+	94489	Gârda de Sus
+	92014	Hopârta
+	94556	Hopârta
+	92015	Horea
+	94557	Horea
+	94647	Ighiel
+	92066	Ighiu
+	94648	Ighiu
+	93494	Întregalde
+	94671	Intregalde
+	94710	Izvoarele
+	92121	Jidvei
+	94733	Jidvei
+	94758	Lancrăm
+	92176	Livezile
+	94823	Livezile
+	92183	Lopadea Nouă
+	94832	Lopadea Nouă
+	92205	Lunca Mureșului
+	94868	Lunca Mureșului
+	92216	Lupșa
+	94886	Lupșa
+	92262	Meteș
+	94962	Meteș
+	94967	Micești
+	92278	Mihalț
+	94985	Mihalț
+	92303	Mirăslău
+	95025	Mirăslău
+	92317	Mogoș
+	95056	Mogoș
+	92453	Noșlac
+	95358	Noșlac
+	95382	Oarda
+	95395	Ocna Mureș
+	95556	Ocna Mureș
+	92480	Ocoliș
+	95402	Ocoliș
+	92487	Ohaba
+	95417	Ohaba
+	95750	Petrești
+	92572	Pianu
+	95766	Pianu de Jos
+	95767	Pianu de Sus
+	92634	Poiana Vadului
+	95883	Poiana Vadului
+	95896	Poienile-Mogoș
+	92651	Ponor
+	95906	Ponor
+	92666	Poșaga
+	202201	Poșaga de Jos
+	95936	Poșaga de Sus
+	92842	Rădești
+	96195	Rădești
+	92822	Râmeț
+	202202	Râmeț
+	96214	Războieni-Cetate
+	96094	Rimetea
+	92799	Roșia de Secaș
+	96129	Roșia de Secaș
+	92798	Roșia Montană
+	96136	Roșia Montană
+	93096	Sălciua
+	202203	Sălciua de Jos
+	106013	Sălciua de Sus
+	106020	Săliștea
+	93076	Săliștea
+	106019	Săliștea-Deal
+	93049	Sâncel
+	96523	Sâncel
+	96525	Sâncrai
+	93067	Sântimbru
+	105979	Sântimbru
+	97114	Șard
+	106039	Săsciori
+	93112	Săsciori
+	92905	Scărișoara
+	96296	Scărișoara
+	95179	Sebeș
+	96302	Sebeș
+	96303	Sebeșel
+	93512	Șibot
+	97042	Șibot
+	92972	Sohodol
+	96403	Sohodol
+	93540	Șona
+	97070	Șona
+	97076	Șpring
+	93545	Șpring
+	93003	Stremț
+	96453	Stremț
+	93558	Șugag
+	97090	Șugag
+	106072	Teiuș
+	95602	Teiuș
+	97137	Țelna
+	106111	Tiur
+	96641	Uioara de Jos
+	93274	Unirea
+	96668	Unirea
+	93293	Vadu Moților
+	96698	Vadu Moților
+	93308	Valea Lungă
+	96729	Valea Lungă Alba Romania
+	96794	Veseuș
+	96797	Veza
+	93354	Vidra
+	96808	Vidra
+	96831	Vinerea
+	93368	Vințu de Jos
+	96837	Vințu de Jos
+	96915	Vurpăr
+	95624	Zlatna
+	96998	Zlatna
+AR	Arad
+	89880	Adea
+	89902	Agrișu Mare
+	89935	Almaș
+	90855	Almaș
+	89955	Andrei Șaguna
+	89970	Apateu
+	90877	Apateu
+	89977	Arad
+	95109	Arad
+	89980	Archiș
+	90884	Archiș
+	90454	Bârsa
+	91191	Bârsa
+	90460	Bârzava
+	91197	Bârzava
+	90069	Bata
+	90939	Bata
+	90090	Beliu
+	90954	Beliu
+	90139	Birchiș
+	90992	Birchiș
+	90176	Bocsig
+	91015	Bocsig
+	90279	Brazii
+	91087	Brazii
+	90426	Buteni
+	91174	Buteni
+	90568	Caporal Alexa
+	91586	Cărand
+	93866	Cărand
+	90627	Cermei
+	91290	Cermei
+	90657	Chereluș
+	90658	Chesinț
+	90664	Chier
+	90683	Chisindia
+	91326	Chisindia
+	90687	Chișineu-Criș
+	95492	Chișineu-Criș
+	90704	Cintei
+	91412	Conop
+	93592	Conop
+	91467	Covăsinț
+	93682	Covăsinț
+	91485	Craiva
+	93705	Craiva
+	93776	Curtici
+	95502	Curtici
+	93782	Cuvin
+	91621	Dezna
+	93932	Dezna
+	91625	Dieci
+	93936	Dieci
+	93996	Dorgoș
+	94003	Dorobanți
+	175004	Dorobanți
+	94029	Drauț
+	91810	Fântânele
+	94238	Fântânele
+	91758	Felnac
+	94156	Felnac
+	91787	Frumușeni
+	94214	Frumușeni
+	94281	Galșa
+	91861	Ghioroc
+	94333	Ghioroc
+	91943	Grăniceri
+	94444	Grăniceri
+	91957	Gurahonț
+	94468	Gurahonț
+	94470	Gurba
+	92039	Hălmăgel
+	94600	Hălmăgel
+	92038	Hălmagiu
+	94599	Hălmagiu
+	92046	Hășmaș
+	94610	Hășmaș
+	94561	Horia
+	92067	Ignești
+	94650	Ignești
+	94667	Ineu
+	95534	Ineu
+	92092	Iratoșu
+	94686	Iratoșu
+	94804	Lipova
+	95538	Lipova
+	92173	Livada
+	94814	Livada
+	92227	Macea
+	94903	Macea
+	95230	Măderat
+	94908	Mailat
+	95264	Mănăștur
+	95215	Mândruloc
+	95226	Mâsca
+	92310	Mișca
+	95035	Mișca
+	92329	Moneasa
+	95068	Moneasa
+	95296	Nadab
+	95297	Nadăș
+	95367	Nădlac
+	95553	Nădlac
+	95332	Neudorf
+	92493	Olari
+	95424	Olari
+	95597	Oraș Sântana
+	95575	Pâncota
+	95994	Pâncota
+	92728	Păuliș
+	96032	Păuliș
+	95722	Pecica
+	92546	Peregu Mare
+	95725	Peregu Mare
+	95726	Peregu Mic
+	92566	Petriș
+	95753	Petriș
+	92584	Pilu
+	95793	Pilu
+	92593	Pleșcuța
+	95811	Pleșcuța
+	96051	Radna
+	93496	Șagu
+	97028	Șagu
+	96521	Sâmbăteni
+	96532	Sânmartin
+	96544	Sânpetru German
+	105976	Sântana
+	96254	Satu Mare
+	93118	Săvârșin
+	106048	Săvârșin
+	95585	Sebiș
+	96304	Sebiș
+	92916	Secusigiu
+	96317	Secusigiu
+	93503	Șeitin
+	97034	Șeitin
+	92920	Seleuș
+	96324	Seleuș
+	92921	Semlac
+	96325	Semlac
+	97116	Șepreuș
+	175003	Șepreuș
+	97121	Șiclău
+	93513	Șicula
+	97043	Șicula
+	93519	Șilindia
+	97048	Șilindia
+	93520	Șimand
+	97049	Șimand
+	92941	Sintea Mare
+	96356	Sintea Mare
+	93529	Șiria
+	97058	Șiria
+	97062	Șiștarovăț
+	93533	Șiștarovăț
+	92968	Socodor
+	96396	Socodor
+	93535	Șofronea
+	97064	Șofronea
+	93230	Târnova
+	96595	Târnova
+	93128	Tauț
+	106063	Tauț
+	97140	Țipar
+	96564	Turnu
+	93288	Ususău
+	96691	Ususău
+	96932	Vânători
+	93465	Vărădia de Mureș
+	96973	Vărădia de Mureș
+	93441	Vârfurile
+	96940	Vârfurile
+	93365	Vinga
+	96832	Vinga
+	93383	Vladimirescu
+	96857	Vladimirescu
+	93484	Zăbrani
+	97009	Zăbrani
+	93485	Zădăreni
+	97010	Zădăreni
+	93488	Zărand
+	97014	Zărand
+	93474	Zerind
+	96989	Zerind
+	93477	Zimandu Nou
+	96993	Zimandu Nou
+AG	Argeș
+	89914	Albești
+	175008	Albeștii de Argeș
+	90845	Albeștii de Muscel
+	89919	Albeștii Pământeni
+	89921	Albeștii Ungureni
+	89923	Albota
+	90846	Albota
+	89924	Albota de Jos
+	89964	Aninoasa
+	90872	Aninoasa
+	89985	Arefu
+	90888	Arefu
+	89988	Argeșelu
+	90467	Băbana
+	91199	Băbana
+	90483	Bădești
+	90487	Băiculești
+	91206	Băiculești
+	90501	Băjești
+	90512	Bălilești
+	91217	Bălilești
+	90548	Bărăști
+	90449	Bârla
+	91188	Bârla
+	90451	Bârlogu
+	90073	Bașcov
+	90942	Bașcov
+	90086	Beleți
+	90951	Beleți-Negrești
+	90102	Berevoești
+	90963	Berevoești
+	90185	Bogați
+	91020	Bogați
+	90242	Boteni
+	91059	Boteni
+	90257	Boțești
+	91071	Boțești
+	90262	Bradu
+	175005	Bradu
+	90326	Brăduleț
+	91115	Brăduleț
+	90367	Bucșenești
+	90368	Bucșenești-Lotași
+	91144	Budeasa
+	202241	Budeasa Mare
+	90378	Budeasa Mică
+	90392	Bughea de Jos
+	91152	Bughea de Jos
+	90394	Bughea de Sus
+	175011	Bughea de Sus
+	90434	Buzoești
+	91180	Buzoești
+	91570	Căldăraru
+	93832	Căldăraru
+	91572	Călinești
+	93838	Călinești
+	93800	Câmpulung
+	95132	Câmpulung
+	93864	Căpățânenii Pământeni
+	90571	Capu Piscului
+	91592	Căteasca
+	93876	Căteasca
+	91283	Cepari
+	90617	Ceparii Pământeni
+	90650	Cetățeni
+	91306	Cetățeni
+	90699	Cicănești
+	91335	Cicănești
+	90718	Ciofrângeni
+	91348	Ciofrângeni
+	90721	Ciomăgești
+	91352	Ciomăgești
+	90748	Ciulnița
+	90784	Cocu
+	91391	Cocu
+	90796	Colibași
+	93598	Conțești
+	91424	Corbeni
+	93613	Corbeni
+	91425	Corbi
+	93614	Corbi
+	93644	Cornățel
+	91475	Coșești
+	93691	Coșești
+	93661	Costești
+	175006	Costești
+	93673	Cotenești
+	91465	Cotmeana
+	93675	Cotmeana
+	91518	Cuca
+	93757	Cuca
+	93774	Curtea de Argeș
+	95129	Curtea de Argeș
+	91726	Dâmbovicioara
+	94105	Dâmbovicioara
+	91743	Dărmănești
+	94133	Dărmănești
+	91606	Davidești
+	93898	Davidești
+	91637	Dobrești
+	93955	Dobrești
+	93968	Dobrotu
+	91659	Domnești
+	93989	Domnești
+	91686	Drăganu
+	94036	Drăganu-Olteni
+	94039	Drăghici
+	91676	Dragoslavele
+	94021	Dragoslavele
+	94254	Făgetu
+	94508	Gălășești
+	94286	Geamăna
+	91888	Godeni
+	94368	Godeni
+	94378	Golești
+	94384	Gorganu
+	92032	Hârsești
+	94589	Hârsești
+	92033	Hârtiești
+	94590	Hârtiești
+	94575	Humele
+	94715	Izvoru
+	175009	Izvoru
+	94720	Izvoru de Sus
+	94750	Jugur
+	94754	Jupânești
+	94902	Lăzărești
+	94771	Leicești
+	92152	Leordeni
+	94779	Leordeni
+	92154	Lerești
+	94781	Lerești
+	94818	Livezeni
+	92203	Lunca Corbului
+	94864	Lunca Corbului
+	92399	Mălureni
+	95254	Mălureni
+	95284	Mărăcineni
+	92416	Mărăcineni
+	94926	Mareș
+	95224	Mârțești
+	95295	Mățău
+	94959	Merișani
+	92261	Merișani
+	92264	Micești
+	94965	Micești
+	94988	Mihăești
+	92281	Mihăești
+	92294	Mioarele
+	95642	Mioveni
+	95011	Mioveni
+	95024	Miroși
+	92302	Miroși
+	92335	Morărești
+	95075	Morărești
+	95091	Moșoaia
+	92349	Moșoaia
+	92345	Mozăceni
+	95087	Mozăceni
+	95211	Mușătești
+	92365	Mușătești
+	92430	Negrași
+	95313	Negrași
+	95362	Nucșoara
+	92456	Nucșoara
+	92468	Oarja
+	95383	Oarja
+	95412	Oeștii Pământeni
+	96025	Pătuleni
+	95749	Petrești
+	95788	Pietroșani
+	92582	Pietroșani
+	95169	Pitești
+	95803	Pitești
+	95875	Poiana Lacului
+	92628	Poiana Lacului
+	202246	Poienari
+	202247	Poienari
+	95886	Poienari
+	92637	Poienarii de Argeș
+	175010	Poienarii de Muscel
+	95908	Popești
+	92652	Popești
+	92673	Priboieni
+	95948	Priboieni
+	95985	Purcăreni
+	96164	Râca
+	92819	Râca
+	202244	Răchițele de Jos
+	96046	Racovița
+	96197	Rădești
+	202243	Răduțești
+	96210	Rătești
+	92851	Rătești
+	92755	Recea
+	96071	Recea
+	96089	Retevoiești
+	96098	Rociu
+	92776	Rociu
+	92806	Rucăr
+	96144	Rucăr
+	106023	Sălătrucu
+	93100	Sălătrucu
+	93104	Săpata
+	92890	Schitu-Golești
+	96274	Schitu-Golești
+	97118	Șerbănești
+	97117	Șerboeni
+	96382	Slănic
+	96369	Slobozia
+	92954	Slobozia
+	93012	Stâlpeni
+	96468	Stâlpeni
+	97082	Ștefan cel Mare
+	93550	Ștefan cel Mare
+	95652	Ștefănești
+	97084	Ștefănești
+	96433	Stoenești
+	92992	Stoenești
+	92999	Stolnici
+	96443	Stolnici
+	96460	Strâmbeni
+	96455	Stroești
+	97091	Șuici
+	93559	Șuici
+	96509	Surdulești
+	96511	Suseni
+	93041	Suseni
+	93133	Teiu
+	106071	Teiu
+	106096	Tigveni
+	93151	Tigveni
+	93580	Țițești
+	106108	Titești
+	106133	Toplița
+	106136	Topoloveni
+	175007	Topoloveni
+	96571	Tutana
+	96635	Uda
+	93252	Uda
+	93267	Ungheni
+	96655	Ungheni
+	96713	Valea Caselor
+	96722	Valea Danului
+	93303	Valea Danului
+	93306	Valea Iașului
+	96726	Valea Iașului
+	96738	Valea Mare Pravăț
+	96739	Valea Mare-Podgoria
+	93315	Valea Mare-Pravăț
+	96745	Valea Popii
+	96964	Văleni-Podgoria
+	202245	Vâlsănești
+	96782	Vedea
+	93338	Vedea
+	93391	Vlădești
+	96867	Vlădești
+	96882	Voinești
+	96899	Vrănești
+	202242	Vulpești
+	96912	Vulturești
+	93418	Vulturești
+	202240	Zgripcești
+BC	Bacău
+	89904	Agăș
+	90834	Agăș
+	89968	Apa Asău
+	89982	Ardeoani
+	90886	Ardeoani
+	89993	Arini
+	90002	Asău
+	90900	Asău
+	90025	Bacău
+	95110	Bacău
+	90477	Băcioiu
+	90040	Balcani
+	90924	Balcani
+	90059	Barați
+	90457	Bârsănești
+	91194	Bârsănești
+	90108	Berești
+	90104	Berești-Bistrița
+	90965	Berești-Bistrița
+	90106	Berești-Tazlău
+	90967	Berești-Tazlău
+	90119	Berzunți
+	90977	Berzunți
+	90133	Bijghir
+	90164	Blăgești
+	91006	Blăgești
+	90193	Bogdănești
+	91028	Bogdănești
+	90218	Bolătău
+	90216	Bolovăniș
+	90341	Brătești
+	90342	Brătila
+	90317	Brusturoasa
+	91108	Brusturoasa
+	90355	Buciumi
+	91132	Buciumi
+	90369	Bucșești
+	90373	Buda
+	90396	Buhoci
+	91154	Buhoci
+	90397	Buhuși
+	95476	Buhuși
+	91569	Căiuți
+	93829	Căiuți
+	93828	Căiuți-Sat
+	90573	Caraclău
+	93815	Cârligi
+	90595	Cașin
+	175013	Cașin
+	90624	Cerdac
+	90637	Cernu
+	90734	Cireșoaia
+	90745	Ciugheș
+	90765	Cleja
+	91379	Cleja
+	90797	Colonești
+	91400	Colonești
+	93587	Comănești
+	95496	Comănești
+	91855	Comuna Ghimeș-Făget
+	91996	Comuna Hemeiuși
+	91422	Corbasca
+	93611	Corbasca
+	91482	Coțofănești
+	93695	Coțofănești
+	93678	Cotumba
+	93760	Cucuieți
+	91734	Dămienești
+	94119	Dămienești
+	94120	Dămoc
+	94131	Dărmănești
+	95513	Dărmănești
+	91608	Dealu Morii
+	93905	Dealu Morii
+	93916	Deleni
+	91651	Dofteana
+	93979	Dofteana
+	94014	Dragomir
+	94047	Drăgugești
+	94079	Dumbrava
+	94252	Făget
+	91753	Faraoani
+	94150	Faraoani
+	94158	Ferestrău-Oituz
+	91762	Filipeni
+	94174	Filipeni
+	91763	Filipești
+	94175	Filipești
+	94208	Frumoasa
+	94213	Frumușelu
+	94230	Fundu Răcăciuni
+	91979	Găiceana
+	94500	Găiceana
+	94274	Galbeni
+	91974	Gârleni
+	94492	Gârleni
+	94493	Gârlenii de Sus
+	94517	Găzărie
+	94300	Gheorghe Doja
+	94323	Ghimeș
+	94322	Ghimeș-Făget
+	94345	Gioseni
+	175014	Gioseni
+	91886	Glăvănești
+	94366	Glăvănești
+	91955	Gura Văii
+	94465	Gura Văii
+	94596	Hăghiac
+	91994	Helegiu
+	94527	Helegiu
+	94529	Hemeiuș
+	94551	Holt
+	92016	Horgești
+	94559	Horgești
+	92029	Huruiești
+	94583	Huruiești
+	92097	Itești
+	94694	Itești
+	92110	Izvoru Berheciului
+	94716	Izvoru Berheciului
+	94894	Lăpoș
+	94761	Larga
+	94784	Lespezi
+	92158	Letea Veche
+	94788	Letea Veche
+	202282	Lichitișeni
+	94796	Lilieci
+	92167	Lipova
+	94803	Lipova
+	92175	Livezi
+	94820	Livezi
+	94821	Livezi-Vale
+	94841	Ludași
+	92195	Luizi-Călugăra
+	94848	Luizi-Călugăra
+	92387	Măgirești
+	95238	Măgirești
+	95241	Măgura
+	92388	Măgura
+	92369	Mânăstirea Cașin
+	95218	Mânăstirea Cașin
+	95269	Mărgineni
+	92408	Mărgineni
+	95271	Mărgineni-Munteni
+	95157	Moinești
+	95058	Moinești
+	92336	Motoșeni
+	95077	Motoșeni
+	95319	Negri
+	92433	Negri
+	92442	Nicolae Bălcescu
+	95338	Nicolae Bălcescu
+	95408	Odobești
+	92482	Odobești
+	92490	Oituz
+	95420	Oituz
+	95436	Oncești
+	92500	Oncești
+	95439	Onesti
+	175012	Onești
+	95667	Orășa
+	95655	Orbeni
+	92507	Orbeni
+	95671	Osebiți
+	95697	Palanca
+	92530	Palanca
+	92719	Păncești
+	96016	Păncești
+	95710	Parava
+	92536	Parava
+	92705	Pârgărești
+	95999	Pârgărești
+	95714	Parincea
+	92539	Parincea
+	92706	Pârjol
+	96000	Pârjol
+	95816	Plopana
+	92596	Plopana
+	95824	Plopu
+	95851	Podu Turcului
+	92616	Podu Turcului
+	92617	Poduri
+	95852	Poduri
+	95866	Poiana
+	95971	Prăjești
+	95961	Prohozești
+	95987	Pustiana
+	96190	Răcăciuni
+	92840	Răcăciuni
+	96191	Răcăuți
+	96186	Răchitoasa
+	92835	Răchitoasa
+	92733	Racova
+	96040	Racova
+	96133	Roșiori
+	92805	Roșiori
+	93102	Sănduleni
+	106025	Sănduleni
+	106030	Sărata
+	93106	Sărata
+	92878	Sascut
+	96249	Sascut
+	96250	Sascut-Sat
+	96257	Satu Nou
+	106043	Săucești
+	93114	Săucești
+	96272	Schitu Frumoasa
+	96281	Scorțeni
+	92894	Scorțeni
+	96287	Scurta
+	96316	Secuieni
+	92913	Secuieni
+	95591	Slănic-Moldova
+	96383	Slănic-Moldova
+	96372	Slobozia
+	96407	Solonț
+	92974	Solonț
+	96410	Somușca
+	96481	Stănișești
+	93020	Stănișești
+	93546	Ștefan Cel Mare
+	97077	Ștefan Cel Mare
+	97131	Ștefan Vodă
+	96448	Straja
+	96458	Strugari
+	93006	Strugari
+	93122	Tamași
+	106055	Tamași
+	95609	Târgu Ocna
+	96587	Târgu Ocna
+	96589	Târgu Trotuș
+	93224	Târgu Trotuș
+	93247	Tătărăști
+	96622	Tătărăști
+	106149	Traian
+	93187	Traian
+	96563	Turluianu
+	96570	Tuta
+	96661	Ungureni
+	93272	Ungureni
+	93282	Urechești
+	96676	Urechești
+	96920	Vâlcele
+	96710	Valea Arinilor
+	96766	Valea lui Ion
+	96754	Valea Seacă
+	93322	Valea Seacă
+	96768	Valea Șoșii
+	96790	Vermești
+	96793	Verșești
+	96824	Viișoara
+	96908	Vultureni
+	93417	Vultureni
+	93473	Zemeș
+	96987	Zemeș
+BH	Bihor
+	89873	Abram
+	90818	Abram
+	89876	Abrămuț
+	89922	Albiș
+	89930	Aleșd
+	95635	Aleșd
+	89939	Alparea
+	90015	Aștileu
+	90911	Aștileu
+	90005	Aușeu
+	90903	Aușeu
+	90007	Avram Iancu
+	175015	Avram Iancu
+	90039	Balc
+	90923	Balc
+	90513	Bălnaca
+	90071	Batăr
+	90940	Batăr
+	90083	Beiuș
+	95112	Beiuș
+	90123	Beznea
+	90131	Biharia
+	90986	Biharia
+	90145	Bistra
+	90196	Bogei
+	90203	Boianu Mare
+	91033	Boianu Mare
+	90231	Borod
+	91052	Borod
+	90237	Borș
+	91056	Borș
+	90274	Bratca
+	91082	Bratca
+	90316	Brusturi
+	91106	Brusturi
+	90387	Budureasa
+	91149	Budureasa
+	90388	Buduslău
+	91150	Buduslău
+	90404	Bulz
+	91159	Bulz
+	90414	Buntești
+	91168	Buntești
+	90423	Burzuc
+	91566	Căbești
+	93823	Căbești
+	90560	Cadea
+	93830	Călacea
+	91542	Câmpani
+	93794	Câmpani
+	93795	Câmpani de Pomezeu
+	91565	Căpâlna
+	93862	Căpâlna
+	91589	Cărpinet
+	93869	Cărpinet
+	90606	Cefa
+	91275	Cefa
+	90611	Ceica
+	91278	Ceica
+	90646	Cetariu
+	91303	Cetariu
+	90656	Cherechiu
+	91309	Cherechiu
+	90660	Cheșereu
+	90661	Cheț
+	90688	Chișlaz
+	91329	Chișlaz
+	90751	Ciumeghiu
+	91370	Ciumeghiu
+	90760	Ciutelec
+	90778	Cociuba Mare
+	91387	Cociuba Mare
+	90819	Comuna Abrămuț
+	91417	Copăcel
+	93602	Copăcel
+	93625	Cordău
+	91507	Criștioru de Jos
+	93736	Criștioru de Jos
+	93755	Cubulcut
+	91532	Curățele
+	93779	Curățele
+	91531	Curtuișeni
+	93778	Curtuișeni
+	93787	Cuzap
+	91615	Derna
+	93922	Derna
+	91628	Diosig
+	93938	Diosig
+	91635	Dobrești
+	93953	Dobrești
+	91700	Drăgănești
+	94059	Drăgănești
+	91687	Drăgești
+	94037	Drăgești
+	91766	Finiș
+	94178	Finiș
+	94195	Foglaș
+	94199	Forău
+	94280	Galoșpetreu
+	91839	Gepiu
+	94294	Gepiu
+	94319	Ghighișeni
+	94332	Ghiorac
+	91870	Girișu de Criș
+	94346	Girișu de Criș
+	94427	Groși
+	94471	Gurbediu
+	92000	Hidișelu De Sus
+	94535	Hidișelu de Sus
+	92010	Holod
+	94550	Holod
+	94569	Hotar
+	92030	Husasău de Tinca
+	94584	Husasău de Tinca
+	94622	Ianoșda
+	92080	Ineu
+	94668	Ineu
+	92226	Lăzăreni
+	94901	Lăzăreni
+	92142	Lazuri de Beiuș
+	94767	Lazuri de Beiuș
+	94815	Livada de Bihor
+	92193	Lugașu De Jos
+	94845	Lugașu de Jos
+	92198	Lunca
+	94854	Lunca
+	94878	Luncșoara
+	92384	Mădăraș
+	95234	Mădăraș
+	92386	Măgești
+	95237	Măgești
+	94928	Marghita
+	95153	Marghita
+	94963	Meziad
+	94974	Mihai Bravu
+	95036	Mișca
+	92452	Nojorid
+	95354	Nojorid
+	95360	Nucet
+	95552	Nucet
+	95426	Olcea
+	92495	Olcea
+	95163	Oradea
+	95445	Oradea
+	95691	Oșorhei
+	92525	Oșorhei
+	96005	Pădurea Neagră
+	95701	Paleu
+	92531	Paleu
+	95764	Peștiș
+	95745	Petreu
+	95784	Pietroasa
+	92578	Pietroasa
+	92610	Pocola
+	95840	Pocola
+	95902	Pomezeu
+	92647	Pomezeu
+	92653	Popești
+	95911	Popești
+	96181	Răbăgani
+	92834	Răbăgani
+	92763	Remetea
+	96082	Remetea
+	96093	Rieni
+	92771	Rieni
+	92795	Roșia
+	96127	Roșia
+	96138	Roșiori
+	92803	Roșiori
+	93085	Săcădat
+	105999	Săcădat
+	105997	Săcueni
+	95598	Săcueni
+	106005	Sălacea
+	93091	Sălacea
+	93092	Sălard
+	106006	Sălard
+	96236	Salonta
+	95177	Salonta
+	93046	Sâmbăta
+	96519	Sâmbăta
+	96531	Sâniob
+	93054	Sâniob
+	93056	Sânmartin
+	105987	Sânmartin
+	96541	Sânnicolau Român
+	93061	Sânnicolau-Român
+	93066	Sântandrei
+	105977	Sântandrei
+	105980	Sântion
+	105984	Sârbi
+	93072	Sârbi
+	97123	Șilindru
+	97050	Șimian
+	93521	Șimian
+	93527	Șinteu
+	97056	Șinteu
+	97066	Șoimi
+	93537	Șoimi
+	92983	Spinuș
+	96416	Spinuș
+	95631	Ștei
+	97134	Ștei
+	97093	Șuncuiuș
+	93561	Șuncuiuș
+	93033	Suplacu de Barcău
+	96502	Suplacu de Barcău
+	106054	Talpoș
+	96605	Tămașda
+	96608	Tămășeu
+	93234	Tămășeu
+	93239	Tărcaia
+	96610	Tărcaia
+	106059	Tarcea
+	93125	Tarcea
+	96631	Tășad
+	96626	Tăut
+	96627	Tăuteu
+	93250	Tăuteu
+	93569	Țețchea
+	202283	Țețchea
+	106099	Tileagd
+	93153	Tileagd
+	93156	Tinca
+	106103	Tinca
+	106112	Toboliu
+	93161	Toboliu
+	93203	Tulca
+	106172	Tulca
+	96640	Uileacu de Beiuș
+	93255	Uileacu de Beiuș
+	93290	Vadu Crișului
+	96695	Vadu Crișului
+	96767	Valea lui Mihai
+	95614	Valea Lui Mihai
+	96936	Vârciorog
+	93438	Vârciorog
+	96977	Vășad
+	95615	Vașcău
+	96779	Vașcău
+	96823	Viișoara
+	175016	Viișoara
+	96833	Vintere
+	96886	Voivozi
+BN	Bistrița-Năsăud
+	89899	Agrieș
+	89961	Anieș
+	90080	Beclean
+	95460	Beclean
+	90129	Bichigiu
+	90147	Bistrița
+	95113	Bistrița
+	90148	Bistrița Bârgăului
+	90998	Bistrița Bârgăului
+	90268	Braniștea
+	91077	Braniștea
+	90284	Breaza
+	90376	Budacu de Jos
+	91143	Budacu de Jos
+	90377	Budacu de Sus
+	90383	Budești
+	91146	Budești
+	93827	Căianu Mic
+	90671	Chiochiș
+	91317	Chiochiș
+	90686	Chiuza
+	91328	Chiuza
+	90695	Ciceu-Giurgești
+	91331	Ciceu-Giurgești
+	90696	Ciceu-Mihăiești
+	91332	Ciceu-Mihăiești
+	90735	Cireșoaia
+	90777	Cociu
+	91568	Comuna Căianu
+	92854	Comuna Războeni-Cetate
+	93629	Cormaia
+	91472	Coșbuc
+	93688	Coșbuc
+	93721	Cristeștii Ciceului
+	93957	Dobric
+	91722	Dumitra
+	94097	Dumitra
+	91724	Dumitrița
+	94100	Dumitrița
+	91755	Feldru
+	94153	Feldru
+	94216	Frunzi
+	91827	Galații Bistriței
+	94273	Galații Bistriței
+	92075	Ilva Mare
+	94661	Ilva Mare
+	92076	Ilva Mică
+	94662	Ilva Mică
+	92131	Josenii Bârgăului
+	94749	Josenii Bârgăului
+	92143	Lechința
+	94768	Lechința
+	92160	Leșu
+	94790	Leșu
+	92177	Livezile
+	94825	Livezile
+	92204	Lunca Ilvei
+	94865	Lunca Ilvei
+	94867	Lunca Leșului
+	92391	Măgura Ilvei
+	95242	Măgura Ilvei
+	92395	Măieru
+	95249	Măieru
+	92412	Mărișelu
+	95277	Mărișelu
+	92247	Matei
+	94936	Matei
+	92265	Miceștii de Câmpie
+	94966	Miceștii de Câmpie
+	94999	Mijlocenii Bârgăului
+	92287	Milas
+	95000	Milaș
+	92330	Monor
+	95069	Monor
+	95376	Năsăud
+	95554	Năsăud
+	92436	Negrilești
+	95322	Negrilești
+	95328	Nepos
+	92448	Nimigea
+	95345	Nimigea de Jos
+	95346	Nimigea de Sus
+	92458	Nușeni
+	95365	Nușeni
+	95401	Ocnița
+	92540	Parva
+	95715	Parva
+	95754	Petriș
+	92568	Petru Rareș
+	95874	Poiana Ilvei
+	175195	Poiana Ilvei
+	92686	Prundu Bârgăului
+	95967	Prundu Bârgăului
+	92750	Rebra
+	96064	Rebra
+	92752	Rebrișoara
+	96066	Rebrișoara
+	96088	Reteag
+	92777	Rodna
+	96099	Rodna
+	92784	Romuli
+	96108	Romuli
+	96155	Runcu Salvei
+	175206	Runcu Salvei
+	92868	Salva
+	96237	Salva
+	95595	Sângeorz-Băi
+	96529	Sângeorz-Băi
+	93059	Sânmihaiu de Câmpie
+	96536	Sânmihaiu de Câmpie
+	93499	Șanț
+	97113	Șanț
+	202287	Satu Nou
+	93514	Șieu
+	97044	Șieu
+	93516	Șieu-Măgheruș
+	97045	Șieu-Măgheruș
+	93517	Șieu-Odorhei
+	97046	Șieu-Odorhei
+	93518	Șieuț
+	97047	Șieuț
+	92929	Silivașu De Câmpie
+	96338	Silivașu de Câmpie
+	93526	Șintereag
+	97055	Șintereag
+	96415	Spermezeu
+	175017	Spermezeu
+	96513	Susenii Bârgăului
+	93227	Târlișua
+	96592	Târlișua
+	93131	Teaca
+	106066	Teaca
+	106076	Telcișor
+	93135	Telciu
+	106075	Telciu
+	93152	Tiha Bârgăului
+	106097	Tiha Bârgăului
+	96560	Tureac
+	96667	Unirea
+	93283	Uriu
+	96678	Uriu
+	93284	Urmeniș
+	96682	Urmeniș
+	96712	Valea Borcutului
+	96817	Viile Tecii
+	96825	Viișoara
+	93469	Zagra
+	96980	Zagra
+BT	Botoșani
+	89889	Adășeni
+	90826	Adășeni
+	89909	Alba
+	89916	Albești
+	90839	Albești
+	90009	Avrămeni
+	90906	Avrămeni
+	90035	Bajura
+	90517	Bălușeni
+	91220	Bălușeni
+	90057	Baranca
+	90160	Blândești
+	91004	Blândești
+	90173	Bobulești
+	90248	Botoșani
+	95115	Botoșani
+	90328	Brăești
+	91119	Brăești
+	90296	Brehuiești
+	90307	Broscăuți
+	91102	Broscăuți
+	90343	Bucecea
+	95473	Bucecea
+	90359	Bucovineni
+	91576	Călărași
+	93849	Călărași
+	91547	Cândești
+	93806	Cândești
+	93881	Cătămărești-Deal
+	91411	Concești
+	93589	Concești
+	91421	Copălău
+	93608	Copălău
+	93582	Cordăreni
+	93624	Cordăreni
+	91433	Corlăteni
+	93626	Corlăteni
+	91441	Corni
+	93636	Corni
+	93663	Costești
+	91479	Coșula
+	93699	Coșula
+	91483	Coțușca
+	93696	Coțușca
+	91497	Cristești
+	93718	Cristești
+	91500	Cristinești
+	93724	Cristinești
+	91529	Curtești
+	93775	Curtești
+	91727	Dângeni
+	94108	Dângeni
+	93894	Darabani
+	95507	Darabani
+	91616	Dersca
+	93923	Dersca
+	91627	Dimăcheni
+	93937	Dimăcheni
+	91646	Dobârceni
+	93972	Dobârceni
+	94002	Dorobanți
+	94006	Dorohoi
+	95137	Dorohoi
+	94010	Dracșani
+	91696	Drăgușeni
+	94049	Drăgușeni
+	94030	Draxini
+	94093	Dumbrăvița
+	94094	Dumeni
+	91725	Durnești
+	94102	Durnești
+	94191	Flămânzi
+	95518	Flămânzi
+	91788	Frumușica
+	94211	Frumușica
+	91838	George Enescu
+	94293	George Enescu
+	91901	Gorbănești
+	94383	Gorbănești
+	92041	Hănești
+	94603	Hănești
+	91993	Havârna
+	94524	Havârna
+	92001	Hilișeu-Horia
+	94536	Hilișeu-Horia
+	92003	Hlipiceni
+	94538	Hlipiceni
+	92026	Hudești
+	94571	Hudești
+	94614	Iacobeni
+	92058	Ibănești
+	94632	Ibănești
+	94638	Icușeni
+	94680	Ionășeni
+	202288	Ipotești
+	94745	Joldești
+	92151	Leorda
+	94778	Leorda
+	92187	Lozna
+	94836	Lozna
+	92199	Lunca
+	94859	Lunca
+	95214	Mândrești
+	92239	Manoleasa
+	94923	Manoleasa
+	92272	Mihai Eminescu
+	92283	Mihăileni
+	94993	Mihăileni
+	92286	Mihălășeni
+	94997	Mihălășeni
+	92291	Mileanca
+	95004	Mileanca
+	95010	Miorcani
+	92306	Mitoc
+	95030	Mitoc
+	95037	Mlenăuți
+	95333	Nicolae Bălcescu
+	92447	Nicșeni
+	95344	Nicșeni
+	95438	Oneaga
+	95668	Orășeni-Deal
+	95664	Oroftiana
+	96006	Pădureni
+	92717	Păltiniș
+	96014	Păltiniș
+	95863	Poiana
+	92649	Pomârla
+	95904	Pomârla
+	92688	Prăjeni
+	95970	Prăjeni
+	92838	Răchiți
+	96188	Răchiți
+	92831	Rădăuți-Prut
+	96202	Rădăuți-Prut
+	96194	Rădeni
+	92853	Răuseni
+	96212	Răuseni
+	96078	Rediu
+	92772	Ripiceni
+	96095	Ripiceni
+	92781	Roma
+	96104	Roma
+	92786	Românești
+	96113	Românești
+	96139	Roșiori
+	92871	Santa Mare
+	96240	Santa Mare
+	96242	Sarafinești
+	105985	Sârbi
+	106046	Săveni
+	95600	Săveni
+	93507	Șendriceni
+	97038	Șendriceni
+	96472	Stâncești
+	93022	Stăuceni
+	96483	Stăuceni
+	95630	Ștefănești
+	97133	Ștefănești
+	97086	Ștefănești-Sat
+	97088	Știubieni
+	93556	Știubieni
+	96444	Storești
+	96464	Străteni
+	96456	Stroiești
+	93030	Suharău
+	96496	Suharău
+	93032	Sulița
+	96500	Sulița
+	97135	Șupitca
+	106113	Tocileni
+	106114	Todireni
+	93162	Todireni
+	93197	Trușești
+	106162	Trușești
+	106166	Tudor Vladimirescu
+	106168	Tudora
+	93200	Tudora
+	93271	Ungureni
+	96662	Ungureni
+	96663	Ungureni-Jianu
+	96671	Unțeni
+	93278	Unțeni
+	93450	Văculești
+	96950	Văculești
+	96938	Vârfu Câmpului
+	93439	Vârfu Câmpului
+	96804	Victoria
+	96821	Viișoara
+	93362	Viișoara
+	93385	Vlădeni
+	96863	Vlădeni
+	96864	Vlădeni-Deal
+	96872	Vlăsinești
+	93393	Vlăsinești
+	93405	Vorniceni
+	96891	Vorniceni
+	96892	Vorona
+	93406	Vorona
+	96893	Vorona Teodoru
+	96999	Zlătunoaia
+BR	Brăila
+	90042	Baldovinești
+	90547	Bărăganul
+	91243	Bărăganul
+	90115	Berteștii de Jos
+	90973	Berteștii de Jos
+	90224	Bordei Verde
+	91047	Bordei Verde
+	90334	Brăila
+	95118	Brăila
+	90594	Cazasu
+	175024	Cazasu
+	90681	Chiscani
+	91324	Chiscani
+	90709	Ciocile
+	91342	Ciocile
+	90733	Cireșu
+	91359	Cireșu
+	93621	Corbu Nou
+	93785	Cuza Vodă
+	93908	Dedulești
+	91706	Dudești
+	94069	Dudești
+	94269	Făurei
+	95522	Făurei
+	91781	Frecăței
+	94205	Frecăței
+	91828	Galbenu
+	94275	Galbenu
+	91836	Gemenele
+	94289	Gemenele
+	91941	Grădiștea
+	94440	Grădiștea
+	91924	Gropeni
+	94419	Gropeni
+	94620	Ianca
+	95533	Ianca
+	95627	Însurăței
+	97024	Însurăței
+	92126	Jirlău
+	94740	Jirlău
+	94751	Jugureanu
+	94756	Lacu Sărat
+	94759	Lanurile
+	92405	Mărașu
+	95265	Mărașu
+	92422	Măxineni
+	95293	Măxineni
+	94977	Mihai Bravu
+	92295	Mircea Vodă
+	95013	Mircea Vodă
+	92339	Movila Miresii
+	95081	Movila Miresii
+	95739	Perișoru
+	95822	Plopu
+	92737	Racovița
+	96041	Racovița
+	92823	Râmnicelu
+	96168	Râmnicelu
+	92782	Romanu
+	96106	Romanu
+	92804	Roșiori
+	96132	Roșiori
+	92866	Salcia Tudor
+	96234	Salcia Tudor
+	92893	Scorțaru Nou
+	96279	Scorțaru Nou
+	96283	Scorțaru Vechi
+	92932	Siliștea
+	96340	Siliștea
+	96417	Spiru Haret
+	93015	Stăncuța
+	96476	Stăncuța
+	93038	Surdila-Găiseanca
+	96507	Surdila-Găiseanca
+	93037	Surdila-Greci
+	96506	Surdila-Greci
+	93565	Șuțești
+	97097	Șuțești
+	96615	Tătaru
+	93148	Tichilești
+	106093	Tichilești
+	93189	Traian
+	106145	Traian
+	93199	Tudor Vladimirescu
+	106164	Tudor Vladimirescu
+	93202	Tufești
+	106171	Tufești
+	93264	Ulmu
+	96650	Ulmu
+	93277	Unirea
+	96669	Unirea
+	96680	Urleasca
+	93454	Vădeni
+	96954	Vădeni
+	96719	Valea Cânepii
+	93352	Victoria
+	96806	Victoria
+	93374	Vișani
+	96846	Vișani
+	93373	Viziru
+	96844	Viziru
+	93491	Zăvoaia
+	97021	Zăvoaia
+BV	Brașov
+	89877	Acriș
+	89971	Apața
+	90878	Apața
+	90004	Augustin
+	175023	Augustin
+	90079	Beclean
+	90947	Beclean
+	90179	Bod
+	91017	Bod
+	90266	Bran
+	91076	Bran
+	90281	Brașov
+	95117	Brașov
+	90386	Budila
+	91148	Budila
+	90409	Bunești
+	91165	Bunești
+	90596	Cața
+	91270	Cața
+	90703	Cincu
+	91338	Cincu
+	90785	Codlea
+	95102	Codlea
+	90799	Colonia Bod
+	91405	Comana
+	90805	Comana de Jos
+	90806	Comana de Sus
+	92630	Comuna Poiana Mărului (Brașov)
+	93525	Comuna Șinca Veche
+	93149	Comuna Ticușu Vechi
+	93251	Comuna Ucea de Jos
+	93380	Comuna Viștea de Jos
+	91498	Cristian
+	93723	Cristian
+	93730	Crivina
+	91503	Crizbav
+	93732	Crizbav
+	93758	Cuciulata
+	94052	Drăguș
+	175022	Drăguș
+	94088	Dumbrăvița
+	175018	Dumbrăvița
+	94256	Făgăraș
+	95142	Făgăraș
+	91754	Feldioara
+	94152	Feldioara
+	94183	Fișer
+	91798	Fundata
+	94224	Fundata
+	94321	Ghimbav
+	95524	Ghimbav
+	92037	Hălchiu
+	94598	Hălchiu
+	92043	Hărman
+	94605	Hărman
+	92035	Hârșeni
+	94593	Hârșeni
+	92007	Hoghiz
+	94547	Hoghiz
+	94548	Holbav
+	175021	Holbav
+	92013	Homorod
+	94553	Homorod
+	92119	Jibert
+	94728	Jibert
+	92171	Lisa
+	94809	Lisa
+	92376	Măieruș
+	95250	Măieruș
+	92366	Mândra
+	95212	Mândra
+	95047	Moeciu de Jos
+	92322	Moieciu
+	95057	Moieciu de Jos
+	95573	Oraș Predeal
+	92511	Ormeniș
+	95662	Ormeniș
+	92708	Pârâu
+	96002	Pârâu
+	95740	Perșani
+	95879	Poiana Mărului (Brașov)
+	95942	Predeal
+	92671	Prejmer
+	95944	Prejmer
+	95984	Purcăreni
+	92739	Racoș
+	96048	Racoș
+	95581	Râșnov
+	96178	Râșnov
+	92753	Recea
+	96069	Recea
+	95580	Rupea
+	96156	Rupea
+	95185	Săcele
+	105992	Săcele
+	93047	Sâmbăta de Sus
+	96520	Sâmbăta de Sus
+	96543	Sânpetru
+	175019	Sânpetru
+	93511	Șercaia
+	97040	Șercaia
+	97125	Șimon
+	93524	Șinca Nouă
+	97126	Șinca Nouă
+	97054	Șinca Veche
+	93534	Șoarș
+	97063	Șoarș
+	96401	Sohodol
+	93240	Tărlungeni
+	96612	Tărlungeni
+	106081	Teliu
+	175020	Teliu
+	106094	Ticușu Vechi
+	106119	Tohanu Nou
+	96549	Tunelu-Teliu
+	96632	Ucea de Jos
+	96633	Ucea de Sus
+	93269	Ungra
+	96656	Ungra
+	93333	Vama Buzăului
+	96772	Vama Buzăului
+	96803	Victoria
+	96839	Viscri
+	96854	Viștea de Jos
+	93395	Voila
+	96876	Voila
+	93412	Vulcan
+	96900	Vulcan
+	95625	Zărnești
+	97016	Zărnești
+	96997	Zizin
+B	Bucharest
+	90347	Bucharest
+	96307	Sector 1
+	96308	Sector 2
+	96309	Sector 3
+	96310	Sector 4
+	96311	Sector 5
+	96312	Sector 6
+BZ	Buzău
+	89948	Amara
+	89949	Amaru
+	90863	Amaru
+	90469	Băbeni
+	90019	Babeți
+	90522	Bălăceanu
+	91223	Bălăceanu
+	90047	Balta Albă
+	90929	Balta Albă
+	90462	Bâsca Chiojdului
+	90463	Bâsca Rozilei
+	90464	Bâscenii de Jos
+	90465	Bâscenii de Sus
+	90075	Beceni
+	90944	Beceni
+	90097	Berca
+	90959	Berca
+	90142	Bisoca
+	90994	Bisoca
+	90165	Blăjani
+	91008	Blăjani
+	90169	Boboc
+	90211	Boldu
+	91039	Boldu
+	90253	Bozioru
+	91067	Bozioru
+	90321	Brădeanu
+	91111	Brădeanu
+	90330	Brăești
+	91117	Brăești
+	90285	Breaza
+	91089	Breaza
+	90374	Buda
+	91142	Buda
+	90421	Buruenești
+	90435	Buzău
+	95119	Buzău
+	90558	C.a. Rosetti
+	91251	C.A. Rosetti
+	93834	Căldărăști
+	90566	Calvini
+	91255	Calvini
+	91582	Cănești
+	93856	Cănești
+	93865	Căpățânești
+	90597	Cașoca
+	91593	Cătina
+	93877	Cătina
+	90638	Cernătești
+	91296	Cernătești
+	90668	Chiliile
+	91315	Chiliile
+	90674	Chiojdu
+	91320	Chiojdu
+	90701	Cilibia
+	91336	Cilibia
+	90736	Cislău
+	91361	Cislău
+	90776	Cochirleanca
+	91386	Cochirleanca
+	90802	Colți
+	91402	Colți
+	91912	Comuna Greabănu
+	93620	Corbu
+	91455	Costești
+	93659	Costești
+	93700	Coțatcu
+	91468	Cozieni
+	93684	Cozieni
+	94106	Dâmbroca
+	94136	Dăscălești
+	93909	Dedulești
+	94189	Florica
+	175026	Florica
+	94228	Fundeni
+	94234	Furtunești
+	91981	Gălbinași
+	94503	Gălbinași
+	94515	Găvănești
+	91849	Gherăseni
+	94313	Gherăseni
+	91845	Ghergheasa
+	94305	Ghergheasa
+	91882	Glodeanu-Sărat
+	94361	Glodeanu-Sărat
+	91881	Glodeanu-Siliștea
+	94360	Glodeanu-Siliștea
+	94442	Grăjdana
+	94404	Grebănu
+	94405	Greceanca
+	91952	Gura Teghii
+	94461	Gura Teghii
+	94714	Izvoru
+	94719	Izvoru Dulce
+	92138	Largu
+	94762	Largu
+	94799	Limpeziș
+	94801	Lipia
+	92184	Lopătari
+	94833	Lopătari
+	92189	Luciu
+	94838	Luciu
+	94858	Lunca
+	94866	Lunca Jariștei
+	94870	Lunca Priporului
+	92389	Măgura
+	95240	Măgura
+	92367	Mânzălești
+	95216	Mânzălești
+	92417	Mărăcineni
+	95285	Mărăcineni
+	92409	Mărgăritești
+	95274	Mărgăritești
+	95283	Mărunțișu
+	95288	Mătești
+	94939	Maxenu
+	92255	Merei
+	94950	Merei
+	92285	Mihăilești
+	94994	Mihăilești
+	92338	Movila Banului
+	95080	Movila Banului
+	92361	Murgești
+	95207	Murgești
+	92461	Năeni
+	95369	Năeni
+	95325	Nehoiu
+	95551	Nehoiu
+	92484	Odăile
+	95411	Odăile
+	95656	Oreavu
+	92528	Padina
+	95694	Padina
+	96012	Păltineni
+	96018	Pănătău
+	92720	Pănătău
+	92538	Pardoși
+	95712	Pardoși
+	92707	Pârscov
+	96001	Pârscov
+	96026	Pătârlagele
+	95576	Pătârlagele
+	92580	Pietroasele
+	95785	Pietroasele
+	95787	Pietrosu
+	95810	Plevna
+	92614	Podgoria
+	95846	Podgoria
+	95570	Pogoanele
+	95855	Pogoanele
+	95856	Pogonele
+	95937	Poșta Câlnău
+	92667	Poșta Câlnău
+	95934	Potoceni
+	92695	Puiești
+	95980	Puieștii de Jos
+	96045	Racovițeni
+	92738	Racovițeni
+	92824	Râmnicelu
+	96167	Râmnicelu
+	96170	Râmnicu Sărat
+	95174	Râmnicu Sărat
+	92774	Robeasca
+	96097	Robeasca
+	96143	Rubla
+	96163	Rușețu
+	92818	Rușețu
+	93089	Săgeata
+	106003	Săgeata
+	106004	Săhăteni
+	93090	Săhăteni
+	106009	Sălcioara
+	106027	Săpoca
+	93105	Săpoca
+	93108	Sărulești
+	106034	Sărulești
+	96282	Scorțoasa
+	92896	Scorțoasa
+	96289	Scurtești
+	96291	Scutelnici
+	92900	Scutelnici
+	92944	Siriu
+	92962	Smeeni
+	96386	Smeeni
+	96469	Stâlpu
+	93013	Stâlpu
+	96475	Stăncești
+	96494	Sudiți
+	96599	Tăbărăști
+	97108	Țintești
+	93576	Țintești
+	93159	Tisău
+	93176	Topliceni
+	106131	Topliceni
+	96645	Ulmeni
+	93261	Ulmeni
+	93273	Unguriu
+	96664	Unguriu
+	96699	Vadu Pașii
+	93294	Vadu Pașii
+	96702	Vadu Sorești
+	96921	Vâlcele
+	96923	Vâlcelele
+	175025	Vâlcelele
+	96747	Valea Părului
+	96750	Valea Râmnicului
+	93320	Valea Râmnicului
+	93324	Valea Sălciei
+	96751	Valea Salciei
+	96791	Vernești
+	93346	Vernești
+	93367	Vintilă Vodă
+	96836	Vintilă Vodă
+	96834	Vintileanca
+	96838	Viperești
+	93369	Viperești
+	93489	Zărnești
+	97015	Zărnești
+	97017	Zărneștii de Slănic
+	96991	Ziduri
+	93476	Ziduri
+	97002	Zorești
+CL	Călărași
+	89927	Alexandru Odobescu
+	90849	Alexandru Odobescu
+	89975	Aprozi
+	90085	Belciugatele
+	90950	Belciugatele
+	90221	Borcea
+	91046	Borcea
+	90382	Budești
+	95474	Budești
+	93848	Călărași
+	95134	Călărași
+	91591	Căscioarele
+	93874	Căscioarele
+	90598	Ceacu
+	90679	Chirnogi
+	91322	Chirnogi
+	90682	Chiselet
+	91325	Chiselet
+	90714	Ciocănești
+	91345	Ciocănești
+	90779	Coconi
+	93593	Constantin Brâncoveanu
+	93731	Crivăț
+	175212	Crivăț
+	91527	Curcani
+	93772	Curcani
+	91535	Cuza Vodă
+	93784	Cuza Vodă
+	94103	Dâlga-Gară
+	91622	Dichiseni
+	93933	Dichiseni
+	91660	Dor Mărunt
+	93995	Dor Mărunt
+	91665	Dorobanțu
+	94001	Dorobanțu
+	91670	Dragalina
+	94011	Dragalina
+	91677	Dragoș Vodă
+	94023	Dragoș Vodă
+	94025	Drajna Nouă
+	91792	Frăsinet
+	94217	Frăsinet
+	91786	Frumușani
+	94210	Frumușani
+	91799	Fundeni
+	94225	Fundeni
+	94231	Fundulea
+	95520	Fundulea
+	94504	Gălbinași
+	175207	Gălbinași
+	94477	Gâldău
+	91939	Grădiștea
+	94437	Grădiștea
+	91959	Gurbănești
+	94472	Gurbănești
+	94645	Iezeru
+	92068	Ileana
+	94654	Ileana
+	92078	Independența
+	94666	Independența
+	92117	Jegălia
+	94725	Jegălia
+	92144	Lehliu
+	94769	Lehliu
+	95537	Lehliu Gară
+	94770	Lehliu-Gară
+	92194	Luica
+	94847	Luica
+	92217	Lupșanu
+	94887	Lupșanu
+	92368	Mânăstirea
+	95217	Mânăstirea
+	94979	Mihai Viteazu
+	92308	Mitreni
+	95032	Mitreni
+	92315	Modelu
+	95046	Modelu
+	92425	Nana
+	95301	Nana
+	95307	Negoești
+	92441	Nicolae Bălcescu
+	95336	Nicolae Bălcescu
+	202284	Nicolae Bălcescu
+	95161	Oltenița
+	95433	Oltenița
+	92556	Perișoru
+	95737	Perișoru
+	92606	Plătărești
+	95834	Plătărești
+	95927	Potcoava
+	95960	Progresu
+	92744	Radovanu
+	96055	Radovanu
+	96056	Radu Vodă
+	96060	Rasa
+	96217	Răzvani
+	92791	Roseți
+	96118	Roseți
+	106028	Săpunari
+	93109	Sărulești
+	106033	Sărulești
+	106035	Sărulești-Gară
+	92971	Sohatu
+	96400	Sohatu
+	93539	Șoldanu
+	97068	Șoldanu
+	92980	Spanțov
+	96413	Spanțov
+	96422	Stancea
+	93547	Ștefan Cel Mare
+	97132	Ștefan cel Mare
+	93548	Ștefan Vodă
+	97078	Ștefan Vodă
+	96501	Sultana
+	93233	Tămădău Mare
+	96606	Tămădău Mare
+	93260	Ulmeni
+	96647	Ulmeni
+	93265	Ulmu
+	96651	Ulmu
+	93275	Unirea
+	96666	Unirea
+	93429	Vâlcelele
+	96922	Vâlcelele
+	93298	Valea Argovei
+	96708	Valea Argovei
+	96749	Valea Roșie
+	96975	Vărăști
+	93335	Vasilați
+	96775	Vasilați
+	93381	Vlad Țepeș
+	96855	Vlad Țepeș
+CS	Caraș-Severin
+	89962	Anina
+	95449	Anina
+	89995	Armeniș
+	90894	Armeniș
+	90491	Băile Herculane
+	95483	Băile Herculane
+	90535	Bănia
+	91233	Bănia
+	90555	Băuțar
+	91248	Băuțar
+	90113	Berliște
+	90971	Berliște
+	90117	Berzasca
+	90975	Berzasca
+	90118	Berzovia
+	90976	Berzovia
+	90178	Bocșa
+	95464	Bocșa
+	90217	Bolvașnița
+	91043	Bolvașnița
+	90229	Borlova
+	90254	Bozovici
+	91068	Bozovici
+	90292	Brebu
+	91092	Brebu
+	90295	Brebu Nou
+	91094	Brebu Nou
+	90348	Buchin
+	91127	Buchin
+	90362	Bucoșnița
+	91137	Bucoșnița
+	90358	Bucova
+	93792	Câlnic
+	90575	Caransebeș
+	95124	Caransebeș
+	90578	Carașova
+	91260	Carașova
+	91587	Cărbunari
+	93867	Cărbunari
+	91333	Ciclova Română
+	90697	Ciclova-Română
+	90741	Ciuchici
+	91363	Ciuchici
+	90744	Ciudanovița
+	91366	Ciudanovița
+	90769	Clocotici
+	92559	Comuna Pescari
+	93216	Comuna Turnu Rueni
+	91413	Constantin Daicoviciu
+	93594	Constantin Daicoviciu
+	91418	Copăcele
+	93603	Copăcele
+	91435	Cornea
+	93630	Cornea
+	91436	Cornereva
+	93631	Cornereva
+	93642	Cornuțel
+	93649	Coronini
+	91602	Dalboșeț
+	93890	Dalboșeț
+	91649	Doclin
+	93975	Doclin
+	91652	Dognecea
+	93980	Dognecea
+	91657	Domașnea
+	93988	Domașnea
+	91747	Eftimie Murgu
+	94139	Eftimie Murgu
+	91751	Ezeriș
+	94146	Ezeriș
+	91812	Fârliug
+	94245	Fârliug
+	94182	Fizeș
+	91778	Forotic
+	94198	Forotic
+	91976	Gârnic
+	94495	Gârnic
+	94311	Gherteniș
+	91879	Glimboca
+	94357	Glimboca
+	91905	Goruia
+	94389	Goruia
+	91936	Grădinari
+	94436	Grădinari
+	94411	Greoni
+	92049	Iablanița
+	94613	Iablanița
+	92223	Lăpușnicel
+	94897	Lăpușnicel
+	92224	Lăpușnicu Mare
+	94898	Lăpușnicu Mare
+	94812	Liubcova
+	92209	Luncavița
+	94875	Luncavița
+	92214	Lupac
+	94883	Lupac
+	92241	Marga
+	94927	Marga
+	95281	Măru
+	92421	Măureni
+	95292	Măureni
+	92251	Mehadia
+	94945	Mehadia
+	92252	Mehadica
+	94946	Mehadica
+	95061	Moldova Nouă
+	95198	Muntele Mic
+	92423	Naidaș
+	95298	Naidăș
+	92471	Obreja
+	95387	Obreja
+	92477	Ocna De Fier
+	202204	Ocna de Fier
+	95446	Oravița
+	95560	Oravița
+	95563	Oțelu Roșu
+	95690	Oțelu Roșu
+	95695	Padina Matei
+	92711	Păltiniș
+	96013	Păltiniș
+	95757	Petroșnița
+	95832	Plugova
+	92644	Pojejena
+	95897	Pojejena
+	92674	Prigor
+	95951	Prigor
+	92841	Răcășdia
+	96192	Răcășdia
+	92746	Ramna
+	96058	Ramna
+	95171	Reșița
+	96091	Reșița
+	96158	Rusca
+	92815	Rusca Montană
+	96159	Rusca Montană
+	92857	Sacu
+	96222	Sacu
+	92877	Sasca Montană
+	96248	Sasca Montană
+	92926	Sichevița
+	96334	Sichevița
+	92948	Slatina-Timiș
+	96363	Slatina-Timiș
+	92969	Socol
+	96397	Socol
+	93541	Șopotu Nou
+	97071	Șopotu Nou
+	96424	Steierdorf
+	93229	Târnova
+	96596	Târnova
+	93141	Teregova
+	106084	Teregova
+	93150	Ticvaniu Mare
+	106095	Ticvaniu Mare
+	93175	Topleț
+	106130	Topleț
+	96567	Turnu Ruieni
+	96711	Valea Bolvașnița
+	93461	Văliug
+	96967	Văliug
+	93464	Vărădia
+	96972	Vărădia
+	96937	Vârciorova
+	96786	Verendin
+	93345	Vermeș
+	96789	Vermeș
+	93409	Vrani
+	96896	Vrani
+	93492	Zăvoi
+	97022	Zăvoi
+	93480	Zorlențu Mare
+	97005	Zorlențu Mare
+CJ	Cluj
+	89894	Aghireșu
+	90830	Aghireșu
+	89895	Aghireșu-Fabrici
+	89906	Aiton
+	90836	Aiton
+	89941	Aluniș
+	90860	Aluniș
+	89969	Apahida
+	90876	Apahida
+	90910	Așchileu
+	90014	Așchileu Dorna
+	202205	Așchileu Mare
+	90022	Baciu
+	90914	Baciu
+	90496	Băișoara
+	91208	Băișoara
+	90091	Beliș
+	90955	Beliș
+	90174	Bobâlna
+	91013	Bobâlna
+	90192	Bogdănești
+	90219	Bonțida
+	91044	Bonțida
+	90239	Borșa
+	91057	Borșa
+	90430	Buza
+	91178	Buza
+	91567	Căianu
+	93825	Căianu
+	93826	Căianu Mic
+	91578	Călărași
+	93851	Călărași
+	91579	Călățele
+	93852	Călățele
+	91580	Cămărașu
+	93854	Cămărașu
+	93797	Câmpia Turzii
+	95130	Câmpia Turzii
+	91564	Căpușu Mare
+	93861	Căpușu Mare
+	91598	Cășeiu
+	93885	Cășeiu
+	91558	Câțcău
+	93822	Câțcău
+	91594	Cătina
+	93879	Cătina
+	90602	Ceanu Mare
+	91273	Ceanu Mare
+	90669	Chinteni
+	91316	Chinteni
+	90685	Chiuiești
+	91327	Chiuiești
+	90740	Ciucea
+	91362	Ciucea
+	90758	Ciurila
+	91376	Ciurila
+	90771	Cluj-Napoca
+	95126	Cluj-Napoca
+	90790	Cojocna
+	91395	Cojocna
+	92829	Comuna Râșca
+	93605	Copăceni
+	91438	Cornești
+	93634	Cornești
+	91537	Cuzdrioara
+	93788	Cuzdrioara
+	91731	Dăbâca
+	94115	Dăbâca
+	93910	Dej
+	93931	Dezmir
+	91756	Feleacu
+	94154	Feleacu
+	91769	Fizeșu Gherlii
+	94181	Fizeșu Gherlii
+	91770	Florești
+	94185	Florești
+	91780	Frata
+	94202	Frata
+	91967	Gârbău
+	94485	Gârbău
+	91835	Geaca
+	94285	Geaca
+	94304	Gheorghieni
+	94308	Gherla
+	95146	Gherla
+	91868	Gilău
+	94344	Gilău
+	94572	Huedin
+	95530	Huedin
+	92055	Iara
+	94624	Iara
+	92059	Iclod
+	94634	Iclod
+	92112	Izvoru Crișului
+	94718	Izvoru Crișului
+	92120	Jichișu De Jos
+	94731	Jichișu de Jos
+	92132	Jucu
+	202206	Jucu de Sus
+	92197	Luna
+	94851	Luna
+	94852	Luna de Sus
+	94874	Luncani
+	95246	Măguri
+	92375	Măguri-Răcătău
+	95247	Măguri-Răcătău
+	92371	Mânăstireni
+	95219	Mânăstireni
+	92410	Mărgău
+	95275	Mărgău
+	92411	Mărișel
+	95276	Mărișel
+	94948	Mera
+	92263	Mica
+	94964	Mica
+	92273	Mihai Viteazu
+	94980	Mihai Viteazu
+	92293	Mintiu Gherlii
+	95009	Mintiu Gherlii
+	92314	Mociu
+	95045	Mociu
+	92325	Moldovenești
+	95063	Moldovenești
+	95135	Municipiul Dej
+	92431	Negreni
+	95314	Negreni
+	95347	Nireș
+	95394	Ocna Dejului
+	96010	Pădureni
+	92710	Pălatca
+	96011	Pălatca
+	92535	Panticeu
+	95709	Panticeu
+	92564	Petreștii De Jos
+	95748	Petreștii de Jos
+	92602	Ploscoș
+	95828	Ploscoș
+	92640	Poieni
+	95891	Poieni
+	96179	Râșca
+	96205	Răscruci
+	92756	Recea Cristur
+	96072	Recea Cristur
+	96150	Rugășești
+	93074	Săcuieu
+	105998	Săcuieu
+	93050	Sâncraiu
+	96526	Sâncraiu
+	93103	Săndulești
+	106026	Săndulești
+	96537	Sânmărghita
+	93060	Sânmărtin
+	96538	Sânmărtin
+	202207	Sânmărtin
+	96539	Sânnicoară
+	93062	Sânpaul
+	96542	Sânpaul
+	93119	Săvădisla
+	106049	Săvădisla
+	92925	Sic
+	96333	Sic
+	96411	Soporu de Câmpie
+	93023	Suatu
+	96485	Suatu
+	96487	Suceagu
+	93567	Țaga
+	97099	Țaga
+	106158	Tritenii de Jos
+	93194	Tritenii De Jos
+	106159	Tritenii de Sus
+	95189	Turda
+	96558	Turda
+	93213	Tureni
+	96561	Tureni
+	96657	Unguraș
+	175027	Unguraș
+	96672	Urca
+	93289	Vad
+	96694	Vad
+	96704	Vaida-Cămăraș
+	93307	Valea Ierii
+	96727	Valea Ierii
+	96820	Viișoara
+	93358	Viișoara
+	93416	Vultureni
+	96907	Vultureni
+CT	Constanța
+	89872	23 August
+	90817	23 August
+	89879	Adamclisi
+	90821	Adamclisi
+	89896	Agigea
+	90831	Agigea
+	89917	Albești
+	90842	Albești
+	89931	Aliman
+	90852	Aliman
+	89950	Amzacea
+	90864	Amzacea
+	90532	Băneasa
+	95488	Băneasa
+	90546	Bărăganu
+	91242	Bărăganu
+	90584	Castelu
+	91264	Castelu
+	90623	Cerchezu
+	91288	Cerchezu
+	90630	Cernavodă
+	95490	Cernavodă
+	90678	Chirnogeni
+	91321	Chirnogeni
+	90705	Ciobanu
+	91339	Ciobanu
+	90711	Ciocârlia
+	91344	Ciocârlia
+	90712	Ciocârlia de Sus
+	90775	Cobadin
+	91384	Cobadin
+	90787	Cogealac
+	91393	Cogealac
+	90804	Comana
+	91403	Comana
+	93595	Constanța
+	95127	Constanța
+	91429	Corbu
+	93618	Corbu
+	91459	Costinești
+	93667	Costinești
+	91508	Crucea
+	93741	Crucea
+	93768	Culmea
+	91524	Cumpăna
+	93769	Cumpăna
+	93783	Cuza Vodă
+	175028	Cuza Vodă
+	91609	Deleni
+	93913	Deleni
+	93583	Dobromir
+	93962	Dobromir
+	94004	Dorobanțu
+	94074	Dulcești
+	91716	Dumbrăveni
+	94083	Dumbrăveni
+	94101	Dunăreni
+	95514	Eforie
+	94137	Eforie Nord
+	94138	Eforie Sud
+	94248	Făclia
+	94239	Fântânele
+	175029	Fântânele
+	91975	Gârliciu
+	94494	Gârliciu
+	91860	Ghindărești
+	94329	Ghindărești
+	91935	Grădina
+	94433	Grădina
+	94594	Hârșova
+	95532	Hârșova
+	92017	Horia
+	94560	Horia
+	92079	Independența
+	94664	Independența
+	92081	Ion Corvin
+	94673	Ion Corvin
+	92094	Istria
+	94692	Istria
+	92165	Limanu
+	94798	Limanu
+	92166	Lipnița
+	94802	Lipnița
+	92196	Lumina
+	94849	Lumina
+	94920	Mamaia-Sat
+	94922	Mangalia
+	95152	Mangalia
+	94942	Medgidia
+	95154	Medgidia
+	92258	Mereni
+	94952	Mereni
+	92274	Mihai Viteazu
+	94978	Mihai Viteazu
+	92277	Mihail Kogălniceanu
+	94984	Mihail Kogălniceanu
+	92296	Mircea Vodă
+	95012	Mircea Vodă
+	95094	Moșneni
+	95204	Murfatlar
+	95544	Murfatlar
+	95377	Năvodari
+	95555	Năvodari
+	95324	Negru Vodă
+	95550	Negru Vodă
+	92440	Nicolae Bălcescu
+	95337	Nicolae Bălcescu
+	95348	Nisipari
+	95364	Nuntași
+	92498	Oltina
+	95434	Oltina
+	92518	Ostrov
+	95676	Ostrov
+	95562	Ovidiu
+	95686	Ovidiu
+	95700	Palazu Mare
+	92534	Pantelimon
+	95707	Pantelimon
+	95708	Pantelimon de Jos
+	92544	Pecineaga
+	95723	Pecineaga
+	92570	Peștera
+	95759	Peștera
+	95769	Piatra
+	95780	Pietreni
+	95818	Plopeni
+	92607	Poarta Albă
+	95836	Poarta Albă
+	92748	Rasova
+	96061	Rasova
+	93082	Săcele
+	105993	Săcele
+	92867	Saligny
+	96235	Saligny
+	92873	Saraiu
+	96243	Saraiu
+	96260	Satu Nou
+	96271	Schitu
+	92919	Seimeni
+	96322	Seimeni
+	92931	Siliștea
+	96341	Siliștea
+	96348	Siminoc
+	93225	Târgușor
+	96590	Târgușor
+	106061	Tariverde
+	95601	Techirghiol
+	106068	Techirghiol
+	93173	Topalu
+	106127	Topalu
+	93181	Topraisar
+	106139	Topraisar
+	93183	Tortoman
+	106141	Tortoman
+	93220	Tuzla
+	96573	Tuzla
+	96721	Valea Dacilor
+	93330	Valu lui Traian
+	96769	Valu lui Traian
+	96815	Viile
+	96828	Viișoara
+	93423	Vulturu
+	96913	Vulturu
+CV	Covasna
+	89905	Aita Mare
+	90835	Aita Mare
+	89976	Araci
+	89981	Arcuș
+	175030	Arcuș
+	90058	Baraolt
+	95458	Baraolt
+	90936	Barcani
+	90060	Barcani
+	91249	Bățani
+	90556	Bățanii Mari
+	90087	Belin
+	90952	Belin
+	90088	Belin-Vale
+	91001	Bixad
+	90155	Bixad
+	90183	Bodoc
+	91019	Bodoc
+	90233	Boroșneu Mare
+	91053	Boroșneu Mare
+	91116	Brăduț
+	90327	Brăduț
+	91084	Brateș
+	90276	Brateș
+	91100	Brețcu
+	90304	Brețcu
+	93857	Căpeni
+	90587	Catalina
+	91266	Catalina
+	93581	Cernat
+	90629	Cernat
+	91312	Chichiș
+	90663	Chichiș
+	91406	Comandău
+	90809	Comandău
+	95499	Covasna
+	93680	Covasna
+	175032	Dalnic
+	93891	Dalnic
+	91647	Dobârlău
+	93973	Dobârlău
+	93945	Doboșeni
+	91750	Estelnic
+	94145	Estelnic
+	94170	Filia
+	94190	Floroaia
+	91841	Ghelința
+	94299	Ghelința
+	94316	Ghidfalău
+	91851	Ghidfalău
+	94597	Hăghig
+	92036	Hăghig
+	94530	Herculian
+	94657	Ilieni
+	92071	Ilieni
+	97026	Întorsura Buzăului
+	94776	Lemnia
+	92149	Lemnia
+	94879	Lunga
+	92233	Malnaș
+	94913	Malnaș
+	94951	Mereni
+	92256	Mereni
+	175031	Micfalău
+	94968	Micfalău
+	92311	Moacșa
+	95038	Moacșa
+	92491	Ojdula
+	95421	Ojdula
+	95628	Oraș Întorsura Buzăului
+	92523	Ozun
+	95687	Ozun
+	96019	Păpăuți
+	95859	Poian
+	92621	Poian
+	96073	Reci
+	92757	Reci
+	93070	Sânzieni
+	105982	Sânzieni
+	96330	Sfântu Gheorghe
+	95180	Sfântu Gheorghe
+	92946	Sita Buzăului
+	96360	Sita Buzăului
+	95193	Târgu Secuiesc
+	96588	Târgu Secuiesc
+	96562	Turia
+	93214	Turia
+	93426	Vâlcele
+	96918	Vâlcele
+	96717	Valea Crișului
+	93301	Valea Crișului
+	93311	Valea Mare
+	96735	Valea Mare
+	96941	Vârghiș
+	93442	Vârghiș
+	97008	Zăbala
+	93483	Zăbala
+	96979	Zagon
+	93468	Zagon
+DB	Dâmbovița
+	89886	Adânca
+	89966	Aninoasa
+	90874	Aninoasa
+	90481	Bădeni
+	202210	Bădulești
+	90440	Bâldana
+	90509	Băleni Sârbi
+	202208	Băleni-Români
+	90516	Bălteni
+	202211	Bănești
+	90538	Bărbulețu
+	91237	Bărbulețu
+	90122	Bezdead
+	90980	Bezdead
+	90136	Bilciurești
+	90989	Bilciurești
+	90335	Brănești
+	91122	Brănești
+	90269	Braniștea
+	91079	Braniștea
+	90301	Brezoaele
+	91099	Brezoaele
+	90302	Brezoaia
+	90312	Broșteni
+	90354	Buciumeni
+	91130	Buciumeni
+	90366	Bucșani
+	91140	Bucșani
+	90412	Bungetu
+	90427	Butimanu
+	91175	Butimanu
+	93808	Cândești Vale
+	93860	Căprioru
+	90593	Cazaci
+	90713	Ciocănari
+	90715	Ciocănești
+	91346	Ciocănești
+	90789	Cojasca
+	91394	Cojasca
+	90791	Colacu
+	90813	Comișani
+	91408	Comișani
+	91214	Comuna Băleni Sârbi
+	91548	Comuna Cândești Vale
+	91385	Comuna Cobia de Sus
+	91414	Conțești
+	93597	Conțești
+	91426	Corbii Mari
+	93615	Corbii Mari
+	91444	Cornățelu
+	93643	Cornățelu
+	91439	Cornești
+	93635	Cornești
+	93666	Costeștii din Deal
+	91458	Costeștii din Vale
+	93662	Costeștii din Vale
+	91515	Crângurile
+	93749	Crângurile de Sus
+	91489	Crevedia
+	93710	Crevedia
+	93738	Croitori
+	93739	Crovu
+	94104	Dâmbovicioara
+	91745	Dărmănești
+	94132	Dărmănești
+	94113	Dârza
+	93903	Dealu Frumos
+	93904	Dealu Mare
+	93907	Decindeni
+	91632	Dobra
+	93948	Dobra
+	91653	Doicești
+	93981	Doicești
+	94055	Drăgăești Ungureni
+	91671	Dragodana
+	94012	Dragodana
+	94013	Dragodănești
+	91673	Dragomirești
+	94018	Dragomirești
+	94243	Fântânele
+	94164	Fieni
+	95515	Fieni
+	94166	Fierbinți
+	91767	Finta
+	94179	Finta Mare
+	94496	Găești
+	95526	Găești
+	94288	Gemenea Brătulești
+	94296	Gheboaia
+	94297	Gheboieni
+	202209	Gherghițești
+	94330	Ghinești
+	94336	Ghirdoveni
+	94359	Glod
+	91883	Glodeni
+	94362	Glodeni
+	94386	Gorgota
+	94407	Greci
+	94424	Grozăvești
+	94449	Gulia
+	91947	Gura Foii
+	94453	Gura Foii
+	91949	Gura Ocniței
+	94456	Gura Ocniței
+	91956	Gura Șuții
+	94467	Gura Șuții
+	94464	Gura Vulcanei
+	94595	Hăbeni
+	92027	Hulubești
+	94573	Hulubești
+	92047	I. L. Caragiale
+	94612	I. L. Caragiale
+	94626	Iazu
+	94631	Ibrianu
+	175033	Iedera
+	94641	Iedera de Jos
+	94642	Iedera de Sus
+	94679	Ionești
+	94705	Izvoarele
+	94889	Lăculețe
+	94765	Lazuri
+	92188	Lucieni
+	94837	Lucieni
+	92190	Ludești
+	94842	Ludești
+	94856	Lunca
+	92213	Lungulețu
+	94882	Lungulețu
+	92237	Malu cu Flori
+	94919	Malu cu Flori
+	92403	Mănești
+	95259	Mănești
+	95266	Mărcești
+	95273	Mărginenii de Sus
+	95291	Mătăsaru
+	92420	Mătăsaru
+	94938	Mavrodin
+	94998	Mija
+	92318	Mogoșani
+	95052	Mogoșani
+	95071	Moreni
+	95158	Moreni
+	92332	Moroeni
+	95072	Moroeni
+	92333	Morteni
+	95073	Morteni
+	92352	Moțăieni
+	95097	Moțăieni
+	92445	Niculești
+	95342	Niculești
+	95359	Nucet
+	92454	Nucet
+	92479	Ocnița
+	95400	Ocnița
+	95405	Odaia Turcului
+	95406	Odobești
+	92481	Odobești
+	175205	Perșinari
+	95741	Perșinari
+	95746	Petrești
+	92563	Petrești
+	95774	Picior de Munte
+	95776	Pietrari
+	92576	Pietrari
+	92583	Pietroșița
+	95790	Pietroșița
+	95801	Pitaru
+	95865	Poiana
+	92623	Poiana
+	92665	Potlogi
+	95933	Potlogi
+	95949	Priboiu
+	95959	Produlești
+	92681	Produlești
+	92690	Pucheni
+	95972	Pucheni
+	95574	Pucioasa
+	95975	Pucioasa
+	95582	Răcari
+	96182	Răcari
+	96039	Raciu
+	92732	Raciu
+	96047	Racovița
+	96172	Râncăciov
+	96206	Răscăeți
+	92847	Răscăeți
+	92825	Râu Alb
+	96174	Râu Alb de Jos
+	96216	Răzvad
+	92833	Răzvad
+	96111	Românești
+	96153	Runcu
+	92811	Runcu
+	105996	Săcueni
+	106011	Sălcioara
+	93094	Sălcioara
+	106016	Sălcuța
+	106040	Săteni
+	96266	Scheiu de Jos
+	96267	Scheiu de Sus
+	97035	Șelaru
+	93504	Șelaru
+	96326	Serdanu
+	96376	Slobozia Moara
+	92957	Slobozia Moara
+	93544	Șotânga
+	97074	Șotânga
+	96414	Speriețeni
+	96512	Suseni Socetu
+	95191	Târgoviște
+	96580	Târgoviște
+	96613	Tărtășești
+	93241	Tărtășești
+	93244	Tătărani
+	96617	Tătărani
+	106074	Teiș
+	106091	Tețcoiu
+	95604	Titu
+	106110	Titu
+	96643	Uliești
+	93258	Uliești
+	93262	Ulmi
+	96649	Ulmi
+	96658	Ungureni
+	96686	Urziceanca
+	96952	Văcărești
+	93452	Văcărești
+	96728	Valea Leurzii
+	93309	Valea Lungă
+	96730	Valea Lungă Ogrea
+	96731	Valea Lungă-Cricov
+	96734	Valea Mare
+	93313	Valea Mare
+	96765	Valea Voievozilor
+	96963	Văleni-Dâmbovița
+	93460	Văleni-Dâmbovița
+	93440	Vârfuri
+	96939	Vârfuri
+	96813	Viforâta
+	96826	Viișoara
+	96849	Vișina
+	93376	Vișina
+	93379	Vișinești
+	96851	Vișinești
+	96845	Vizurești
+	175194	Vlădeni
+	96861	Vlădeni
+	96871	Vlăsceni
+	96879	Voinești
+	93398	Voinești
+	93413	Vulcana Băi
+	96902	Vulcana Băi
+	96903	Vulcana de Sus
+	96904	Vulcana-Pandele
+	93414	Vulcana-Pandele
+	97023	Zăvoiu
+	96992	Zidurile
+DJ	Dolj
+	89890	Afumați
+	90827	Afumați
+	89938	Almăj
+	90858	Almăj
+	89952	Amărăștii de Jos
+	90866	Amărăștii de Jos
+	89953	Amărăștii de Sus
+	90867	Amărăștii de Sus
+	89972	Apele Vii
+	90879	Apele Vii
+	89987	Argetoaia
+	90889	Argetoaia
+	90484	Bădoși
+	90494	Băilești
+	95121	Băilești
+	202214	Balota de Jos
+	90442	Bâlta
+	90446	Bârca
+	91185	Bârca
+	90067	Basarabi
+	90076	Bechet
+	95459	Bechet
+	90146	Bistreț
+	90997	Bistreț
+	90249	Botoșești-Paia
+	91065	Botoșești-Paia
+	90250	Boureni
+	90258	Brabeți
+	90259	Brabova
+	91072	Brabova
+	90324	Brădești
+	91114	Brădești
+	90265	Braloștița
+	91075	Braloștița
+	90277	Bratovoești
+	91085	Bratovoești
+	90282	Breasta
+	91088	Breasta
+	90360	Bucovăț
+	91136	Bucovăț
+	90405	Bulzești
+	91160	Bulzești
+	90562	Calafat
+	95122	Calafat
+	91577	Călărași
+	93850	Călărași
+	90565	Calopăr
+	90577	Caraula
+	91259	Caraula
+	91549	Cârcea
+	93809	Cârcea
+	93817	Cârna
+	175036	Cârna
+	90581	Carpen
+	91262	Carpen
+	90585	Castranova
+	91265	Castranova
+	90586	Castrele Traiane
+	90589	Catane
+	91267	Catane
+	90612	Celaru
+	91279	Celaru
+	90644	Cerăt
+	91301	Cerăt
+	90639	Cernătești
+	91295	Cernătești
+	90631	Cernele
+	90647	Cetate
+	91304	Cetate
+	90727	Cioroiași
+	91355	Cioroiași
+	90755	Ciupercenii Noi
+	91374	Ciupercenii Noi
+	90756	Ciupercenii Vechi
+	90764	Cleanov
+	90815	Comoșteni
+	91254	Comuna Calopăru
+	91477	Coșoveni
+	93692	Coșoveni
+	91480	Coțofenii din Dos
+	93694	Coțofenii din Dos
+	91481	Coțofenii din Față
+	93701	Coțofenii din Față
+	93704	Craiova
+	95128	Craiova
+	95512	Dăbuleni
+	94114	Dăbuleni
+	91741	Dăneți
+	94129	Dăneți
+	91617	Desa
+	93925	Desa
+	91629	Dioști
+	93939	Dioști
+	91636	Dobrești
+	93954	Dobrești
+	93958	Dobridor
+	91643	Dobrotești
+	93966	Dobrotești
+	91692	Drăgotești
+	94045	Drăgotești
+	91685	Drănic
+	94065	Drănic
+	94250	Făcăi
+	91815	Fărcaș
+	94263	Fărcaș
+	94171	Filiași
+	95517	Filiași
+	94203	Fratoștița
+	91831	Galicea Mare
+	94278	Galicea Mare
+	91832	Galiciuica
+	94279	Galiciuica
+	91963	Gângiova
+	94480	Gângiova
+	91844	Ghercești
+	202213	Ghercești
+	91852	Ghidici
+	94317	Ghidici
+	94327	Ghindeni
+	175037	Ghindeni
+	94338	Ghizdăvești
+	91867	Gighera
+	94343	Gighera
+	91873	Giubega
+	94349	Giubega
+	91877	Giurgița
+	94354	Giurgița
+	91891	Gogoșu
+	94373	Gogoșu
+	91894	Goicea
+	94375	Goicea
+	91895	Goiești
+	94376	Goiești
+	91914	Grecești
+	94406	Grecești
+	94579	Hunia
+	97025	Întorsura
+	175038	Întorsura
+	92113	Ișalnița
+	94721	Ișalnița
+	92102	Izvoare
+	94702	Izvoare
+	92159	Leu
+	94789	Leu
+	94805	Lipovu
+	92168	Lipovu
+	94827	Lișteava
+	95227	Măceșu de Jos
+	92378	Măceșu de Jos
+	92379	Măceșu de Sus
+	95228	Măceșu de Sus
+	94904	Maglavit
+	92228	Maglavit
+	92236	Malu Mare
+	94916	Malu Mare
+	95223	Mârșani
+	92374	Mârșani
+	92253	Melinești
+	94947	Melinești
+	95027	Mischii
+	92305	Mischii
+	95048	Mofleni
+	95093	Moțăței
+	92353	Moțăței
+	92360	Murgași
+	95205	Murgași
+	95305	Nedeia
+	175034	Negoi
+	95308	Negoi
+	95310	Negoiești
+	95403	Ocolna
+	95663	Orodel
+	92512	Orodel
+	92520	Ostroveni
+	95678	Ostroveni
+	95692	Padea
+	95738	Perișor
+	92555	Perișor
+	92575	Pielești
+	95775	Pielești
+	95798	Piscu Nou
+	95799	Piscu Sadovei
+	95800	Piscu Vechi
+	92588	Piscu Vechi
+	92592	Plenița
+	95809	Plenița
+	95813	Pleșoi
+	92594	Pleșoi
+	92611	Podari
+	95842	Podari
+	95876	Poiana Mare
+	92629	Poiana Mare
+	95918	Popoveni
+	95940	Prapor
+	95941	Preajba
+	95943	Predești
+	92670	Predești
+	202212	Prejoi
+	95992	Puțuri
+	96183	Răcarii de Sus
+	96052	Radomir
+	96054	Radovan
+	92743	Radovan
+	92749	Rast
+	96062	Rast
+	92775	Robănești
+	202215	Robăneștii de Jos
+	96103	Rojiște
+	92780	Rojiște
+	92858	Sadova
+	96225	Sadova
+	96233	Salcia
+	106014	Sălcuța
+	93097	Sălcuța
+	106031	Sărata
+	96261	Satu Nou Calopăr
+	96295	Scăești
+	92904	Scăești
+	92909	Seaca de Câmp
+	96300	Seaca de Câmp
+	96301	Seaca de Pădure
+	92910	Seaca de Pădure
+	92912	Secu
+	96313	Secu
+	96314	Secui
+	95586	Segarcea
+	96319	Segarcea
+	96331	Sfârcea
+	96342	Siliștea Crucii
+	92933	Siliștea Crucii
+	93523	Șimnicu de Sus
+	97053	Șimnicu de Sus
+	96389	Smârdan
+	96412	Sopot
+	92977	Sopot
+	93232	Tălpaș
+	96603	Tălpaș
+	106067	Teasc
+	93132	Teasc
+	93143	Terpezița
+	106086	Terpezița
+	106088	Teslui
+	93145	Teslui
+	93577	Țuglui
+	97109	Țuglui
+	96670	Unirea
+	93276	Unirea
+	93287	Urzicuța
+	96689	Urzicuța
+	96756	Valea Stanciului
+	175035	Valea Stanciului
+	96947	Vârtop
+	93446	Vârtop
+	93447	Vârvoru de Jos
+	96948	Vârvoru de Jos
+	96784	Vela
+	93341	Vela
+	93342	Verbița
+	96785	Verbița
+	97012	Zănoaga
+	97020	Zăval
+GL	Galați
+	90519	Bălăbănești
+	91221	Bălăbănești
+	90525	Bălășești
+	91226	Bălășești
+	90508	Băleni
+	91213	Băleni
+	90043	Balintești
+	90530	Băneasa
+	91230	Băneasa
+	90061	Barcea
+	90937	Barcea
+	90107	Berești
+	95462	Berești
+	90966	Berești-Meria
+	202216	Berești-Meria
+	90162	Blânzi
+	90332	Brăhășești
+	91120	Brăhășești
+	90331	Brăhășeștii de Sus
+	90270	Braniștea
+	91078	Braniștea
+	90346	Bucești
+	90353	Buciumeni
+	91131	Buciumeni
+	90591	Cavadinești
+	91268	Cavadinești
+	90645	Cerțești
+	91302	Cerțești
+	90675	Chiraftei
+	90730	Ciorăști
+	90763	Cișmele
+	91440	Corni
+	93637	Corni
+	91445	Corod
+	93646	Corod
+	91449	Cosmești
+	93652	Cosmești
+	93654	Cosmeștii-Vale
+	91453	Costache Negri
+	93657	Costache Negri
+	93754	Crăiești
+	91519	Cuca
+	93756	Cuca
+	91521	Cudalbi
+	93763	Cudalbi
+	93786	Cuza Vodă
+	175039	Cuza Vodă
+	91698	Drăgănești
+	94058	Drăgănești
+	91695	Drăgușeni
+	94048	Drăgușeni
+	94242	Fântânele
+	91814	Fârțănești
+	94246	Fârțănești
+	91777	Foltești
+	94197	Foltești
+	91789	Frumușița
+	94212	Frumușița
+	91800	Fundeni
+	94227	Fundeni
+	202217	Fundenii Noi
+	94232	Furcenii Noi
+	94272	Galați
+	95144	Galați
+	94511	Gănești
+	91853	Ghidigeni
+	94318	Ghidigeni
+	91893	Gohor
+	94374	Gohor
+	91922	Grivița
+	94417	Grivița
+	94523	Hanu Conachi
+	92077	Independența
+	94665	Independența
+	92098	Ivești
+	94696	Ivești
+	92129	Jorăști
+	94746	Jorăști
+	92164	Liești
+	94795	Liești
+	95213	Mândrești
+	92418	Măstăcani
+	95287	Măstăcani
+	92245	Matca
+	94934	Matca
+	95076	Moscu
+	92340	Movileni
+	95084	Movileni
+	92356	Munteni
+	95200	Munteni
+	92462	Nămoloasa
+	95370	Nămoloasa
+	95371	Nămoloasa-Sat
+	92434	Negrilești
+	95323	Negrilești
+	92444	Nicorești
+	95341	Nicorești
+	92467	Oancea
+	95379	Oancea
+	95404	Odaia Manolache
+	92543	Pechea
+	95721	Pechea
+	92587	Piscu
+	95797	Piscu
+	95847	Podoleni
+	92622	Poiana
+	95867	Poiana
+	92676	Priponești
+	95953	Priponești
+	92843	Rădești
+	96196	Rădești
+	92760	Rediu
+	96079	Rediu
+	92903	Scânteiești
+	96294	Scânteiești
+	92885	Schela
+	96268	Schela
+	93506	Șendreni
+	97037	Șendreni
+	97130	Șivița
+	92956	Slobozia Conachi
+	96375	Slobozia Conachi
+	92964	Smârdan
+	96390	Smârdan
+	92963	Smulți
+	96388	Smulți
+	93025	Suceveni
+	96489	Suceveni
+	96498	Suhurlui
+	175040	Suhurlui
+	96604	Tălpigi
+	95647	Târgu Bujor
+	96581	Târgu Bujor
+	95186	Tecuci
+	106069	Tecuci
+	93568	Țepu
+	97100	Țepu
+	106118	Toflea
+	93198	Tudor Vladimirescu
+	106165	Tudor Vladimirescu
+	93206	Tulucești
+	96547	Tulucești
+	93266	Umbrărești
+	96652	Umbrărești
+	96654	Umbrărești-Deal
+	96659	Ungureni
+	93317	Valea Mărului
+	96743	Valea Mărului
+	93434	Vânători
+	96931	Vânători
+	93443	Vârlezi
+	96942	Vârlezi
+	96814	Viile
+	93390	Vlădești
+	96865	Vlădești
+GR	Giurgiu
+	89885	Adunații-Copăceni
+	90823	Adunații-Copăceni
+	90439	Bâcu
+	90531	Băneasa
+	91231	Băneasa
+	90213	Bolintin Deal
+	91041	Bolintin Deal
+	90214	Bolintin Vale
+	90339	Brăniștari
+	90271	Braniștea
+	90365	Bucșani
+	91141	Bucșani
+	90401	Bulbucata
+	91158	Bulbucata
+	90429	Buturugeni
+	91177	Buturugeni
+	91575	Călugăreni
+	93845	Călugăreni
+	93803	Câmpurelu
+	90582	Cartojani
+	93873	Căscioarele
+	90648	Cetatea
+	90677	Chiriacu
+	90766	Clejani
+	91380	Clejani
+	90795	Colibași
+	91398	Colibași
+	90803	Comana
+	91404	Comana
+	93600	Copaciu
+	93656	Cosoba
+	175197	Cosoba
+	91490	Crevedia Mare
+	93711	Crevedia Mare
+	93761	Cucuruzu
+	91600	Daia
+	93888	Daia
+	94135	Dărăști-Vlașca
+	93899	Dealu
+	93952	Dobreni
+	94148	Falaștoaca
+	94187	Florești
+	93585	Florești-Stoenești
+	91794	Frătești
+	94219	Frătești
+	91977	Găiseni
+	94502	Găiseni
+	91987	Găujani
+	94514	Găujani
+	91856	Ghimpați
+	94325	Ghimpați
+	94353	Giurgiu
+	95147	Giurgiu
+	91890	Gogoșari
+	94371	Gogoșari
+	91909	Goștinari
+	94393	Gostinari
+	94396	Goștinari-Văcărești
+	91907	Gostinu
+	94394	Gostinu
+	91937	Grădinari
+	94435	Grădinari
+	94441	Grădiștea
+	91913	Greaca
+	94402	Greaca
+	91998	Herăști
+	94533	Herăști
+	92025	Hotarele
+	94570	Hotarele
+	94574	Hulubești
+	94636	Icoana
+	92064	Iepurești
+	94643	Iepurești
+	92096	Isvoarele
+	202286	Isvoarele
+	92103	Izvoarele
+	94707	Izvoarele
+	92128	Joița
+	94744	Joița
+	92157	Letca Nouă
+	94786	Letca Nouă
+	94787	Letca Veche
+	94915	Malu
+	175196	Malu
+	94918	Malu Spart
+	92373	Mârșa
+	95222	Mârșa
+	92270	Mihai Bravu
+	94976	Mihai Bravu
+	94981	Mihai Vodă
+	94995	Mihăilești
+	95541	Mihăilești
+	95003	Milcovățu
+	95299	Naipu
+	95356	Novaci
+	92486	Ogrezeni
+	95416	Ogrezeni
+	92489	Oinacu
+	95419	Oinacu
+	95466	Oraș Bolintin-Vale
+	96009	Pădureni
+	95699	Palanca
+	95779	Pietrele
+	95782	Pietrișu
+	95826	Plopșoru
+	95913	Popești
+	92685	Prundu
+	95966	Prundu
+	95978	Puieni
+	92700	Putineiu
+	95988	Putineiu
+	92850	Răsuceni
+	96209	Răsuceni
+	96086	Remuș
+	92773	Roata De Jos
+	96096	Roata de Jos
+	105989	Săbăreni
+	175198	Săbăreni
+	96223	Sadina
+	92888	Schitu
+	96270	Schitu
+	92940	Singureni
+	96355	Singureni
+	92952	Slobozia
+	96370	Slobozia
+	93016	Stănești
+	96477	Stănești
+	92994	Stoenești
+	96435	Stoenești
+	202285	Stoenești
+	96579	Tântava
+	93180	Toporu
+	106138	Toporu
+	106153	Trestieni
+	93263	Ulmi
+	96648	Ulmi
+	96693	Uzunu
+	93305	Valea Dragului
+	96723	Valea Dragului
+	96934	Vânătorii Mari
+	93437	Vânătorii Mici
+	96935	Vânătorii Mici
+	93466	Vărăști
+	96974	Vărăști
+	93339	Vedea
+	96783	Vedea
+	96811	Vieru
+	96856	Vlad Țepeș
+	97003	Zorile
+GJ	Gorj
+	89912	Albeni
+	90838	Albeni
+	89932	Alimpești
+	90853	Alimpești
+	89954	Andreești
+	89963	Aninoasa
+	90873	Aninoasa
+	89979	Arcani
+	90883	Arcani
+	90034	Baia de Fier
+	90919	Baia de Fier
+	91225	Bălănești
+	90506	Bălcești
+	90510	Bălești
+	91216	Bălești
+	90441	Bâlta
+	90443	Bâlteni
+	91182	Bâlteni
+	90541	Bărbătești
+	91238	Bărbătești
+	90094	Bengești
+	90958	Bengești-Ciocadia
+	90112	Berlești
+	175041	Berlești
+	90208	Bolboși
+	91037	Bolboși
+	90236	Borăscu
+	91055	Borăscu
+	90336	Brănești
+	91121	Brănești
+	90407	Bumbești-Jiu
+	95477	Bumbești-Jiu
+	91162	Bumbești-Pițic
+	202218	Bumbești-Pițic
+	90424	Bustuchin
+	91172	Bustuchin
+	91541	Câlnic
+	93793	Câlnic
+	202221	Călugăreni
+	91584	Căpreni
+	93859	Căpreni
+	93871	Cărpiniș
+	91595	Cătunele
+	93880	Cătunele
+	90605	Ceauru
+	90753	Ciuperceni
+	91372	Ciuperceni
+	90770	Cloșani
+	90781	Cocoreni
+	92182	Comuna Logrești-Moșteni
+	93664	Costești
+	93681	Covrigi
+	91486	Crasna
+	93706	Crasna
+	91511	Crușeț
+	93744	Crușeț
+	91736	Dănciulești
+	94124	Dănciulești
+	91739	Dănești
+	94127	Dănești
+	93960	Dobrița
+	91691	Drăgotești
+	94046	Drăgotești
+	91684	Drăguțești
+	94051	Drăguțești
+	91816	Fărcășești
+	94265	Fărcășești
+	94188	Florești
+	91884	Glogova
+	94364	Glogova
+	91889	Godinești
+	94369	Godinești
+	92028	Hurezani
+	94581	Hurezani
+	92086	Ionești
+	94677	Ionești
+	202219	Iormănești
+	92134	Jupânești
+	94753	Jupânești
+	92147	Lelești
+	94774	Lelești
+	92162	Licurici
+	94793	Licurici
+	94829	Logrești
+	94830	Logrești Moșteni
+	92419	Mătăsari
+	95290	Mătăsari
+	95078	Motru
+	95159	Motru
+	92364	Mușetești
+	95210	Mușetești
+	92429	Negomir
+	95311	Negomir
+	95357	Novaci
+	92527	Padeș
+	95693	Padeș
+	95763	Peșteana de Jos
+	95762	Peșteana Jiu
+	92571	Peștișani
+	95760	Peștișani
+	95796	Piscoiu
+	92600	Plopșoru
+	95825	Plopșoru
+	95830	Ploștina
+	95839	Pociovaliștea
+	95841	Pocruia
+	95861	Poiana
+	95898	Pojogeni
+	92646	Polovragi
+	95901	Polovragi
+	92675	Prigoria
+	95952	Prigoria
+	92797	Roșia De Amaradia
+	96128	Roșia de Amaradia
+	95578	Rovinari
+	96122	Rovinari
+	92810	Runcu
+	96154	Runcu
+	93083	Săcelu
+	105994	Săcelu
+	92869	Samarinești
+	96238	Samarinești
+	96517	Sâmbotin
+	93115	Săulești
+	106044	Săulești
+	92886	Schela
+	92891	Scoarța
+	96276	Scoarța
+	92951	Slivilești
+	96367	Slivilești
+	96402	Sohodol
+	93017	Stănești
+	96478	Stănești
+	92987	Stejari
+	96425	Stejari
+	96430	Sterpoaia
+	92997	Stoina
+	96440	Stoina
+	93579	Țânțăreni
+	97111	Țânțăreni
+	95606	Târgu Cărbunești
+	96582	Târgu Cărbunești
+	95192	Târgu Jiu
+	96584	Târgu Jiu
+	202220	Târgu Logrești
+	93137	Telești
+	106080	Telești
+	95632	Țicleni
+	97104	Țicleni
+	95603	Tismana
+	106107	Tismana
+	93209	Turburea
+	96552	Turburea
+	95605	Turceni
+	96553	Turceni
+	93210	Turcinești
+	96555	Turcinești
+	93279	Urdari
+	96673	Urdari
+	93456	Văgiulești
+	96957	Văgiulești
+	96737	Valea Mare
+	96812	Vierșani
+	93382	Vladimir
+	96869	Vlăduleni
+	96884	Voiteștii din Vale
+HR	Harghita
+	90003	Atid
+	90901	Atid
+	90010	Avrămești
+	90907	Avrămești
+	90493	Băile Tușnad
+	95485	Băile Tușnad
+	90503	Bălan
+	95486	Bălan
+	90054	Bancu
+	90134	Bilbor
+	90987	Bilbor
+	90234	Borsec
+	95467	Borsec
+	90323	Brădești
+	91113	Brădești
+	91585	Căpâlnița
+	93863	Căpâlnița
+	91555	Cârța
+	93820	Cârța
+	90694	Ciceu
+	91330	Ciceu
+	90739	Ciucani
+	90742	Ciucsângeorgiu
+	91364	Ciucsângeorgiu
+	90749	Ciumani
+	91369	Ciumani
+	91430	Corbu
+	93619	Corbu
+	91448	Corund
+	93651	Corund
+	91469	Cozmeni
+	93685	Cozmeni
+	93727	Cristuru Secuiesc
+	95500	Cristuru Secuiesc
+	91740	Dănești
+	94128	Dănești
+	91728	Dârjiu
+	94109	Dârjiu
+	91607	Dealu
+	93900	Dealu
+	91630	Ditrău
+	93941	Ditrău
+	94140	Eliseni
+	91757	Feliceni
+	94155	Feliceni
+	94172	Filiaș
+	91784	Frumoasa
+	94206	Frumoasa
+	91983	Gălăuțaș
+	94506	Gălăuțaș
+	94303	Gheorgheni
+	95145	Gheorgheni
+	94545	Hodoșa
+	94663	Imper
+	94669	Ineu
+	92130	Joseni
+	94748	Joseni
+	92225	Lăzarea
+	94900	Lăzarea
+	92148	Leliceni
+	94775	Leliceni
+	92192	Lueta
+	94844	Lueta
+	92206	Lunca de Jos
+	94871	Lunca de Jos
+	92207	Lunca de Sus
+	94872	Lunca de Sus
+	92215	Lupeni
+	94885	Lupeni
+	95235	Mădăraș
+	175042	Mădăraș
+	92414	Mărtiniș
+	95280	Mărtiniș
+	92259	Merești
+	94955	Merești
+	95156	Miercurea Ciuc
+	94973	Miercurea-Ciuc
+	92282	Mihăileni
+	94992	Mihăileni
+	95028	Misentea
+	92355	Mugeni
+	95099	Mugeni
+	95340	Nicolești
+	92476	Ocland
+	95393	Ocland
+	95397	Ocna de Jos
+	95398	Ocna de Sus
+	95160	Odorheiu Secuiesc
+	95410	Odorheiu Secuiesc
+	92712	Păuleni-Ciuc
+	96028	Păuleni-Ciuc
+	92605	Plăieșii De Jos
+	202222	Plăieșii de Jos
+	92662	Porumbeni
+	95923	Porumbenii Mari
+	92668	Praid
+	95938	Praid
+	92740	Racu
+	96049	Racu
+	92764	Remetea
+	96081	Remetea
+	93080	Săcel
+	105991	Săcel
+	96524	Sâncrai
+	93051	Sâncrăieni
+	96527	Sâncrăieni
+	93052	Sândominic
+	96528	Sândominic
+	93055	Sânmartin
+	96533	Sânmartin
+	93065	Sânsimion
+	96546	Sânsimion
+	93068	Sântimbru
+	105978	Sântimbru
+	93107	Sărmaș
+	106032	Sărmaș
+	96255	Satu Mare
+	175044	Satu Mare
+	92915	Secuieni
+	202223	Secuieni
+	92927	Siculeni
+	96335	Siculeni
+	92937	Simonești
+	96349	Simonești
+	93024	Subcetate
+	96486	Subcetate
+	93040	Suseni
+	96510	Suseni
+	96625	Tăureni
+	106123	Tomești
+	175043	Tomești
+	95104	Toplița
+	93204	Tulgheș
+	106174	Tulgheș
+	93221	Tușnad
+	96574	Tușnad
+	96575	Tușnadu Nou
+	93257	Ulieș
+	202224	Ulieș
+	96707	Vale
+	96748	Valea Rece
+	96757	Valea Strâmbă
+	93467	Vărșag
+	96976	Vărșag
+	95620	Vlăhița
+	96870	Vlăhița
+	93408	Voșlăbeni
+	96895	Voșlăbeni
+	96988	Zencani
+	93475	Zetea
+	96990	Zetea
+HD	Hunedoara
+	89965	Aninoasa
+	95450	Aninoasa
+	90476	Băcia
+	91205	Băcia
+	90033	Baia de Criș
+	90918	Baia de Criș
+	90497	Băița
+	91209	Băița
+	90051	Balșa
+	90932	Balșa
+	90537	Bănița
+	91235	Bănița
+	90063	Baru
+	90938	Baru
+	90064	Baru Mic
+	90066	Barza
+	90553	Bătrâna
+	91246	Bătrâna
+	90111	Beriu
+	90970	Beriu
+	90167	Blăjeni
+	91010	Blăjeni
+	90255	Boșorod
+	91069	Boșorod
+	90260	Brad
+	95116	Brad
+	90338	Brănișca
+	91124	Brănișca
+	90278	Brazi
+	90298	Bretea Română
+	91096	Bretea Română
+	90345	Buceș
+	91126	Buceș
+	90351	Bucium-Orlea
+	90364	Bucureșci
+	91139	Bucureșci
+	90406	Bulzeștii de Sus
+	91161	Bulzeștii De Sus
+	90413	Bunila
+	91167	Bunila
+	90418	Burjuc
+	91170	Burjuc
+	93831	Călan
+	95504	Călan
+	91550	Cârjiți
+	93811	Cârjiți
+	93875	Căstău
+	90622	Cerbăl
+	91287	Cerbăl
+	90640	Certeju de Sus
+	91297	Certeju de Sus
+	91505	Crișcior
+	93734	Crișcior
+	93726	Cristur
+	91613	Densuș
+	93919	Densuș
+	93928	Deva
+	95136	Deva
+	91633	Dobra
+	93949	Dobra
+	91837	General Berthelot
+	94291	General Berthelot
+	94292	Geoagiu
+	95523	Geoagiu
+	91840	Ghelari
+	94298	Ghelari
+	91958	Gurasada
+	94469	Gurasada
+	92045	Hărău
+	94608	Hărău
+	94609	Hărțăgani
+	94525	Hațeg
+	95528	Hațeg
+	94578	Hunedoara
+	95148	Hunedoara
+	92070	Ilia
+	94656	Ilia
+	94689	Iscroni
+	94743	Jiu-Paroșeni
+	92218	Lăpugiu De Jos
+	94895	Lăpugiu de Jos
+	92146	Lelese
+	94773	Lelese
+	92202	Lunca Cernii De Jos
+	94862	Lunca Cernii de Jos
+	92210	Luncoiu De Jos
+	94877	Luncoiu de Jos
+	94884	Lupeni
+	95103	Lupeni
+	92413	Mărtinești
+	95279	Mărtinești
+	95164	Orăștie
+	95665	Orăștie
+	92513	Orăștioara de Sus
+	95666	Orăștioara de Sus
+	95765	Peștișu Mare
+	92561	Pestișu Mic
+	95761	Peștișu Mic
+	95566	Petrila
+	95752	Petrila
+	95167	Petroșani
+	95756	Petroșani
+	95950	Pricaz
+	92693	Pui
+	95977	Pui
+	92836	Răchitova
+	96187	Răchitova
+	92747	Rapoltu Mare
+	96059	Rapoltu Mare
+	92827	Râu de Mori
+	96176	Râu de Mori
+	92770	Ribița
+	96092	Ribița
+	92783	Romos
+	96107	Romos
+	93075	Sălașu De Sus
+	106007	Sălașu de Sus
+	105981	Sântămăria-Orlea
+	175045	Sântămăria-Orlea
+	92876	Sarmizegetusa
+	96247	Sarmizegetusa
+	95587	Simeria
+	96346	Simeria
+	93538	Șoimuș
+	97067	Șoimuș
+	93139	Teliucu Inferior
+	106082	Teliucu Inferior
+	93167	Tomești
+	106122	Tomești
+	93177	Toplița
+	106132	Toplița
+	93184	Totești
+	106142	Totești
+	93212	Turdaș
+	96559	Turdaș
+	95612	Uricani
+	96677	Uricani
+	93462	Vălișoara
+	96968	Vălișoara
+	93337	Vața De Jos
+	96780	Vața de Jos
+	93349	Vețel
+	96798	Vețel
+	93407	Vorța
+	96894	Vorța
+	95105	Vulcan
+	96901	Vulcan
+	93471	Zam
+	96983	Zam
+	96985	Zdrapți
+IL	Ialomița
+	89887	Adâncata
+	90825	Adâncata
+	89915	Albești
+	90840	Albești
+	89929	Alexeni
+	90851	Alexeni
+	89947	Amara
+	95448	Amara
+	89959	Andrășești
+	90871	Andrășești
+	89996	Armășești
+	90895	Armășești
+	90012	Axintele
+	90909	Axintele
+	90038	Balaciu
+	90922	Balaciu
+	90539	Bărbulești
+	175213	Bărbulești
+	90542	Bărcănești
+	91240	Bărcănești
+	90235	Borănești
+	91054	Borănești
+	90227	Bordușani
+	91049	Bordușani
+	90313	Broșteni
+	90363	Bucu
+	91138	Bucu
+	90390	Buești
+	175199	Buești
+	90403	Buliga
+	93884	Căzănești
+	95506	Căzănești
+	90607	Cegani
+	90710	Ciocârlia
+	91343	Ciocârlia
+	90707	Ciochina
+	91341	Ciochina
+	90747	Ciulnița
+	91368	Ciulnița
+	90780	Cocora
+	91388	Cocora
+	90794	Colelia
+	175208	Colelia
+	92942	Comuna Sintești
+	93590	Condeești
+	91462	Cosâmbești
+	93671	Cosâmbești
+	91474	Coșereni
+	93690	Coșereni
+	91689	Drăgoești
+	94043	Drăgoești
+	94042	Drăgoești-Snagov
+	91680	Dridu
+	94031	Dridu
+	91818	Făcăeni
+	94249	Făcăeni
+	94160	Fetești
+	95140	Fetești
+	94162	Fetești-Gară
+	94165	Fierbinți-Târg
+	95516	Fierbinți-Târg
+	94167	Fierbinții de Jos
+	94168	Fierbinții de Sus
+	91966	Gârbovi
+	94484	Gârbovi
+	91842	Gheorghe Doja
+	94301	Gheorghe Doja
+	91843	Gheorghe Lazăr
+	94302	Gheorghe Lazăr
+	91876	Giurgeni
+	94352	Giurgeni
+	91917	Grindu
+	94412	Grindu
+	91921	Grivița
+	94415	Grivița
+	91948	Gura Ialomiței
+	94455	Gura Ialomiței
+	94627	Iazu
+	92084	Ion Roată
+	94676	Ion Roată
+	92124	Jilavele
+	94737	Jilavele
+	94890	Lăcusteni
+	94839	Luciu
+	94907	Maia
+	175200	Maia
+	94917	Malu Roșu
+	92238	Manasia
+	94921	Manasia
+	95267	Mărculești
+	175209	Mărculești
+	92276	Mihail Kogălniceanu
+	94983	Mihail Kogălniceanu
+	92292	Miloșești
+	95006	Miloșești
+	95064	Moldoveni
+	175210	Moldoveni
+	92337	Movila
+	95079	Movila
+	92343	Movilița
+	95086	Movilița
+	92357	Munteni Buzău
+	95201	Munteni Buzău
+	95414	Ograda
+	175201	Ograda
+	95717	Patru Frați
+	92551	Perieți
+	95732	Perieți
+	92591	Platonești
+	95806	Platonești
+	92845	Rădulești
+	96200	Rădulești
+	96063	Rași
+	92769	Reviga
+	96090	Reviga
+	96140	Roșiori
+	175202	Roșiori
+	96123	Rovine
+	93095	Sălcioara
+	106012	Sălcioara
+	106037	Sărățeni
+	175211	Sărățeni
+	93116	Săveni
+	106045	Săveni
+	92902	Scânteia
+	96293	Scânteia
+	92923	Sfântu Gheorghe
+	96329	Sfântu Gheorghe
+	96353	Sinești
+	92953	Slobozia
+	96373	Slobozia
+	96387	Smirna
+	92990	Stelnica
+	96429	Stelnica
+	93028	Sudiți
+	96493	Sudiți
+	95633	Țăndărei
+	97112	Țăndărei
+	106144	Traian
+	175193	Traian
+	95194	Urziceni
+	96688	Urziceni
+	93300	Valea Ciorii
+	96715	Valea Ciorii
+	93318	Valea Măcrișului
+	96742	Valea Măcrișului
+	93386	Vlădeni
+	96860	Vlădeni
+	96858	Vlașca
+IS	Iași
+	89926	Alexandru I. Cuza
+	90848	Alexandru I. Cuza
+	89958	Andrieșeni
+	90870	Andrieșeni
+	89997	Aroneanu
+	90896	Aroneanu
+	90480	Bădeni
+	90052	Balș
+	90931	Balș
+	90526	Bălțați
+	91227	Bălțați
+	90453	Bârnova
+	91190	Bârnova
+	90084	Belcești
+	90949	Belcești
+	90152	Bivolari
+	90999	Bivolari
+	90201	Bohotin
+	90232	Borosoaia
+	90241	Bosia
+	90251	Boureni
+	90325	Brădicești
+	90329	Brăești
+	91118	Brăești
+	90340	Brătești
+	90289	Breazu
+	90375	Buda
+	90389	Budăi
+	90395	Buhalnița
+	90425	Butea
+	91173	Butea
+	90433	Buznea
+	93812	Cârjoaia
+	93818	Cârniceni
+	90618	Ceplenița
+	91284	Ceplenița
+	90689	Chișcăreni
+	90719	Ciohorăni
+	90728	Ciortești
+	91356	Ciortești
+	90757	Ciurea
+	91375	Ciurea
+	90773	Coarnele Caprei
+	91382	Coarnele Caprei
+	90788	Cogeasca
+	90811	Comarna
+	91407	Comarna
+	92761	Comuna Rediu-Tătar
+	93599	Conțești
+	93650	Coropceni
+	91457	Costești
+	93665	Costești
+	91461	Costuleni
+	93669	Costuleni
+	91466	Cotnari
+	93676	Cotnari
+	93679	Covasna
+	93683	Cozia
+	91471	Cozmești
+	93686	Cozmești
+	91496	Cristești
+	93719	Cristești
+	93728	Crivești
+	93742	Crucea
+	91520	Cucuteni
+	93762	Cucuteni
+	91599	Dagâța
+	93887	Dagâța
+	93892	Dancu
+	91611	Deleni
+	93915	Deleni
+	91644	Dobrovăț
+	93969	Dobrovăț
+	91655	Dolhești
+	93983	Dolhești
+	93993	Domnița
+	91697	Drăgușeni
+	94053	Drăgușeni
+	94076	Dumbrava
+	94091	Dumbrăvița
+	91720	Dumești
+	94096	Dumești
+	91749	Erbiceni
+	94144	Erbiceni
+	94241	Fântânele
+	175046	Fântânele
+	94266	Fărcășeni
+	94161	Fetești
+	91774	Focuri
+	94192	Focuri
+	94481	Gârbești
+	94363	Glodenii Gândului
+	94370	Goești
+	91899	Golăiești
+	94380	Golăiești
+	91900	Gorban
+	94382	Gorban
+	94391	Goruni
+	91910	Grajduri
+	94400	Grajduri
+	91925	Gropnița
+	94420	Gropnița
+	91927	Grozești
+	94422	Grozești
+	92040	Hălăucești
+	94602	Hălăucești
+	94588	Hârlău
+	95531	Hârlău
+	94606	Hărmăneasa
+	92044	Hărmănești
+	94607	Hărmăneștii Vechi
+	94591	Hârtoape
+	94526	Heci
+	91995	Heleșteni
+	94528	Heleșteni
+	94544	Hodora
+	92009	Holboca
+	94549	Holboca
+	92020	Horlești
+	94564	Horlești
+	94630	Iași
+	95150	Iași
+	94628	Iazu Nou
+	92083	Ion Neculce
+	94675	Ion Neculce
+	92089	Ipatele
+	94683	Ipatele
+	94695	Iugani
+	94706	Izvoarele
+	92155	Lespezi
+	94782	Lespezi
+	94791	Lețcani
+	92161	Lețcani
+	94810	Liteni
+	94853	Lunca
+	94863	Lunca Cetățuii
+	94880	Lungani
+	92211	Lungani
+	92382	Mădârjac
+	95232	Mădârjac
+	95261	Mănăstirea
+	94940	Maxut
+	95014	Mircești
+	92297	Mircești
+	92299	Mironeasa
+	95019	Mironeasa
+	95021	Miroslava
+	92300	Miroslava
+	92301	Miroslovești
+	95022	Miroslovești
+	95053	Mogoșești
+	92319	Mogoșești
+	92320	Mogoșești-Siret
+	95054	Mogoșești-Siret
+	95088	Moșna
+	92347	Moșna
+	92351	Moțca
+	95092	Moțca
+	95083	Movileni
+	92341	Movileni
+	95100	Muncelu de Sus
+	95199	Munteni
+	95674	Osoi
+	95689	Oțeleni
+	92526	Oțeleni
+	95998	Pârcovaci
+	95718	Pașcani
+	95166	Pașcani
+	96036	Păușești
+	95730	Perieni
+	95786	Pietrosu
+	95831	Plugari
+	92604	Plugari
+	95849	Podolenii de Sus
+	95569	Podu Iloaiei
+	95850	Podu Iloaiei
+	95862	Poiana
+	95877	Poiana Mărului
+	95893	Poienile
+	95909	Popești
+	92654	Popești
+	92658	Popricani
+	95919	Popricani
+	95956	Prisăcani
+	92679	Prisăcani
+	92680	Probota
+	95957	Probota
+	96185	Răchiteni
+	92837	Răchițeni
+	202226	Rădeni
+	96199	Răducăneni
+	92844	Răducăneni
+	96213	Războieni
+	96075	Rediu
+	96110	Românești
+	92787	Românești
+	92794	Roșcani
+	96134	Roșcani
+	96148	Ruginoasa
+	92808	Ruginoasa
+	96259	Satu Nou
+	96292	Scânteia
+	92901	Scânteia
+	92884	Scheia
+	202225	Șcheia
+	96265	Scheia
+	96273	Schitu-Duca
+	92889	Schitu-Duca
+	92892	Scobinți
+	96277	Scobinți
+	96352	Sinești
+	92939	Sinești
+	93528	Șipote
+	97057	Șipote
+	96359	Sirețel
+	92943	Sirețel
+	96371	Slobozia
+	96395	Soci
+	96399	Sodomeni
+	96431	Sticlăria
+	96442	Stolniceni-Prăjescu
+	92998	Stolniceni-Prăjescu
+	96445	Stornești
+	96459	Strunga
+	93007	Strunga
+	96497	Suhuleț
+	106050	Tabăra
+	106058	Tansa
+	93124	Tansa
+	95607	Târgu Frumos
+	96583	Târgu Frumos
+	96620	Tătăruși
+	93245	Tătăruși
+	93570	Țibana
+	97101	Țibana
+	97103	Țibănești
+	93572	Țibănești
+	93574	Țigănași
+	97106	Țigănași
+	106115	Todirești
+	93165	Todirești
+	93168	Tomești
+	106121	Tomești
+	106129	Topile
+	106143	Totoești
+	106156	Trifești
+	93193	Trifești
+	93578	Țuțora
+	97110	Țuțora
+	96634	Uda
+	93268	Ungheni
+	175047	Valea Lupului
+	96732	Valea Lupului
+	96753	Valea Seacă
+	93321	Valea Seacă
+	93432	Vânători
+	96930	Vânători
+	202227	Vânători
+	96792	Verșeni
+	96805	Victoria
+	93353	Victoria
+	93388	Vlădeni
+	96862	Vlădeni
+	96881	Voinești
+	93399	Voinești
+	96978	Zagavia
+	97001	Zmeu
+IF	Ilfov
+	89871	1 Decembrie
+	90816	1 Decembrie
+	89891	Afumați
+	90828	Afumați
+	89943	Alunișu
+	90521	Bălăceanca
+	90045	Balotești
+	90927	Balotești
+	90099	Berceni
+	90961	Berceni
+	90264	Bragadiru
+	95469	Bragadiru
+	90337	Brănești
+	91123	Brănești
+	90352	Buciumeni
+	90391	Buftea
+	95475	Buftea
+	90416	Buriaș
+	93824	Căciulați
+	93833	Căldăraru
+	93886	Cățelu
+	90635	Cernica
+	91293	Cernica
+	90662	Chiajna
+	91311	Chiajna
+	90684	Chitila
+	90717	Ciofliceni
+	90720	Ciolpani
+	91350	Ciolpani
+	90726	Ciorogârla
+	91354	Ciorogârla
+	90767	Clinceni
+	91381	Clinceni
+	91605	Comuna Dascălu Creața
+	91801	Comuna Fundeni-Dobroești
+	93607	Copăceni
+	175189	Copăceni
+	91423	Corbeanca
+	93612	Corbeanca
+	91437	Cornetu
+	93633	Cornetu
+	93714	Crețești
+	91746	Dărăști-Ilfov
+	94134	Dărăști-Ilfov
+	94112	Dârvari
+	93897	Dascălu
+	93961	Dobroești
+	91658	Domnești
+	93991	Domnești
+	93990	Domnești-Sârbi
+	94020	Dragomirești-Deal
+	91675	Dragomirești-Vale
+	94019	Dragomirești-Vale
+	94226	Fundeni
+	91985	Găneasa
+	94510	Găneasa
+	94309	Ghermănești
+	91880	Glina
+	94358	Glina
+	91938	Grădiștea
+	94438	Grădiștea
+	91931	Gruiu
+	94430	Gruiu
+	94690	Islaz
+	92123	Jilava
+	94736	Jilava
+	94800	Lipia
+	95243	Măgurele
+	94958	Merii Petchii
+	92313	Moara Vlăsiei
+	95043	Moara Vlăsiei
+	92321	Mogoșoaia
+	95055	Mogoșoaia
+	92455	Nuci
+	95361	Nuci
+	95431	Olteni
+	95491	Oraș Chitila
+	95546	Oraș Măgurele
+	95561	Oraș Otopeni
+	95684	Otopeni
+	95565	Pantelimon
+	95706	Pantelimon
+	92553	Periș
+	95735	Periș
+	92569	Petrăchioaia
+	95758	Petrăchioaia
+	95802	Piteasca
+	95571	Popești Leordeni
+	95912	Popești-Leordeni
+	96142	Roșu
+	96146	Rudeni
+	96345	Siliștea Snagovului
+	96357	Sintești
+	92967	Snagov
+	96393	Snagov
+	93554	Ștefăneștii De Jos
+	97087	Ștefăneștii de Jos
+	106056	Tamași
+	96578	Tânganu
+	93207	Tunari
+	96548	Tunari
+	96943	Vârteju
+	93355	Vidra
+	96809	Vidra
+	96889	Voluntari
+MM	Maramureș
+	89984	Ardusat
+	90887	Ardusat
+	146723	Arduzel
+	146724	Arieșu de Câmp
+	146725	Arieșu de Pădure
+	89994	Ariniș
+	90893	Ariniș
+	146726	Aspra
+	146727	Asuaju de Jos
+	90001	Asuaju de Sus
+	90899	Asuaju de Sus
+	146728	Baba
+	90029	Baia Mare
+	175048	Baia Mare
+	175049	Baia Sprie
+	90030	Baia Sprie
+	90488	Băile Borșa
+	90500	Băița
+	90498	Băița de sub Codru
+	175051	Băița de sub Codru
+	90495	Băiuț
+	91207	Băiuț
+	146742	Bârgău
+	90455	Bârsana
+	91192	Bârsana
+	90550	Băsești
+	91244	Băsești
+	90096	Berbești
+	146729	Berchez
+	146730	Berința
+	90125	Bicaz
+	90982	Bicaz
+	90144	Bistra
+	90996	Bistra
+	146731	Blidari
+	146732	Bocicoel
+	90175	Bocicoiu Mare
+	91014	Bocicoiu Mare
+	90187	Bogdan Vodă
+	91022	Bogdan Vodă
+	146733	Boiereni
+	90205	Boiu Mare
+	91034	Boiu Mare
+	146734	Bontăieni
+	90222	Borcut
+	90238	Borșa
+	90245	Botiza
+	91062	Botiza
+	146735	Bozânta Mare
+	146736	Bozânta Mică
+	90290	Breb
+	146737	Brebeni
+	146738	Buciumi
+	90381	Budești
+	91145	Budești
+	146741	Bușag
+	146739	Buteasa
+	146740	Buzești
+	91571	Călinești
+	93839	Călinești
+	93802	Câmpulung la Tisa
+	175052	Câmpulung la Tisa
+	146761	Cărbunari
+	146762	Cărpiniș
+	146763	Cătălina
+	175050	Cavnic
+	90592	Cavnic
+	90633	Cernești
+	91292	Cernești
+	146743	Cetățele
+	146744	Chechiș
+	90654	Chelința
+	146745	Chiuzbaia
+	90698	Cicârlău
+	91334	Cicârlău
+	146746	Ciocotiș
+	146747	Ciolt
+	146748	Ciuta
+	90774	Coaș
+	91383	Coaș
+	146749	Codru Butesii
+	90801	Coltău
+	91401	Coltău
+	146750	Colțirea
+	146751	Copalnic
+	91416	Copalnic Mănăștur
+	93601	Copalnic Mănăștur
+	146752	Cornești
+	146753	Corni
+	91446	Coroieni
+	93647	Coroieni
+	146754	Coruia
+	146755	Costeni
+	146756	Coștiui
+	93752	Crăciunești
+	93708	Crasna Vișeului
+	146757	Cufoaia
+	146758	Culcea
+	91526	Cupșeni
+	93771	Cupșeni
+	146759	Curtuiușu Mare
+	146760	Curtuiușu Mic
+	94122	Dămăcușeni
+	146770	Dănești
+	146771	Dăneștii Chioarului
+	146764	Dealu Corbului
+	146765	Dealu Mare
+	91618	Desești
+	93926	Desești
+	146766	Dobricu Lăpușului
+	146767	Drăghia
+	175053	Dragomirești
+	94016	Dragomirești
+	146768	Dumbrava
+	91719	Dumbrăvița
+	94089	Dumbrăvița
+	146769	Durușa
+	146779	Fânațe
+	146780	Fântânele
+	91822	Fărcașa
+	94261	Fărcașa
+	146781	Făurești
+	146772	Ferești
+	146773	Fericea
+	146774	Fersig
+	146775	Finteușu Mare
+	146776	Finteușu Mic
+	146777	Firiza
+	146778	Frâncenii Boiului
+	175203	Gârdani
+	94490	Gârdani
+	91874	Giulești
+	94350	Giulești
+	146782	Glod
+	146783	Groape
+	91928	Groși
+	94425	Groși
+	94428	Groșii Țibleșului
+	175191	Groșii Țibleșului
+	146784	Handalu Ilbei
+	146788	Hărnicești
+	146785	Hideaga
+	146786	Hoteni
+	146787	Hovrila
+	94617	Iadăra
+	94623	Iapa
+	92065	Ieud
+	94644	Ieud
+	94653	Ilba
+	146789	Inău
+	146856	Întrerâuri
+	146790	Izvoarele
+	146791	Jugăstreni
+	92221	Lăpuș
+	94896	Lăpuș
+	94899	Lăpușel
+	146792	Larga
+	146795	Lăschia
+	146793	Lazu Baciului
+	92153	Leordina
+	94780	Leordina
+	94792	Libotin
+	146794	Lucăcești
+	94873	Lunca la Tisa
+	146800	Măgureni
+	146801	Mănăstirea
+	95220	Mânău
+	94924	Mara
+	146796	Merișor
+	146797	Mesteacăn
+	92298	Mireșu Mare
+	95016	Mireșu Mare
+	146798	Mocira
+	146799	Mogoșești
+	92323	Moisei
+	95059	Moisei
+	146803	Nănești
+	146802	Negreia
+	95351	Nistru
+	92469	Oarța De Jos
+	95385	Oarța de Jos
+	146804	Oarța de Sus
+	92478	Ocna Șugatag
+	95399	Ocna Șugatag
+	146805	Ocoliș
+	146806	Odești
+	175204	Oncești
+	95437	Oncești
+	146807	Orțița
+	146808	Peteritea
+	92567	Petrova
+	95755	Petrova
+	146809	Piatra
+	146810	Plopiș
+	146811	Poiana Botizii
+	92643	Poienile de sub Munte
+	95895	Poienile de sub Munte
+	92642	Poienile Izei
+	95894	Poienile Izei
+	146812	Posta
+	146813	Preluca Nouă
+	146814	Preluca Veche
+	146815	Pribilești
+	146816	Prislop
+	146824	Răzoare
+	92754	Recea
+	96070	Recea
+	146817	Remecioara
+	92765	Remetea Chioarului
+	96083	Remetea Chioarului
+	92767	Remeți
+	96085	Remeți
+	146818	Remeți pe Someș
+	92768	Repedea
+	96087	Repedea
+	146819	Rodina
+	96102	Rogoz
+	146820	Rohia
+	146821	Românești
+	175054	Rona de Jos
+	96116	Rona de Jos
+	92790	Rona de Sus
+	96117	Rona de Sus
+	92793	Rozavlea
+	96124	Rozavlea
+	146822	Rus
+	175055	Ruscova
+	96160	Ruscova
+	146823	Rușor
+	146834	Săbișa
+	93087	Săcălășeni
+	106001	Săcălășeni
+	93081	Săcel
+	105990	Săcel
+	146835	Săliște
+	95645	Săliștea de Sus
+	146836	Sălnița
+	93098	Sălsig
+	106021	Sălsig
+	146833	Sâlța
+	93077	Săpânța
+	106029	Săpânța
+	93110	Sărăsău
+	96244	Sarasău
+	105986	Sârbi
+	106038	Săsar
+	96251	Sat-Șugatag
+	146825	Satu Nou de Jos
+	146826	Satu Nou de Sus
+	92882	Satulung
+	96262	Satulung
+	95644	Seini
+	97122	Șieu
+	175190	Șieu
+	95182	Sighetu Marmației
+	146857	Șindrești
+	93532	Șișești
+	97129	Șisești
+	146827	Slătioara
+	95651	Șomcuta Mare
+	146828	Someș-Uileac
+	146829	Stejera
+	146830	Stoiceni
+	146832	Strâmbu-Băiuț
+	93008	Strâmtura
+	96461	Strâmtura
+	146831	Stremț
+	96491	Suciu de Jos
+	93027	Suciu de Sus
+	96492	Suciu de Sus
+	146858	Șugău
+	97136	Șurdești
+	146840	Tămaia
+	146841	Tămășești
+	95648	Târgu Lăpuș
+	96628	Tăuții de Sus
+	95649	Tăuții-Măgherăuș
+	146837	Teceu Mic
+	146859	Țicău
+	106106	Tisa
+	146855	tohat
+	146838	Trestia
+	146839	Tulghieș
+	95611	Ulmeni
+	146842	Ulmoasa
+	146843	Unguraș
+	96660	Ungureni
+	146844	Urmeniș
+	146845	Vad
+	93291	Vadu Izei
+	96696	Vadu Izei
+	93299	Valea Chioarului
+	96714	Valea Chioarului
+	146846	Valea Cufundoasă
+	146847	Valea Hotarului
+	146848	Valea Neagră
+	146849	Valea Stejarului
+	96764	Valea Vișeului
+	96959	Văleni
+	146853	Vălenii Lăpușului
+	96966	Vălenii Șomcutei
+	146854	Vărai
+	146850	Vicea
+	146851	Viile Apei
+	146852	Vima Mare
+	93363	Vima Mică
+	96829	Vima Mică
+	93375	Vișeu de Jos
+	96847	Vișeu de Jos
+	96852	Vișeu de Mijloc
+	95619	Vișeu De Sus
+MH	Mehedinți
+	90438	Bâcleș
+	91181	Bâcleș
+	90031	Baia de Aramă
+	95454	Baia De Aramă
+	90036	Bala
+	90920	Bala
+	90523	Bălăcița
+	91224	Bălăcița
+	90046	Balta
+	90928	Balta
+	90049	Balta Verde
+	90444	Bâlvănești
+	91183	Bâlvănești
+	90149	Bistrița
+	90272	Braniștea
+	91080	Braniștea
+	90299	Breznița Ocol
+	91097	Breznița Ocol
+	90300	Breznița-Motru
+	91098	Breznița-Motru
+	90310	Broșteni
+	91103	Broșteni
+	90417	Burila Mare
+	91169	Burila Mare
+	90428	Butoiești
+	91176	Butoiești
+	91597	Căzănești
+	93883	Căzănești
+	90634	Cerneți
+	90708	Ciochiuța
+	90725	Cioroboreni
+	90732	Cireșu
+	91360	Cireșu
+	90808	Comanda
+	91431	Corcova
+	93622	Corcova
+	91434	Corlățel
+	93628	Corlățel
+	91522	Cujmir
+	93766	Cujmir
+	94123	Dănceu
+	91730	Dârvari
+	94111	Dârvari
+	91619	Devesel
+	93929	Devesel
+	94032	Drobeta-Turnu Severin
+	95138	Drobeta-Turnu Severin
+	91704	Dubova
+	94066	Dubova
+	94068	Dudașu
+	91712	Dumbrava
+	202228	Dumbrava de Jos
+	94082	Dumbrava de Sus
+	91752	Eșelnița
+	94147	Eșelnița
+	91772	Florești
+	94184	Florești
+	91973	Gârla Mare
+	94491	Gârla-Mare
+	94290	Gemeni
+	91887	Godeanu
+	94367	Godeanu
+	91892	Gogoșu
+	94372	Gogoșu
+	91916	Greci
+	94408	Greci
+	91926	Grozești
+	94423	Grozești
+	91930	Gruia
+	94429	Gruia
+	94466	Gura Văii
+	94475	Gvardinița
+	94520	Halânga
+	92002	Hinova
+	94537	Hinova
+	92031	Husnicioara
+	94585	Husnicioara
+	92074	Ilovăt
+	94660	Ilovăț
+	92073	Ilovița
+	94659	Ilovița
+	92095	Isverna
+	94693	Isverna
+	94700	Izimșa
+	94709	Izvoarele
+	92111	Izvoru Bârzii
+	94717	Izvoru Bârzii
+	92118	Jiana
+	94726	Jiana
+	94727	Jiana Veche
+	94732	Jidoștița
+	94741	Jirov
+	92179	Livezile
+	94822	Livezile
+	92234	Malovăț
+	94914	Malovăț
+	95334	Nicolae Bălcescu
+	92474	Obârșia De Câmp
+	95391	Obârșia de Câmp
+	95390	Obârșia-Cloșani
+	175056	Obârșia-Cloșani
+	92503	Oprișor
+	95443	Oprișor
+	95657	Orevița Mare
+	95165	Orșova
+	95669	Orșova
+	95680	Ostrovu Mare
+	92529	Padina
+	202229	Pădina Mare
+	95696	Padina Mică
+	92724	Pătulele
+	96024	Pătulele
+	92612	Podeni
+	95843	Podeni
+	92650	Ponoarele
+	95905	Ponoarele
+	92659	Poroina Mare
+	95920	Poroina Mare
+	92678	Pristol
+	95955	Pristol
+	92687	Prunișor
+	95968	Prunișor
+	92697	Punghina
+	95982	Punghina
+	96068	Recea
+	92779	Rogova
+	96101	Rogova
+	96137	Roșiori
+	92865	Salcia
+	96232	Salcia
+	92935	Simian
+	97051	Șimian
+	92945	Sisești
+	97061	Șișești
+	92978	Sovarna
+	97075	Șovarna
+	93014	Stângăceaua
+	96473	Stângăceaua
+	95593	Strehaia
+	96449	Strehaia
+	93043	Svinița
+	96515	Svinița
+	93223	Tâmna
+	96577	Tâmna
+	93433	Vânători
+	96928	Vânători
+	95621	Vânju Mare
+	96926	Vânju-Mare
+	93431	Vânjuleț
+	96927	Vânjuleț
+	93384	Vlădaia
+	96859	Vlădaia
+	93403	Voloiac
+	96887	Voloiac
+	96897	Vrata
+	175057	Vrata
+MS	Mureș
+	146225	Abuș
+	146226	Acățari
+	175063	Acățari
+	175064	Adămuș
+	146230	Adămuș
+	146227	Adrian
+	146228	Adrianu Mare
+	146229	Adrianu Mic
+	146231	Agrișteu
+	146232	Albești
+	175062	Albești
+	175065	Aluniș
+	146233	Aluniș
+	146234	Andreneasa
+	146235	Angofa
+	146236	Apalina
+	146237	Apold
+	175066	Apold
+	146238	Archita
+	146239	Arșița
+	146242	Ațintiș
+	175067	Ațintiș
+	146240	Aurel Vlaicu
+	146241	Avrămești
+	146282	Băgaciu
+	175071	Băgaciu
+	175068	Bahnea
+	146243	Bahnea
+	146283	Băița
+	146284	Băla
+	175072	Băla
+	175073	Bălăușeri
+	146285	Bălăușeri
+	146244	Balda
+	146245	Band
+	175069	Band
+	146278	Bâra
+	146286	Bărboși
+	146287	Bărdești
+	146279	Bârlibaș
+	146280	Bârlibășoaia
+	146281	Bârza
+	146246	Batoș
+	175070	Batoș
+	146247	Bedeni
+	146248	Beica de Jos
+	175074	Beica de Jos
+	146249	Beica de Sus
+	146250	Bereni
+	175144	Bereni
+	146251	Berghia
+	146252	Bernadea
+	146253	Beu
+	146254	Bezid
+	146255	Bicașu
+	146256	Bichiș
+	175075	Bichiș
+	146257	Bistra Mureșului
+	146258	Blidireasa
+	146259	Bobohalma
+	146260	Bogata
+	175076	Bogata
+	146261	Boiu
+	146262	Bolintineni
+	146263	Bologaia
+	146264	Bord
+	146265	Bordoșiu
+	146266	Borzia
+	146267	Botei
+	146268	Botez
+	146269	Botorca
+	146270	Bozed
+	146271	Bozeni
+	146274	Brădețelu
+	146273	Brâncovenești
+	175078	Brâncovenești
+	175077	Breaza
+	146272	Breaza
+	146275	Budiu Mic
+	146276	Bujor
+	146277	Bujor-Hodaie
+	146345	Căciulata
+	146346	Căcuciu
+	146347	Călimănești
+	146348	Călugăreni
+	146349	Călușeri
+	146342	Câmpenița
+	146343	Câmpu Cetății
+	146344	Cându
+	146352	Căpâlna de Sus
+	146350	Căpeți
+	146351	Căpușu de Câmpie
+	146288	Cașva
+	146289	Cecălaca
+	146290	Ceie
+	146291	Cerghid
+	146292	Cerghizel
+	146293	Ceuaș
+	146294	Ceuașu de Câmpie
+	175079	Ceuașu de Câmpie
+	146295	Chendu
+	146296	Chețani
+	175080	Chețani
+	175140	Chibed
+	146297	Chibed
+	146298	Chiheru de Jos
+	175081	Chiheru de Jos
+	146299	Chiheru de Sus
+	146300	Chinari
+	146301	Chinciuș
+	146302	Chirileu
+	146303	Chisălița
+	146304	Ciba
+	146305	Cibu
+	146306	Cinta
+	146307	Cioarga
+	146308	Ciobotani
+	146309	Cipaieni
+	146310	Cipău
+	146311	Ciretea
+	146312	Cirhagău
+	146313	Ciulea
+	146314	Ciurgău
+	146315	Cloașterf
+	146316	Coasta Grindului
+	146317	Coasta Mare
+	146318	Comori
+	146320	Comuna Ibănești Pădure
+	146322	Corbești
+	146323	Cordoș
+	146324	Cornești
+	146325	Coroi
+	146319	Coroisânmartin
+	202230	Coroisânmărtin
+	175141	Corunca
+	146326	Corunca
+	146327	Cotorinau
+	146328	Cotuș
+	146329	Cozma
+	175082	Cozma
+	175083	Crăciunești
+	146332	Crăciunești
+	146333	Crăiești
+	202231	Crăiești
+	175084	Crăiești
+	146331	Criș
+	146330	Cristești
+	175058	Cristești
+	175085	Cucerdea
+	146334	Cucerdea
+	146335	Cuci
+	175086	Cuci
+	146336	Cuieșd
+	146337	Culpiu
+	146338	Cund
+	146339	Curețe
+	146340	Curteni
+	146341	Cuștelnic
+	146353	Daia
+	146354	Dalu
+	146374	Dâmbău
+	146373	Dâmbu
+	146375	Dămieni
+	146355	Daneș
+	175087	Daneș
+	146376	Dătășeni
+	146356	Deag
+	146357	Deaj
+	146358	Deda
+	175088	Deda
+	146359	Dedrad
+	146360	Deleni
+	146361	Dileu Nou
+	146362	Dileu Vechi
+	146363	Dobra
+	146365	Drăculea Bandului
+	146364	Drojdii
+	146366	Dubiștea de Pădure
+	146367	Dulcea
+	146368	Dumbrava
+	146369	Dumbrăvioara
+	146370	Dumitreni
+	146371	Dumitreștii
+	146372	După Deal
+	146377	Ercea
+	146378	Eremieni
+	146379	Eremitu
+	175089	Eremitu
+	175090	Ernei
+	146380	Ernei
+	146391	Fânațe
+	146392	Fânațele Mădărașului
+	146393	Fânațele Socolului
+	146394	Fântâna Babii
+	146395	Fântânele
+	175092	Fântânele
+	175091	Fărăgău
+	146396	Fărăgău
+	146381	Feleag
+	146382	Filea
+	146383	Filitelnic
+	146384	Filpișu Mare
+	146385	Filpișu Mic
+	146386	Fițcău
+	146387	Foi
+	146388	Frunzeni
+	146390	Fundătura
+	146389	Fundoaia
+	146418	Găiești
+	146420	Gălăoaia
+	146421	Gălățeni
+	146419	Gălești
+	175093	Gălești
+	146417	Gâmbuț
+	146422	Gănești
+	175094	Gănești
+	146397	Gaura Sângerului
+	146398	Gheja
+	146399	Gheorghe Doja
+	175095	Gheorghe Doja
+	146400	Ghidașteu
+	146401	Ghindari
+	175096	Ghindari
+	146402	Ghinești
+	146403	Giuluș
+	146404	Giurgiș
+	146406	Glăjărie
+	146405	Glodeni
+	175097	Glodeni
+	146407	Gogan
+	146408	Goreni
+	146409	Gornești
+	175098	Gornești
+	146415	Grădini
+	146414	Grâușorul
+	146410	Grebenișu de Câmpie
+	175099	Grebenișu de Câmpie
+	146411	Grindeni
+	146412	Groapa Rădăii
+	146413	Gruișor
+	146416	Gurghiu
+	175100	Gurghiu
+	146423	Habic
+	146431	Hădăreni
+	146424	Hagău
+	146432	Hărănglab
+	146433	Hărțău
+	146425	Herepea
+	146426	Herghelia
+	146427	Hetiur
+	146428	Hodac
+	175101	Hodac
+	146429	Hodaia
+	146430	Hodoșa
+	175102	Hodoșa
+	146434	Iara de Mureș
+	202232	Ibănești
+	146435	Ibănești-Pădure
+	146436	Icland
+	146437	Iclandu Mare
+	146438	Iclănzel
+	175103	Iclănzel
+	175104	Ideciu de Jos
+	146440	Ideciu de Jos
+	146441	Idicel-Pădure
+	146442	Idiciu
+	146443	Idrifaia
+	146444	Iernut
+	146445	Iernuțeni
+	146446	Ihod
+	146447	Ilieni
+	146448	Ilieși
+	146449	Ilioara
+	146450	Iod
+	146451	Isla
+	146453	Iștan-Tău
+	146454	Iștihaza
+	146452	Ivănești
+	146455	Jabenița
+	146456	Jacodu
+	146457	Jacu
+	146478	Lăpușna
+	146458	Larga
+	146479	Lăscud
+	146459	Laslău Mare
+	146460	Laslău Mic
+	146480	Lăureni
+	146461	Lechincioara
+	146462	Lechința
+	146463	Lefaia
+	146464	Leniș
+	146465	Leordeni
+	146466	Leorința
+	146467	Leorința-Șăulia
+	146468	Lepindea
+	146469	Linț
+	146470	Livezeni
+	175105	Livezeni
+	146471	Logig
+	146472	Loțu
+	146473	Luduș
+	146474	Luieriu
+	146475	Lunca
+	175106	Lunca
+	175107	Lunca Bradului
+	146476	Lunca Bradului
+	146477	Lunca Mureșului
+	146508	Măcicășești
+	146509	Mădăraș
+	175143	Mădăraș
+	146510	Mădărășeni
+	146511	Măgherani
+	175108	Măgherani
+	146512	Măgheruș
+	146481	Maia
+	146482	Maiad
+	146483	Maiorești
+	146513	Mălăești
+	146484	Maldaoci
+	146485	Malea
+	146515	Mărășești
+	146514	Mărculeni
+	146516	Mătrici
+	146486	Merișor
+	146487	Merișoru
+	146488	Meștera
+	146489	Mica
+	175109	Mica
+	146490	Miercurea Nirajului
+	146491	Mihai Viteazu
+	146492	Miheșu de Câmpie
+	175110	Miheșu de Câmpie
+	146493	Milășel
+	146494	Mirigioaia
+	146495	Mitrești
+	146496	Moara de Jos
+	146497	Mogoaia
+	146498	Moișa
+	146501	Morăreni
+	146499	Morești
+	146500	Moruț
+	146502	Moșuni
+	146503	Mura Mare
+	146504	Mura Mică
+	146505	Mureni
+	146506	Mureșeni
+	146507	Murgești
+	146518	Nadășa
+	146517	Nadeș
+	175111	Nadeș
+	146519	Nandra
+	146520	Nazna
+	146521	Neagra
+	146522	Neaua
+	175112	Neaua
+	146523	Negrenii de Câmpie
+	146524	Nicolești
+	146525	Nima Milășelului
+	146526	Nima Râciului
+	146527	Oarba de Mureș
+	146528	Obârșie
+	146529	Odrihei
+	146530	Ogra
+	175113	Ogra
+	146531	Onuca
+	146532	Ormeniș
+	146533	Oroiu
+	146534	Orosia
+	146535	Orșova
+	146536	Ozd
+	146555	Păcureni
+	146556	Pădurea
+	146557	Pădureni
+	146558	Păingeni
+	146559	Pănet
+	175115	Pănet
+	175114	Papiu Ilarian
+	146537	Papiu Ilarian
+	146553	Pârâu Crucii
+	146554	Pârâu Mare
+	146560	Păsăreni
+	175116	Păsăreni
+	146561	Păucișoara
+	146562	Păuloaia
+	146538	Periș
+	146539	Petea
+	146540	Petelea
+	175117	Petelea
+	146541	Petrilaca
+	146542	Petrilaca de Mureș
+	146543	Pietriș
+	146544	Pipea
+	146545	Poarta
+	146546	Poduri
+	146547	Pogăceaua
+	175118	Pogăceaua
+	146548	Poienița
+	146549	Porumbac
+	146550	Porumbeni
+	146551	Pripoare
+	146552	Pusta
+	146563	Racameț
+	146573	Râciu
+	175120	Râciu
+	146564	Ranta
+	146574	Râpa de Jos
+	146575	Răstolița
+	175119	Răstolița
+	146576	Răzoare
+	146565	Recea
+	146182	Reghin
+	146566	Remetea
+	146567	Rigmani
+	146568	Rora
+	146571	Roșiori
+	146569	Roteni
+	146570	Roua
+	146321	Rușii Munți
+	146572	Rușii-Munți
+	146618	Săbed
+	146620	Săcădat
+	146619	Săcalu de Pădure
+	146621	Săcăreni
+	146702	Șaeș
+	146622	Sălard
+	146623	Sălașuri
+	146624	Sălcud
+	146598	Sâmbriaș
+	146599	Sâncraiu de Mureș
+	175059	Sâncraiu de Mureș
+	146703	Șandru
+	146600	Sângeorgiu de Câmpie
+	146601	Sângeorgiu de Mureș
+	175060	Sângeorgiu de Mureș
+	146602	Sângeorgiu de Pădure
+	146603	Sânger
+	175122	Sânger
+	146604	Sângeru de Pădure
+	146605	Sâniacob
+	146606	Sânișor
+	146608	Sânmărghita
+	146609	Sânmărtinu de Câmpie
+	146607	Sânmihai de Pădure
+	146610	Sânpaul
+	175123	Sânpaul
+	175124	Sânpetru de Câmpie
+	146611	Sânpetru de Câmpie
+	146612	Sânsimion
+	146613	Sântana de Mureș
+	175061	Sântana de Mureș
+	146614	Sântioana
+	146615	Sântioana de Mureș
+	146616	Sântu
+	146617	Sânvăsii
+	146704	Șapartoc
+	146627	Sărățeni
+	175142	Sărățeni
+	146705	Șardu Nirajului
+	146626	Sărmășel
+	146625	Sărmașu
+	146577	Saschiz
+	175121	Saschiz
+	146578	Satu Nou
+	146717	Șăulia
+	175129	Șăulia
+	146718	Șăulița
+	146719	Șăușa
+	146579	Scurta
+	146580	Sebeș
+	146581	Seleuș
+	146582	Senereuș
+	146706	Șerbeni
+	146583	Seuca
+	146707	Șeulia de Mureș
+	146584	Sfântu Gheorghe
+	146585	Sicele
+	146586	Sighișoara
+	146708	Șilea Nirajului
+	146709	Șincai
+	202233	Șincai
+	146710	Șincai-Fânațe
+	146711	Șoard
+	146587	Socolu de Câmpie
+	146712	Șoimuș
+	146588	Solocma
+	146589	Solovăstru
+	175125	Solovăstru
+	146713	Șomoștelnic
+	146714	Șoromiclea
+	146590	Sovata
+	146593	Stânceni
+	175126	Stânceni
+	146715	Ștefanca
+	146716	Ștefăneaca
+	146592	Stejărenii
+	146591	Stejeriș
+	146594	Sub Pădure
+	146595	Suplac
+	175127	Suplac
+	175128	Suseni
+	146596	Suseni
+	146597	Suveica
+	146645	Tăblășeni
+	146642	Tâmpa
+	146643	Târgu Mureș
+	146644	Târnăveni
+	146646	Tău
+	146647	Tăureni
+	175130	Tăureni
+	146628	Teleac
+	146720	Țigmandru
+	146721	Țiptelnic
+	146629	Tireu
+	146630	Tirimia
+	146631	Tirimioara
+	146632	Tisieu
+	146633	Titiana
+	146634	Toaca
+	146635	Tofalău
+	146636	Toldal
+	146637	Tonciu
+	146722	Țopa
+	146638	Torba
+	146639	Trei Sate
+	146640	Troița
+	146641	Tușinu
+	146648	Uila
+	146649	Ulieș
+	146650	Ungheni
+	146651	Uricea
+	146652	Urisiu de Jos
+	146653	Urisiu de Sus
+	146654	Ursoaia
+	146690	Vădaș
+	146655	Vadu
+	146656	Vaidacuta
+	146657	Vaideiu
+	146658	Valea
+	146659	Valea Albeștiului
+	146660	Valea Dăii
+	146661	Valea Frăției
+	146662	Valea Glodului
+	146663	Valea Iclandului
+	146664	Valea Izvoarelor
+	146665	Valea Largă
+	175131	Valea Largă
+	146666	Valea Mare
+	146667	Valea Pădurii
+	146668	Valea Rece
+	146671	Valea Sânmărtinului
+	146672	Valea Sânpetrului
+	146676	Valea Șapartocului
+	146669	Valea Sasului
+	146670	Valea Seacă
+	146677	Valea Șurii
+	146673	Valea Ulieșului
+	146674	Valea Ungurului
+	146675	Valea Urieșului
+	146691	Văleni
+	146692	Vălenii
+	146693	Vălenii de Mureș
+	146694	Vălișoara
+	146695	Vălureni
+	146689	Vânători
+	175136	Vânători
+	175132	Vărgata
+	146696	Vărgata
+	146697	Vătava
+	175133	Vătava
+	146678	Venchi
+	146679	Veța
+	146680	Vețca
+	175134	Vețca
+	146681	Vidrasău
+	146682	Viforoasa
+	146683	Viilor
+	146684	Viișoara
+	175135	Viișoara
+	146685	Vișinelu
+	146686	Voiniceni
+	146687	Voivodeni
+	175137	Voivodeni
+	146688	Vulcan
+	146698	Zagăr
+	175138	Zagăr
+	146701	Zăpodea
+	146699	Zau de Câmpie
+	175139	Zau de Câmpie
+	146700	Zimți
+NT	Neamț
+	89882	Adjudeni
+	89892	Agapia
+	90829	Agapia
+	90847	Alexandru Cel Bun
+	90026	Bahna
+	90915	Bahna
+	90527	Bălțătești
+	91229	Bălțătești
+	90518	Bălușești
+	90445	Bâra
+	90543	Bărcănești
+	90448	Bârgăuani
+	91187	Bârgăuani
+	90062	Barticești
+	90126	Bicaz
+	95463	Bicaz
+	90983	Bicaz Chei
+	90127	Bicaz-Chei
+	90128	Bicazu Ardelean
+	90984	Bicazu Ardelean
+	90151	Bistrița
+	90170	Boboiești
+	90180	Bodești
+	90182	Bodeștii de Jos
+	90198	Boghicea
+	91031	Boghicea
+	90220	Borca
+	91045	Borca
+	90228	Borlești
+	91050	Borlești
+	90243	Botești
+	91060	Botești
+	90252	Bozieni
+	91066	Bozieni
+	90315	Brusturi
+	90384	Budești
+	90422	Buruienești
+	93807	Cândești
+	175145	Cândești
+	90599	Ceahlău
+	91271	Ceahlău
+	90667	Chilii
+	90670	Chintinici
+	91184	Comuna Bâra
+	91018	Comuna Bodești-Precista
+	91107	Comuna Brusturi-Drăgănești
+	91432	Cordun
+	93623	Cordun
+	91460	Costișa
+	93668	Costișa
+	93677	Cotu Vameș
+	91517	Crăcăoani
+	93753	Crăcăoani
+	93702	Cracăul Negru
+	93764	Cuejdiu
+	93781	Cut
+	91735	Dămuc
+	94121	Dămuc
+	91634	Dobreni
+	93951	Dobreni
+	91648	Dochia
+	93974	Dochia
+	93976	Dodeni
+	93984	Dolhești
+	91656	Doljești
+	93987	Doljești
+	91701	Drăgănești
+	94063	Drăgănești
+	91674	Dragomirești
+	94015	Dragomirești
+	91709	Dulcești
+	94073	Dulcești
+	94080	Dumbrava
+	91713	Dumbrava Roșie
+	94081	Dumbrava Roșie
+	91823	Fărcașa
+	94260	Fărcașa
+	91817	Făurei
+	94270	Făurei
+	94173	Filioara
+	91961	Gâdinți
+	94476	Gâdinți
+	91969	Gârcina
+	94487	Gârcina
+	91848	Gherăești
+	94312	Gherăești
+	94328	Ghindăoani
+	175147	Ghindăoani
+	91872	Girov
+	94348	Girov
+	94397	Goșmani
+	91919	Grințieș
+	94414	Grințieș
+	91932	Grumăzești
+	94431	Grumăzești
+	91992	Hangu
+	94522	Hangu
+	94539	Hlăpești
+	94541	Hociungi
+	92019	Horia
+	94563	Horia
+	94577	Humulești
+	92061	Icusești
+	94637	Icusești
+	92082	Ion Creangă
+	94674	Ion Creangă
+	94703	Izvoare
+	94850	Luminiș
+	94855	Lunca
+	92407	Mărgineni
+	95268	Mărgineni
+	94933	Mastacăn
+	95018	Miron Costin
+	92327	Moldoveni
+	95066	Moldoveni
+	92432	Negrești
+	95318	Negrești
+	95326	Nemțișor
+	95349	Nisiporești
+	95380	Oanțu
+	95413	Oglinzi
+	92501	Oniceni
+	95441	Oniceni
+	92703	Pâncești
+	95993	Pâncești
+	95996	Pângărăcior
+	95995	Pângărați
+	175146	Pângărați
+	92722	Păstrăveni
+	96022	Păstrăveni
+	92565	Petricani
+	95751	Petricani
+	95771	Piatra Neamț
+	92574	Piatra Șoimului
+	95773	Piatra Șoimului
+	95168	Piatra-Neamț
+	95792	Pildești
+	92585	Pipirig
+	95794	Pipirig
+	92615	Podoleni
+	95848	Podoleni
+	95872	Poiana Crăcăoani
+	92633	Poiana Teiului
+	95882	Poiana Teiului
+	92635	Poienari
+	95885	Poienari
+	95890	Poieni
+	95900	Poloboc
+	96193	Rădeni
+	96211	Răucești
+	92852	Răucești
+	92832	Războieni
+	96215	Războienii de Jos
+	96076	Rediu
+	92759	Rediu
+	95172	Roman
+	96105	Roman
+	96115	Români
+	92788	Români
+	96120	Rotunda
+	96125	Roznov
+	95579	Roznov
+	92809	Ruginoasa
+	96149	Ruginoasa
+	96161	Ruseni
+	105988	Săbăoani
+	93078	Săbăoani
+	96219	Sabasa
+	96228	Sagna
+	92862	Sagna
+	93117	Săvinești
+	106047	Săvinești
+	96315	Secuieni
+	92914	Secuieni
+	96343	Siliștea
+	96368	Slobozia
+	96471	Stânca
+	96482	Stănița
+	93021	Stănița
+	93551	Ștefan cel Mare
+	97080	Ștefan cel Mare
+	96427	Stejaru
+	96607	Tămășeni
+	93237	Tămășeni
+	93126	Tarcău
+	106060	Tarcău
+	96586	Târgu Neamț
+	95608	Târgu Neamț
+	93130	Tașca
+	106065	Tașca
+	106064	Tazlău
+	93129	Tazlău
+	106077	Telec
+	97102	Țibucani
+	93571	Țibucani
+	93155	Timișești
+	106101	Timișești
+	97141	Țolici
+	106134	Topolița
+	106146	Traian
+	106155	Trifești
+	93192	Trifești
+	93208	Tupilați
+	96550	Tupilați
+	96674	Urecheni
+	93280	Urecheni
+	96955	Vădurele
+	96709	Valea Arini
+	96755	Valea Seacă
+	96761	Valea Ursului
+	93327	Valea Ursului
+	93458	Văleni
+	96960	Văleni
+	202234	Văleni
+	93436	Vânători Neamț
+	96933	Vânători-Neamț
+	96818	Viișoara
+	97011	Zănești
+	93486	Zănești
+OT	Olt
+	89933	Alimănești
+	89942	Alunișu
+	90472	Băbiciu
+	91201	Băbiciu
+	90021	Bacea
+	90524	Bălănești
+	90041	Baldovinești
+	90925	Baldovinești
+	90050	Balș
+	95457	Balș
+	175148	Bălteni
+	90515	Bălteni
+	91198	Bărăști
+	90549	Bărăștii de Vede
+	90065	Barza
+	91196	Bârza
+	202235	Bârza
+	90140	Bircii
+	90168	Bobicești
+	91011	Bobicești
+	90320	Brâncoveni
+	91110	Brâncoveni
+	90267	Braneț
+	90273	Brastavățu
+	91081	Brastavățu
+	90291	Brebeni
+	91091	Brebeni
+	90349	Bucinișu
+	91128	Bucinișu
+	90437	Bușca
+	93841	Călinești
+	91562	Călui
+	93847	Călui
+	90572	Caracal
+	95123	Caracal
+	91553	Cârlogani
+	93816	Cârlogani
+	90590	Catanele
+	90616	Cepari
+	90651	Cezieni
+	91307	Cezieni
+	90702	Cilieni
+	91337	Cilieni
+	90798	Colonești
+	91399	Colonești
+	90807	Comanca
+	90810	Comani
+	93610	Corabia
+	95498	Corabia
+	91428	Corbu
+	93617	Corbu
+	91463	Coteana
+	93672	Coteana
+	93750	Crăciunei
+	91512	Crâmpoia
+	93746	Crâmpoia
+	93745	Crușovu
+	91525	Cungrea
+	93770	Cungrea
+	91530	Curtișoara
+	93777	Curtișoara
+	91737	Dăneasa
+	94125	Dăneasa
+	93912	Dejești
+	91620	Deveselu
+	93930	Deveselu
+	93943	Doanca
+	91638	Dobrețu
+	93956	Dobrețu
+	91640	Dobrosloveni
+	93963	Dobrosloveni
+	91641	Dobroteasa
+	93964	Dobroteasa
+	93967	Dobrotinet
+	91645	Dobrun
+	93970	Dobrun
+	94061	Drăgănești-Olt
+	95510	Drăgănești-Olt
+	91688	Drăghiceni
+	94038	Drăghiceni
+	94028	Dranovățu
+	94098	Dumitrești
+	91819	Făgețelu
+	94255	Făgețelu
+	91821	Fălcoiu
+	94258	Fălcoiu
+	91824	Fărcașele
+	94262	Fărcașele
+	94264	Fărcașu de Jos
+	91986	Găneasa
+	94509	Găneasa
+	91970	Gârcov
+	94488	Gârcov
+	91988	Găvănești
+	94516	Găvănești
+	94324	Ghimpați
+	91857	Ghimpețeni
+	94326	Ghimpețeni
+	94331	Ghioca
+	91878	Giuvărăști
+	94356	Giuvărăști
+	91906	Gostavățu
+	94392	Gostavățu
+	91933	Grădinari
+	94434	Grădinari
+	91934	Grădinile
+	202238	Grădinile
+	94410	Greci
+	91923	Grojdibodu
+	94418	Grojdibodu
+	94421	Gropșani
+	94452	Gura Căluiu
+	91950	Gura Padinii
+	94457	Gura Padinii
+	92053	Ianca
+	94619	Ianca
+	92054	Iancu Jianu
+	94621	Iancu Jianu
+	92060	Icoana
+	94635	Icoana
+	94685	Ipotești
+	175149	Ipotești
+	92101	Izbiceni
+	94699	Izbiceni
+	92104	Izvoarele
+	94704	Izvoarele
+	94734	Jieni
+	92145	Leleasca
+	94772	Leleasca
+	95270	Mărgineni Slobozia
+	95282	Mărunței
+	92415	Mărunței
+	92279	Mihăești
+	94989	Mihăești
+	92289	Milcov
+	92334	Morunglav
+	95074	Morunglav
+	95082	Movileni
+	92342	Movileni
+	95315	Negreni
+	95339	Nicolae Titulescu
+	92443	Nicolae Titulescu
+	92473	Obârșia
+	95389	Obârșia
+	95386	Oboga
+	92470	Oboga
+	95425	Olari
+	95442	Oporelu
+	92502	Oporelu
+	95444	Optași
+	92504	Optași-Măgura
+	92509	Orlea
+	95659	Orlea
+	95660	Orlea Nouă
+	95672	Osica de Jos
+	92515	Osica de Jos
+	92516	Osica de Sus
+	95673	Osica de Sus
+	96003	Pârșcoveni
+	92709	Pârșcoveni
+	92552	Perieți
+	95733	Perieți
+	95768	Piatra
+	95772	Piatra Olt
+	95567	Piatra-Olt
+	95812	Pleșoiu
+	92595	Pleșoiu
+	92608	Poboru
+	95837	Poboru
+	95928	Potcoava
+	95572	Potcoava
+	95929	Potcoava Fălcoeni
+	95930	Potelu
+	95932	Potlogeni
+	95954	Priseaca
+	92677	Priseaca
+	92742	Radomirești
+	96053	Radomirești
+	96074	Redea
+	92758	Redea
+	92792	Rotunda
+	96121	Rotunda
+	96162	Rusănești
+	92816	Rusănești
+	93045	Sâmburești
+	96518	Sâmburești
+	96297	Scărișoara
+	92906	Scărișoara
+	92887	Schitu
+	96269	Schitu
+	95584	Scornicești
+	96278	Scornicești
+	96298	Seaca
+	92907	Seaca
+	93509	Șerbănești
+	97039	Șerbănești
+	96354	Sinești
+	96361	Slatina
+	95183	Slatina
+	96384	Slătioara
+	92961	Slătioara
+	96385	Slăveni
+	97072	Șopârlița
+	93542	Șopârlița
+	92982	Spineni
+	92984	Sprâncenata
+	96418	Sprâncenata
+	96484	Stăvaru
+	97079	Ștefan cel Mare
+	93549	Ștefan cel Mare
+	92991	Stoenești
+	96432	Stoenești
+	96438	Stoicănești
+	92995	Stoicănești
+	93002	Strejești
+	96450	Strejești
+	96451	Strejeștii de Sus
+	96465	Studina
+	93010	Studina
+	96466	Studinița
+	96616	Tătulești
+	93243	Tătulești
+	93144	Teslui
+	106087	Teslui
+	106092	Tia Mare
+	93147	Tia Mare
+	93174	Topana
+	106128	Topana
+	106150	Traian
+	93186	Traian
+	93201	Tufeni
+	106170	Tufeni
+	202236	Ulmi
+	96683	Ursa
+	96685	Urzica
+	93285	Urzica
+	93453	Vădastra
+	96953	Vădastra
+	96956	Vădăstrița
+	93455	Vădăstrița
+	93427	Vâlcele
+	96919	Vâlcele
+	96924	Vâlcelele de Sus
+	96733	Valea Mare
+	93312	Valea Mare
+	96740	Valea Merilor
+	96961	Văleni
+	93459	Văleni
+	93344	Verguleasa
+	96788	Verguleasa
+	96850	Vișina
+	93377	Vișina
+	96853	Vișina Nouă
+	175150	Vișina Nouă
+	96842	Vitănești
+	96840	Vitomirești
+	93370	Vitomirești
+	93392	Vlădila
+	96868	Vlădila
+	202237	Vlăduleni
+	96878	Voineasa
+	93396	Voineasa
+	93415	Vulpeni
+	96906	Vulpeni
+	96909	Vulturești
+	93419	Vulturești
+PH	Prahova
+	89884	Adunați
+	90822	Adunați
+	89920	Albești-Muru
+	89918	Albești-Paleologu
+	90843	Albești-Paleologu
+	89940	Aluniș
+	90859	Aluniș
+	89974	Apostolache
+	90881	Apostolache
+	89991	Ariceștii Zeletin
+	90890	Ariceștii Zeletin
+	89990	Ariceștii-Rahtivani
+	90891	Ariceștii-Rahtivani
+	90013	Azuga
+	95452	Azuga
+	90017	Baba Ana
+	90913	Baba Ana
+	90486	Băicoi
+	95481	Băicoi
+	90048	Balta Doamnei
+	90930	Balta Doamnei
+	90528	Bălțești
+	91228	Bălțești
+	90533	Bănești
+	91232	Bănești
+	90544	Bărcănești
+	91241	Bărcănești
+	90552	Bătești
+	90554	Bătrâni
+	175152	Bătrâni
+	90098	Berceni
+	90960	Berceni
+	90114	Bertea
+	90972	Bertea
+	90158	Blejoi
+	91003	Blejoi
+	90171	Bobolia
+	90209	Boldești
+	91038	Boldești-Gradiștea
+	90210	Boldești-Scăeni
+	95465	Boldești-Scăeni
+	90225	Bordenii Mari
+	91086	Brazi
+	90280	Brazii de Sus
+	90283	Breaza
+	90287	Breaza de Jos
+	90288	Breaza de Sus
+	91093	Brebu
+	90294	Brebu Mânăstirei
+	90293	Brebu Megieșesc
+	90357	Bucov
+	91134	Bucov
+	90371	Buda
+	90393	Bughea de Jos
+	90436	Bușteni
+	95479	Bușteni
+	91574	Călugăreni
+	93846	Călugăreni
+	93798	Câmpina
+	175151	Câmpina
+	91588	Cărbunești
+	93868	Cărbunești
+	93878	Cătina
+	91285	Ceptura
+	90619	Ceptura de Jos
+	90620	Ceptura de Sus
+	90621	Cerașu
+	91286	Cerașu
+	90672	Chiojdeanca
+	91318	Chiojdeanca
+	90692	Chițorani
+	91353	Ciorani
+	90723	Cioranii de Jos
+	90724	Cioranii de Sus
+	90772	Coada Izvorului
+	90782	Cocorăștii Colț
+	90783	Cocorăștii Mislii
+	91389	Cocorăștii Mislii
+	91390	Cocorăștii-Colț
+	90793	Colceag
+	91396	Colceag
+	90812	Comarnic
+	95495	Comarnic
+	91679	Comuna Drajna de Sus
+	93591	Conduratu
+	93627	Corlătești
+	91442	Cornu
+	93640	Cornu de Jos
+	93641	Cornu de Sus
+	93655	Cosmina de Jos
+	91451	Cosminele
+	93729	Crivina
+	94107	Dâmbu
+	93942	Dițești
+	93978	Doftana
+	94056	Drăgăneasa
+	91699	Drăgănești
+	94057	Drăgănești
+	94026	Drajna de Jos
+	94027	Drajna de Sus
+	91711	Dumbrava
+	94077	Dumbrava
+	91714	Dumbrăvești
+	94087	Dumbrăvești
+	94253	Făgetu
+	91805	Fântânele
+	94240	Fântânele
+	91764	Filipeștii de Pădure
+	94176	Filipeștii de Pădure
+	91765	Filipeștii de Târg
+	94177	Filipeștii de Târg
+	91771	Florești
+	94186	Florești
+	91797	Fulga
+	94222	Fulga de Jos
+	94223	Fulga de Sus
+	94497	Găgeni
+	94295	Gheaba
+	91847	Gherghița
+	94307	Gherghița
+	94335	Ghioșești
+	91902	Gorgota
+	94385	Gorgota
+	91903	Gornet
+	94387	Gornet
+	91904	Gornet-Cricov
+	94388	Gornet-Cricov
+	94390	Goruna
+	94399	Gradiștea
+	94426	Groșani
+	94450	Gura Beliei
+	91953	Gura Vadului
+	94462	Gura Vadului
+	91954	Gura Vitioarei
+	94463	Gura Vițioarei
+	94555	Homorâciu
+	94670	Inotești
+	94681	Iordăcheanu
+	92087	Iordăcheanu
+	92105	Izvoarele
+	94712	Izvoarele
+	94752	Jugureni
+	92133	Jugureni
+	92137	Lapoș
+	94760	Lapoș
+	94797	Liliești
+	94807	Lipănești
+	92170	Lipănești
+	94816	Livadea
+	94831	Loloiasca
+	94869	Lunca Prahovei
+	94905	Magula
+	95244	Măgurele
+	92392	Măgurele
+	92393	Măgureni
+	95245	Măgureni
+	92401	Măneciu
+	95257	Măneciu-Ungureni
+	95258	Mănești
+	92402	Mănești
+	95272	Mărginenii de Jos
+	94957	Meri
+	95008	Minieri
+	95017	Mireșu Mare
+	95023	Miroslăvești
+	95029	Mislea
+	95034	Mizil
+	95543	Mizil
+	95044	Mocești
+	95306	Nedelea
+	95309	Negoiești
+	95392	Ocina de Sus
+	95415	Ogretin
+	95423	Olari
+	92494	Olari
+	95428	Ologeni
+	95470	Oraș Breaza
+	95679	Ostrovu
+	96004	Păcureți
+	92714	Păcureți
+	95698	Palanca
+	95705	Pantazi
+	95713	Parepa-Rușani
+	96029	Păulești
+	92727	Păulești
+	95742	Perșunari
+	95781	Pietriceaua
+	95791	Pietroșani
+	95807	Pleașa
+	95170	Ploiești
+	95814	Ploiești
+	95815	Ploieștiori
+	95568	Plopeni
+	95819	Plopeni
+	95823	Plopu
+	92599	Plopu
+	92613	Podenii Noi
+	95844	Podenii Noi
+	95845	Podenii Vechi
+	95864	Poiana
+	95873	Poiana Câmpina
+	92627	Poiana Câmpina
+	95870	Poiana Copăceni
+	95884	Poiana Țapului
+	95887	Poienarii Apostoli
+	95888	Poienarii Burchii
+	92636	Poienarii Burchii
+	95915	Popești
+	95925	Posada
+	92664	Posești
+	95926	Poseștii-Pământeni
+	95931	Potigrafu
+	95969	Prăjani
+	202239	Predeal
+	92669	Predeal-Sărari
+	92682	Provița de Jos
+	95962	Provița de Jos
+	95963	Provița de Sus
+	92683	Provița de Sus
+	92691	Puchenii Mari
+	95973	Puchenii Mari
+	95974	Puchenii Moșneni
+	96038	Rachieri
+	96165	Râfov
+	92820	Râfov
+	96112	Românești
+	96231	Salcia
+	92863	Salcia
+	93093	Sălciile
+	106008	Sălciile
+	96530	Sângeru
+	93053	Sângeru
+	96275	Schiulești
+	96280	Scorțeni
+	92895	Scorțeni
+	96288	Scurtești
+	96318	Secăria
+	92917	Secăria
+	96306	Seciu
+	95588	Sinaia
+	96350	Sinaia
+	97128	Șipotu
+	97060	Șirna
+	93531	Șirna
+	95590	Slănic
+	96381	Slănic
+	96380	Slon
+	97065	Șoimari
+	93536	Șoimari
+	93543	Șotrile
+	97073	Șotrile
+	96423	Starchiojd
+	92986	Starchiojd
+	93553	Ștefești
+	97083	Ștefești
+	96436	Stoenești
+	96452	Strejnicu
+	96505	Surani
+	93036	Surani
+	93120	Talea
+	106051	Talea
+	96591	Târgșoru Vechi
+	93226	Târgșoru Vechi
+	96611	Tăriceni
+	96618	Tătărani
+	96614	Tătaru
+	93242	Tătaru
+	93134	Teișani
+	106073	Teișani
+	106078	Telega
+	93136	Telega
+	106090	Teșila
+	106104	Tinosu
+	93157	Tinosu
+	97139	Țintea
+	106126	Tomșani
+	93171	Tomșani
+	106163	Trăisteni
+	106169	Tufeni
+	95613	Urlați
+	96679	Urlați
+	96681	Urleta
+	96700	Vadu Părului
+	96703	Vadu Săpat
+	93295	Vadu Săpat
+	93430	Vâlcănești
+	96925	Vâlcănești
+	96720	Valea Călugărească
+	93302	Valea Călugărească
+	96718	Valea Cucului
+	93304	Valea Doftanei
+	96724	Valea Dulce
+	96760	Valea Târsei
+	95622	Vălenii De Munte
+	96965	Vălenii de Munte
+	96970	Vărbila
+	96971	Vărbilău
+	93463	Vărbilău
+	96774	Varnița
+SJ	Sălaj
+	89893	Aghireș
+	89900	Agrij
+	90832	Agrij
+	89936	Almașu
+	90856	Almașu
+	90468	Băbeni
+	175159	Băbeni
+	90502	Bălan
+	91211	Bălan
+	90536	Bănișor
+	91234	Bănișor
+	90093	Benesat
+	90957	Benesat
+	90172	Bobota
+	90177	Bocșa
+	91016	Bocșa
+	90199	Boghiș
+	91032	Boghiș
+	90356	Buciumi
+	91133	Buciumi
+	90567	Camăr
+	91256	Camăr
+	90576	Carastelec
+	91258	Carastelec
+	90609	Cehei
+	90610	Cehu Silvaniei
+	91277	Cehu Silvaniei
+	90655	Chendrea
+	90665	Chieșd
+	91313	Chieșd
+	90762	Cizer
+	91378	Cizer
+	91473	Coșeiu
+	93689	Coșeiu
+	91487	Crasna
+	93707	Crasna
+	91488	Creaca
+	93709	Creaca
+	91506	Crișeni
+	93735	Crișeni
+	91501	Cristolț
+	93725	Cristolț
+	91538	Cuzăplac
+	93789	Cuzăplac
+	93911	Deja
+	93924	Derșida
+	93940	Dioșod
+	91639	Dobrin
+	93959	Dobrin
+	91678	Dragu
+	94024	Dragu
+	91761	Fildu De Jos
+	94169	Fildu de Jos
+	91962	Gâlgău
+	94478	Gâlgău
+	94479	Gâlgău Almașului
+	91964	Gârbou
+	94482	Gârbou
+	94355	Giurtelecu Șimleului
+	91990	Halmășd
+	94519	Halmășd
+	91997	Hereclean
+	94531	Hereclean
+	91999	Hida
+	94534	Hida
+	92021	Horoatu Crasnei
+	94565	Horoatu Crasnei
+	92069	Ileanda
+	94655	Ileanda
+	92088	Ip
+	94682	Ip
+	94730	Jibou
+	95640	Jibou
+	92156	Letca
+	94785	Letca
+	92186	Lozna
+	94835	Lozna
+	92385	Măeriște
+	95236	Măeriște
+	94909	Mal
+	92240	Marca
+	94925	Marca
+	94931	Marin
+	93586	Meseșenii de Jos
+	94961	Meseșenii de Jos
+	92304	Mirșid
+	95026	Mirșid
+	92464	Năpradea
+	95373	Năpradea
+	92459	Nușfalău
+	95366	Nușfalău
+	95719	Peceiu
+	92549	Pericei
+	95729	Pericei
+	92598	Plopiș
+	95821	Plopiș
+	92625	Poiana Blenchii
+	95868	Poiana Blenchii
+	95986	Pusta
+	92785	Românași
+	96109	Românași
+	92814	Rus
+	96157	Rus
+	93044	Sâg
+	96516	Sâg
+	93101	Sălățig
+	106024	Sălățig
+	93497	Șamșud
+	97029	Șamșud
+	93057	Sânmihaiu Almașului
+	96534	Sânmihaiu Almașului
+	93566	Șărmășag
+	97098	Șărmășag
+	93522	Șimișna
+	97124	Șimișna
+	95629	Șimleu Silvaniei
+	97052	Șimleu Silvaniei
+	92975	Someș-Odorhei
+	96408	Someș-Odorhei
+	96474	Stârciu
+	93039	Surduc
+	96508	Surduc
+	106098	Tihău
+	93191	Treznea
+	106154	Treznea
+	93297	Valcău De Jos
+	96706	Valcău de Jos
+	93448	Vârșolț
+	96949	Vârșolț
+	95197	Zalău
+	96982	Zalău
+	93470	Zalha
+	96981	Zalha
+	97019	Zăuan
+	93478	Zimbor
+	96994	Zimbor
+SM	Satu Mare
+	89878	Acâș
+	90820	Acâș
+	89901	Agriș
+	90833	Agriș
+	89957	Andrid
+	90869	Andrid
+	89967	Apa
+	90875	Apa
+	89983	Ardud
+	175154	Ardud
+	90020	Babța
+	91195	Bârsău
+	90458	Bârsău de Sus
+	90551	Bătarci
+	91245	Bătarci
+	90092	Beltiug
+	90956	Beltiug
+	90116	Berveni
+	90974	Berveni
+	90154	Bixad
+	91000	Bixad
+	90190	Bogdand
+	91025	Bogdand
+	90204	Boinești
+	90244	Botiz
+	91061	Botiz
+	91559	Călinești-Oaș
+	93840	Călinești-Oaș
+	91581	Cămărzana
+	93855	Cămărzana
+	93853	Cămin
+	175192	Cămin
+	91583	Căpleni
+	93858	Căpleni
+	93872	Cărășeu
+	90580	Carei
+	95125	Carei
+	91596	Căuaș
+	93882	Căuaș
+	90608	Cehal
+	91276	Cehal
+	202248	Cehăluț
+	90641	Certeze
+	91298	Certeze
+	90700	Cidreag
+	90752	Ciumești
+	91371	Ciumești
+	92316	Comuna Moftinu
+	91484	Craidorolț
+	93703	Craidorolț
+	91510	Crucișor
+	93743	Crucișor
+	91523	Culciu
+	202249	Culciu Mare
+	93767	Culciu Mic
+	93893	Dara
+	93906	Decebal
+	91631	Doba
+	93944	Doba
+	93946	Dobra
+	93994	Domănești
+	91667	Dorolț
+	94007	Dorolț
+	94054	Drăgușeni
+	94078	Dumbrava
+	94196	Foieni
+	175155	Foieni
+	94315	Gherța Mare
+	91850	Gherța Mică
+	94314	Gherța Mică
+	91989	Halmeu
+	94518	Halmeu
+	92005	Hodod
+	94542	Hodod
+	92012	Homoroade
+	94554	Homorodu de Jos
+	202250	Homorodu de Mijloc
+	94586	Huta Certeze
+	94672	Iojib
+	92141	Lazuri
+	94766	Lazuri
+	94813	Livada
+	175156	Livada
+	94840	Lucăceni
+	95233	Mădăras
+	92250	Medieșu Aurit
+	94944	Medieșu Aurit
+	92268	Micula
+	94970	Micula
+	95049	Moftinu Mare
+	95050	Moftinu Mic
+	95060	Moișeni
+	95317	Negrești-Oaș
+	95549	Negrești-Oaș
+	95381	Oar
+	92483	Odoreu
+	95409	Odoreu
+	92505	Orașu Nou
+	95634	Orașu Nou
+	92713	Păulești
+	96030	Păulești
+	92562	Petrești
+	95747	Petrești
+	92586	Pir
+	95795	Pir
+	92590	Pișcolt
+	95805	Pișcolt
+	95869	Poiana Codrului
+	92648	Pomi
+	95903	Pomi
+	92663	Porumbești
+	95924	Porumbești
+	95935	Potău
+	96050	Racșa
+	175214	Racșa
+	93088	Săcășeni
+	106002	Săcășeni
+	92870	Sanislău
+	96239	Sanislău
+	92872	Santău
+	96241	Santău
+	106036	Sărăuad
+	106041	Sătmărel
+	95178	Satu Mare
+	96256	Satu Mare
+	93113	Săuca
+	106042	Săuca
+	92970	Socond
+	96398	Socond
+	96470	Stâna
+	93034	Supur
+	96503	Supuru de Jos
+	93127	Tarna Mare
+	106062	Tarna Mare
+	96597	Târșolț
+	175157	Târșolț
+	96630	Tășnad
+	175153	Tășnad
+	93140	Terebești
+	106083	Terebești
+	93158	Tiream
+	106105	Tiream
+	106157	Trip
+	96551	Tur
+	93218	Turț
+	96569	Turț
+	93217	Turulung
+	96568	Turulung
+	93286	Urziceni
+	96687	Urziceni
+	96752	Valea Seacă
+	93329	Valea Vinului
+	96763	Valea Vinului
+	93331	Vama
+	96770	Vama
+	93347	Vetiș
+	96795	Vetiș
+	96816	Viile Satu Mare
+	175158	Viile Satu Mare
+SB	Sibiu
+	89903	Agârbiciu
+	89898	Agnita
+	95447	Agnita
+	89945	Alămor
+	89934	Alma
+	90854	Alma
+	89946	Alțâna
+	89973	Apoldu de Jos
+	90880	Apoldu de Jos
+	89998	Arpașu de Jos
+	90897	Arpașu de Jos
+	89999	Arpașu de Sus
+	90016	Ațel
+	90912	Ațel
+	90008	Avrig
+	95451	Avrig
+	90011	Axente Sever
+	90908	Axente Sever
+	90447	Bârghiș
+	91186	Bârghiș
+	90072	Bazna
+	90941	Bazna
+	90130	Biertan
+	90985	Biertan
+	90166	Blăjel
+	91009	Blăjel
+	90202	Boian
+	90207	Boița
+	91036	Boița
+	90322	Brădeni
+	91112	Brădeni
+	90261	Bradu
+	90275	Brateiu
+	91083	Brateiu
+	90314	Bruiu
+	91105	Bruiu
+	91556	Cârța
+	93819	Cârța
+	91557	Cârțișoara
+	93821	Cârțișoara
+	90680	Chirpăr
+	91323	Chirpăr
+	90737	Cisnădie
+	95494	Cisnădie
+	90862	Comuna Alțâna
+	93609	Copșa Mică
+	95497	Copșa Mică
+	91499	Cristian
+	93722	Cristian
+	91729	Dârlos
+	94110	Dârlos
+	94084	Dumbrăveni
+	95511	Dumbrăveni
+	91951	Gura Râului
+	94459	Gura Râului
+	92006	Hoghilag
+	94546	Hoghilag
+	92051	Iacobeni
+	94616	Iacobeni
+	94649	Ighișu Nou
+	92125	Jina
+	94739	Jina
+	92139	Laslea
+	94763	Laslea
+	92181	Loamneș
+	94828	Loamneș
+	92191	Ludoș
+	94843	Ludoș
+	95256	Mălâncrav
+	92244	Marpod
+	94932	Marpod
+	95225	Mârșa
+	94943	Mediaș
+	95155	Mediaș
+	92260	Merghindeal
+	94956	Merghindeal
+	92269	Micăsasa
+	94971	Micăsasa
+	94972	Miercurea Sibiului
+	95540	Miercurea Sibiului
+	92284	Mihăileni
+	94991	Mihăileni
+	92346	Moșna
+	95089	Moșna
+	92451	Nocrich
+	95353	Nocrich
+	95355	Nou
+	95396	Ocna Sibiului
+	95557	Ocna Sibiului
+	92508	Orlat
+	95658	Orlat
+	92725	Păuca
+	96027	Păuca
+	92631	Poiana Sibiului
+	95880	Poiana Sibiului
+	92657	Poplaca
+	95916	Poplaca
+	92661	Porumbacu de Jos
+	95922	Porumbacu de Jos
+	92735	Racovița
+	96044	Racovița
+	92855	Rășinari
+	96218	Rășinari
+	92826	Râu Sadului
+	96175	Râu Sadului
+	92796	Roșia
+	96126	Roșia
+	96151	Ruja
+	92860	Sadu
+	96226	Sadu
+	95599	Săliște
+	106017	Săliște
+	97115	Șaroș pe Târnave
+	93501	Șeica Mare
+	97041	Șeica Mare
+	93502	Șeica Mică
+	97033	Șeica Mică
+	93505	Șelimbăr
+	97036	Șelimbăr
+	95181	Sibiu
+	96332	Sibiu
+	92950	Slimnic
+	96366	Slimnic
+	93562	Șura Mare
+	97094	Șura Mare
+	93563	Șura Mică
+	97095	Șura Mică
+	96602	Tălmăcel
+	95610	Tălmaciu
+	96601	Tălmaciu
+	93228	Târnava
+	96593	Târnava
+	93154	Tilișca
+	106100	Tilișca
+	93215	Turnu Roșu
+	96566	Turnu Roșu
+	93328	Valea Viilor
+	96762	Valea Viilor
+	96799	Veștem
+	93424	Vurpăr
+	96916	Vurpăr
+SV	Suceava
+	89888	Adâncata
+	90824	Adâncata
+	89978	Arbore
+	90882	Arbore
+	89986	Argel
+	89989	Arghira
+	90482	Bădeuți
+	90028	Baia
+	90916	Baia
+	202254	Baineț
+	90499	Băișești
+	90520	Bălăceana
+	175163	Bălăceana
+	90507	Bălcăuți
+	91212	Bălcăuți
+	90534	Bănești
+	90068	Basarabi
+	90100	Berchișești
+	90962	Berchișești
+	90135	Bilca
+	90988	Bilca
+	90153	Bivolărie
+	90184	Bogata
+	90191	Bogdănești
+	91026	Bogdănești
+	90230	Boroaia
+	91051	Boroaia
+	90240	Bosanci
+	91058	Bosanci
+	90247	Botoșana
+	91064	Botoșana
+	90333	Brăiești
+	90286	Breaza
+	91090	Breaza
+	90305	Brodina
+	91101	Brodina
+	90308	Broșteni
+	95472	Broșteni
+	90370	Bucșoaia
+	90379	Budeni
+	90411	Bunești
+	91164	Bunești
+	90419	Burla
+	175162	Burla
+	90420	Bursuceni
+	90559	Cacica
+	91252	Cacica
+	90561	Cajvana
+	95489	Cajvana
+	90563	Calafindești
+	91253	Calafindești
+	93842	Călinești
+	93801	Câmpulung Moldovenesc
+	95133	Câmpulung Moldovenesc
+	175161	Capu Câmpului
+	90570	Capu Câmpului
+	90569	Capu Codrului
+	91551	Cârlibaba
+	93813	Cârlibaba
+	90716	Ciocănești
+	91347	Ciocănești
+	90731	Ciprian Porumbescu
+	91358	Ciprian Porumbescu
+	90768	Clit
+	90792	Colacu
+	91410	Comănești
+	93588	Comănești
+	91443	Cornu Luncii
+	93639	Cornu Luncii
+	93645	Corocăiești
+	91476	Coșna
+	93698	Coșna
+	93670	Costâna
+	202252	Cozănești
+	91509	Crucea
+	93740	Crucea
+	91744	Dărmănești
+	94130	Dărmănești
+	93918	Demacușa
+	93982	Dolhasca
+	95509	Dolhasca
+	91654	Dolhești
+	93985	Dolheștii Mici
+	93986	Dolheștii-Mari
+	91661	Dorna Cândrenilor
+	93997	Dorna Cândrenilor
+	91662	Dorna-Arini
+	93998	Dorna-Arini
+	91663	Dornești
+	93999	Dornești
+	91683	Drăgoiești
+	94044	Drăgoiești
+	91694	Drăgușeni
+	94050	Drăgușeni
+	91715	Dumbrăveni
+	94085	Dumbrăveni
+	94092	Dumbrăvița
+	94149	Falcău
+	94259	Fălticeni
+	95143	Fălticeni
+	91804	Fântâna Mare
+	94235	Fântâna Mare
+	91809	Fântânele
+	94236	Fântânele
+	91779	Forăști
+	94200	Forăști
+	94201	Frasin
+	95519	Frasin
+	91795	Frătăuții Noi
+	94220	Frătăuții Noi
+	91796	Frătăuții Vechi
+	94221	Frătăuții Vechi
+	91785	Frumosu
+	94209	Frumosu
+	91802	Fundu Moldovei
+	94229	Fundu Moldovei
+	94501	Găinești
+	91982	Gălănești
+	94505	Gălănești
+	91942	Grămești
+	94443	Grămești
+	91944	Grănicești
+	94445	Grănicești
+	94448	Gulia
+	94454	Gura Humorului
+	95525	Gura Humorului
+	94458	Gura Putnei
+	92042	Hănțești
+	94604	Hănțești
+	94592	Hârtop
+	175164	Hârtop
+	94532	Herla
+	92022	Horodnic De Jos
+	94566	Horodnic de Jos
+	92023	Horodnic De Sus
+	94567	Horodnic de Sus
+	92024	Horodniceni
+	94568	Horodniceni
+	94576	Humoreni
+	94582	Hurjuieni
+	92050	Iacobeni
+	94615	Iacobeni
+	94625	Iaslovăț
+	175160	Iaslovăț
+	94658	Ilișești
+	92072	Ilișești
+	92091	Ipotești
+	94684	Ipotești
+	94713	Izvoarele Sucevei
+	92108	Izvoarele Sucevei
+	94893	Lămășeni
+	94811	Liteni
+	95539	Liteni
+	95253	Mălini
+	92398	Mălini
+	92370	Mânăstirea Humorului
+	95262	Mănăstirea Humorului
+	94930	Marginea
+	92243	Marginea
+	95278	Măriței
+	95294	Măzănăești
+	94990	Mihăiești
+	94986	Mihoveni
+	95005	Milișăuți
+	95542	Milișăuți
+	95020	Mironu
+	95031	Mitocu Dragomirnei
+	92307	Mitocu Dragomirnei
+	92312	Moara
+	95039	Moara Carp
+	95042	Moara Nica
+	95062	Moldova Sulița
+	92324	Moldova Sulița
+	92328	Moldovița
+	95067	Moldovița
+	95209	Mușenița
+	92363	Mușenița
+	95303	Neagra Șarului
+	95312	Negostina
+	95320	Negrileasa
+	95440	Oniceni
+	95616	Oraș Vicovu De Sus
+	95675	Ostra
+	92517	Ostra
+	92718	Păltinoasa
+	96015	Păltinoasa
+	95703	Panaci
+	92533	Panaci
+	95997	Pâraie
+	96020	Părhăuți
+	96021	Părteștii de Jos
+	92721	Părteștii de Jos
+	202251	Pârteștii de Sus
+	96023	Pătrăuți
+	92723	Pătrăuți
+	95835	Plăvălari
+	202255	Pleșești
+	95817	Plopeni
+	95833	Plutonița
+	95878	Poiana Mărului
+	95881	Poiana Stampei
+	92632	Poiana Stampei
+	95892	Poieni-Solca
+	175166	Poieni-Solca
+	95899	Pojorâta
+	92645	Pojorâta
+	95945	Prelipca
+	95946	Preutești
+	92672	Preutești
+	95958	Probota
+	95990	Putna
+	92701	Putna
+	92846	Rădășeni
+	96203	Rădășeni
+	95176	Rădăuți
+	96201	Rădăuți
+	96177	Râșca
+	92828	Râșca
+	96135	Roșcani
+	96119	Rotunda
+	96224	Sadova
+	92859	Sadova
+	95583	Salcea
+	96229	Salcea
+	97031	Șaru Dornei
+	93500	Șaru Dornei
+	92881	Satu Mare
+	96253	Satu Mare
+	96264	Scheia
+	92883	Scheia
+	97119	Șerbănești
+	97120	Șerbăuți
+	93510	Șerbăuți
+	92936	Siminicea
+	96347	Siminicea
+	95589	Siret
+	96358	Siret
+	96362	Slatina
+	92947	Slatina
+	95592	Solca
+	96404	Solca
+	96406	Soloneț
+	96421	Stamate
+	96447	Straja
+	93001	Straja
+	96462	Strâmtura
+	96457	Stroiești
+	93005	Stroiești
+	93011	Stulpicani
+	96467	Stulpicani
+	95184	Suceava
+	96488	Suceava
+	96490	Sucevița
+	93026	Sucevița
+	97138	Țibeni
+	106116	Todirești
+	93164	Todirești
+	93254	Udești
+	96638	Udești
+	96644	Ulma
+	93259	Ulma
+	93292	Vadu Moldovei
+	96697	Vadu Moldovei
+	96741	Valea Moldovei
+	93316	Valea Moldovei
+	93332	Vama
+	96771	Vama
+	96969	Văratec
+	95196	Vatra Dornei
+	96777	Vatra Dornei
+	96778	Vatra Moldoviței
+	93336	Vatra Moldoviței
+	93343	Verești
+	96787	Verești
+	96800	Vicovu de Jos
+	93350	Vicovu de Jos
+	96801	Vicovu de Sus
+	96875	Voievodeasa
+	175165	Voitinel
+	202253	Voitinel
+	96888	Volovăț
+	93404	Volovăț
+	93421	Vulturești
+	96911	Vulturești
+	96984	Zamostea
+	93472	Zamostea
+	93481	Zvoriștea
+	97006	Zvoriștea
+TR	Teleorman
+	89925	Alexandria
+	95108	Alexandria
+	90473	Băbăița
+	91202	Băbăița
+	90478	Băcălești
+	90023	Baciu
+	90485	Băduleasa
+	90037	Balaci
+	90921	Balaci
+	90529	Băneasa
+	90466	Bâscoveni
+	90078	Beciu
+	90946	Beciu
+	90082	Beiu
+	90121	Beuca
+	90979	Beuca
+	90157	Blejești
+	91002	Blejești
+	90189	Bogdana
+	91024	Bogdana
+	90246	Botoroaga
+	91063	Botoroaga
+	90263	Bragadiru
+	91074	Bragadiru
+	90318	Brânceni
+	91109	Brânceni
+	90319	Brâncoveanca
+	90398	Bujoreni
+	91156	Bujoreni
+	90400	Bujoru
+	91157	Bujoru
+	90431	Buzescu
+	91179	Buzescu
+	91573	Călinești
+	93837	Călinești
+	91560	Călmățuiu
+	93843	Călmățuiu
+	91561	Călmățuiu De Sus
+	93844	Călmățuiu de Sus
+	90564	Calomfirești
+	90632	Cernetu
+	90643	Cervenia
+	91300	Cervenia
+	91351	Ciolănești
+	202256	Ciolăneștii din Deal
+	90738	Ciuani
+	90754	Ciuperceni
+	91373	Ciuperceni
+	91415	Conțești
+	93596	Conțești
+	91450	Cosmești
+	93653	Cosmești
+	91513	Crângeni
+	93747	Crângeni
+	91514	Crângu
+	93748	Crângu
+	91491	Crevenicu
+	93712	Crevenicu
+	93759	Cucueți
+	93921	Deparați
+	91624	Didești
+	93935	Didești
+	93950	Dobreni
+	91642	Dobrotești
+	93965	Dobrotești
+	91669	Dracea
+	94009	Dracea
+	94034	Drăcșani
+	91682	Drăcșenei
+	94035	Drăcșenei
+	91702	Drăgănești de Vede
+	94060	Drăgănești de Vede
+	91703	Drăgănești-Vlașca
+	94062	Drăgănești-Vlașca
+	94040	Drăghinești
+	94072	Dudu
+	94237	Fântânele
+	175169	Fântânele
+	91793	Frăsinet
+	94218	Frăsinet
+	91783	Frumoasa
+	94207	Frumoasa
+	91803	Furculești
+	94233	Furculești
+	91984	Gălățeni
+	94507	Gălățeni
+	94512	Gărăgău
+	91911	Gratia
+	94401	Gratia
+	94473	Guruieni
+	92093	Islaz
+	94691	Islaz
+	92106	Izvoarele
+	94711	Izvoarele
+	94888	Lăceni
+	92172	Lisa
+	94808	Lisa
+	92180	Lița
+	94826	Lița
+	92200	Lunca
+	94860	Lunca
+	92390	Măgura
+	95239	Măgura
+	92396	Măldăeni
+	95251	Măldăeni
+	92372	Mârzănești
+	95221	Mârzănești
+	92248	Mavrodin
+	94937	Mavrodin
+	92257	Mereni
+	94953	Merenii de Jos
+	94954	Merenii de Sus
+	94960	Merișani
+	95065	Moldoveni
+	95096	Moșteni
+	175167	Moșteni
+	95173	Municipiul Roșiorii de Vede
+	92426	Nanov
+	95302	Nanov
+	92466	Năsturelu
+	95375	Năsturelu
+	95378	Năvodari
+	92427	Necșești
+	95304	Necșești
+	92437	Nenciulești
+	95327	Nenciulești
+	95429	Olteanca
+	92497	Olteni
+	95432	Olteni
+	92506	Orbeasca
+	95653	Orbeasca de Jos
+	95654	Orbeasca de Sus
+	92547	Peretu
+	95727	Peretu
+	95734	Perii Broșteni
+	92573	Piatra
+	95770	Piatra
+	92581	Pietroșani
+	95789	Pietroșani
+	95808	Pleașov
+	95820	Plopii Slăvițeștí
+	92597	Plopii Slăvițești
+	92601	Plosca
+	95827	Plosca
+	95853	Poeni
+	92618	Poeni
+	95860	Poiana
+	95917	Poporogi
+	95921	Poroschia
+	92660	Poroschia
+	95965	Prundu
+	95983	Purani
+	92698	Purani
+	202258	Puranii de Sus
+	95989	Putineiu
+	92699	Putineiu
+	92830	Rădoiești
+	96198	Rădoiești-Deal
+	202257	Rădoiești-Vale
+	96207	Răsmirești
+	92848	Răsmirești
+	96141	Roșiorii de Vede
+	105995	Săceni
+	93084	Săceni
+	92861	Saelele
+	96227	Saelele
+	96230	Salcia
+	92864	Salcia
+	175168	Sârbeni
+	105983	Sârbeni
+	202259	Sârbenii de Jos
+	96284	Scrioaștea
+	92897	Scrioaștea
+	92899	Scurtu Mare
+	96290	Scurtu Mare
+	96299	Seaca
+	92908	Seaca
+	92918	Segarcea Vale
+	96320	Segarcea Vale
+	96321	Segarcea-Deal
+	96327	Sfințești
+	92922	Sfințești
+	92930	Siliștea
+	96339	Siliștea
+	96344	Siliștea Gumești
+	92934	Siliștea Gumești
+	92959	Slobozia-Mândra
+	96379	Slobozia-Mândra
+	96392	Smârdioasa
+	92966	Smârdioasa
+	96394	Socetu
+	96420	Spătărei
+	96428	Stejaru
+	92989	Stejaru
+	93000	Storobăneasa
+	96446	Storobăneasa
+	96495	Suhaia
+	93029	Suhaia
+	93121	Talpa
+	106052	Talpa-Ogrăzile
+	106053	Talpa-Trivalea
+	96594	Târnava
+	96623	Tătărăștii de Jos
+	93248	Tătărăștii de Jos
+	93249	Tătărăștii de Sus
+	96624	Tătărăștii de Sus
+	106070	Tecuci
+	106079	Teleormanu
+	97107	Țigănești
+	93575	Țigănești
+	93188	Traian
+	106148	Traian
+	106160	Trivalea-Moșteni
+	93195	Trivalea-Moșteni
+	93196	Troianul
+	106161	Troianul
+	106167	Tudor Vladimirescu
+	96565	Turnu Măgurele
+	95190	Turnu Magurele
+	93253	Uda-Clocociov
+	96636	Uda-Clocociov
+	96637	Uda-Paciurea
+	96639	Udupu
+	96716	Valea Cireșului
+	96746	Valea Părului
+	93445	Vârtoape
+	96945	Vârtoapele de Jos
+	96946	Vârtoapele de Sus
+	96781	Vedea
+	93340	Vedea
+	95618	Videle
+	96807	Videle
+	96822	Viișoara
+	93359	Viișoara
+	93371	Vitănești
+	96841	Vitănești
+	97007	Zâmbreasca
+	93482	Zâmbreasca
+	95623	Zimnicea
+	96995	Zimnicea
+	96996	Zimnicele
+TM	Timiș
+	90024	Bacova
+	90044	Balinț
+	90926	Balinț
+	90055	Banloc
+	90934	Banloc
+	90056	Bara
+	90935	Bara
+	90452	Bârna
+	91189	Bârna
+	90074	Beba Veche
+	90943	Beba Veche
+	90077	Becicherecu Mic
+	90945	Becicherecu Mic
+	90089	Belinț
+	90953	Belinț
+	90101	Beregsău Mare
+	90120	Bethausen
+	90978	Bethausen
+	90137	Biled
+	90990	Biled
+	90141	Birda
+	90993	Birda
+	90186	Bogda
+	91021	Bogda
+	90212	Boldur
+	91040	Boldur
+	90297	Brestovăț
+	91095	Brestovăț
+	90361	Bucovăț
+	91135	Bucovăț
+	90402	Bulgăruș
+	90432	Buziaș
+	95478	Buziaș
+	90574	Carani
+	91590	Cărpiniș
+	93870	Cărpiniș
+	90613	Cenad
+	91280	Cenad
+	90615	Cenei
+	91282	Cenei
+	90652	Checea
+	175170	Checea
+	90659	Chevereșu Mare
+	91310	Chevereșu Mare
+	90690	Chișoda
+	90693	Ciacova
+	95493	Ciacova
+	90800	Colonia Fabricii
+	90814	Comloșu Mare
+	91409	Comloșu Mare
+	91478	Coșteiu
+	93693	Coșteiu
+	91494	Criciova
+	93716	Criciova
+	91528	Curtea
+	93773	Curtea
+	91604	Darova
+	93895	Darova
+	93896	Darova Nouă
+	91614	Denta
+	93920	Denta
+	93927	Deta
+	95508	Deta
+	94071	Dudeștii Noi
+	175171	Dudeștii Noi
+	91708	Dudeștii Vechi
+	94070	Dudeștii Vechi
+	91710	Dumbrava
+	94075	Dumbrava
+	91717	Dumbrăvița
+	94090	Dumbrăvița
+	94251	Făget
+	95521	Făget
+	91811	Fârdea
+	94244	Fârdea
+	94163	Fibiș
+	175172	Fibiș
+	91775	Foeni
+	94194	Foeni
+	94513	Gătaia
+	95527	Gătaia
+	91834	Gavojdia
+	94284	Gavojdia
+	94287	Gelu
+	91854	Ghilad
+	94320	Ghilad
+	91863	Ghiroda
+	94337	Ghiroda
+	91864	Ghizela
+	94339	Ghizela
+	91865	Giarmata
+	94340	Giarmata
+	94341	Giarmata-Vii
+	91866	Giera
+	94342	Giera
+	91871	Giroc
+	94347	Giroc
+	91875	Giulvăz
+	94351	Giulvăz
+	91908	Gottlob
+	94395	Gottlob
+	94398	Grabăț
+	94543	Hodoni
+	94639	Iecea Mare
+	175173	Iecea Mare
+	94640	Iecea Mică
+	94652	Igriș
+	94701	Izvin
+	92114	Jamu Mare
+	94722	Jamu Mare
+	92116	Jebel
+	94724	Jebel
+	94738	Jimbolia
+	95536	Jimbolia
+	92150	Lenauheim
+	94777	Lenauheim
+	92163	Liebling
+	94794	Liebling
+	92178	Livezile
+	94824	Livezile
+	92185	Lovrin
+	94834	Lovrin
+	94846	Lugoj
+	95151	Lugoj
+	92404	Mănăștiur
+	95263	Mănăștiur
+	92242	Margina
+	94929	Margina
+	92249	Mașloc
+	94941	Mașloc
+	92331	Moravița
+	95070	Moravița
+	92348	Moșnița Nouă
+	95090	Moșnița Nouă
+	95095	Moșnița Veche
+	92460	Nădrag
+	95368	Nădrag
+	95331	Nerău
+	92450	Nițchidorf
+	95352	Nițchidorf
+	92488	Ohaba Lungă
+	95418	Ohaba Lungă
+	95596	Oraș Sânnicolau Mare
+	92514	Orțișoara
+	95670	Orțișoara
+	92521	Otelec
+	95681	Otelec
+	96008	Pădureni
+	175175	Pădureni
+	175174	Parța
+	95716	Parța
+	92545	Peciu Nou
+	95724	Peciu Nou
+	92548	Periam
+	95728	Periam
+	95743	Pesac
+	175179	Pesac
+	92579	Pietroasa
+	95783	Pietroasa
+	92589	Pișchia
+	95804	Pișchia
+	96184	Răchita
+	96043	Racovița
+	92734	Racovița
+	95577	Recaș
+	96067	Recaș
+	96084	Remetea Mare
+	92766	Remetea Mare
+	93086	Săcălaz
+	106000	Săcălaz
+	96221	Sacoșu Mare
+	96220	Sacoșu Turcesc
+	92856	Sacoșu Turcesc
+	93495	Șag
+	97027	Șag
+	96522	Sânandrei
+	93048	Sânandrei
+	93498	Șandra
+	97030	Șandra
+	96535	Sânmihaiu Român
+	93058	Sânmihaiu Român
+	96540	Sânnicolau Mare
+	96545	Sânpetru Mare
+	93064	Sânpetru Mare
+	175176	Saravale
+	96245	Saravale
+	96252	Satchinez
+	92879	Satchinez
+	96285	Sculia
+	96305	Secaș
+	92911	Secaș
+	93557	Știuca
+	97089	Știuca
+	202260	Sudriaș
+	106085	Teremia Mare
+	93142	Teremia Mare
+	95187	Timișoara
+	106102	Timișoara
+	106120	Tomești
+	93169	Tomești
+	106124	Tomnatic
+	175177	Tomnatic
+	106137	Topolovățu Mare
+	93179	Topolovățu Mare
+	93182	Tormac
+	106140	Tormac
+	106151	Traian Vuia
+	93190	Traian Vuia
+	93256	Uivar
+	96642	Uivar
+	96684	Urseni
+	96692	Utvin
+	96958	Vălcani
+	175178	Vălcani
+	96773	Variaș
+	93334	Variaș
+	93351	Victor Vlad Delamarina
+	96802	Victor Vlad Delamarina
+	96883	Voiteg
+	93401	Voiteg
+TL	Tulcea
+	89897	Agighiol
+	90018	Babadag
+	95453	Babadag
+	90027	Baia
+	90917	Baia
+	90081	Beidaud
+	90948	Beidaud
+	90124	Beștepe
+	90981	Beștepe
+	90557	C.A. Rosetti
+	91250	C.A. Rosetti
+	90579	Carcaliu
+	91261	Carcaliu
+	90583	Casimcea
+	91263	Casimcea
+	90588	Cataloi
+	90600	Ceamurlia de Jos
+	91272	Ceamurlia de Jos
+	90601	Ceamurlia de Sus
+	90604	Ceatalchioi
+	91274	Ceatalchioi
+	90628	Cerna
+	91291	Cerna
+	90666	Chilia Veche
+	91314	Chilia Veche
+	90743	Ciucurova
+	91365	Ciucurova
+	91504	Comuna Crișan
+	93733	Crișan
+	91732	Dăeni
+	94116	Dăeni
+	91664	Dorobanțu
+	94000	Dorobanțu
+	94142	Enisala
+	91782	Frecăței
+	94204	Frecăței
+	94283	Garvăn
+	91915	Greci
+	94409	Greci
+	91918	Grindu
+	94413	Grindu
+	91991	Hamcearca
+	94521	Hamcearca
+	92018	Horia
+	94562	Horia
+	94611	I. C. Brătianu
+	92048	I.C.Brătianu
+	94629	Iazurile
+	94688	Isaccea
+	95535	Isaccea
+	92107	Izvoarele
+	94708	Izvoarele
+	92122	Jijila
+	94735	Jijila
+	92135	Jurilovca
+	94755	Jurilovca
+	94857	Lunca
+	92208	Luncavița
+	94876	Luncavița
+	95229	Măcin
+	95545	Măcin
+	92229	Mahmudia
+	94906	Mahmudia
+	94911	Malcoci
+	92232	Maliuc
+	94912	Maliuc
+	92271	Mihai Bravu
+	94975	Mihai Bravu
+	92275	Mihail Kogălniceanu
+	94982	Mihail Kogălniceanu
+	95007	Mineri
+	92362	Murighiol
+	95208	Murighiol
+	92424	Nalbant
+	95300	Nalbant
+	95335	Nicolae Bălcescu
+	92446	Niculițel
+	95343	Niculițel
+	92457	Nufăru
+	95363	Nufăru
+	92519	Ostrov
+	95677	Ostrov
+	92537	Pardina
+	95711	Pardina
+	92542	Peceneaga
+	95720	Peceneaga
+	96037	Rachelu
+	106010	Sălcioara
+	92875	Sarichioi
+	96246	Sarichioi
+	92924	Sfântu Gheorghe
+	96328	Sfântu Gheorghe
+	92949	Slava Cercheză
+	96364	Slava Cercheză
+	96365	Slava Rusă
+	92965	Smârdan
+	96391	Smârdan
+	92976	Somova
+	96409	Somova
+	92988	Stejaru
+	96426	Stejaru
+	95594	Sulina
+	96499	Sulina
+	93178	Topolog
+	106135	Topolog
+	106147	Traian
+	95188	Tulcea
+	106173	Tulcea
+	93211	Turcoaia
+	96556	Turcoaia
+	96557	Turda
+	93451	Văcăreni
+	96951	Văcăreni
+	93319	Valea Nucarilor
+	96744	Valea Nucarilor
+	96759	Valea Teilor
+	175180	Valea Teilor
+	96986	Zebil
+VL	Vâlcea
+	89944	Alunu
+	90861	Alunu
+	89951	Amărăști
+	90865	Amărăști
+	202268	Armășești
+	90470	Băbeni
+	95480	Băbeni
+	90471	Băbeni-Oltețu
+	90490	Băile Govora
+	90492	Băile Olănești
+	90505	Bălcești
+	95487	Bălcești
+	90540	Bărbătești
+	91239	Bărbătești
+	90070	Batârăști
+	90095	Berbești
+	95461	Berbești
+	90110	Berislăvești
+	90969	Berislăvești
+	90150	Bistrița
+	90181	Bodești
+	90206	Boișoara
+	91035	Boișoara
+	90303	Brezoi
+	95471	Brezoi
+	90380	Budești
+	91147	Budești
+	90399	Bujoreni
+	91155	Bujoreni
+	202277	Buleta
+	90408	Bunești
+	91163	Bunești
+	91539	Câineni
+	93790	Câinenii Mici
+	93835	Călimănești
+	95505	Călimănești
+	93836	Călina
+	90636	Cernișoara
+	91294	Cernișoara
+	90653	Cheia
+	91791	Comuna Frâncești-Mânăstireni
+	92381	Comuna Mădulari-Beica
+	202279	Contea
+	93604	Copăcelu
+	91419	Copăceni
+	93606	Copăceni
+	93697	Coșani
+	91456	Costești
+	93658	Costești
+	91492	Crețeni
+	93713	Crețeni
+	91733	Dăești
+	94117	Dăești
+	202270	Dăești
+	91742	Dănicei
+	93901	Dealu Aluniș
+	93902	Dealu Dănicei
+	202271	Dealu Lăunele
+	91623	Diculești
+	93934	Diculești
+	93971	Dobrușa
+	94064	Drăgășani
+	95139	Drăgășani
+	91690	Drăgoești
+	94041	Drăgoești
+	91813	Fârtățești
+	94267	Fărtățești
+	91826	Făurești
+	94271	Făurești
+	202273	Frâncești
+	91830	Galicea
+	94277	Galicea
+	91862	Ghioroiu
+	94334	Ghioroiu
+	91885	Glăvile
+	94365	Glăvile
+	91897	Golești
+	94381	Goranu
+	91940	Grădiștea
+	94439	Grădiștea
+	94403	Greblești
+	94460	Gura Suhașului
+	91960	Gușoeni
+	94474	Gușoeni
+	94558	Horezu
+	95529	Horezu
+	94651	Igoiu
+	92085	Ionești
+	94678	Ionești
+	94729	Jiblea Veche
+	92219	Lăcusteni
+	94891	Lăcusteni
+	92220	Lădești
+	94892	Lădești
+	92136	Laloșu
+	94757	Laloșu
+	92222	Lăpușata
+	94817	Livadia
+	92174	Livezi
+	94819	Livezi
+	92212	Lungești
+	94881	Lungești
+	92380	Măciuca
+	95231	Mădulari
+	202276	Mădulari
+	92231	Malaia
+	94910	Malaia
+	92397	Măldărești
+	95252	Măldărești
+	95260	Mănăilești
+	92246	Mateești
+	94935	Mateești
+	92280	Mihăești
+	94987	Mihăești
+	92288	Milcoiu
+	95001	Milcoiu
+	202272	Milești
+	92309	Mitrofani
+	95033	Mitrofani
+	95051	Mogești
+	92354	Muereasca
+	95098	Muereasca
+	92439	Nicolae Bălcescu
+	95558	Ocnele Mari
+	95435	Olănești
+	92492	Olanu
+	95422	Olanu
+	202267	Olteni
+	95482	Oraș Băile Govora
+	95484	Oraș Băile Olănești
+	92510	Orlești
+	95661	Orlești
+	92522	Oteșani
+	95683	Oteșani
+	95682	Otetelișu
+	95685	Oveselu
+	92730	Păușești
+	96034	Păușești
+	92731	Păușești-Măglași
+	96035	Păușești-Măglași
+	92554	Perișani
+	95736	Perișani
+	92560	Pesceana
+	95744	Pesceana
+	92577	Pietrari
+	95777	Pietrari
+	95778	Pietrarii de Sus
+	92656	Popești
+	95910	Popești
+	202274	Popești
+	95939	Prajila
+	92684	Prundeni
+	95964	Prundeni
+	92736	Racovița
+	96042	Racovița
+	96166	Râmești
+	96171	Râmnicu Vâlcea
+	95175	Râmnicu Vâlcea
+	92778	Roești
+	96100	Roești
+	96114	Români
+	92801	Roșiile
+	96131	Roșiile
+	202278	Rotărăști
+	96152	Runcu
+	92812	Runcu
+	93099	Sălătrucel
+	106022	Sălătrucel
+	202275	Sărulești
+	96286	Scundu
+	92898	Scundu
+	92938	Sinești
+	96351	Sinești
+	97059	Șirineasa
+	93530	Șirineasa
+	92960	Slătioara
+	93018	Stănești
+	96479	Stănești
+	97085	Ștefănești
+	93555	Ștefănești
+	92993	Stoenești
+	202266	Stoenești
+	96434	Stoenești
+	96439	Stoilești
+	92996	Stoilești
+	96441	Stolniceni
+	96454	Stroești
+	93004	Stroești
+	93564	Șușani
+	97096	Șușani
+	96514	Sutești
+	93042	Sutești
+	93146	Tetoiu
+	106089	Tetoiu
+	106109	Titești
+	175183	Titești
+	106125	Tomșani
+	93172	Tomșani
+	96554	Turcești
+	202269	Ulmetu
+	96690	Urși
+	96705	Vaideeni
+	93296	Vaideeni
+	93314	Valea Mare
+	96736	Valea Mare
+	96866	Vlădești
+	93389	Vlădești
+	93394	Voicești
+	96874	Voicești
+	96877	Voineasa
+	93397	Voineasa
+	93490	Zătreni
+	97018	Zătreni
+	97000	Zlătărei
+VS	Vaslui
+	89913	Albești
+	90841	Albești
+	89928	Alexandru Vlăhuță
+	90850	Alexandru Vlăhuță
+	90000	Arsura
+	90898	Arsura
+	202262	Averești
+	90474	Băcani
+	91203	Băcani
+	90475	Băcești
+	91204	Băcești
+	90479	Bădeana
+	90489	Băile Drânceni
+	202263	Bălești
+	90514	Bălteni
+	91219	Bălteni
+	90053	Banca
+	90933	Banca
+	90450	Bârlad
+	95120	Bârlad
+	90461	Bârzești
+	90103	Berezeni
+	90964	Berezeni
+	90163	Blăgești
+	91007	Blăgești
+	90188	Bogdana
+	91023	Bogdana
+	90194	Bogdănești
+	91027	Bogdănești
+	90195	Bogdănița
+	91029	Bogdănița
+	90256	Boțești
+	91070	Boțești
+	90306	Brodoc
+	90372	Buda
+	90410	Bunești
+	91166	Bunești Averești
+	93810	Cârja
+	90676	Chircești
+	90691	Chițoc
+	90706	Ciocani
+	91340	Ciocani
+	90786	Codăești
+	91392	Codăești
+	93638	Corni-Albești
+	91447	Coroiești
+	93648	Coroiești
+	91454	Costești
+	93660	Costești
+	91470	Cozmești
+	93687	Cozmești
+	91493	Crețești
+	93715	Crețești
+	91738	Dănești
+	94126	Dănești
+	91610	Deleni
+	93914	Deleni
+	91612	Delești
+	93917	Delești
+	91626	Dimitrie Cantemir
+	91650	Dodești
+	93977	Dodești
+	91672	Dragomirești
+	94017	Dragomirești
+	91681	Drânceni
+	94033	Drânceni
+	94067	Duda
+	91705	Duda Epureni
+	91721	Dumești
+	94095	Dumești
+	94141	Emil Racoviță
+	91748	Epureni
+	94143	Epureni
+	202264	Epureni
+	91820	Fălciu
+	94257	Fălciu
+	94247	Fâstâci
+	94159	Ferești
+	175182	Ferești
+	91790	Fruntișeni
+	94215	Fruntișeni
+	91978	Găgești
+	94498	Găgești
+	202261	Gara Banca
+	91968	Gârceni
+	94486	Gârceni
+	91846	Gherghești
+	94306	Gherghești
+	94310	Ghermănești
+	91920	Grivița
+	94416	Grivița
+	94447	Gugești
+	94601	Hălărești
+	92004	Hoceni
+	94540	Hoceni
+	94580	Hurdugi
+	94587	Huși
+	95149	Huși
+	92052	Iana
+	94618	Iana
+	92057	Ibănești
+	94633	Ibănești
+	92100	Ivănești
+	94698	Ivănești
+	92099	Ivești
+	94697	Ivești
+	92140	Laza
+	94764	Laza
+	92169	Lipovăț
+	94806	Lipovăț
+	92201	Lunca Banului
+	94861	Lunca Banului
+	92400	Mălușteni
+	95255	Mălușteni
+	92267	Miclești
+	94969	Miclești
+	95040	Moara Domnească
+	95041	Moara Grecilor
+	92358	Muntenii de Jos
+	95202	Muntenii de Jos
+	92359	Muntenii de Sus
+	95203	Muntenii de Sus
+	95206	Murgeni
+	95643	Murgeni
+	95316	Negrești
+	95548	Negrești
+	92496	Oltenești
+	95430	Oltenești
+	92524	Oșești
+	95688	Oșești
+	92716	Pădureni
+	96007	Pădureni
+	92550	Perieni
+	95731	Perieni
+	92609	Pochidia
+	95838	Pochidia
+	92619	Pogana
+	95854	Pogana
+	95858	Pogănești
+	92620	Pogonești
+	95857	Pogonești
+	92639	Poienești
+	95889	Poienești
+	95907	Popeni
+	95947	Pribești
+	92694	Puiești
+	95979	Puiești
+	92696	Pungești
+	95981	Pungești
+	92702	Pușcași
+	95991	Pușcași
+	96057	Rafaila
+	175181	Rafaila
+	96173	Rânzești
+	96180	Râșești
+	92751	Rebricea
+	96065	Rebricea
+	96077	Rediu
+	92800	Roșiești
+	96130	Roșiești
+	96258	Satu Nou
+	96263	Sauca
+	96405	Solești
+	92973	Solești
+	93019	Stănilești
+	96480	Stănilești
+	97081	Ștefan cel Mare
+	93552	Ștefan cel Mare
+	93560	Șuletea
+	97092	Șuletea
+	96600	Tăcuta
+	93236	Tăcuta
+	93123	Tanacu
+	106057	Tanacu
+	96621	Tătărăni
+	93246	Tătărăni
+	93163	Todirești
+	106117	Todirești
+	106152	Trestiana
+	96572	Tutova
+	93219	Tutova
+	96725	Valea Grecului
+	202265	Văleni
+	96962	Văleni
+	93449	Văleni
+	95195	Vaslui
+	96776	Vaslui
+	96796	Vetrișoaia
+	93348	Vetrișoaia
+	93361	Viișoara
+	96819	Viișoara
+	96830	Vinderei
+	93364	Vinderei
+	93400	Voinești
+	96880	Voinești
+	96910	Vulturești
+	93420	Vulturești
+	93425	Vutcani
+	96917	Vutcani
+	97013	Zăpodeni
+	93487	Zăpodeni
+	93479	Zorleni
+	97004	Zorleni
+VN	Vrancea
+	89881	Adjud
+	95101	Adjud
+	89883	Adjudu Vechi
+	89956	Andreiașu de Jos
+	90868	Andreiașu de Jos
+	89960	Anghelești
+	90511	Bălești
+	91215	Bălești
+	90456	Bârsești
+	91193	Bârsești
+	90138	Biliești
+	175185	Biliești
+	90197	Boghești
+	91030	Boghești
+	90200	Bogza
+	90215	Bolotești
+	91042	Bolotești
+	90223	Bordeasca Veche
+	90226	Bordești
+	91048	Bordești
+	90309	Broșteni
+	91104	Broșteni
+	90385	Budești
+	90415	Burca
+	91543	Câmpineanca
+	93799	Câmpineanca
+	91545	Câmpuri
+	93804	Câmpuri
+	93805	Câmpurile de Jos
+	91552	Cârligele
+	93814	Cârligele
+	90603	Ceardac
+	90673	Chiojdeni
+	91319	Chiojdeni
+	90722	Ciorani
+	90729	Ciorăști
+	91357	Ciorăști
+	90761	Ciușlea
+	91427	Corbița
+	93616	Corbița
+	93632	Cornetu
+	91464	Cotești
+	93674	Cotești
+	93992	Domnești-Târg
+	94022	Dragosloveni
+	93584	Dumbrăveni
+	94086	Dumbrăveni
+	91723	Dumitrești
+	94099	Dumitrești
+	91768	Fitionești
+	94180	Fitionești
+	94193	Focșani
+	95141	Focșani
+	94499	Găgești
+	91833	Garoafa
+	94282	Garoafa
+	91896	Golești
+	94377	Golești
+	94379	Gologanu
+	175186	Gologanu
+	91945	Gugești
+	94446	Gugești
+	91946	Gura Caliței
+	94451	Gura Caliței
+	92011	Homocea
+	94552	Homocea
+	94646	Igești
+	94687	Irești
+	92115	Jariștea
+	94723	Jariștea
+	92127	Jitia
+	94742	Jitia
+	94747	Jorăști
+	94783	Lespezi
+	202281	Livezile
+	92394	Măicănești
+	95248	Măicănești
+	95286	Mărășești
+	95289	Mătăcina
+	92254	Mera
+	94949	Mera
+	94996	Mihălceni
+	92290	Milcovul
+	95002	Milcovul
+	95015	Mirceștii Noi
+	92344	Movilița
+	95085	Movilița
+	92463	Nănești
+	95372	Nănești
+	92465	Năruja
+	95374	Năruja
+	95321	Negrilești
+	175184	Negrilești
+	92438	Nereju
+	95329	Nereju
+	95330	Nereju Mic
+	92449	Nistorești
+	95350	Nistorești
+	95388	Obrejița
+	175187	Obrejița
+	95407	Odobești
+	95559	Odobești
+	95427	Oleșești
+	95547	Oraș Mărășești
+	92532	Paltin
+	95702	Paltin
+	95564	Panciu
+	95704	Panciu
+	92726	Păulești
+	96031	Păulești
+	92729	Păunești
+	96033	Păunești
+	92603	Ploscuțeni
+	95829	Ploscuțeni
+	92626	Poiana Cristei
+	95871	Poiana Cristei
+	92655	Popești
+	95914	Popești
+	92692	Pufești
+	95976	Pufești
+	92839	Răcoasa
+	96189	Răcoasa
+	96169	Râmniceni
+	96208	Răstoaca
+	175188	Răstoaca
+	92762	Reghiu
+	96080	Reghiu
+	96145	Rucăreni
+	92807	Ruginești
+	96147	Ruginești
+	202280	Șerbănești
+	92928	Sihlea
+	96337	Sihlea
+	97127	Șindrilari
+	92955	Slobozia Bradului
+	96374	Slobozia Bradului
+	96378	Slobozia-Câmpineanca
+	92958	Slobozia-Ciorăști
+	96377	Slobozia-Ciorăști
+	92979	Soveja
+	92985	Spulber
+	96419	Spulber
+	93009	Străoane
+	96463	Străoane
+	93035	Suraia
+	96504	Suraia
+	93222	Tâmboești
+	96576	Tâmboești
+	93238	Tănăsoaia
+	96609	Tănăsoaia
+	93235	Tătăranu
+	96619	Tătăranu
+	93573	Țifești
+	97105	Țifești
+	93205	Tulnici
+	106175	Tulnici
+	96665	Unirea
+	93281	Urechești
+	96675	Urechești
+	96701	Vadu Roșca
+	93325	Valea Sării
+	96758	Valea Sării
+	93435	Vânători
+	96929	Vânători
+	93444	Vârteșcoiu
+	96944	Vârteșcoiu
+	93356	Vidra
+	96810	Vidra
+	96827	Viișoara
+	93366	Vintileasca
+	96835	Vintileasca
+	93372	Vizantea-Livezi
+	96843	Vizantea-Mânăstirească
+	96873	Voetin
+	93411	Vrâncioaia
+	96898	Vrâncioaia
+	96905	Vulcăneasa
+	93422	Vulturu
+	96914	Vulturu

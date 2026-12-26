@@ -1,0 +1,12 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Alarm Forest
+AC	Ascension
+02	Blue Hill
+03	Half Tree Hollow
+04	Jamestown
+05	Levelwood
+06	Longwood
+HL	Saint Helena
+08	Saint Paul's
+07	Sandy Bay
+TA	Tristan da Cunha

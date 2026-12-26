@@ -1,0 +1,400 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+CHA	Changhua
+	164066	Beidou Township
+	109003	Changhua
+	164081	Chutang Township
+	164071	Dacheng Township
+	164072	Dacun Township
+	164063	Erhlin Township
+	164064	Erhshui Township
+	164085	Fangyuan Township
+	164083	Fenyuan Township
+	164079	Fuxing Township
+	164067	Hemei Township
+	164074	Hsichou Township
+	164080	Hsiushui Township
+	164084	Huatan Township
+	164086	Lukang Township
+	164070	Pitou Township
+	164068	Pusin Township
+	164069	Puyan Township
+	164065	Shenkang Township
+	164078	Shetou Township
+	164077	Tianwei Township
+	164076	Tianzhong Township
+	164082	Xianxi Township
+	164075	Xihu Township
+	164073	Yongchin Township
+	109038	Yuanlin
+CYI	Chiayi
+	109004	Chiayi
+	163998	East District
+	109026	Pizitou
+	163999	West District
+CYQ	Chiayi County
+	164013	Alishan Township
+	160127	Budai
+	160128	Dalin
+	164002	Dapu Township
+	164006	Dongshi Township
+	164010	Fanlu Township
+	164001	Lioujiao Township
+	164014	Lucao Township
+	164007	Meishan Township
+	160129	Minxiong
+	164005	Puzi City
+	164008	Shueishang Township
+	164003	Taibao City
+	164009	Xikou Township
+	164004	Xingang Township
+	164012	Yizhu Township
+	164000	Zhongpu Township
+	164011	Zhuqi Township
+HSZ	Hsinchu
+	164116	East District
+	109010	Hsinchu
+	164115	North District
+	164117	Xiangshan District
+HSQ	Hsinchu County
+	164120	Baoshan Township
+	164119	Beipu Township
+	164122	Emei Township
+	164128	Guanxi Township
+	164125	Hengshan Township
+	160131	Hukou
+	164121	Jianshi Township
+	164127	Qionglin Township
+	164118	Wufeng Township
+	164124	Xinfeng Township
+	164123	Xinpu Township
+	160130	Zhubei
+	164126	Zhudong Township
+HUA	Hualien
+	164247	Fengbin Township
+	164248	Fenglin Township
+	164241	Fuli Township
+	164237	Guangfu Township
+	109012	Hualien
+	164239	Ji'an Township
+	164244	Ruisui Township
+	164240	Shoufeng Township
+	164246	Wanrong Township
+	164242	Xincheng Township
+	164245	Xiulin Township
+	164243	Yuli Township
+	164238	Zhuoxi Township
+KHH	Kaohsiung
+	164326	Alian District
+	164298	Cianjhen District
+	164297	Cianjin District
+	164314	Ciaotou District
+	164323	Cieding District
+	164308	Cijin District
+	164307	Cishan District
+	164299	Daliao District
+	164301	Dashe District
+	164300	Dashu District
+	164328	Fongshan District
+	164303	Gangshan District
+	164330	Gushan District
+	164316	Hunei District
+	164319	Jiasian District
+	109016	Kaohsiung
+	164321	Lingya District
+	164310	Linyuan District
+	164296	Liouguei District
+	164324	Luzhu District
+	164322	Maolin District
+	164320	Meinong District
+	164305	Mituo District
+	164325	Namasia District
+	164313	Nanzih District
+	164295	Neimen District
+	164327	Niaosong District
+	164294	Renwu District
+	164293	Sanmin District
+	164309	Shanlin District
+	164302	Siaogang District
+	164306	Sinsing District
+	164311	Taoyuan District
+	164318	Tianliao District
+	164317	Yanchao District
+	164329	Yancheng District
+	164315	Yongan District
+	164312	Zihguan District
+	164304	Zuoying District
+KEE	Keelung
+	164020	Anle District
+	164021	Nuannuan District
+	164015	Qidu District
+	164018	Ren-ai District
+	164019	Xinyi District
+	164016	Zhongshan District
+	164017	Zhongzheng District
+KIN	Kinmen
+	109014	Jincheng
+	164273	Jinhu Township
+	164271	Jinning Township
+	164272	Jinsha Township
+	164269	Lieyu Township
+	164270	Wuqiu Township
+LIE	Lienchiang
+	164266	Beigan Township
+	164267	Dongyin Township
+	164268	Juguang Township
+	109022	Nangan
+MIA	Miaoli
+	164254	Dahu Township
+	164251	Gongguan Township
+	164255	Houlong Township
+	109021	Miaoli
+	164253	Nanzhuang Township
+	164249	Sanwan Township
+	164250	Sanyi Township
+	164257	Shitan Township
+	164256	Tai-an Township
+	164263	Tongluo Township
+	164261	Tongxiao Township
+	164264	Toufen City
+	164265	Touwu Township
+	164260	Xihu Township
+	164259	Yuanli Township
+	164262	Zaoqiao Township
+	164258	Zhunan Township
+	164252	Zhuolan Township
+NAN	Nantou
+	163995	Caotun Township
+	163992	Guosing Township
+	163988	Jhongliao Township
+	163994	Jhushan Township
+	163996	Jiji Township
+	109019	Lugu
+	163991	Mingjian Township
+	109023	Nantou
+	109027	Puli
+	163989	Ren-ai Township
+	163993	Shueili Township
+	163990	Sinyi Township
+	163997	Yuchih Township
+	109041	Zhongxing New Village
+NWT	New Taipei
+	164092	Bali District
+	109002	Banqiao
+	164111	Gongliao District
+	164112	Jinshan District
+	109015	Jiufen
+	164098	Linkou District
+	164110	Luzhou District
+	164094	Pinglin District
+	164095	Pingxi District
+	164106	Ruifang District
+	164089	Sanchong District
+	164087	Sanxia District
+	164088	Sanzhi District
+	164104	Shenkeng District
+	164107	Shiding District
+	164108	Shimen District
+	164113	Shuangxi District
+	164099	Shulin District
+	164102	Taishan District
+	164103	Tamsui District
+	164093	Tucheng District
+	164109	Wanli District
+	164091	Wugu District
+	164105	Wulai District
+	164096	Xindian District
+	164097	Xinzhuang District
+	164101	Xizhi District
+	164114	Yingge District
+	164100	Yonghe District
+	164090	Zhonghe District
+PEN	Penghu
+	164143	Baisha Township
+	164140	Cimei Township
+	164142	Huxi Township
+	109020	Magong
+	164141	Wangan Township
+	164144	Xiyu Township
+PIF	Pingtung
+	164058	Changjhih Township
+	164048	Chaojhou Township
+	164056	Checheng Township
+	164042	Chunrih Township
+	109007	Donggang
+	164043	Fangliao Township
+	164044	Fangshan Township
+	164060	Gaoshu Township
+	109009	Hengchun
+	164053	Jhutian Township
+	164035	Jiadong Township
+	164034	Jiuru Township
+	164039	Kanding Township
+	164036	Laiyi Township
+	164057	Ligang Township
+	164045	Linbian Township
+	164062	Linluo Township
+	164051	Liouciou Township
+	164052	Majia Township
+	164047	Manjhou Township
+	164049	Mudan Township
+	164038	Nanjhou Township
+	164037	Neipu Township
+	109025	Pingtung
+	164033	Sandimen Township
+	164040	Shinyuan Township
+	164050	Shizi Township
+	164041	Sinpi Township
+	164046	Taiwu Township
+	164054	Wandan Township
+	164055	Wanluan Township
+	164059	Wutai Township
+	164061	Yenpu Township
+TXG	Taichung
+	164147	Beitun District
+	164145	Central District
+	164153	Da'an District
+	164155	Dadu District
+	164154	Dajia District
+	164156	Dali District
+	164157	Daya District
+	164160	Dongshi District
+	164161	East District
+	164171	Fengyuan District
+	164151	Heping District
+	164150	Houli District
+	164173	Longjing District
+	164149	Nantun District
+	164146	North District
+	164164	Qingshui District
+	164163	Shalu District
+	164168	Shengang District
+	164167	Shigang District
+	164148	South District
+	109028	Taichung
+	164158	Taiping District
+	164165	Tanzi District
+	164152	Waipu District
+	164169	West District
+	164172	Wufeng District
+	164162	Wuqi District
+	164166	Wuri District
+	164159	Xinshe District
+	164170	Xitun District
+TNN	Tainan
+	164200	Anding District
+	164199	Annan District
+	164201	Anping District
+	164216	Baihe District
+	164193	Beimen District
+	164186	Cigu District
+	164197	Danei District
+	164211	Dongshan District
+	164210	Eastern District
+	164218	Guanmiao District
+	164202	Guantian District
+	164214	Gueiren District
+	164206	Houbi District
+	164190	Jiali District
+	164203	Jiangjyun District
+	164191	Lioujia District
+	164212	Liouying District
+	164221	Longci District
+	164220	Madou District
+	164194	Nanhua District
+	164213	Nansi District
+	164192	North District
+	164189	Rende District
+	164196	Shanhua District
+	164204	Shanshang District
+	164217	Sigang District
+	164207	Sinhua District
+	164208	Sinshih District
+	164209	Sinying District
+	164195	South District
+	164198	Syuejia District
+	109030	Tainan
+	164188	West Central District
+	164187	Xiaying District
+	164219	Yanshuei District
+	164215	Yongkang District
+	109039	Yujing
+	164205	Zuojhen District
+TPE	Taipei
+	164178	Beitou District
+	164182	Da'an District
+	164181	Datong District
+	164179	Nangang District
+	164177	Neihu District
+	164180	Shilin District
+	164184	Songshan District
+	109031	Taipei
+	164185	Wanhua District
+	164183	Wenshan District
+	164176	Xinyi District
+	164174	Zhongshan District
+	164175	Zhongzheng District
+TTT	Taitung
+	164222	Beinan Township
+	164234	Changbin Township
+	164226	Chenggong Township
+	164228	Chihshang Township
+	164232	Daren Township
+	164223	Dawu Township
+	164227	Donghe Township
+	164235	Guanshan Township
+	164229	Haiduan Township
+	164233	Jinfeng Township
+	164231	Lanyu Township
+	164236	Luye Township
+	164230	Lyudao Township
+	164224	Taimali Township
+	109033	Taitung
+	164225	Yanping Township
+TAO	Taoyuan
+	164130	Bade District
+	109006	Daxi
+	164131	Dayuan District
+	164133	Fuxing District
+	164137	Guanyin District
+	164139	Guishan District
+	164138	Longtan District
+	164136	Luzhu District
+	164132	Pingzhen District
+	109035	Taoyuan
+	164134	Xinwu District
+	164135	Yangmei District
+	164129	Zhongli District
+ILA	Yilan
+	164028	Datong Township
+	164024	Dongshan Township
+	164029	Jiaoxi Township
+	164030	Luodong Township
+	164025	Nan'ao Township
+	164022	Sanxing Township
+	164031	Su'ao Township
+	164032	Toucheng Township
+	164023	Wujie Township
+	109037	Yilan
+	164026	Yuanshan Township
+	164027	Zhuangwei Township
+YUN	Yunlin
+	164290	Baojhong Township
+	164276	Beigang Township
+	164288	Cihtong Township
+	164284	Dongshih Township
+	109008	Douliu
+	164283	Dounan Township
+	164274	Erlun Township
+	164278	Gukeng Township
+	164289	Huwei Township
+	164277	Kouhu Township
+	164285	Linnei Township
+	164282	Lunbei Township
+	164292	Mailiao Township
+	164286	Shueilin Township
+	164279	Sihhu Township
+	164291	Siluo Township
+	164287	Taihsi Township
+	164281	Tapi Township
+	164280	Tuku Township
+	164275	Yuanchang Township

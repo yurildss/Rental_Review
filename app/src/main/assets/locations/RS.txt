@@ -1,0 +1,413 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+00	Belgrade
+	97160	Barič
+	97174	Bečmen
+	165467	Belgrade
+	97181	Boljevci
+	97193	Dobanovci
+	97215	Grabovac
+	97270	Lazarevac
+	97286	Mala Moštanica
+	97319	Obrenovac
+	97326	Ostružnica
+	97327	Ovča
+	97368	Rušanj
+	97390	Sremčica
+	97399	Stepojevac
+	97400	Stubline
+	97404	Surčin
+	97419	Ugrinovci
+	97421	Umka
+	97428	Velika Moštanica
+	97439	Vranić
+	97446	Zemun
+	97451	Zvečka
+14	Bor
+	97182	Bor
+	97197	Donji Milanovac
+	155038	Kladovo
+	97284	Majdanpek
+	97301	Negotin
+11	Braničevo
+	97210	Golubac
+	155042	Kučevo
+	155043	Malo Crniće
+	155044	Petrovac na Mlavi
+	97343	Požarevac
+	97352	Radenka
+	97469	Ševica
+	97417	Turija
+	155039	Veliko Gradište
+	155040	Žabari
+	155041	Žagubica
+02	Central Banat
+	97143	Aleksandrovo
+	97146	Aradac
+	97152	Banatski Despotovac
+	97153	Banatski Dvor
+	97155	Banatsko Karađorđevo
+	97171	Belo Blato
+	97185	Bočar
+	97180	Boka
+	97184	Botoš
+	97459	Čenta
+	97460	Čestereg
+	97204	Ečka
+	97203	Elemir
+	97205	Farkaždin
+	97219	Hetin
+	97232	Jarkovac
+	97234	Jaša Tomić
+	97243	Klek
+	97246	Knićanin
+	97250	Konak
+	97257	Krajišnik
+	97264	Kumane
+	97271	Lazarevo
+	97282	Lukićevo
+	97293	Međa
+	97291	Melenci
+	97294	Mihajlovo
+	97302	Neuzina
+	97307	Nova Crnja
+	155045	Novi Bečej
+	97310	Novi Itebej
+	97317	Novo Miloševo
+	97322	Orlovat
+	97333	Perlez
+	97354	Radojevo
+	97358	Ravni Topolovac
+	97379	Sečanj
+	97391	Srpska Crnja
+	97392	Srpski Itebej
+	97393	Stajićevo
+	97405	Sutjeska
+	97407	Taraš
+	97410	Toba
+	97411	Tomaševac
+	97413	Torak
+	97414	Torda
+	97438	Vojvoda Stepa
+	97474	Žitište
+	97450	Zrenjanin
+23	Jablanica
+	155046	Bojnik
+	155050	Crna Trava
+	97239	Kamenica
+	155048	Lebane
+	97272	Leskovac
+	155049	Medveđa
+	155047	Vlasotince
+09	Kolubara
+	97212	Gornja Bukovica
+	155051	Lajkovac
+	97276	Ljig
+	155052	Mionica
+	97323	Osečina
+	155053	Ub
+	97425	Valjevo
+25	Kosovo
+KM	Kosovo-Metohija
+29	Kosovo-Pomoravlje
+28	Kosovska Mitrovica
+08	Mačva
+	97149	Badovinci
+	97157	Banovo Polje
+	97172	Belotić
+	97177	Bogatić
+	97179	Bogosavac
+	97186	Brdarica
+	97187	Bukor
+	97462	Čokešina
+	97190	Crna Bara
+	97195	Dobrić
+	97196	Donji Dobrić
+	97199	Draginje
+	97200	Drenovac
+	97201	Dublje
+	97209	Glušci
+	97227	Jadranska Lešnica
+	97231	Jarebice
+	97235	Jelenča
+	97237	Jevremovac
+	97238	Joševa
+	97245	Klenje
+	155054	Koceljeva
+	97259	Krivaja
+	97260	Krupanj
+	97273	Lešnica
+	97274	Lipnički Šor
+	97275	Lipolist
+	97277	Ljubovija
+	97289	Mačva
+	97285	Majur
+	97287	Mali Zvornik
+	97292	Metković
+	97318	Novo Selo
+	97334	Petkovica
+	97340	Pocerski Pričinović
+	97362	Ribari
+	97366	Rumska
+	97465	Šabac
+	97371	Salaš Crnobarski
+	97468	Ševarice
+	97380	Sinošević
+	97471	Štitar
+	97406	Tabanović
+	97416	Tršić
+	97423	Uzveće
+	97434	Vladimirci
+	97449	Zminjak
+17	Moravica
+	97457	Čačak
+	97214	Gornji Milanovac
+	155055	Ivanjica
+	155056	Lučani
+	97347	Prislonica
+20	Nišava
+	155057	Aleksinac
+	155059	Doljevac
+	155058	Gadžin Han
+	155060	Merošina
+	97305	Niš
+	155061	Ražanj
+	155062	Svrljig
+01	North Bačka
+	97162	Bačka Topola
+	155063	Mali Iđoš
+	97401	Subotica
+03	North Banat
+	155064	Ada
+	97142	Adorjan
+	97151	Banatska Topola
+	97156	Banatsko Veliko Selo
+	97167	Bašaid
+	97461	Čoka
+	97213	Gornji Breg
+	97408	Iđoš
+	97233	Jazovo
+	97240	Kanjiža
+	97241	Kikinda
+	97296	Mokrin
+	97297	Mol
+	97300	Nakovo
+	97312	Novi Kneževac
+	97313	Novi Kozarci
+	97325	Ostojićevo
+	97328	Padej
+	97367	Rusko Selo
+	97369	Sajan
+	97375	Sanad
+	97378	Senta
+24	Pčinja
+	97176	Biljača
+	155065	Bosilegrad
+	155066	Bujanovac
+	97295	Miratovac
+	155068	Preševo
+	97355	Radovnica
+	97356	Rajince
+	97373	Samoljica
+	97402	Sumulicë
+	155069	Surdulica
+	155070	Trgovište
+	155067	Vladičin Han
+	97440	Vranje
+	97475	Žujince
+26	Peć
+22	Pirot
+	155071	Babušnica
+	155072	Bela Palanka
+	155073	Dimitrovgrad
+	97337	Pirot
+10	Podunavlje
+	97281	Lugavčina
+	97382	Smederevo
+	97383	Smederevska Palanka
+	155074	Velika Plana
+13	Pomoravlje
+	97455	Ćuprija
+	155075	Despotovac
+	97202	Duboka
+	97228	Jagodina
+	97331	Paraćin
+	155076	Rekovac
+	155077	Svilajnac
+27	Prizren
+19	Rasina
+	155078	Aleksandrovac
+	155079	Brus
+	97454	Ćićevac
+	97261	Kruševac
+	97415	Trstenik
+	155080	Varvarin
+18	Raška
+	97258	Kraljevo
+	97314	Novi Pazar
+	97361	Raška
+	97418	Tutin
+	97443	Vrnjačka Banja
+06	South Bačka
+	155081	Bač
+	97161	Bačka Palanka
+	97164	Bački Petrovac
+	97165	Bačko Gradište
+	97166	Bačko Petrovo Selo
+	97173	Bečej
+	155082	Beočin
+	97458	Čelarevo
+	97464	Čurug
+	97192	Despotovo
+	97453	Ðurđevo
+	97207	Gardinovci
+	97208	Gložan
+	97242	Kisač
+	97252	Kovilj
+	97263	Kulpin
+	97279	Lok
+	97283	Maglić
+	97299	Mošorin
+	97315	Novi Sad
+	97320	Obrovac
+	97335	Petrovaradin
+	97360	Ravno Selo
+	97365	Rumenka
+	97466	Šajkaš
+	155083	Srbobran
+	97389	Sremski Karlovci
+	97398	Stepanovićevo
+	155084	Temerin
+	97409	Titel
+	97431	Veternik
+	97432	Vilovo
+	97441	Vrbas
+	97473	Žabalj
+	97448	Zmajevo
+04	South Banat
+	97144	Alibunar
+	97154	Banatski Karlovac
+	97158	Baranda
+	97159	Barice
+	97168	Bela Crkva
+	97189	Crepaja
+	97191	Debeljača
+	97194	Dobrica
+	97217	Gudurica
+	97218	Hajdučica
+	97221	Idvor
+	97222	Ilandža
+	97225	Izbište
+	97229	Janošik
+	97236	Jermenovci
+	97251	Kovačica
+	97253	Kovin
+	97254	Kozjak
+	97267	Kuštilj
+	97280	Lokve
+	97288	Margita
+	97304	Nikolinci
+	97321	Opovo
+	97329	Padina
+	97330	Pančevo
+	97332	Pavliš
+	97338	Plandište
+	97370	Sakule
+	97374	Samoš
+	97376	Sefkerin
+	97377	Seleuš
+	97397	Stari Lec
+	97420	Uljma
+	97422	Uzdin
+	97427	Velika Greda
+	97429	Veliki Gaj
+	97430	Veliko Središte
+	97435	Vladimirovac
+	97436	Vlajkovac
+	97444	Vršac
+07	Srem
+	97169	Belegiš
+	97175	Beška
+	97183	Bosut
+	97188	Buđanovci
+	97463	Čortanovci
+	97211	Golubinci
+	97216	Grabovci
+	97220	Hrtkovci
+	97223	Inđija
+	97224	Irig
+	97230	Jarak
+	97244	Klenak
+	97262	Krčedin
+	97265	Kupinovo
+	97278	Ljukovo
+	97290	Mačvanska Mitrovica
+	97303	Nikinci
+	97308	Nova Pazova
+	97309	Novi Banovci
+	97311	Novi Karlovci
+	97316	Novi Slankamen
+	97336	Pećinci
+	97339	Platičevo
+	97350	Putinci
+	97353	Radenković
+	97359	Ravnje
+	97364	Ruma
+	97372	Salaš Noćajski
+	97467	Šašinci
+	155085	Šid
+	97470	Šimanovci
+	97388	Sremska Mitrovica
+	97395	Stara Pazova
+	97396	Stari Banovci
+	97403	Surduk
+	97433	Višnjićevo
+	97437	Vojka
+	97442	Vrdnik
+12	Šumadija
+	97147	Aranđelovac
+	155086	Batočina
+	155087	Knić
+	97256	Kragujevac
+	97269	Lapovo
+	155088	Rača
+	97385	Sokolovo Brdo
+	155089	Topola
+21	Toplica
+	155090	Blace
+	97452	Ðurići
+	155092	Kuršumlija
+	97349	Prokuplje
+	155091	Žitorađa
+VO	Vojvodina
+05	West Bačka
+	97145	Apatin
+	97163	Bački Breg
+	97178	Bogojevo
+	97198	Doroslovo
+	97206	Gakovo
+	97249	Kolut
+	155093	Kula
+	97266	Kupusina
+	155094	Odžaci
+	97345	Prigrevica
+	97363	Riđica
+	97386	Sombor
+	97387	Sonta
+	97394	Stanišić
+15	Zaječar
+	155095	Boljevac
+	97247	Knjazevac
+	155096	Sokobanja
+	97445	Zaječar
+16	Zlatibor
+	97148	Arilje
+	97150	Bajina Bašta
+	97456	Čajetina
+	155097	Kosjerić
+	155098	Nova Varoš
+	97324	Osječenik
+	155099	Požega
+	97344	Priboj
+	97346	Prijepolje
+	97381	Sjenica
+	97424	Užice

@@ -1,0 +1,530 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+001	Ajdovščina
+	104059	Ajdovščina
+	104174	Lokavec
+213	Ankaran
+	104060	Ankaran
+195	Apače
+	104061	Apače
+002	Beltinci
+	104063	Beltinci
+	104104	Gančani
+	104166	Lipovci
+148	Benedikt
+	104064	Benedikt
+149	Bistrica ob Sotli
+	104067	Bistrica ob Sotli
+003	Bled
+	104069	Bled
+	104326	Zasip
+150	Bloke
+	104207	Nova Vas
+004	Bohinj
+	104070	Bohinjska Bistrica
+	104172	Log pri Brezovici
+005	Borovnica
+	104071	Borovnica
+006	Bovec
+	104072	Bovec
+151	Braslovče
+	104073	Braslovče
+007	Brda
+	104094	Dobrovo
+	104195	Mokronog
+009	Brežice
+	104076	Brežice
+008	Brezovica
+	104075	Brezovica pri Ljubljani
+	104205	Notranje Gorice
+	104214	Opština Ljubljana-Vič-Rudnik
+	104316	Vnanje Gorice
+152	Cankova
+	104078	Cankova
+011	Celje
+	104079	Celje
+	104168	Ljubečna
+	104299	Trnovlje pri Celju
+012	Cerklje na Gorenjskem
+	104080	Cerklje na Gorenjskem
+013	Cerknica
+	104081	Cerknica
+	104246	Rakek
+014	Cerkno
+	104082	Cerkno
+153	Cerkvenjak
+	104083	Cerkvenjak
+196	Cirkulane
+	104084	Cirkulane
+015	Črenšovci
+	104337	Črenšovci
+016	Črna na Koroškem
+	104338	Črna na Koroškem
+017	Črnomelj
+	104339	Črnomelj
+018	Destrnik
+	104087	Destrnik
+019	Divača
+	104088	Divača
+154	Dobje
+	104090	Dobje pri Planini
+020	Dobrepolje
+	104309	Videm
+155	Dobrna
+	104091	Dobrna
+021	Dobrova–Polhov Gradec
+	104092	Dobrova
+156	Dobrovnik
+	104093	Dobrovnik
+022	Dol pri Ljubljani
+	104096	Dol pri Ljubljani
+157	Dolenjske Toplice
+	104097	Dolenjske Toplice
+023	Domžale
+	104089	Dob
+	104098	Domžale
+	104244	Radomlje
+	104312	Vir
+024	Dornava
+	104099	Dornava
+025	Dravograd
+	104102	Dravograd
+026	Duplek
+	104283	Spodnji Duplek
+	104334	Zgornji Duplek
+027	Gorenja Vas–Poljane
+	104106	Gorenja Vas
+028	Gorišnica
+	104107	Gorišnica
+207	Gorje
+	104331	Zgornje Gorje
+029	Gornja Radgona
+	104108	Gornja Radgona
+030	Gornji Grad
+	104109	Gornji Grad
+031	Gornji Petrovci
+	104110	Gornji Petrovci
+158	Grad
+	104112	Grad
+032	Grosuplje
+	104113	Grosuplje
+	104357	Šmarje-Sap
+159	Hajdina
+	104279	Spodnja Hajdina
+	165539	Zgornja Hajdina
+160	Hoče–Slivnica
+	104116	Hotinja Vas
+	104242	Radizel
+	104260	Rogoza
+	104281	Spodnje Hoče
+161	Hodoš
+	104114	Hodoš
+162	Horjul
+	104115	Horjul
+034	Hrastnik
+	104095	Dol pri Hrastniku
+	104118	Hrastnik
+035	Hrpelje–Kozina
+	165540	Hrpelje
+	104147	Kozina
+036	Idrija
+	104122	Idrija
+	104280	Spodnja Idrija
+037	Ig
+	104123	Ig
+038	Ilirska Bistrica
+	104124	Ilirska Bistrica
+039	Ivančna Gorica
+	104125	Ivančna Gorica
+	104350	Šentvid pri Stični
+040	Izola
+	104127	Izola
+	104128	Jagodje
+041	Jesenice
+	104120	Hrušica
+	104130	Jesenice
+	104143	Koroška Bela
+	104274	Slovenski Javornik
+163	Jezersko
+	104332	Zgornje Jezersko
+042	Juršinci
+	104131	Juršinci
+043	Kamnik
+	104133	Kamnik
+	104184	Mekinje
+	104355	Šmarca
+044	Kanal ob Soči
+	104086	Deskle
+	104134	Kanal
+045	Kidričevo
+	104135	Kidričevo
+046	Kobarid
+	104137	Kobarid
+047	Kobilje
+	104138	Kobilje
+048	Kočevje
+	104149	Kočevje
+049	Komen
+	104140	Komen
+164	Komenda
+	104141	Komenda
+	104199	Moste
+050	Koper
+	104085	Dekani
+	104121	Hrvatini
+	104142	Koper
+	104223	Pobegi
+	104231	Prade
+	104282	Spodnje Škofije
+	104288	Sv. Anton
+197	Kostanjevica na Krki
+	104144	Kostanjevica na Krki
+165	Kostel
+	104145	Kostel
+051	Kozje
+	104148	Kozje
+052	Kranj
+	104077	Britof
+	104105	Golnik
+	104139	Kokrica
+	104150	Kranj
+	104193	Mlaka pri Kranju
+	104330	Zgornje Bitnje
+053	Kranjska Gora
+	104151	Kranjska Gora
+	104194	Mojstrana
+166	Križevci
+	104152	Križevci pri Ljutomeru
+054	Krško
+	104155	Krško
+	104164	Leskovec pri Krškem
+	104267	Senovo
+055	Kungota
+	104328	Zgornja Kungota
+056	Kuzma
+	104156	Kuzma
+057	Laško
+	104158	Laško
+058	Lenart
+	104160	Lenart v Slovenskih Goricah
+059	Lendava
+	104161	Lendava
+060	Litija
+	104167	Litija
+061	Ljubljana
+	104340	Črnuče
+	104101	Dravlje
+	104129	Jarše
+	104169	Ljubljana
+	104211	Opčina Ljubljana-Bežigrad
+	104212	Opština Ljubljana-Center
+	104213	Opština Ljubljana-Moste-Polje
+	104262	Rožnik
+	104349	Šentvid
+	104278	Sostro
+	104300	Trnovo
+	104315	Vič
+062	Ljubno
+	104170	Ljubno ob Savinji
+063	Ljutomer
+	104171	Ljutomer
+208	Log–Dragomer
+	104100	Dragomer
+064	Logatec
+	104173	Logatec
+065	Loška Dolina
+	104163	Leskova Dolina
+066	Loški Potok
+	104119	Hrib-Loški Potok
+167	Lovrenc na Pohorju
+	104175	Lovrenc na Pohorju
+067	Luče
+	104178	Luče
+068	Lukovica
+	104177	Lukovica pri Domžalah
+069	Majšperk
+	104179	Majšperk
+198	Makole
+	104180	Makole
+070	Maribor
+	104074	Bresternica
+	104132	Kamnica
+	104165	Limbuš
+	104181	Maribor
+	104219	Pekre
+	104251	Razvanje
+168	Markovci
+	104182	Markovci
+071	Medvode
+	104183	Medvode
+	104215	Opština [historical] Ljubljana-Šiška
+	104333	Zgornje Pirniče
+072	Mengeš
+	104185	Mengeš
+	104235	Preserje pri Radomljah
+073	Metlika
+	104186	Metlika
+074	Mežica
+	104187	Mežica
+169	Miklavž na Dravskem Polju
+	104188	Miklavž na Dravskem Polju
+075	Miren–Kostanjevica
+	104065	Bilje
+	104189	Miren
+212	Mirna
+	104190	Mirna
+170	Mirna Peč
+	104191	Mirna Peč
+076	Mislinja
+	104192	Mislinja
+199	Mokronog–Trebelno
+077	Moravče
+	104197	Moravče
+078	Moravske Toplice
+	104196	Moravske Toplice
+079	Mozirje
+	104200	Mozirje
+080	Murska Sobota
+	104062	Bakovci
+	104336	Černelavci
+	104153	Krog
+	104201	Murska Sobota
+	104247	Rakičan
+081	Muta
+	104202	Muta
+082	Naklo
+	104203	Naklo
+083	Nazarje
+	104204	Nazarje
+084	Nova Gorica
+	104154	Kromberk
+	104206	Nova Gorica
+	104237	Prvačina
+	104342	Šempas
+	104276	Solkan
+085	Novo Mesto
+	104208	Novo Mesto
+086	Odranci
+	104209	Odranci
+171	Oplotnica
+	104210	Oplotnica
+087	Ormož
+	104216	Ormož
+088	Osilnica
+	104217	Osilnica
+089	Pesnica
+	104220	Pesnica pri Mariboru
+090	Piran
+	104176	Lucija
+	104221	Piran
+	104229	Portorož
+	104269	Seča
+091	Pivka
+	104222	Pivka
+092	Podčetrtek
+	104226	Podčetrtek
+172	Podlehnik
+	104224	Podlehnik
+093	Podvelka
+	104225	Podvelka
+200	Poljčane
+	104227	Poljčane
+173	Polzela
+	104228	Polzela
+094	Postojna
+	104230	Postojna
+174	Prebold
+	104233	Prebold
+095	Preddvor
+	104234	Preddvor
+175	Prevalje
+	104236	Prevalje
+096	Ptuj
+	104238	Ptuj
+097	Puconci
+	104239	Puconci
+098	Rače–Fram
+	104103	Fram
+	104198	Morje
+	104252	Rače
+099	Radeče
+	104241	Radeče
+100	Radenci
+	104240	Radenci
+101	Radlje ob Dravi
+	104243	Radlje ob Dravi
+102	Radovljica
+	104162	Lesce
+	104245	Radovljica
+103	Ravne na Koroškem
+	104146	Kotlje
+	104249	Ravne na Koroškem
+176	Razkrižje
+	104250	Razkrižje
+209	Rečica ob Savinji
+	104254	Rečica ob Savinji
+201	Renče–Vogrsko
+	165541	Bukovica
+	104253	Renče
+	104319	Volčja Draga
+104	Ribnica
+	104255	Ribnica
+177	Ribnica na Pohorju
+	104256	Ribnica na Pohorju
+106	Rogaška Slatina
+	104258	Rogaška Slatina
+105	Rogašovci
+	104259	Rogašovci
+107	Rogatec
+	104257	Rogatec
+108	Ruše
+	104066	Bistrica ob Dravi
+	104263	Ruše
+033	Šalovci
+	104341	Šalovci
+178	Selnica ob Dravi
+	104264	Selnica ob Dravi
+109	Semič
+	104266	Semič
+183	Šempeter–Vrtojba
+	104261	Rožna Dolina
+	104343	Šempeter pri Gorici
+	104322	Vrtojba
+117	Šenčur
+	104117	Hrastje
+	104351	Šenčur
+118	Šentilj
+	104265	Selnica ob Muri
+	104345	Šentilj v Slov. Goricah
+119	Šentjernej
+	104346	Šentjernej
+120	Šentjur
+	104347	Šentjur
+211	Šentrupert
+	104348	Šentrupert
+110	Sevnica
+	104268	Sevnica
+111	Sežana
+	104270	Sežana
+121	Škocjan
+	104352	Škocjan
+122	Škofja Loka
+	104353	Škofja Loka
+	104289	Sv. Duh
+123	Škofljica
+	104157	Lavrica
+	104354	Škofljica
+112	Slovenj Gradec
+	104159	Legen
+	104218	Pameče
+	104271	Slovenj Gradec
+	104361	Šmartno pri Slovenj Gradcu
+113	Slovenska Bistrica
+	104232	Pragersko
+	104272	Slovenska Bistrica
+	104329	Zgornja Polskava
+114	Slovenske Konjice
+	104273	Slovenske Konjice
+124	Šmarje pri Jelšah
+	104356	Šmarje pri Jelšah
+206	Šmarješke Toplice
+	104358	Šmarjeta
+125	Šmartno ob Paki
+	104359	Šmartno ob Paki
+194	Šmartno pri Litiji
+	104360	Šmartno pri Litiji
+179	Sodražica
+	104275	Sodražica
+180	Solčava
+	104277	Solčava
+126	Šoštanj
+	104248	Ravne
+	104362	Šoštanj
+	104296	Topolšica
+202	Središče ob Dravi
+	104284	Središče ob Dravi
+115	Starše
+	104285	Starše
+127	Štore
+	104363	Štore
+203	Straža
+	104286	Straža
+181	Sveta Ana
+	104287	Sv. Ana v Slov. Goricah
+204	Sveta Trojica v Slovenskih Goricah
+	104290	Sv. Trojica v Slov. Goricah
+182	Sveti Andraž v Slovenskih Goricah
+	104314	Vitomarci
+116	Sveti Jurij ob Ščavnici
+210	Sveti Jurij v Slovenskih Goricah
+	165543	Jurovski Dol
+	104291	Sveti Jurij ob Ščavnici
+205	Sveti Tomaž
+	104292	Sveti Tomaž
+184	Tabor
+	104293	Tabor
+010	Tišina
+	104294	Tišina
+128	Tolmin
+	104295	Tolmin
+129	Trbovlje
+	104297	Trbovlje
+130	Trebnje
+	104298	Trebnje
+185	Trnovska Vas
+	104301	Trnovska Vas
+131	Tržič
+	104068	Bistrica pri Tržiču
+	104303	Tržič
+186	Trzin
+	104302	Trzin
+132	Turnišče
+	104304	Turnišče
+133	Velenje
+	160110	Velenje
+187	Velika Polana
+	104305	Velika Polana
+134	Velike Lašče
+	104306	Velike Lašče
+188	Veržej
+	104308	Veržej
+135	Videm
+	104310	Videm pri Ptuju
+136	Vipava
+	104311	Vipava
+137	Vitanje
+	104313	Vitanje
+138	Vodice
+	104317	Vodice
+139	Vojnik
+	104318	Vojnik
+189	Vransko
+	104320	Vransko
+140	Vrhnika
+	104307	Verd
+	104321	Vrhnika
+141	Vuzenica
+	104323	Vuzenica
+142	Zagorje ob Savi
+	104126	Izlake
+	104136	Kisovec
+	104325	Zagorje ob Savi
+190	Žalec
+	104111	Gotovlje
+	104344	Šempeter v Savinjski Dolini
+	104324	Zabukovica
+	104364	Žalec
+143	Zavrč
+	104327	Zavrč
+146	Železniki
+	104365	Železniki
+191	Žetale
+	104366	Žetale
+147	Žiri
+	104367	Žiri
+192	Žirovnica
+	165542	Breznica
+	104368	Žirovnica
+144	Zreče
+	104335	Zreče
+193	Žužemberk
+	104369	Žužemberk
