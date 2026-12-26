@@ -126,14 +126,9 @@ class FeedScreenViewModelUnitTest {
 
         runBlocking {
             whenever(accountService.currentUserId).thenReturn("user_1")
+            whenever(accountService.currentUserName).thenReturn("Ana")
 
             whenever(storageService.getReviews()).thenReturn(listOfReviews)
-
-            whenever(storageService.comment("review_1", "user_4", "Também gostei bastante!")).thenReturn(Unit)
-
-            whenever(storageService.comment("review_2", "", "")).thenReturn(Unit)
-
-            whenever(storageService.comment("review_3", "user_3", "Minha experiência foi diferente.")).thenReturn(Unit)
 
             whenever(storageService.updateLikes("review_1", "user_1")).thenReturn(Unit)
 
@@ -175,8 +170,9 @@ class FeedScreenViewModelUnitTest {
         val comments = viewModel.uiState.value.reviews[0]?.comments
         assertEquals(2, comments?.size)
         assertEquals("test comment", comments?.last()?.comment)
+        assertEquals("Ana", comments?.last()?.userName)
         assertEquals("", viewModel.uiState.value.comment)
-        verify(storageService).comment("review_1", "user_1", "test comment")
+        verify(storageService).comment("review_1", "user_1", "Ana", "test comment")
     }
 
     @Test

@@ -23,6 +23,9 @@ class AccountServiceImpl
     override val currentUserId: String
         get() = auth.currentUser?.uid.orEmpty()
 
+    override val currentUserName: String
+        get() = auth.currentUser?.displayName.orEmpty()
+
     override val currentUser: Flow<User> = callbackFlow {
         val listenerRegistration = firestore
             .collection("users")

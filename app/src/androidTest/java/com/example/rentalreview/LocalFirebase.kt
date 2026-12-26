@@ -7,6 +7,7 @@ import com.google.firebase.FirebaseApp
 import com.google.firebase.Timestamp
 import com.google.firebase.analytics.FirebaseAnalytics
 import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.userProfileChangeRequest
 import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.FirebaseFirestoreSettings
@@ -54,9 +55,15 @@ object LocalFirebase {
 
     fun signOut() = auth.signOut()
 
+    fun signIn(email: String) {
+        auth.signInWithEmailAndPassword(email, PASSWORD).await()
+    }
+
     /** Creates an account and returns its id. The account stays signed in. */
     fun createUser(email: String, name: String): String {
-        val id = auth.createUserWithEmailAndPassword(email, PASSWORD).await().user!!.uid
+        val user = auth.createUserWithEmailAndPassword(email, PASSWORD).await().user!!
+        user.updateProfile(userProfileChangeRequest { displayName = name }).await()
+        val id = user.uid
         firestore.collection("users").document(id)
             .set(mapOf("id" to id, "name" to name, "email" to email)).await()
         return id
