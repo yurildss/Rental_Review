@@ -1,0 +1,76 @@
+rules_version = '2';
+
+// The end-to-end tests run against this file. Publishing it is manual: Firebase console >
+// Firestore Database > Rules.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isMe(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // Has the email, so nobody else can read it
+    match /users/{uid} {
+      allow read, delete: if isMe(uid);
+      allow create, update: if isMe(uid) && request.resource.data.id == uid;
+    }
+
+    match /reviews/{review} {
+      function before(field) {
+        return resource.data.get(field, []);
+      }
+
+      function after(field) {
+        return request.resource.data.get(field, []);
+      }
+
+      function changesOnly(fields) {
+        return request.resource.data.diff(resource.data).affectedKeys().hasOnly(fields);
+      }
+
+      function validText() {
+        let data = request.resource.data;
+        return data.title is string && data.title.size() > 0 && data.title.size() <= 200
+          && data.review is string && data.review.size() <= 10000
+          && data.rating is int && data.rating >= 0 && data.rating <= 5;
+      }
+
+      // Likes and favorites: people only add or remove themselves
+      function onlyMeIn(field) {
+        return before(field).toSet().difference(after(field).toSet())
+          .union(after(field).toSet().difference(before(field).toSet()))
+          .hasOnly([request.auth.uid]);
+      }
+
+      // One comment at a time, always their own
+      function onlyMyComment() {
+        let added = after('comments').removeAll(before('comments'));
+        let removed = before('comments').removeAll(after('comments'));
+        return after('comments') == before('comments')
+          || (removed.size() == 0 && added.size() == 1
+            && after('comments').size() == before('comments').size() + 1
+            && added[0].userId == request.auth.uid
+            && added[0].comment is string && added[0].comment.size() <= 5000)
+          || (added.size() == 0 && removed.size() == 1
+            && removed[0].userId == request.auth.uid);
+      }
+
+      allow read: if signedIn();
+      allow create: if isMe(request.resource.data.userId) && validText()
+        && after('likesIds').size() == 0
+        && after('favoriteIdsUsers').size() == 0
+        && after('comments').size() == 0;
+      allow delete: if isMe(resource.data.userId);
+      allow update: if isMe(resource.data.userId) && validText()
+        && changesOnly(['title', 'type', 'platform', 'listingUrl', 'startDate', 'endDate',
+                        'rating', 'review', 'address', 'imageUri']);
+      allow update: if signedIn()
+        && changesOnly(['likesIds', 'favoriteIdsUsers', 'comments'])
+        && onlyMeIn('likesIds') && onlyMeIn('favoriteIdsUsers') && onlyMyComment();
+    }
+  }
+}

@@ -4,17 +4,19 @@ import android.content.Context
 import com.google.android.gms.tasks.Task
 import com.google.android.gms.tasks.Tasks
 import com.google.firebase.FirebaseApp
-import com.google.firebase.Timestamp
 import com.google.firebase.analytics.FirebaseAnalytics
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.userProfileChangeRequest
-import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.FirebaseFirestoreSettings
 import com.google.firebase.firestore.MemoryCacheSettings
+import org.json.JSONArray
+import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
-import java.util.Date
+import java.time.Instant
+import java.time.temporal.ChronoUnit
+import java.util.UUID
 import java.util.concurrent.TimeUnit
 
 /** The Firebase emulators started by `e2e/run.sh`, and shortcuts to prepare and read their data. */
@@ -64,8 +66,7 @@ object LocalFirebase {
         val user = auth.createUserWithEmailAndPassword(email, PASSWORD).await().user!!
         user.updateProfile(userProfileChangeRequest { displayName = name }).await()
         val id = user.uid
-        firestore.collection("users").document(id)
-            .set(mapOf("id" to id, "name" to name, "email" to email)).await()
+        write("users/$id", mapOf("id" to id, "name" to name, "email" to email))
         return id
     }
 
@@ -77,10 +78,11 @@ object LocalFirebase {
         likes: List<String> = emptyList(),
         comments: List<String> = emptyList()
     ): String {
-        val document = firestore.collection("reviews").document()
-        document.set(
+        val id = UUID.randomUUID().toString()
+        write(
+            "reviews/$id",
             mapOf(
-                "timestamp" to Timestamp(Date(System.currentTimeMillis() - minutesAgo * 60_000L)),
+                "timestamp" to Instant.now().minusSeconds(minutesAgo * 60L),
                 "title" to title,
                 "rating" to 4,
                 "review" to "Seeded by the test",
@@ -102,30 +104,99 @@ object LocalFirebase {
                 "userId" to userId,
                 "imageUri" to emptyList<String>()
             )
-        ).await()
-        return document.id
+        )
+        return id
     }
 
     /** [userId] likes, saves and comments twice on a review that also has someone else's comment. */
     fun interact(reviewId: String, userId: String) {
         val comments = listOf(userId to "First", "carla" to "Keep me", userId to "Second")
-        firestore.collection("reviews").document(reviewId).update(
-            "likesIds", listOf(userId, "carla"),
-            "favoriteIdsUsers", listOf("carla", userId),
-            "comments", comments.map { (author, text) ->
-                mapOf("userId" to author, "comment" to text, "timestamp" to Timestamp.now(), "userName" to "Name")
-            }
-        ).await()
+        write(
+            "reviews/$reviewId",
+            mapOf(
+                "likesIds" to listOf(userId, "carla"),
+                "favoriteIdsUsers" to listOf("carla", userId),
+                "comments" to comments.map { (author, text) ->
+                    mapOf("userId" to author, "comment" to text, "timestamp" to Instant.now(), "userName" to "Name")
+                }
+            )
+        )
     }
 
-    fun profileExists(userId: String) =
-        firestore.collection("users").document(userId).get().await().exists()
+    fun profileExists(userId: String) = read("users/$userId") != null
 
-    fun review(id: String): DocumentSnapshot =
-        firestore.collection("reviews").document(id).get().await()
+    /** Null when it does not exist. Dates come as [Instant]. */
+    fun review(id: String): Map<String, Any?>? = read("reviews/$id")
 
-    fun reviewTitled(title: String): DocumentSnapshot =
-        firestore.collection("reviews").whereEqualTo("title", title).get().await().documents.single()
+    fun reviewTitled(title: String): Map<String, Any?> {
+        val documents = request("GET", "$documents/reviews?pageSize=300")!!.getJSONArray("documents")
+        return (0 until documents.length()).map { fields(documents.getJSONObject(it)) }.single { it["title"] == title }
+    }
+
+    // The app is subject to firestore.rules, but preparing and checking the data is not: "Bearer
+    // owner" is the administrator of the emulator.
+
+    private val documents: String
+        get() = "http://$HOST:$FIRESTORE_PORT/v1/projects/${FirebaseApp.getInstance().options.projectId}" +
+                "/databases/(default)/documents"
+
+    /** Creates the document or changes only the given fields. */
+    private fun write(path: String, fields: Map<String, Any?>) {
+        val mask = fields.keys.joinToString("&") { "updateMask.fieldPaths=$it" }
+        request("PATCH", "$documents/$path?$mask", JSONObject().put("fields", encodeFields(fields)))
+    }
+
+    private fun read(path: String): Map<String, Any?>? = request("GET", "$documents/$path")?.let(::fields)
+
+    /** Null when not found. */
+    private fun request(method: String, url: String, body: JSONObject? = null): JSONObject? {
+        val connection = URL(url).openConnection() as HttpURLConnection
+        connection.requestMethod = method
+        connection.setRequestProperty("Authorization", "Bearer owner")
+        body?.let {
+            connection.doOutput = true
+            connection.setRequestProperty("Content-Type", "application/json")
+            connection.outputStream.use { out -> out.write(it.toString().toByteArray()) }
+        }
+        try {
+            if (connection.responseCode == 404) return null
+            check(connection.responseCode == 200) {
+                "$method $url: ${connection.responseCode} ${connection.errorStream?.reader()?.readText()}"
+            }
+            return JSONObject(connection.inputStream.reader().readText())
+        } finally {
+            connection.disconnect()
+        }
+    }
+
+    private fun encodeFields(map: Map<*, *>) =
+        JSONObject().apply { map.forEach { (key, value) -> put(key as String, encode(value)) } }
+
+    private fun encode(value: Any?): JSONObject = when (value) {
+        is String -> JSONObject().put("stringValue", value)
+        is Int -> JSONObject().put("integerValue", value.toString())
+        is Instant -> JSONObject().put("timestampValue", value.truncatedTo(ChronoUnit.MICROS).toString())
+        is Map<*, *> -> JSONObject().put("mapValue", JSONObject().put("fields", encodeFields(value)))
+        is List<*> -> JSONObject().put("arrayValue", JSONObject().put("values", JSONArray(value.map(::encode))))
+        else -> error("Not supported: $value")
+    }
+
+    private fun fields(owner: JSONObject): Map<String, Any?> {
+        val fields = owner.optJSONObject("fields") ?: return emptyMap()
+        return fields.keys().asSequence().associateWith { decode(fields.getJSONObject(it)) }
+    }
+
+    private fun decode(value: JSONObject): Any? = when (val type = value.keys().next()) {
+        "integerValue" -> value.getString(type).toLong()
+        "timestampValue" -> Instant.parse(value.getString(type))
+        "nullValue" -> null
+        "mapValue" -> fields(value.getJSONObject(type))
+        "arrayValue" -> {
+            val values = value.getJSONObject(type).optJSONArray("values") ?: JSONArray()
+            (0 until values.length()).map { decode(values.getJSONObject(it)) }
+        }
+        else -> value.get(type)
+    }
 
     private fun <T> Task<T>.await(): T = Tasks.await(this, 20, TimeUnit.SECONDS)
 }
