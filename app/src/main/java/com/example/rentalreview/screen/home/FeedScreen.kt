@@ -1,7 +1,5 @@
 package com.example.rentalreview.screen.home
 
-import android.os.Build
-import androidx.annotation.RequiresApi
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -40,7 +38,6 @@ import com.example.rentalreview.ui.components.ReviewCard
 import com.example.rentalreview.ui.components.ReviewsGrid
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun FeedScreen(
     onSave: () -> Unit,

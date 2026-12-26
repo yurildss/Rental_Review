@@ -1,7 +1,5 @@
 package com.example.rentalreview.screen.myReviews
 
-import android.os.Build
-import androidx.annotation.RequiresApi
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
@@ -13,7 +11,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.rentalreview.screen.review.ReviewEntryForm
 import com.example.rentalreview.ui.components.BackTopBar
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun ReviewEditEntryScreen(
     onSaved: () -> Unit = {},

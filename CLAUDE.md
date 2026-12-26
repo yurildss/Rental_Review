@@ -55,7 +55,7 @@ There are two different `ReviewUiState` classes: `screen/home` (shared by all li
 
 **Review forms:** `ReviewScreenState` is shared by the create and edit ViewModels, which duplicate validation. "Date not chosen" is detected by comparing with the defaults (`LocalDate.now()` for start, 2025-12-31 for end). In edit, `imageGallery` mixes remote `http(s)` URIs (kept) and local URIs (uploaded).
 
-Date code uses `java.time` with `@RequiresApi(O)` although `minSdk` is 24 and core library desugaring is not enabled.
+Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core library desugaring, so it needs no `@RequiresApi`.
 
 ## Known issues
 

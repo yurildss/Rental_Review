@@ -1,7 +1,5 @@
 package com.example.rentalreview.screen
 
-import android.os.Build
-import androidx.annotation.RequiresApi
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -30,7 +28,6 @@ import com.example.rentalreview.screen.signUp.SignUpScreen
 import com.example.rentalreview.ui.components.AppSnackbarHost
 
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun RentalReviewApp(navController: NavHostController = rememberNavController()) {
 
