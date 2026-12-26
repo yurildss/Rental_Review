@@ -345,9 +345,10 @@ fun CommentItem(comment: Comments, currentUserId: String, modifier: Modifier = M
                 .padding(6.dp)
         )
         Column {
-            // Comments only store the user id, so there is no name to show
             Text(
-                if (comment.userId == currentUserId) "You" else "User",
+                if (comment.userId == currentUserId) "You" else comment.userName.ifBlank { "User" },
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
                 style = MaterialTheme.typography.labelLarge
             )
             Text(comment.comment, style = MaterialTheme.typography.bodyMedium)

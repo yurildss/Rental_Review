@@ -62,7 +62,7 @@ class FeedScreenViewModel @Inject constructor(
             // review with new comment
             val updatedReview = currentList[index]?.copy(
                 comments = currentList[index]?.comments?.toMutableList()?.apply {
-                    add(Comments(accountService.currentUserId, _uiState.value.comment))
+                    add(Comments(accountService.currentUserId, _uiState.value.comment, userName = accountService.currentUserName))
                 } ?: mutableListOf()
             )
 
@@ -77,7 +77,9 @@ class FeedScreenViewModel @Inject constructor(
 
                 //backend
                 withContext(Dispatchers.IO) {
-                    storageService.comment(reviewId, accountService.currentUserId, _uiState.value.comment)
+                    storageService.comment(
+                        reviewId, accountService.currentUserId, accountService.currentUserName, _uiState.value.comment
+                    )
                 }
                 _uiState.update { it.copy(comment = "") }
             }

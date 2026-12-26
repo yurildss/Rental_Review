@@ -22,7 +22,8 @@ fun DocumentSnapshot.toReview(): Review {
             Comments(
                 userId = map["userId"] as? String ?: "",
                 comment = map["comment"] as? String ?: "",
-                timestamp = (map["timestamp"] as? com.google.firebase.Timestamp)?.toDate()
+                timestamp = (map["timestamp"] as? com.google.firebase.Timestamp)?.toDate(),
+                userName = map["userName"] as? String ?: ""
             )
         } else null
     }?.toMutableList() ?: mutableListOf<Comments>()

@@ -258,8 +258,33 @@ class EndToEndTest {
         waitForData { LocalFirebase.review(id).get("favoriteIdsUsers") == emptyList<String>() }
 
         click(hasText("Bia's house"))
-        waitFor(hasContentDescription("Rental period"))
-        compose.onNode(hasScrollToNode).performScrollToNode(hasText("Is it noisy?"))
+        scrollTo(hasText("Is it noisy?"))
+    }
+
+    @Test
+    fun othersSeeWhoCommented() {
+        LocalFirebase.createUser("bia@example.com", "Bia")
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        // Saved before comments had the author's name
+        val id = LocalFirebase.addReview("Garden house", "carla", comments = listOf("Old comment"))
+        launchApp()
+        click(hasText("Garden house"))
+        waitFor(hasSetTextAction())
+        compose.onNode(hasSetTextAction()).performTextInput("Loved the garden")
+        click(hasContentDescription("Send comment"))
+        waitForData { LocalFirebase.review(id).comments().contains("Loved the garden") }
+        scrollTo(hasText("You"))
+        app!!.close()
+
+        LocalFirebase.signIn("bia@example.com")
+        launchApp()
+        click(hasText("Garden house"))
+        scrollTo(hasText("Loved the garden"))
+        scrollTo(hasText("Ana"))
+        scrollTo(hasText("User"))
+        assertFalse(exists(hasText("You")))
+        val saved = (LocalFirebase.review(id).get("comments") as List<*>).last() as Map<*, *>
+        assertEquals(ana, saved["userId"])
     }
 
     // Steps
@@ -331,6 +356,12 @@ class EndToEndTest {
         if (exists(searchBox)) compose.onNode(searchBox).performTextInput(option)
         click(hasTestTag(option), scroll = false)
         waitUntilGone(hasTestTag(option))
+    }
+
+    /** Finds something in the open review, which only has what fits on the screen. */
+    private fun scrollTo(matcher: SemanticsMatcher) {
+        waitFor(hasContentDescription("Rental period") or matcher)
+        compose.onNode(hasScrollToNode).performScrollToNode(matcher)
     }
 
     private fun assertBackLeavesTheApp() {

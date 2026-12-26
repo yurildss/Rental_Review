@@ -51,12 +51,13 @@ class StorageServiceImpl @Inject constructor(
     override suspend fun comment(
         reviewId: String,
         userId: String,
+        userName: String,
         comment: String
     ) {
         firestore
             .collection(REVIEWS)
             .document(reviewId)
-            .update(COMMENTS, FieldValue.arrayUnion(Comments(userId, comment, Date())))
+            .update(COMMENTS, FieldValue.arrayUnion(Comments(userId, comment, Date(), userName)))
             .await()
     }
 

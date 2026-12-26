@@ -98,7 +98,7 @@ class OpenReviewScreenViewModel @Inject constructor(
             val commentText = _uiState.value.commentEntry
 
             if (commentText.isNotBlank()) {
-                val newComment = Comments(currentUserId, commentText, Date())
+                val newComment = Comments(currentUserId, commentText, Date(), accountService.currentUserName)
                 _uiState.update {
                     it.copy(
                         comments = it.comments.toMutableList().apply { add(newComment) },
@@ -106,7 +106,7 @@ class OpenReviewScreenViewModel @Inject constructor(
                     )
                 }
                 withContext(Dispatchers.IO) {
-                    storageService.comment(reviewId, currentUserId, commentText)
+                    storageService.comment(reviewId, currentUserId, accountService.currentUserName, commentText)
                 }
             }
         }
