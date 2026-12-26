@@ -2,175 +2,164 @@ package com.example.rentalreview.screen.perfil
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AccountCircle
-import androidx.compose.material3.Button
+import androidx.compose.material.icons.automirrored.filled.ExitToApp
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.rentalreview.ui.theme.RentalReviewTheme
-import androidx.compose.runtime.getValue
-import androidx.compose.ui.platform.testTag
 
 @Composable
 fun ProfileScreen(
     viewModel: ProfileViewModel = hiltViewModel(),
     onMyReviewsClick: () -> Unit,
     onMyFavoritesClick: () -> Unit,
-    navAfterLogOut: () -> Unit,
-    onSettings: () -> Unit
+    navAfterLogOut: () -> Unit
 ){
-
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
-    Scaffold(
-        modifier = Modifier.fillMaxSize(),
-        topBar = {
-
-        },
-        bottomBar = {
-        }
-    ) {
-        innerPadding->
-        ProfileMenu(
-            innerPadding,
-            uiState.displayName,
-            { viewModel.signOut(navAfterLogOut) },
-            onMyReviewsClick,
-            onMyFavoritesClick,
-            onSettings
-        )
-    }
-
+    ProfileMenu(
+        userName = uiState.displayName,
+        email = uiState.email,
+        onLogOut = { viewModel.signOut(navAfterLogOut) },
+        onMyReviewsClick = onMyReviewsClick,
+        onFavorites = onMyFavoritesClick
+    )
 }
 
 @Composable
 fun ProfileMenu(
-    paddingValues: PaddingValues,
     userName: String,
+    email: String,
     onLogOut: () -> Unit,
     onMyReviewsClick: () -> Unit,
-    onFavorites: () -> Unit,
-    onSettings: () -> Unit,
+    onFavorites: () -> Unit
 ){
-    Column(modifier = Modifier
-        .fillMaxSize()
-        .background(MaterialTheme.colorScheme.background)
-        .statusBarsPadding()
-        .padding(20.dp)) {
-        Icon(
-            imageVector = Icons.Default.AccountCircle,
-            contentDescription = "Perfil",
-            modifier = Modifier
-                .align(Alignment.CenterHorizontally)
-                .size(60.dp)
-        )
-        Text(
-            text = userName,
-            fontSize = 27.sp,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier
-                .padding(top = 10.dp)
-                .align(Alignment.CenterHorizontally),
-            color = MaterialTheme.colorScheme.primary
-        )
-        Button(onClick = onMyReviewsClick,
-            shape = RoundedCornerShape(10.dp),
-            modifier = Modifier
-                .fillMaxWidth(0.85f)
-                .padding(top = 20.dp)
-                .height(56.dp)
-                .align(Alignment.CenterHorizontally).testTag("myReviewsTag"),
-
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        Column(
+            Modifier
+                .verticalScroll(rememberScrollState())
+                .widthIn(max = 560.dp)
+                .padding(24.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            Box(
+                Modifier
+                    .size(88.dp)
+                    .background(MaterialTheme.colorScheme.primaryContainer, CircleShape),
+                contentAlignment = Alignment.Center
             ) {
-            Text("My Reviews")
-        }
-        Button(onClick = {},
-            shape = RoundedCornerShape(10.dp),
-            modifier = Modifier
-                .fillMaxWidth(0.85f)
-                .padding(top = 10.dp)
-                .height(56.dp)
-                .align(Alignment.CenterHorizontally),
-        ) {
-            Text("Favorites")
-        }
-        Button(onClick = {},
-            shape = RoundedCornerShape(10.dp),
-            modifier = Modifier
-                .fillMaxWidth(0.85f)
-                .padding(top = 10.dp)
-                .height(56.dp)
-                .align(Alignment.CenterHorizontally),
-        ) {
-            Text("Settings")
-        }
-        OutlinedButton(onClick = onLogOut,
-            shape = RoundedCornerShape(10.dp),
-            modifier = Modifier
-                .fillMaxWidth(0.85f)
-                .padding(top = 10.dp)
-                .height(56.dp)
-                .align(Alignment.CenterHorizontally),
-            border = BorderStroke(2.dp, MaterialTheme.colorScheme.secondary)
-        ) {
-            Text("Log out", color = MaterialTheme.colorScheme.secondary)
+                Text(
+                    userName.trim().take(1).uppercase(),
+                    style = MaterialTheme.typography.headlineLarge,
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
+                )
+            }
+            Text(
+                userName,
+                style = MaterialTheme.typography.headlineSmall,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.padding(top = 12.dp)
+            )
+            Text(
+                email,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            MenuCard(Modifier.padding(top = 24.dp)) {
+                MenuItem("My reviews", Icons.AutoMirrored.Filled.List, onMyReviewsClick, Modifier.testTag("myReviewsTag"))
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                MenuItem("Favorites", Icons.Default.Favorite, onFavorites)
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                MenuItem("Settings", Icons.Default.Settings, onClick = null, supportingText = "Coming soon")
+            }
+            MenuCard(Modifier.padding(top = 12.dp)) {
+                MenuItem("Log out", Icons.AutoMirrored.Filled.ExitToApp, onLogOut)
+            }
         }
     }
+}
 
+@Composable
+private fun MenuCard(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Card(
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        modifier = modifier.fillMaxWidth()
+    ) { content() }
+}
+
+@Composable
+private fun MenuItem(
+    text: String,
+    icon: ImageVector,
+    onClick: (() -> Unit)?,
+    modifier: Modifier = Modifier,
+    supportingText: String? = null
+) {
+    ListItem(
+        headlineContent = { Text(text) },
+        supportingContent = supportingText?.let { { Text(it) } },
+        leadingContent = { Icon(icon, contentDescription = null, tint = MaterialTheme.colorScheme.primary) },
+        trailingContent = {
+            if (onClick != null) Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
+        },
+        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+        modifier = modifier
+            .alpha(if (onClick == null) 0.6f else 1f)
+            .clickable(enabled = onClick != null) { onClick?.invoke() }
+    )
 }
 
 @Composable
 @Preview
 fun PerfilScreenPreview(){
-    Surface {
-        RentalReviewTheme(darkTheme = false, dynamicColor = false) {
-            ProfileMenu(
-                paddingValues = PaddingValues(),
-                userName = "Yuri Lima",
-                onLogOut = {},
-                onFavorites = {},
-                onMyReviewsClick = {},
-                onSettings = {}
-            )
-        }
+    RentalReviewTheme(darkTheme = false) {
+        Surface { ProfileMenu("Maria Silva", "maria@example.com", {}, {}, {}) }
     }
 }
 
 @Composable
 @Preview
 fun PerfilBlackScreenPreview(){
-    Surface {
-        RentalReviewTheme(darkTheme = true, dynamicColor = false) {
-            ProfileMenu(
-                paddingValues = PaddingValues(),
-                userName = "Yuri Lima",
-                onLogOut = {},
-                onFavorites = {},
-                onMyReviewsClick = {},
-                onSettings = {}
-            )
-        }
+    RentalReviewTheme(darkTheme = true) {
+        Surface { ProfileMenu("Maria Silva", "maria@example.com", {}, {}, {}) }
     }
 }

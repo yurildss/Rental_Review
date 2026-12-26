@@ -39,8 +39,13 @@ class LoginScreenViewModel
         }
 
         launchCatching {
-            accountService.authenticate(uiState.value.email, uiState.value.password)
-            onLoginSuccess()
+            _uiState.value = _uiState.value.copy(isLoading = true)
+            try {
+                accountService.authenticate(uiState.value.email, uiState.value.password)
+                onLoginSuccess()
+            } finally {
+                _uiState.value = _uiState.value.copy(isLoading = false)
+            }
         }
     }
 
@@ -70,5 +75,6 @@ data class LoginUiState(
     val email: String = "",
     val password: String = "",
     val emailPasswordReset: String = "",
-    val showEmailPasswordReset: Boolean = false
+    val showEmailPasswordReset: Boolean = false,
+    val isLoading: Boolean = false
 )

@@ -188,7 +188,8 @@ class EditReviewViewModel
         city = selectedCityItem,
         state = selectedStateItem,
         zip = zip,
-        country = selectedCountryItem
+        country = selectedCountryItem,
+        countryCode = selectedCountryItem.iso2
     )
 
     @RequiresApi(Build.VERSION_CODES.O)
@@ -207,6 +208,7 @@ class EditReviewViewModel
                 zip = review?.address?.zip ?: "",
                 selectedCountryItem = review?.address?.country ?: Country("", "", ""),
                 type = review?.type ?: "",
+                rating = review?.rating ?: 0,
                 review = review?.review ?: "",
                 userId = review?.userId ?: ""
             )
@@ -226,93 +228,96 @@ class EditReviewViewModel
     @RequiresApi(Build.VERSION_CODES.O)
     fun onSave(onSaved: () -> Unit = {}){
         launchCatching {
-
-            if(_uiState.value.title.isEmpty()){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Title cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.type.isEmpty()){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
-                return@launchCatching
-            }
-
-            if(startDate.value == LocalDate.now()){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
-                return@launchCatching
-            }
-
-            if(endDate.value == LocalDate.of(2025, 12, 31)){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("End date cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.selectedCountryItem == Country("", "", "")){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Country cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.selectedStateItem == State("", "", "")){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("State cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.selectedCityItem == City(0, "")){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("City cannot be empty"))
-                return@launchCatching
-            }
-
-            // Handle image uploads: keep existing http(s) URIs, upload local URIs
-            // Track newly uploaded URLs for rollback on failure
-            val newlyUploadedUrls = mutableListOf<String>()
-            var imageUri: MutableList<String> = mutableListOf()
-            if(_uiState.value.imageGallery.isNotEmpty()){
-                runCatching {
-                    _uiState.value.imageGallery.map { uri ->
-                        val scheme = uri.scheme ?: ""
-                        if(scheme.startsWith("http")) {
-                            uri.toString()
-                        } else {
-                            val uploadedUrl = uploadImageService.uploadImage(uri)
-                            newlyUploadedUrls.add(uploadedUrl)
-                            uploadedUrl
-                        }
-                    }
-                }.onSuccess { uploadUrls ->
-                    imageUri = uploadUrls.toMutableList()
-                }.onFailure {
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image upload failed"))
+            _uiState.value = _uiState.value.copy(buttonClick = true)
+            try {
+                if(_uiState.value.title.isEmpty()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Title cannot be empty"))
                     return@launchCatching
                 }
-            }
 
-            // Try to save review to Firebase
-            runCatching {
-                storageService.updateReview(reviewId = reviewId, review = Review(
-                    title = _uiState.value.title,
-                    type = _uiState.value.type,
-                    startDate = _startDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
-                    endDate = _endDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
-                    rating = _uiState.value.rating,
-                    review = _uiState.value.review,
-                    address = _uiState.value.toAddress(),
-                    userId = uiState.value.userId,
-                    imageUri = imageUri
-                ))
-            }.onSuccess {
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review updated successfully"))
-                onSaved()
-            }.onFailure { error ->
-                // Firebase save failed - rollback all newly uploaded images
-                Log.e("EditReviewViewModel", "Failed to save review: ${error.message}")
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Failed to save review. Please try again."))
-
-                // Delete all newly uploaded images asynchronously
-                launchCatching {
-                    rollbackUploadedImages(newlyUploadedUrls)
+                if(_uiState.value.type.isEmpty()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
+                    return@launchCatching
                 }
-            }
 
+                if(startDate.value == LocalDate.now()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(endDate.value == LocalDate.of(2025, 12, 31)){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("End date cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(_uiState.value.selectedCountryItem == Country("", "", "")){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Country cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(_uiState.value.selectedStateItem == State("", "", "")){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("State cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(_uiState.value.selectedCityItem == City(0, "")){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("City cannot be empty"))
+                    return@launchCatching
+                }
+
+                // Handle image uploads: keep existing http(s) URIs, upload local URIs
+                // Track newly uploaded URLs for rollback on failure
+                val newlyUploadedUrls = mutableListOf<String>()
+                var imageUri: MutableList<String> = mutableListOf()
+                if(_uiState.value.imageGallery.isNotEmpty()){
+                    runCatching {
+                        _uiState.value.imageGallery.map { uri ->
+                            val scheme = uri.scheme ?: ""
+                            if(scheme.startsWith("http")) {
+                                uri.toString()
+                            } else {
+                                val uploadedUrl = uploadImageService.uploadImage(uri)
+                                newlyUploadedUrls.add(uploadedUrl)
+                                uploadedUrl
+                            }
+                        }
+                    }.onSuccess { uploadUrls ->
+                        imageUri = uploadUrls.toMutableList()
+                    }.onFailure {
+                        SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image upload failed"))
+                        return@launchCatching
+                    }
+                }
+
+                // Try to save review to Firebase
+                runCatching {
+                    storageService.updateReview(reviewId = reviewId, review = Review(
+                        title = _uiState.value.title,
+                        type = _uiState.value.type,
+                        startDate = _startDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
+                        endDate = _endDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
+                        rating = _uiState.value.rating,
+                        review = _uiState.value.review,
+                        address = _uiState.value.toAddress(),
+                        userId = uiState.value.userId,
+                        imageUri = imageUri
+                    ))
+                }.onSuccess {
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review updated successfully"))
+                    onSaved()
+                }.onFailure { error ->
+                    // Firebase save failed - rollback all newly uploaded images
+                    Log.e("EditReviewViewModel", "Failed to save review: ${error.message}")
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Failed to save review. Please try again."))
+
+                    // Delete all newly uploaded images asynchronously
+                    launchCatching {
+                        rollbackUploadedImages(newlyUploadedUrls)
+                    }
+                }
+            } finally {
+                _uiState.value = _uiState.value.copy(buttonClick = false)
+            }
         }
     }
 

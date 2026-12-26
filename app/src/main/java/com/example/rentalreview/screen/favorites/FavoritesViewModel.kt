@@ -23,27 +23,24 @@ class FavoritesViewModel @Inject constructor(
     val _uiState = MutableStateFlow(FavoriteScreenUiState())
     val uiState = _uiState.asStateFlow()
 
-    init {
-        getMyFavsReviews()
-    }
-
     /**
      * Get favorite reviews from storageService
      */
     fun getMyFavsReviews(){
+        _uiState.update { it.copy(isLoading = true) }
         launchCatching {
-            val userId = accountService.currentUserId
-            val myReviews = storageService.getFavoriteReviews(userId)
-            val uiStateList: MutableList<ReviewUiState?> = mutableListOf()
-
-            for (review in myReviews){
-                uiStateList.add(review?.toReviewUiState())
+            try {
+                val userId = accountService.currentUserId
+                val reviews = withContext(Dispatchers.IO) { storageService.getFavoriteReviews(userId) }
+                _uiState.update { state ->
+                    state.copy(
+                        userId = userId,
+                        reviews = reviews.map { it?.toReviewUiState() }.toMutableList()
+                    )
+                }
+            } finally {
+                _uiState.update { it.copy(isLoading = false) }
             }
-
-            _uiState.value = _uiState.value.copy(
-                userId = userId,
-                reviews = uiStateList
-            )
         }
     }
 
@@ -183,6 +180,23 @@ class FavoritesViewModel @Inject constructor(
     }
 
     /**
+     * Add a review back to favorites
+     */
+    fun addFavorite(reviewId: String, index: Int) {
+        launchCatching {
+            val currentUserId = accountService.currentUserId
+            _uiState.update { state ->
+                state.copy(reviews = state.reviews.mapIndexed { i, review ->
+                    if (i == index) review?.copy(
+                        favoriteIds = (review.favoriteIds + currentUserId).distinct().toMutableList()
+                    ) else review
+                }.toMutableList())
+            }
+            withContext(Dispatchers.IO) { storageService.addFavorite(reviewId, currentUserId) }
+        }
+    }
+
+    /**
      * Update comment text input
      */
     fun onCommentChange(comment: String){
@@ -242,5 +256,7 @@ data class FavoriteScreenUiState(
     val userId: String = "",
     val reviews: MutableList<ReviewUiState?> = mutableListOf(),
     val comment: String = "",
-    val showOtherUsersComments: Boolean = false
+    val showOtherUsersComments: Boolean = false,
+    // The screen loads the list as soon as it opens
+    val isLoading: Boolean = true
 )

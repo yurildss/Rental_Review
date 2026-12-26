@@ -16,11 +16,13 @@ import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.TestDispatcher
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
 class FeedScreenViewModelUnitTest {
@@ -118,6 +120,7 @@ class FeedScreenViewModelUnitTest {
 
 
         testDispatcher = StandardTestDispatcher()
+        Dispatchers.setMain(testDispatcher)
         storageService = mock<StorageService>()
         accountService = mock<AccountService>()
 
@@ -151,54 +154,73 @@ class FeedScreenViewModelUnitTest {
 
     @Test
     fun `Get initial reviews`() = runTest {
-        viewModel.getInitialReviews()
+        viewModel.awaitLaunched()
 
-        assert(viewModel.uiState.value.reviews.size == 3)
-        assert(viewModel.uiState.value.reviews[0]?.title == "Ótimo apartamento")
-        assert(viewModel.uiState.value.reviews[1]?.title == "Experiência mediana")
-        assert(viewModel.uiState.value.reviews[1]?.title == "Não recomendo")
-        assert(viewModel.uiState.value.userId == "user_1")
+        val state = viewModel.uiState.value
+        assertEquals(
+            listOf("Ótimo apartamento", "Experiência mediana", "Não recomendo"),
+            state.reviews.map { it?.title }
+        )
+        assertEquals("user_1", state.userId)
     }
 
     @Test
     fun `add comments`() = runTest {
-        viewModel.getInitialReviews()
+        viewModel.awaitLaunched()
         viewModel.onCommentChange("test comment")
 
-        viewModel.addNewComment("1", 0)
-        assertEquals(viewModel.uiState.value.reviews[0]?.comments?.size, 1)
+        viewModel.addNewComment("review_1", 0)
+        viewModel.awaitLaunched()
+
+        val comments = viewModel.uiState.value.reviews[0]?.comments
+        assertEquals(2, comments?.size)
+        assertEquals("test comment", comments?.last()?.comment)
+        assertEquals("", viewModel.uiState.value.comment)
+        verify(storageService).comment("review_1", "user_1", "test comment")
     }
 
     @Test
     fun `on show comment click`() = runTest {
-        viewModel.getInitialReviews()
+        viewModel.awaitLaunched()
         viewModel.onShowCommentClick(0)
-        assert(viewModel.uiState.value.reviews[0]?.showComment == true)
-
+        assertEquals(true, viewModel.uiState.value.reviews[0]?.showComment)
     }
 
     @Test
     fun `like a review`() = runTest {
-        viewModel.getInitialReviews()
-        viewModel.likeReview("1", 0)
-        assert(viewModel.uiState.value.reviews[0]?.likesIds?.size == 1)
+        viewModel.awaitLaunched()
+        viewModel.likeReview("review_1", 0)
+        viewModel.awaitLaunched()
 
+        assertEquals(
+            listOf("user_2", "user_3", "user_1"),
+            viewModel.uiState.value.reviews[0]?.likesIds
+        )
+        verify(storageService).updateLikes("review_1", "user_1")
     }
 
     @Test
     fun `add reviews to favorites`() = runTest {
-        viewModel.getInitialReviews()
-        viewModel.addFavorite("1", 0)
-        assert(viewModel.uiState.value.reviews[0]?.favoriteIds?.size == 1)
+        viewModel.awaitLaunched()
+        viewModel.addFavorite("review_1", 0)
+        viewModel.awaitLaunched()
 
+        assertEquals(true, viewModel.uiState.value.reviews[0]?.favoriteIds?.contains("user_1"))
+        verify(storageService).addFavorite("review_1", "user_1")
     }
 
     @Test
     fun `remover a like from a review`() = runTest {
-        viewModel.getInitialReviews()
-        viewModel.likeReview("1", 0)
-        viewModel.unlikeReview("1", 0)
-        assert(viewModel.uiState.value.reviews[0]?.likesIds?.size == 0)
+        viewModel.awaitLaunched()
+        viewModel.likeReview("review_1", 0)
+        viewModel.awaitLaunched()
+        viewModel.unlikeReview("review_1", 0)
+        viewModel.awaitLaunched()
 
+        assertEquals(
+            listOf("user_2", "user_3"),
+            viewModel.uiState.value.reviews[0]?.likesIds
+        )
+        verify(storageService).removeLike("review_1", "user_1")
     }
 }

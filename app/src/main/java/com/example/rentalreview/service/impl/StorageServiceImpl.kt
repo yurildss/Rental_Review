@@ -88,7 +88,23 @@ class StorageServiceImpl @Inject constructor(
         reviewId: String,
         review: Review
     ) {
-        firestore.collection(REVIEWS).document(reviewId).set(review).await()
+        // Only the fields editable in the form: likes, comments, favorites,
+        // author and timestamp must survive an edit.
+        firestore.collection(REVIEWS)
+            .document(reviewId)
+            .update(
+                mapOf(
+                    "title" to review.title,
+                    "type" to review.type,
+                    "startDate" to review.startDate,
+                    "endDate" to review.endDate,
+                    "rating" to review.rating,
+                    "review" to review.review,
+                    "address" to review.address,
+                    "imageUri" to review.imageUri
+                )
+            )
+            .await()
     }
 
     override suspend fun getFavoriteReviews(userId: String): List<Review?> {
@@ -115,6 +131,6 @@ class StorageServiceImpl @Inject constructor(
         const val LIKES_IDS = "likesIds"
         const val COMMENTS = "comments"
         const val FAVORITES = "favoriteIdsUsers"
-        const val CITY = "address.city"
+        const val CITY = "address.city.name"
     }
 }

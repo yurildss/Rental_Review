@@ -1,6 +1,5 @@
 package com.example.rentalreview.screen.review
 
-import android.annotation.SuppressLint
 import android.net.Uri
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -8,345 +7,288 @@ import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.RequiresApi
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.wrapContentSize
-import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Star
-import androidx.compose.material.icons.filled.Clear
-import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.DateRangePicker
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExposedDropdownMenuBox
+import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SnackbarHost
-import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberDateRangePickerState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment.Companion.CenterHorizontally
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil.compose.AsyncImage
-import com.example.rentalreview.common.SnackbarManager
-import com.example.rentalreview.common.SnackbarMessage
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.State
-import com.example.rentalreview.screen.search.FilterCityCard
-import com.example.rentalreview.screen.search.FilterCountryCard
-import com.example.rentalreview.screen.search.FilterStateCard
+import com.example.rentalreview.screen.search.LocationFields
+import com.example.rentalreview.ui.components.PrimaryButton
+import com.example.rentalreview.ui.components.SelectField
 import com.example.rentalreview.ui.theme.RentalReviewTheme
-import kotlinx.coroutines.launch
+import com.example.rentalreview.ui.theme.star
+import java.time.Instant
 import java.time.LocalDate
+import java.time.ZoneId
+import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
 
-@SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun ReviewEntryScreen(
     onSaved: () -> Unit = {},
     viewModel: ReviewScreenViewModel = hiltViewModel(),
 ){
-
-    val snackBarHostState = remember { SnackbarHostState() }
-    val snackBarMessage by SnackbarManager.snackbarMessages.collectAsState()
-    val coroutineScope = rememberCoroutineScope()
-    val context = LocalContext.current
-
-    LaunchedEffect(snackBarMessage) {
-        snackBarMessage?.let {
-            val message = when (it) {
-                is SnackbarMessage.StringSnackbar -> it.message
-                is SnackbarMessage.ResourceSnackbar -> context.getString(it.message)
-            }
-            coroutineScope.launch {
-                snackBarHostState.showSnackbar(message)
-                SnackbarManager.clearSnackbarMessage()
-            }
-        }
-    }
-
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
-    var star = uiState.rating
-
     val startDate by viewModel.startDate.collectAsStateWithLifecycle()
     val endDate by viewModel.endDate.collectAsStateWithLifecycle()
 
-    Scaffold(
-        modifier = Modifier.statusBarsPadding(),
-        snackbarHost = { SnackbarHost(snackBarHostState) }
-    ) {
-        LazyColumn {
-            item {
-                ReviewEntryForm(
-                    uiState = uiState,
-                    onSaved = { viewModel.onSave(onSaved) },
-                    startDate = startDate,
-                    endDate = endDate,
-                    star = star,
-                    updateExpandedOptions = viewModel::updateExpandedOptions,
-                    typeRental = viewModel::typeRental,
-                    openDialog = viewModel::openDialog,
-                    closeDialog = viewModel::closeDialog,
-                    onRatingChanged = viewModel::onRatingChanged,
-                    updateReview = viewModel::updateReview,
-                    onDateRangeSelected = viewModel::onDateRangeSelected,
-                    onTitleChanged = viewModel::onTitleChanged,
-                    onStreetChanged = viewModel::onStreetChanged,
-                    onNumberChanged = viewModel::onNumberChanged,
-                    onCountrySelected = viewModel::onCountryChanged,
-                    expandedCountryOptions = uiState.expandedCountryOptions,
-                    onCountryExpandedOptions = viewModel::onCountryExpandedOptions,
-                    countryList = uiState.listOfCountries,
-                    onStateExpandedOptions = viewModel::onStateExpandedOptions,
-                    onCityExpandedOptions = viewModel::onCityExpandedOptions,
-                    onStateSelected = viewModel::onStateSelected,
-                    onCitySelected = viewModel::onCitySelected,
-                    onImageSelect = viewModel::onImageSelect,
-                    imageGallery = uiState.imageGallery,
-                    enableButton = uiState.buttonClick
-                )
-            }
-        }
-    }
+    ReviewEntryForm(
+        heading = "Rate your stay",
+        saveLabel = "Publish review",
+        uiState = uiState,
+        onSaved = { viewModel.onSave(onSaved) },
+        startDate = startDate,
+        endDate = endDate,
+        updateExpandedOptions = viewModel::updateExpandedOptions,
+        typeRental = viewModel::typeRental,
+        openDialog = viewModel::openDialog,
+        closeDialog = viewModel::closeDialog,
+        onRatingChanged = viewModel::onRatingChanged,
+        updateReview = viewModel::updateReview,
+        onDateRangeSelected = viewModel::onDateRangeSelected,
+        onTitleChanged = viewModel::onTitleChanged,
+        onStreetChanged = viewModel::onStreetChanged,
+        onNumberChanged = viewModel::onNumberChanged,
+        onCountrySelected = viewModel::onCountryChanged,
+        onCountryExpandedOptions = viewModel::onCountryExpandedOptions,
+        onStateExpandedOptions = viewModel::onStateExpandedOptions,
+        onCityExpandedOptions = viewModel::onCityExpandedOptions,
+        onStateSelected = viewModel::onStateSelected,
+        onCitySelected = viewModel::onCitySelected,
+        onImageSelect = viewModel::onImageSelect
+    )
 }
 
+/** Form shared by the new review and edit review screens. */
 @RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun ReviewEntryForm(
-    onStreetChanged: (String) -> Unit,
-    onNumberChanged: (String) -> Unit,
-    expandedCountryOptions: Boolean,
-    onCountryExpandedOptions: () -> Unit,
-    onStateExpandedOptions: () -> Unit,
-    onCityExpandedOptions: () -> Unit,
-    onCountrySelected: (Country) -> Unit,
-    onStateSelected: (State) -> Unit,
-    onCitySelected: (City) -> Unit,
-    countryList: List<Country>,
+    uiState: ReviewScreenState,
+    startDate: LocalDate?,
+    endDate: LocalDate?,
+    saveLabel: String,
+    modifier: Modifier = Modifier,
+    heading: String? = null,
+    canSave: Boolean = true,
+    onStreetChanged: (String) -> Unit = {},
+    onNumberChanged: (String) -> Unit = {},
+    onCountryExpandedOptions: () -> Unit = {},
+    onStateExpandedOptions: () -> Unit = {},
+    onCityExpandedOptions: () -> Unit = {},
+    onCountrySelected: (Country) -> Unit = {},
+    onStateSelected: (State) -> Unit = {},
+    onCitySelected: (City) -> Unit = {},
     updateExpandedOptions: (Boolean) -> Unit = {},
     typeRental: (String) -> Unit = {},
     openDialog: () -> Unit = {},
     closeDialog: () -> Unit = {},
-    uiState: ReviewScreenState,
     onRatingChanged: (Int) -> Unit = {},
     updateReview: (String) -> Unit = {},
     onDateRangeSelected: (Long?, Long?) -> Unit = { _, _ -> },
     onSaved: () -> Unit = {},
     onTitleChanged: (String) -> Unit = {},
-    startDate: LocalDate?,
-    endDate: LocalDate?,
-    star: Int = 0,
-    onImageSelect: (List<Uri>) -> Unit,
-    imageGallery: List<Uri>,
-    enableButton: Boolean
+    onImageSelect: (List<Uri>) -> Unit = {}
 ){
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
-            .padding(top = 10.dp, start = 20.dp, end = 20.dp)
-            .testTag("reviewEntryScreen"),
-        horizontalAlignment = CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(5.dp)
-    ) {
-        Text("Rate Your Stay",
-            fontSize = 30.sp,
-            fontWeight = FontWeight.Bold,
-            color = MaterialTheme.colorScheme.primary,
-        )
-        Text("Title of your review",
-            fontSize = 20.sp,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(top = 15.dp)
-        )
-        OutlinedTextField(
-            value = uiState.title,
-            onValueChange = onTitleChanged,
-            modifier = Modifier
-                .fillMaxWidth(0.85F)
-                .testTag("titleEntry"),
-        )
-        PropertyImageSelect(imageGallery, onImageSelect)
-        Text("Address",
-            fontSize = 20.sp,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(top = 15.dp)
-        )
-        FilterCountryCard(
-            label = "Country",
-            list = countryList,
-            selectedItem = uiState.selectedCountryItem,
-            selectedIndex = {},
-            expandedDropMenu = expandedCountryOptions,
-            updateExpandedOptions = onCountryExpandedOptions,
-            onSelected = onCountrySelected,
-        )
-        FilterStateCard(
-            label = "State",
-            list = uiState.listOfStates,
-            selectedItem = uiState.selectedStateItem,
-            selectedIndex = {},
-            expandedDropMenu = uiState.expandedStateOptions,
-            updateExpandedOptions = onStateExpandedOptions,
-            onSelected = onStateSelected
-        )
+    val sentences = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences)
 
-        FilterCityCard(
-            label = "City",
-            list = uiState.listOfCities,
-            selectedItem = uiState.selectedCityItem,
-            selectedIndex = {},
-            expandedDropMenu = uiState.expandedCityOptions,
-            updateExpandedOptions = onCityExpandedOptions,
-            onSelected = onCitySelected
-        )
-        Row(modifier = Modifier.fillMaxWidth(0.85F) ,horizontalArrangement = Arrangement.SpaceBetween) {
-            OutlinedTextField(
-                value = uiState.street,
-                onValueChange = onStreetChanged,
-                modifier = Modifier
-                    .fillMaxWidth(0.65F)
-                    .testTag("streetEntry"),
-                label = { Text("Street", color = MaterialTheme.colorScheme.primary) }
-            )
-            OutlinedTextField(
-                value = uiState.number,
-                onValueChange = onNumberChanged,
-                modifier = Modifier
-                    .fillMaxWidth(0.95F)
-                    .testTag("numberEntry"),
-                label = { Text("n", color = MaterialTheme.colorScheme.primary) }
-            )
-        }
-        Text("Property type",
-            fontSize = 20.sp,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(top = 15.dp)
-        )
-        PropertyTypeDropMenu(
-            updateExpandedOptions = updateExpandedOptions,
-            expanded = uiState.expandedOptions,
-            updateType = typeRental,
-            type = uiState.type,
-            options = uiState.options
-        )
-        Text("Rental period",
-            fontSize = 20.sp,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(top = 15.dp)
-        )
-        DateRangeSelector(
-            openDialog = uiState.openDialog,
-            onOpenDialog = openDialog,
-            onDismiss = closeDialog,
-            startDate = startDate,
-            endDate = endDate,
-            onDateRangeSelected = { (startMillis, endMillis) ->
-                onDateRangeSelected(startMillis, endMillis)
+    Box(
+        modifier.fillMaxSize().imePadding(),
+        contentAlignment = Alignment.TopCenter
+    ) {
+        Column(
+            modifier = Modifier
+                .verticalScroll(rememberScrollState())
+                .widthIn(max = 640.dp)
+                .padding(16.dp)
+                .testTag("reviewEntryScreen"),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            heading?.let { Text(it, style = MaterialTheme.typography.headlineMedium) }
+
+            FormSection("Your review") {
+                RatingInput(uiState.rating, onRatingChanged)
+                OutlinedTextField(
+                    value = uiState.title,
+                    onValueChange = onTitleChanged,
+                    label = { Text("Title") },
+                    singleLine = true,
+                    shape = MaterialTheme.shapes.medium,
+                    keyboardOptions = sentences,
+                    modifier = Modifier.fillMaxWidth().testTag("titleEntry")
+                )
+                OutlinedTextField(
+                    value = uiState.review,
+                    onValueChange = updateReview,
+                    label = { Text("What was it like to live there?") },
+                    minLines = 4,
+                    shape = MaterialTheme.shapes.medium,
+                    keyboardOptions = sentences,
+                    modifier = Modifier.fillMaxWidth().testTag("reviewEntry")
+                )
             }
-        )
-        Text("Rating",
-            fontSize = 20.sp,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(top = 15.dp)
-        )
-        Row{
-            for (i in 1..5){
-                if(i <= star){
-                    Icon(
-                        imageVector = Icons.Default.Star,
-                        contentDescription = "Star",
-                        modifier = Modifier
-                            .padding(end = 5.dp)
-                            .size(40.dp)
-                            .clickable {
-                                onRatingChanged(i)
-                            }
-                            .testTag(i.toString()),
-                        tint = MaterialTheme.colorScheme.primary
+
+            FormSection("Photos") {
+                PropertyImageSelect(
+                    imageGallery = uiState.imageGallery,
+                    onImageSelected = onImageSelect,
+                    onRemoveImage = { removed ->
+                        onImageSelect(uiState.imageGallery.filterIndexed { index, _ -> index != removed })
+                    }
+                )
+            }
+
+            FormSection("Property") {
+                SelectField(
+                    label = "Property type",
+                    options = uiState.options.filter { it.isNotBlank() },
+                    selectedText = uiState.type,
+                    optionText = { it },
+                    expanded = uiState.expandedOptions,
+                    onExpandedChange = updateExpandedOptions,
+                    onSelected = typeRental,
+                    testTag = "propertyType"
+                )
+                LocationFields(
+                    countries = uiState.listOfCountries,
+                    states = uiState.listOfStates,
+                    cities = uiState.listOfCities,
+                    country = uiState.selectedCountryItem,
+                    state = uiState.selectedStateItem,
+                    city = uiState.selectedCityItem,
+                    countryExpanded = uiState.expandedCountryOptions,
+                    stateExpanded = uiState.expandedStateOptions,
+                    cityExpanded = uiState.expandedCityOptions,
+                    onCountryExpanded = onCountryExpandedOptions,
+                    onStateExpanded = onStateExpandedOptions,
+                    onCityExpanded = onCityExpandedOptions,
+                    onCountrySelected = onCountrySelected,
+                    onStateSelected = onStateSelected,
+                    onCitySelected = onCitySelected
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    OutlinedTextField(
+                        value = uiState.street,
+                        onValueChange = onStreetChanged,
+                        label = { Text("Street") },
+                        singleLine = true,
+                        shape = MaterialTheme.shapes.medium,
+                        keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words),
+                        modifier = Modifier.weight(2f).testTag("streetEntry")
                     )
-                }else {
-                    Icon(
-                        imageVector = Icons.Default.Star,
-                        contentDescription = "Star",
-                        modifier = Modifier
-                            .padding(end = 5.dp)
-                            .size(40.dp)
-                            .clickable {
-                                onRatingChanged(i)
-                            }
-                            .testTag(i.toString())
+                    OutlinedTextField(
+                        value = uiState.number,
+                        onValueChange = onNumberChanged,
+                        label = { Text("Number") },
+                        singleLine = true,
+                        shape = MaterialTheme.shapes.medium,
+                        modifier = Modifier.weight(1f).testTag("numberEntry")
                     )
                 }
             }
+
+            FormSection("Rental period") {
+                DateRangeSelector(
+                    openDialog = uiState.openDialog,
+                    onOpenDialog = openDialog,
+                    onDismiss = closeDialog,
+                    startDate = startDate,
+                    endDate = endDate,
+                    onDateRangeSelected = onDateRangeSelected
+                )
+            }
+
+            PrimaryButton(
+                saveLabel,
+                onClick = onSaved,
+                enabled = canSave,
+                loading = uiState.buttonClick,
+                modifier = Modifier.testTag("saveReview")
+            )
         }
-        Text("Review",
-            fontSize = 20.sp,
-            color = MaterialTheme.colorScheme.primary,
-            modifier = Modifier.padding(top = 15.dp)
-        )
-        OutlinedTextField(
-            value = uiState.review,
-            onValueChange = updateReview,
-            modifier = Modifier
-                .fillMaxWidth(0.85F)
-                .padding(top = 5.dp)
-                .testTag("reviewEntry"),
-        )
-        Button(
-            onClick = onSaved,
-            enabled = !enableButton,
-            modifier = Modifier
-                .fillMaxWidth()
-                .align(CenterHorizontally)
-                .padding(top = 30.dp)
-                .testTag("saveReview")
-        ){
-            Text(text = "Save")
+    }
+}
+
+@Composable
+private fun FormSection(title: String, content: @Composable ColumnScope.() -> Unit) {
+    Card(
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+    ) {
+        Column(
+            Modifier.fillMaxWidth().padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Text(title, style = MaterialTheme.typography.titleMedium)
+            content()
+        }
+    }
+}
+
+@Composable
+private fun RatingInput(rating: Int, onRatingChanged: (Int) -> Unit) {
+    Row {
+        for (i in 1..5) {
+            IconButton(onClick = { onRatingChanged(i) }, modifier = Modifier.testTag(i.toString())) {
+                Icon(
+                    Icons.Default.Star,
+                    contentDescription = "Rate $i out of 5",
+                    modifier = Modifier.size(36.dp),
+                    tint = if (i <= rating) MaterialTheme.colorScheme.star
+                    else MaterialTheme.colorScheme.outlineVariant
+                )
+            }
         }
     }
 }
@@ -359,78 +301,58 @@ fun DateRangeSelector(
     onDismiss: () -> Unit = {},
     startDate: LocalDate? = null,
     endDate: LocalDate? = null,
-    onDateRangeSelected: (Pair<Long?, Long?>) -> Unit = { _ -> }
+    onDateRangeSelected: (Long?, Long?) -> Unit = { _, _ -> }
 ) {
     val formatter = DateTimeFormatter.ofPattern("MMM dd, yyyy")
+    // The ViewModels use these defaults to mean "not chosen yet"
+    val chosen = startDate != null && endDate != null &&
+            !(startDate == LocalDate.now() && endDate == LocalDate.of(2025, 12, 31))
 
-    Column(modifier = Modifier
-        .padding(top = 5.dp)
-        .fillMaxWidth(0.85F)) {
+    OutlinedButton(
+        onClick = onOpenDialog,
+        shape = MaterialTheme.shapes.medium,
+        modifier = Modifier
+            .fillMaxWidth()
+            .heightIn(min = 52.dp)
+            .testTag("dateRangeSelector")
+    ) {
+        Icon(Icons.Default.DateRange, contentDescription = null)
+        Spacer(Modifier.width(8.dp))
+        Text(
+            if (chosen) "${startDate?.format(formatter)} – ${endDate?.format(formatter)}"
+            else "Select dates"
+        )
+    }
 
-        Spacer(modifier = Modifier.height(4.dp))
-
-        OutlinedButton(
-            onClick = onOpenDialog,
-            shape = RoundedCornerShape(5.dp),
-            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("dateRangeSelector")
-        ) {
-
-            Icon(
-                imageVector = Icons.Default.DateRange,
-                contentDescription = "Select date",
-                tint = MaterialTheme.colorScheme.primary
-            )
-
-            Spacer(modifier = Modifier.width(8.dp))
-
-            Text(
-                text = when {
-                    startDate != null && endDate != null -> {
-                        "${startDate.format(formatter)} ➝ ${endDate.format(formatter)}"
-                    }
-
-                    else -> "Select dates"
-                },
-                color = MaterialTheme.colorScheme.primary
-            )
-        }
-
-        // Modal do Picker
-        if (openDialog) {
-            DateRangePickerModal(
-                onDateRangeSelected =  onDateRangeSelected ,
-                onDismiss = onDismiss
-            )
-        }
+    if (openDialog) {
+        DateRangePickerModal(onDateRangeSelected = onDateRangeSelected, onDismiss = onDismiss)
     }
 }
 
+/** The picker returns midnight in UTC, but the ViewModels read the date in the device time zone. */
+@RequiresApi(Build.VERSION_CODES.O)
+private fun Long.utcToLocalMidnight(): Long =
+    Instant.ofEpochMilli(this).atZone(ZoneOffset.UTC).toLocalDate()
+        .atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
+
+@RequiresApi(Build.VERSION_CODES.O)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DateRangePickerModal(
-    onDateRangeSelected: (Pair<Long?, Long?>) -> Unit,
+    onDateRangeSelected: (Long?, Long?) -> Unit,
     onDismiss: () -> Unit
 ) {
-
-    val dateRangePickerState = rememberDateRangePickerState()
+    val state = rememberDateRangePickerState()
 
     DatePickerDialog(
         onDismissRequest = onDismiss,
         confirmButton = {
             TextButton(
                 onClick = {
-                    if (dateRangePickerState.selectedStartDateMillis != null &&
-                        dateRangePickerState.selectedEndDateMillis != null
-                    ) {
-                        onDateRangeSelected(
-                            Pair(
-                                dateRangePickerState.selectedStartDateMillis,
-                                dateRangePickerState.selectedEndDateMillis
-                            )
-                        )
+                    val start = state.selectedStartDateMillis
+                    val end = state.selectedEndDateMillis
+                    if (start != null && end != null) {
+                        onDateRangeSelected(start.utcToLocalMidnight(), end.utcToLocalMidnight())
                     }
                     onDismiss()
                 }
@@ -445,67 +367,13 @@ fun DateRangePickerModal(
         }
     ) {
         DateRangePicker(
-            state = dateRangePickerState,
-            title = { Text(text = "Select date range") },
-            showModeToggle = false,
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(500.dp)
-                .padding(16.dp)
-        )
-    }
-}
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-fun PropertyTypeDropMenu(
-    updateExpandedOptions: (Boolean) -> Unit = {},
-    expanded: Boolean = false,
-    updateType: (String) -> Unit = {},
-    type: String = "",
-    options: List<String>
-){
-    ExposedDropdownMenuBox(
-        onExpandedChange =
-            updateExpandedOptions,
-        modifier = Modifier
-            .fillMaxWidth(0.85F)
-            .padding(top = 5.dp),
-        expanded = expanded,
-    ) {
-        OutlinedTextField(
-            value = type,
-            onValueChange = {},
-            readOnly = true,
-            modifier = Modifier
-                .menuAnchor()
-                .fillMaxWidth()
-                .testTag("propertyType"),
-            label = {
-                Text(
-                    "Select the property type",
-                    color = MaterialTheme.colorScheme.primary
-                )
+            state = state,
+            title = {
+                Text("Rental period", modifier = Modifier.padding(start = 24.dp, top = 16.dp))
             },
-            trailingIcon = {
-                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "")
-            }
+            showModeToggle = false,
+            modifier = Modifier.weight(1f)
         )
-        ExposedDropdownMenu(
-            expanded = expanded,
-            onDismissRequest = {}
-        ) {
-            options.forEach { selectionOption ->
-                DropdownMenuItem(
-                    text = { Text(selectionOption,color = MaterialTheme.colorScheme.primary) },
-                    onClick = {
-                        updateType(selectionOption)
-                        updateExpandedOptions(false)
-                    },
-                    modifier = Modifier.testTag(selectionOption)
-                )
-            }
-        }
     }
 }
 
@@ -515,127 +383,62 @@ fun PropertyImageSelect(
     onImageSelected: (List<Uri>) -> Unit,
     onRemoveImage: (index: Int) -> Unit = {}
 ){
-
-    var launcher = rememberLauncherForActivityResult(
-        contract = ActivityResultContracts.PickMultipleVisualMedia(
-            maxItems = 10
-        ),
-    ){
-        it?.let { uris -> onImageSelected(uris) }
+    val launcher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.PickMultipleVisualMedia(maxItems = 10)
+    ) { uris ->
+        // Empty means the picker was dismissed
+        if (uris.isNotEmpty()) onImageSelected(uris)
     }
-    Column(
-        horizontalAlignment = CenterHorizontally,
-        verticalArrangement = Arrangement.Center
-    ) {
-        if (imageGallery.isNotEmpty() && imageGallery != listOf(Uri.EMPTY)) {
-            LazyRow {
-                itemsIndexed(imageGallery) { index, imageUri ->
-                    Box(
+
+    if (imageGallery.isNotEmpty()) {
+        LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            itemsIndexed(imageGallery) { index, imageUri ->
+                Box {
+                    AsyncImage(
+                        model = imageUri,
+                        contentDescription = "Photo ${index + 1}",
+                        contentScale = ContentScale.Crop,
                         modifier = Modifier
-                            .size(200.dp)
-                            .padding(4.dp)
+                            .size(140.dp)
+                            .clip(MaterialTheme.shapes.medium)
+                    )
+                    FilledTonalIconButton(
+                        onClick = { onRemoveImage(index) },
+                        modifier = Modifier.align(Alignment.TopEnd)
                     ) {
-                        AsyncImage(
-                            model = imageUri,
-                            contentDescription = null,
-                            modifier = Modifier.fillMaxSize()
-                        )
-                        Icon(
-                            imageVector = Icons.Default.Clear,
-                            contentDescription = "Remove image",
-                            modifier = Modifier
-                                .align(androidx.compose.ui.Alignment.TopEnd)
-                                .background(androidx.compose.ui.graphics.Color.White.copy(alpha = 0.8f), CircleShape)
-                                .clickable { onRemoveImage(index) }
-                                .padding(4.dp)
-                                .size(24.dp),
-                            tint = androidx.compose.ui.graphics.Color.Red
-                        )
+                        Icon(Icons.Default.Clear, contentDescription = "Remove photo ${index + 1}")
                     }
                 }
             }
         }
-
-        Button(onClick = { launcher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }) {
-            Text(text = "Select image")
-        }
     }
-
+    OutlinedButton(
+        onClick = {
+            launcher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+        },
+        shape = MaterialTheme.shapes.medium,
+        modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
+    ) {
+        Icon(Icons.Default.Add, contentDescription = null)
+        Spacer(Modifier.width(8.dp))
+        Text(if (imageGallery.isEmpty()) "Add photos" else "Replace photos")
+    }
 }
 
 @RequiresApi(Build.VERSION_CODES.O)
 @Preview
 @Composable
 fun ReviewEntryScreenPreview(){
-    Surface{
-        RentalReviewTheme(darkTheme = false, dynamicColor = false) {
-            ReviewEntryForm(
-                uiState = ReviewScreenState(),
-                startDate = null,
-                endDate = null,
-                star = 0,
-                onSaved = {},
-                onStreetChanged = {},
-                onNumberChanged = { },
-                onCountrySelected = {},
-                updateExpandedOptions = {},
-                typeRental = {},
-                openDialog = { },
-                closeDialog = {},
-                onRatingChanged = {},
-                updateReview = {},
-                onDateRangeSelected = { _, _ -> },
-                onTitleChanged = {},
-                expandedCountryOptions = false,
-                onCountryExpandedOptions = { },
-                countryList = emptyList(),
-                onStateExpandedOptions = {},
-                onCityExpandedOptions = {},
-                onStateSelected = {},
-                onCitySelected = {},
-                onImageSelect = {},
-                imageGallery = TODO(),
-                enableButton = false
-            )
-        }
+    RentalReviewTheme(darkTheme = false) {
+        Surface { ReviewEntryForm(ReviewScreenState(rating = 3), null, null, "Publish review") }
     }
 }
-
 
 @RequiresApi(Build.VERSION_CODES.O)
 @Preview
 @Composable
 fun ReviewEntryDarkScreenPreview(){
-    Surface{
-        RentalReviewTheme(darkTheme = true, dynamicColor = false) {
-            ReviewEntryForm(
-                uiState = ReviewScreenState(),
-                startDate = null,
-                endDate = null,
-                star = 0,
-                onSaved = {},
-                onStreetChanged = {},
-                onNumberChanged = { },
-                onCountrySelected = {},
-                updateExpandedOptions = {},
-                typeRental = {},
-                openDialog = { },
-                closeDialog = {},
-                onRatingChanged = {},
-                updateReview = {},
-                onDateRangeSelected = { _, _ -> },
-                onTitleChanged = {},
-                expandedCountryOptions = false,
-                onCountryExpandedOptions = { },
-                countryList = listOf(),
-                onStateExpandedOptions = {},
-                onCityExpandedOptions = {},
-                onStateSelected = {},
-                onCitySelected = {},
-                onImageSelect = {  },
-                imageGallery = TODO(),
-                enableButton = false
-            )
-        }
+    RentalReviewTheme(darkTheme = true) {
+        Surface { ReviewEntryForm(ReviewScreenState(rating = 3), null, null, "Publish review") }
     }
 }
