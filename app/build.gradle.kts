@@ -10,6 +10,12 @@ plugins {
     id("dagger.hilt.android.plugin")
 }
 
+// Google's sample ids: always test ads. Real ones in development can get the AdMob account suspended.
+// The ad unit is the Ad Manager one because AdMob's (ca-app-pub-3940256099942544/2247696110) returned
+// only "Internal error" in December 2026, even in an app with nothing but Google's own example
+val testAdMobAppId = "ca-app-pub-3940256099942544~3347511713"
+val testNativeAdUnitId = "/21775744923/example/native"
+
 android {
     namespace = "com.example.rentalreview"
     compileSdk = 35
@@ -25,7 +31,18 @@ android {
     }
 
     buildTypes {
+        debug {
+            manifestPlaceholders["adMobAppId"] = testAdMobAppId
+            buildConfigField("String", "ADMOB_APP_ID", "\"$testAdMobAppId\"")
+            buildConfigField("String", "NATIVE_AD_UNIT_ID", "\"$testNativeAdUnitId\"")
+        }
         release {
+            // From gradle.properties. Without them the release has no ads
+            val appId = providers.gradleProperty("adMobAppId").getOrElse("")
+            val adUnitId = providers.gradleProperty("adMobNativeAdUnitId").getOrElse("")
+            manifestPlaceholders["adMobAppId"] = appId.ifEmpty { testAdMobAppId }
+            buildConfigField("String", "ADMOB_APP_ID", "\"$appId\"")
+            buildConfigField("String", "NATIVE_AD_UNIT_ID", "\"$adUnitId\"")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
@@ -44,6 +61,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     packaging {
         jniLibs {
@@ -84,6 +102,9 @@ dependencies {
     debugImplementation(libs.androidx.ui.test.manifest)
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("com.cloudinary:cloudinary-android:3.1.2")
+
+    implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0")
+    implementation("com.google.android.ump:user-messaging-platform:4.0.0")
 
     // Import the Firebase BoM
     implementation(platform("com.google.firebase:firebase-bom:33.13.0"))

@@ -27,7 +27,7 @@ e2e/run.sh                         # end-to-end tests, no device or setup needed
 e2e/run.sh EndToEndTest#deleteOnlyTheChosenReview
 ```
 
-**End-to-end tests** (`EndToEndTest`) drive the whole app against local Firebase emulators. `e2e/run.sh` starts them together with its own windowless Android emulator (`rental_e2e`), so it never touches a connected device; it needs Node 22+, Java 21+ and the API 35 `google_apis` image. `HiltTestRunner` points Firebase to the emulators before any test, so real data is unreachable. Only Cloudinary is replaced (`TestServiceModule`, which must bind the same services as `ServiceModule`). The local Firestore enforces `e2e/firestore.rules`, attacked by `SecurityRulesTest`, but not composite indexes. Those rules are published by hand in the Firebase console, so the real project may have others. A new field on `Review` that the edit form changes must also be added to them. GitHub runs them, the unit tests and lint on every pull request (`.github/workflows/checks.yml`).
+**End-to-end tests** (`EndToEndTest`) drive the whole app against local Firebase emulators. `e2e/run.sh` starts them together with its own windowless Android emulator (`rental_e2e`), so it never touches a connected device; it needs Node 22+, Java 21+ and the API 35 `google_apis` image. `HiltTestRunner` points Firebase to the emulators before any test, so real data is unreachable. Only Cloudinary and AdMob are replaced (`TestServiceModule`, which must bind the same services as `ServiceModule`). The local Firestore enforces `e2e/firestore.rules`, attacked by `SecurityRulesTest`, but not composite indexes. Those rules are published by hand in the Firebase console, so the real project may have others. A new field on `Review` that the edit form changes must also be added to them. GitHub runs them, the unit tests and lint on every pull request (`.github/workflows/checks.yml`).
 
 Unit test setup: call `Dispatchers.setMain(StandardTestDispatcher())` before creating the ViewModel. Service calls run on the real `Dispatchers.IO`, so inside `runTest` wait with `viewModel.awaitLaunched()` (`ViewModelTestUtils.kt`) before asserting. `android.net.Uri` is only a stub there: use `mock<Uri>()` or `mockStatic`.
 
@@ -58,6 +58,8 @@ Unit test setup: call `Dispatchers.setMain(StandardTestDispatcher())` before cre
 There are two different `ReviewUiState` classes: `screen/home` (shared by all list screens) and `screen/review` (detail screen only). Check the import.
 
 **List interactions** (like, favorite, comment) are optimistic: UI state is updated by list index first, then the service is called, with no rollback on failure. Deleting (My Reviews only) is the opposite: the review leaves the list, by id, only after the service confirms.
+
+**Ads** are AdMob native ads in the feed only: `FeedAdsViewModel` loads them through `AdsService`, and `ReviewsGrid` places one after every seven reviews. Debug builds always use Google's test ads. A release has ads only when `adMobAppId` and `adMobNativeAdUnitId` are set in `gradle.properties`. Ads are not personalized on purpose, because Google has no consent form for Brazil's LGPD. SDK callbacks arrive on background threads.
 
 **Review forms:** `ReviewScreenState` is shared by the create and edit ViewModels, which duplicate validation. "Date not chosen" is detected by comparing with the defaults (`LocalDate.now()` for start, 2025-12-31 for end). In edit, `imageGallery` mixes remote `http(s)` URIs (kept) and local URIs (uploaded).
 

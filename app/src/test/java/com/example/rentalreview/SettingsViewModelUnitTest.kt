@@ -36,7 +36,7 @@ class SettingsViewModelUnitTest {
     fun setup() {
         Dispatchers.setMain(StandardTestDispatcher())
         whenever(accountService.currentUserId).thenReturn("user_1")
-        viewModel = SettingsViewModel(accountService, storageService)
+        viewModel = SettingsViewModel(accountService, storageService, mock())
         viewModel.openDeleteDialog()
         viewModel.onPasswordChange("secret")
     }

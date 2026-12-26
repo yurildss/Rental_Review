@@ -1,5 +1,6 @@
 package com.example.rentalreview.screen.settings
 
+import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -12,6 +13,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
@@ -43,11 +45,13 @@ fun SettingsScreen(
     viewModel: SettingsViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val activity = LocalActivity.current
 
     SettingsContent(
         uiState = uiState,
         onBackClick = onBackClick,
         onChangePassword = viewModel::changePassword,
+        onAdPrivacy = activity?.takeIf { viewModel.showAdPrivacy }?.let { { viewModel.openAdPrivacy(it) } },
         onDeleteAccount = viewModel::openDeleteDialog,
         onPasswordChange = viewModel::onPasswordChange,
         onConfirmDelete = { viewModel.deleteAccount(onAccountDeleted) },
@@ -60,6 +64,7 @@ fun SettingsContent(
     uiState: SettingsUiState,
     onBackClick: () -> Unit = {},
     onChangePassword: () -> Unit = {},
+    onAdPrivacy: (() -> Unit)? = null,
     onDeleteAccount: () -> Unit = {},
     onPasswordChange: (String) -> Unit = {},
     onConfirmDelete: () -> Unit = {},
@@ -88,6 +93,10 @@ fun SettingsContent(
                         supportingText = "We will email you a link"
                     )
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    onAdPrivacy?.let {
+                        MenuItem("Ad privacy choices", Icons.Default.Info, it)
+                        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    }
                     MenuItem(
                         "Delete account",
                         Icons.Default.Delete,

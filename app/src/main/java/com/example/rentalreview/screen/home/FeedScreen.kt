@@ -1,5 +1,6 @@
 package com.example.rentalreview.screen.home
 
+import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -29,6 +30,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.model.FeedAd
 import com.example.rentalreview.screen.perfil.ProfileScreen
 import com.example.rentalreview.screen.review.ReviewEntryScreen
 import com.example.rentalreview.screen.search.SearchScreen
@@ -46,14 +48,21 @@ fun FeedScreen(
     onSettingsClick: () -> Unit,
     onReviewClick: (String) -> Unit,
     navAfterLogOut: () -> Unit,
-    viewModel: FeedScreenViewModel = hiltViewModel()
+    viewModel: FeedScreenViewModel = hiltViewModel(),
+    adsViewModel: FeedAdsViewModel = hiltViewModel()
 ){
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val ads by adsViewModel.ads.collectAsStateWithLifecycle()
+
+    val activity = LocalActivity.current
+    LaunchedEffect(activity) { activity?.let { adsViewModel.start(it) } }
+    LaunchedEffect(uiState.reviews.size) { adsViewModel.onReviewsLoaded(uiState.reviews.size) }
 
     HomeScaffold(uiState.navItems, uiState.selectedItem, viewModel::onNavItemClicked) { page ->
         when(page){
             0 -> FeedContent(
                 uiState = uiState,
+                ads = ads,
                 onRefresh = viewModel::getInitialReviews,
                 onLoadNextPage = viewModel::getMoreReviews,
                 onLike = viewModel::likeReview,
@@ -120,6 +129,7 @@ fun HomeScaffold(
 @Composable
 fun FeedContent(
     uiState: FeedScreenUiState,
+    ads: List<FeedAd> = emptyList(),
     onRefresh: () -> Unit = {},
     onLoadNextPage: () -> Unit = {},
     onLike: (id: String, index: Int) -> Unit = { _, _ -> },
@@ -152,7 +162,8 @@ fun FeedContent(
                     modifier = Modifier.padding(vertical = 4.dp)
                 )
             },
-            onLoadNextPage = onLoadNextPage
+            onLoadNextPage = onLoadNextPage,
+            ads = ads
         ) { index, review ->
             val userId = uiState.userId
             ReviewCard(

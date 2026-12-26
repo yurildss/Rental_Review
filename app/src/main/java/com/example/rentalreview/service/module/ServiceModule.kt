@@ -3,9 +3,11 @@ package com.example.rentalreview.service.module
 import com.example.rentalreview.network.BundledGeoService
 import com.example.rentalreview.network.GeoApiService
 import com.example.rentalreview.service.AccountService
+import com.example.rentalreview.service.AdsService
 import com.example.rentalreview.service.StorageService
 import com.example.rentalreview.service.UploadImageService
 import com.example.rentalreview.service.impl.AccountServiceImpl
+import com.example.rentalreview.service.impl.AdsServiceImpl
 import com.example.rentalreview.service.impl.StorageServiceImpl
 import com.example.rentalreview.service.impl.UploadImageImpl
 import dagger.Binds
@@ -27,4 +29,7 @@ abstract class ServiceModule {
 
     @Binds
     abstract fun provideGeoApiService(impl: BundledGeoService): GeoApiService
+
+    @Binds
+    abstract fun provideAdsService(impl: AdsServiceImpl): AdsService
 }
