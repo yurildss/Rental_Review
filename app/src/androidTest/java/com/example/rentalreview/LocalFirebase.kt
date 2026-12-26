@@ -106,6 +106,21 @@ object LocalFirebase {
         return document.id
     }
 
+    /** [userId] likes, saves and comments twice on a review that also has someone else's comment. */
+    fun interact(reviewId: String, userId: String) {
+        val comments = listOf(userId to "First", "carla" to "Keep me", userId to "Second")
+        firestore.collection("reviews").document(reviewId).update(
+            "likesIds", listOf(userId, "carla"),
+            "favoriteIdsUsers", listOf("carla", userId),
+            "comments", comments.map { (author, text) ->
+                mapOf("userId" to author, "comment" to text, "timestamp" to Timestamp.now(), "userName" to "Name")
+            }
+        ).await()
+    }
+
+    fun profileExists(userId: String) =
+        firestore.collection("users").document(userId).get().await().exists()
+
     fun review(id: String): DocumentSnapshot =
         firestore.collection("reviews").document(id).get().await()
 

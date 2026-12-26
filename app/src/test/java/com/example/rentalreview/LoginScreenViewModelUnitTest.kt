@@ -13,6 +13,8 @@ import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
 import org.mockito.kotlin.any
+import org.mockito.kotlin.never
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
 class LoginScreenViewModelUnitTest {
@@ -68,6 +70,20 @@ class LoginScreenViewModelUnitTest {
             assert(false)
         })
         assert(true)
+    }
+
+    @Test fun `password reset uses the email typed on its own form`() = runTest {
+        viewModel.onEmailPasswordResetChange("ana@example.com")
+        viewModel.onForgotPasswordClick()
+        viewModel.awaitLaunched()
+        verify(accountService).passwordResetEmail("ana@example.com")
+    }
+
+    @Test fun `password reset without an email sends nothing`() = runTest {
+        viewModel.onEmailChange("typed@on-login.com")
+        viewModel.onForgotPasswordClick()
+        viewModel.awaitLaunched()
+        verify(accountService, never()).passwordResetEmail(any())
     }
 
     @Test fun `login with email and password`() {

@@ -1,2 +1,153 @@
 package com.example.rentalreview.screen.settings
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.screen.perfil.MenuCard
+import com.example.rentalreview.screen.perfil.MenuItem
+import com.example.rentalreview.ui.components.BackTopBar
+import com.example.rentalreview.ui.components.PasswordField
+import com.example.rentalreview.ui.theme.RentalReviewTheme
+
+@Composable
+fun SettingsScreen(
+    onBackClick: () -> Unit,
+    onAccountDeleted: () -> Unit,
+    viewModel: SettingsViewModel = hiltViewModel()
+) {
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+
+    SettingsContent(
+        uiState = uiState,
+        onBackClick = onBackClick,
+        onChangePassword = viewModel::changePassword,
+        onDeleteAccount = viewModel::openDeleteDialog,
+        onPasswordChange = viewModel::onPasswordChange,
+        onConfirmDelete = { viewModel.deleteAccount(onAccountDeleted) },
+        onCancelDelete = viewModel::closeDeleteDialog
+    )
+}
+
+@Composable
+fun SettingsContent(
+    uiState: SettingsUiState,
+    onBackClick: () -> Unit = {},
+    onChangePassword: () -> Unit = {},
+    onDeleteAccount: () -> Unit = {},
+    onPasswordChange: (String) -> Unit = {},
+    onConfirmDelete: () -> Unit = {},
+    onCancelDelete: () -> Unit = {}
+) {
+    if (uiState.confirmingDelete) {
+        DeleteAccountDialog(uiState, onPasswordChange, onConfirmDelete, onCancelDelete)
+    }
+
+    Scaffold(topBar = { BackTopBar("Settings", onBackClick) }) { innerPadding ->
+        Box(
+            Modifier.padding(innerPadding).consumeWindowInsets(innerPadding).fillMaxSize(),
+            contentAlignment = Alignment.TopCenter
+        ) {
+            Column(
+                Modifier
+                    .verticalScroll(rememberScrollState())
+                    .widthIn(max = 560.dp)
+                    .padding(24.dp)
+            ) {
+                MenuCard {
+                    MenuItem(
+                        "Change password",
+                        Icons.Default.Lock,
+                        onChangePassword,
+                        supportingText = "We will email you a link"
+                    )
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    MenuItem(
+                        "Delete account",
+                        Icons.Default.Delete,
+                        onDeleteAccount,
+                        supportingText = "Removes your reviews, comments, likes and favorites"
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DeleteAccountDialog(
+    uiState: SettingsUiState,
+    onPasswordChange: (String) -> Unit,
+    onConfirm: () -> Unit,
+    onDismiss: () -> Unit
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Delete your account?") },
+        text = {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                Text(
+                    "This cannot be undone. Your account, reviews, comments, likes and favorites " +
+                            "will be deleted. Photos leave the app, but their files may stay on our image " +
+                            "server. Enter your password to confirm."
+                )
+                PasswordField(
+                    value = uiState.password,
+                    onValueChange = onPasswordChange,
+                    label = "Password",
+                    modifier = Modifier.testTag("deleteAccountPassword")
+                )
+            }
+        },
+        confirmButton = {
+            if (uiState.isDeleting) {
+                CircularProgressIndicator(Modifier.size(24.dp), strokeWidth = 2.dp)
+            } else {
+                TextButton(
+                    onClick = onConfirm,
+                    enabled = uiState.password.isNotEmpty(),
+                    colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error),
+                    modifier = Modifier.testTag("confirmDeleteAccount")
+                ) { Text("Delete account") }
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss, enabled = !uiState.isDeleting) { Text("Cancel") }
+        }
+    )
+}
+
+@Preview
+@Composable
+private fun SettingsPreview() {
+    RentalReviewTheme { SettingsContent(SettingsUiState()) }
+}

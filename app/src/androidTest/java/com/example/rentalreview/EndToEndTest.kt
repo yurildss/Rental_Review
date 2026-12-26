@@ -21,6 +21,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.printToString
 import androidx.lifecycle.Lifecycle
@@ -287,6 +288,39 @@ class EndToEndTest {
         assertEquals(ana, saved["userId"])
     }
 
+    @Test
+    fun deleteAccountRemovesOnlyMyData() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        val mine = LocalFirebase.addReview("Ana's review", ana)
+        val other = LocalFirebase.addReview("Bia's review", "bia")
+        LocalFirebase.interact(other, ana)
+        launchApp()
+        click(hasTestTag("accountScreen"))
+        click(hasText("Settings"))
+        click(hasText("Delete account"))
+        type("deleteAccountPassword", "wrong", scroll = false)
+        click(hasTestTag("confirmDeleteAccount"), scroll = false)
+        waitFor(hasTestTag("confirmDeleteAccount") and isEnabled())
+        assertTrue("Wrong password deletes nothing", LocalFirebase.review(mine).exists())
+
+        compose.onNodeWithTag("deleteAccountPassword").performTextClearance()
+        type("deleteAccountPassword", LocalFirebase.PASSWORD, scroll = false)
+        click(hasTestTag("confirmDeleteAccount"), scroll = false)
+        waitFor(hasTestTag("loginScreen"))
+
+        assertFalse(LocalFirebase.review(mine).exists())
+        assertFalse(LocalFirebase.profileExists(ana))
+        val kept = LocalFirebase.review(other)
+        assertEquals("Bia's review", kept.getString("title"))
+        assertEquals(listOf("carla"), kept.get("likesIds"))
+        assertEquals(listOf("carla"), kept.get("favoriteIdsUsers"))
+        assertEquals(listOf("Keep me"), kept.comments())
+
+        logIn("ana@example.com")
+        waitFor(hasTestTag("loginButton") and isEnabled())
+        assertFalse("The account is gone", exists(hasTestTag("accountScreen")))
+    }
+
     // Steps
 
     private fun launchApp() {
@@ -369,9 +403,11 @@ class EndToEndTest {
         compose.waitUntil(TIMEOUT) { app!!.state != Lifecycle.State.RESUMED }
     }
 
-    private fun type(tag: String, text: String) {
+    private fun type(tag: String, text: String, scroll: Boolean = true) {
         waitFor(hasTestTag(tag))
-        compose.onNodeWithTag(tag).performScrollTo().performTextInput(text)
+        val field = compose.onNodeWithTag(tag)
+        if (scroll) field.performScrollTo()
+        field.performTextInput(text)
     }
 
     private fun click(matcher: SemanticsMatcher, scroll: Boolean = true) {

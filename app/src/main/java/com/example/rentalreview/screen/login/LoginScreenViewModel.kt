@@ -50,13 +50,14 @@ class LoginScreenViewModel
     }
 
     fun onForgotPasswordClick(){
-        if (uiState.value.email.isBlank()){
+        if (uiState.value.emailPasswordReset.isBlank()){
             SnackbarManager.showMessage(R.string.email_error)
             return
         }
 
         launchCatching {
             accountService.passwordResetEmail(_uiState.value.emailPasswordReset)
+            SnackbarManager.showMessage(R.string.password_reset_sent)
         }
     }
 
