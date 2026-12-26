@@ -272,6 +272,7 @@ fun AddressLine(address: Address, modifier: Modifier = Modifier, maxLines: Int =
 fun Address.toDisplayText(): String =
     listOf(street, number, city.name, state.name, country.name)
         .filter { it.isNotBlank() }
+        .distinct() // places without cities or states repeat the larger place's name
         .joinToString(", ")
 
 /** Formats the ISO dates stored in a review, e.g. "Jan 10, 2025 – Jan 15, 2025". */

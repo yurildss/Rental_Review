@@ -3,6 +3,7 @@ package com.example.rentalreview
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.State
+import com.example.rentalreview.network.GeoApiService
 import kotlinx.coroutines.test.resetMain
 
 import com.example.rentalreview.screen.review.ReviewScreenViewModel
@@ -21,6 +22,8 @@ import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
 import org.mockito.kotlin.any
+import org.mockito.kotlin.never
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import java.time.LocalDate
 import java.time.ZoneId
@@ -30,6 +33,7 @@ class ReviewScreenViewModelUnitTest {
     private lateinit var reviewRepository: StorageService
     private lateinit var accountService: AccountService
     private lateinit var uploadImageService: UploadImageService
+    private lateinit var geoApiService: GeoApiService
     private lateinit var testDispatcher: TestDispatcher
     @OptIn(ExperimentalCoroutinesApi::class)
     @Before
@@ -41,12 +45,17 @@ class ReviewScreenViewModelUnitTest {
         reviewRepository = mock<StorageService>()
         accountService = mock<AccountService>()
         uploadImageService = mock<UploadImageService>()
+        geoApiService = mock<GeoApiService>()
 
         runBlocking {
             whenever(reviewRepository.saveReview(any())).thenReturn(Unit)
+            whenever(accountService.currentUserId).thenReturn("user_1")
+            whenever(geoApiService.getCountry()).thenReturn(emptyList())
+            whenever(geoApiService.getState(any())).thenReturn(emptyList())
+            whenever(geoApiService.getCities(any(), any())).thenReturn(emptyList())
         }
 
-        viewModel = ReviewScreenViewModel(reviewRepository, accountService, uploadImageService)
+        viewModel = ReviewScreenViewModel(reviewRepository, accountService, uploadImageService, geoApiService)
 
 
     }
@@ -54,6 +63,8 @@ class ReviewScreenViewModelUnitTest {
     @OptIn(ExperimentalCoroutinesApi::class)
     @After
     fun tearDown(){
+        // Work still running after resetMain() would fail the next test
+        runTest { viewModel.awaitLaunched() }
         Dispatchers.resetMain()
     }
 
@@ -143,5 +154,34 @@ class ReviewScreenViewModelUnitTest {
 
         assert(LocalDate.of(2025, 7, 26)==viewModel.startDate.value)
         assert(LocalDate.of(2025, 7, 27)==viewModel.endDate.value)
+    }
+
+    @Test
+    fun `a state without cities is offered as the city`() = runTest {
+        val aland = Country("Aland Islands", "AX", "ALA")
+        val eckero = State(name = "Eckerö", iso2 = "08")
+        viewModel.awaitLaunched() // stubbing while another thread uses the mock is not safe
+        whenever(geoApiService.getState("AX")).thenReturn(listOf(eckero))
+
+        viewModel.onCountryChanged(aland)
+        viewModel.awaitLaunched()
+        assert(viewModel.uiState.value.listOfStates == listOf(eckero))
+
+        viewModel.onStateSelected(eckero)
+        viewModel.awaitLaunched()
+        assert(viewModel.uiState.value.listOfCities == listOf(City(name = "Eckerö")))
+    }
+
+    @Test
+    fun `a country without states is offered as state and city`() = runTest {
+        viewModel.onCountryChanged(Country("Gibraltar", "GI", "GIB"))
+        viewModel.awaitLaunched()
+        val state = viewModel.uiState.value.listOfStates.single()
+        assert(state.name == "Gibraltar")
+
+        viewModel.onStateSelected(state)
+        viewModel.awaitLaunched()
+        assert(viewModel.uiState.value.listOfCities == listOf(City(name = "Gibraltar")))
+        verify(geoApiService, never()).getCities(any(), any())
     }
 }

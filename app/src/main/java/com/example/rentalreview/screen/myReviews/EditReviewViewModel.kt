@@ -12,7 +12,9 @@ import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.model.State
-import com.example.rentalreview.network.GeoApi
+import com.example.rentalreview.network.GeoApiService
+import com.example.rentalreview.network.citiesOf
+import com.example.rentalreview.network.statesOf
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.screen.review.ReviewScreenState
 import com.example.rentalreview.service.AccountService
@@ -36,6 +38,7 @@ class EditReviewViewModel
     private val storageService: StorageService,
     private val accountService: AccountService,
     private val uploadImageService: com.example.rentalreview.service.UploadImageService,
+    private val geoApiService: GeoApiService,
     savedStateHandle: SavedStateHandle
 ) : RentalReviewAppViewModel() {
 
@@ -87,13 +90,34 @@ class EditReviewViewModel
         return true
     }
 
-    fun getCities(){
+    private fun getCountries(){
         launchCatching {
-            val listCity = withContext(Dispatchers.IO) { GeoApi.retrofitService.getCities(
-                _uiState.value.selectedCountryItem.iso2,
-                _uiState.value.selectedStateItem.iso2
-            ) }
-            _uiState.value = _uiState.value.copy(listOfCities = listCity)
+            val countries = withContext(Dispatchers.IO) { geoApiService.getCountry() }
+            _uiState.value = _uiState.value.copy(listOfCountries = countries)
+        }
+    }
+
+    private fun getStates(){
+        val country = _uiState.value.selectedCountryItem
+        if(country.iso2.isEmpty()) return
+        launchCatching {
+            val states = withContext(Dispatchers.IO) { geoApiService.statesOf(country) }
+            // Ignore a late response for a country that is no longer selected
+            if(_uiState.value.selectedCountryItem == country){
+                _uiState.value = _uiState.value.copy(listOfStates = states)
+            }
+        }
+    }
+
+    private fun getCities(){
+        val country = _uiState.value.selectedCountryItem
+        val state = _uiState.value.selectedStateItem
+        if(country.iso2.isEmpty() || state.iso2.isEmpty()) return
+        launchCatching {
+            val cities = withContext(Dispatchers.IO) { geoApiService.citiesOf(country, state) }
+            if(_uiState.value.selectedCountryItem == country && _uiState.value.selectedStateItem == state){
+                _uiState.value = _uiState.value.copy(listOfCities = cities)
+            }
         }
     }
 
@@ -153,20 +177,16 @@ class EditReviewViewModel
         _uiState.value = _uiState.value.copy(number = number)
     }
 
-    fun onCityChanged(city: City){
-        _uiState.value = _uiState.value.copy(selectedCityItem = city)
-    }
-
-    fun onStateChanged(state: State){
-        _uiState.value = _uiState.value.copy(selectedStateItem = state)
-    }
-
     fun onZipChanged(zip: String){
         _uiState.value = _uiState.value.copy(zip = zip)
     }
 
     fun onStateSelected(state: State){
-        _uiState.value = _uiState.value.copy(selectedStateItem = state)
+        _uiState.value = _uiState.value.copy(
+            selectedStateItem = state,
+            selectedCityItem = City(),
+            listOfCities = emptyList()
+        )
         getCities()
     }
 
@@ -175,7 +195,14 @@ class EditReviewViewModel
     }
 
     fun onCountryChanged(country: Country){
-        _uiState.value = _uiState.value.copy(selectedCountryItem = country)
+        _uiState.value = _uiState.value.copy(
+            selectedCountryItem = country,
+            selectedStateItem = State(),
+            selectedCityItem = City(),
+            listOfStates = emptyList(),
+            listOfCities = emptyList()
+        )
+        getStates()
     }
 
     fun onRatingChanged(rating: Int){
@@ -221,6 +248,10 @@ class EditReviewViewModel
             } ?: emptyList()
             _uiState.value = _uiState.value.copy(imageGallery = images)
 
+            // Options for changing the location, starting from the saved one
+            getCountries()
+            getStates()
+            getCities()
         }
 
     }

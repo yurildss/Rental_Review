@@ -10,7 +10,9 @@ import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.model.State
-import com.example.rentalreview.network.GeoApi
+import com.example.rentalreview.network.GeoApiService
+import com.example.rentalreview.network.citiesOf
+import com.example.rentalreview.network.statesOf
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
@@ -31,7 +33,8 @@ import javax.inject.Inject
 class ReviewScreenViewModel @Inject constructor(
     private val reviewRepository: StorageService,
     private val accountService: AccountService,
-    private val uploadImageService: UploadImageService
+    private val uploadImageService: UploadImageService,
+    private val geoApiService: GeoApiService
 ) : RentalReviewAppViewModel() {
 
     private val _uiState = MutableStateFlow(ReviewScreenState())
@@ -53,7 +56,7 @@ class ReviewScreenViewModel @Inject constructor(
     init {
         launchCatching {
             _uiState.value = _uiState.value.copy(userId = accountService.currentUserId)
-            val listCountry = withContext(Dispatchers.IO) {  GeoApi.retrofitService.getCountry() }
+            val listCountry = withContext(Dispatchers.IO) { geoApiService.getCountry() }
             _uiState.value = _uiState.value.copy(listOfCountries = listCountry)
         }
     }
@@ -62,9 +65,13 @@ class ReviewScreenViewModel @Inject constructor(
      * Retrieves the list of states for the selected country.
      */
     fun getStates(){
+        val country = _uiState.value.selectedCountryItem
         launchCatching {
-            val listState = withContext(Dispatchers.IO) {  GeoApi.retrofitService.getState(_uiState.value.selectedCountryItem.iso2) }
-            _uiState.value = _uiState.value.copy(listOfStates = listState)
+            val listState = withContext(Dispatchers.IO) { geoApiService.statesOf(country) }
+            // Ignore a late response for a country that is no longer selected
+            if(_uiState.value.selectedCountryItem == country){
+                _uiState.value = _uiState.value.copy(listOfStates = listState)
+            }
         }
     }
 
@@ -72,12 +79,13 @@ class ReviewScreenViewModel @Inject constructor(
      * Retrieves the list of cities for the selected state and country.
      */
     fun getCities(){
+        val country = _uiState.value.selectedCountryItem
+        val state = _uiState.value.selectedStateItem
         launchCatching {
-            val listCity = withContext(Dispatchers.IO) { GeoApi.retrofitService.getCities(
-                _uiState.value.selectedCountryItem.iso2,
-                _uiState.value.selectedStateItem.iso2
-            ) }
-            _uiState.value = _uiState.value.copy(listOfCities = listCity)
+            val listCity = withContext(Dispatchers.IO) { geoApiService.citiesOf(country, state) }
+            if(_uiState.value.selectedCountryItem == country && _uiState.value.selectedStateItem == state){
+                _uiState.value = _uiState.value.copy(listOfCities = listCity)
+            }
         }
     }
 

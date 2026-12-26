@@ -33,7 +33,7 @@ Unit test setup: call `Dispatchers.setMain(StandardTestDispatcher())` before cre
 
 ## Architecture
 
-**Flow:** Composable screen → `@HiltViewModel` → service interface (`service/`) → implementation (`service/impl/`) → Firebase/Cloudinary. Interfaces are bound in `service/module/ServiceModule.kt`; Firebase instances are provided in `FirebaseModule.kt`. The exception is the location API: ViewModels call the global `GeoApi.retrofitService` directly, so it cannot be mocked through the constructor.
+**Flow:** Composable screen → `@HiltViewModel` → service interface (`service/`) → implementation (`service/impl/`) → Firebase/Cloudinary. Interfaces are bound in `service/module/ServiceModule.kt`; Firebase instances are provided in `FirebaseModule.kt`. The location API is injected as `GeoApiService` (`NetworkModule.kt`); ViewModels load options through `statesOf`/`citiesOf` (`network/LocationOptions.kt`), which offer the larger place when the API has no states or cities for it.
 
 **ViewModels** extend `RentalReviewAppViewModel` and do async work inside `launchCatching { }`, wrapping service calls in `withContext(Dispatchers.IO)`. Uncaught exceptions are posted to the global `SnackbarManager`. Messages are shown by the single `AppSnackbarHost` above the `NavHost`; screens must not add their own host.
 
@@ -62,4 +62,4 @@ Date code uses `java.time` with `@RequiresApi(O)` although `minSdk` is 24 and co
 Found by reading the code; remove entries as they are fixed.
 
 - `UploadImageImpl.deleteImage` is a placeholder that returns `true` without deleting anything, so the image rollback in edit has no effect.
-- `EditReviewViewModel` never loads the country list, so the location of an existing review cannot be changed (its fields stay disabled).
+- The location API key allows 100 requests per day (3000 per month) for all users together, and responses are not cached.
