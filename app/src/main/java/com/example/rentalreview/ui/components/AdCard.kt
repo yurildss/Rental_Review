@@ -22,22 +22,26 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.example.rentalreview.R
-import com.example.rentalreview.model.FeedAd
+import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 import com.google.android.libraries.ads.mobile.sdk.nativead.MediaView
 import com.google.android.libraries.ads.mobile.sdk.nativead.NativeAdView
 
-const val REVIEWS_PER_AD = 7
+/** Most people do not scroll far, so the first ad comes earlier than the others. */
+const val REVIEWS_BEFORE_FIRST_AD = 3
+const val REVIEWS_BETWEEN_ADS = 6
 
 /** How many ads fit between [reviews] reviews. The list never ends in an ad. */
-fun adSlots(reviews: Int): Int = if (reviews == 0) 0 else (reviews - 1) / REVIEWS_PER_AD
+fun adSlots(reviews: Int): Int =
+    if (reviews <= REVIEWS_BEFORE_FIRST_AD) 0
+    else (reviews - REVIEWS_BEFORE_FIRST_AD - 1) / REVIEWS_BETWEEN_ADS + 1
 
 /**
  * Looks like a review card but is always labelled. Only the ad's own parts are clickable, as
  * AdMob requires, so the card must not get an onClick.
  */
 @Composable
-fun AdCard(ad: FeedAd, modifier: Modifier = Modifier) {
+fun AdCard(ad: InlineAd, modifier: Modifier = Modifier) {
     val colors = MaterialTheme.colorScheme
     Card(
         shape = MaterialTheme.shapes.large,
@@ -61,7 +65,7 @@ fun AdCard(ad: FeedAd, modifier: Modifier = Modifier) {
     }
 }
 
-private fun NativeAdView.show(ad: FeedAd) {
+private fun NativeAdView.show(ad: InlineAd) {
     headlineView = text(R.id.ad_headline, ad.headline)
     bodyView = text(R.id.ad_body, ad.body)
     advertiserView = text(R.id.ad_advertiser, ad.advertiser)
@@ -96,6 +100,6 @@ private fun NativeAdView.applyColors(colors: ColorScheme) {
 @Composable
 private fun AdCardPreview() {
     RentalReviewTheme {
-        AdCard(FeedAd("Moving soon?", "Compare moving companies near you.", "Get a quote", "Movers"))
+        AdCard(InlineAd("Moving soon?", "Compare moving companies near you.", "Get a quote", "Movers"))
     }
 }

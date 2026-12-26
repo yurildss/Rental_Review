@@ -64,7 +64,7 @@ import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Comments
 import com.example.rentalreview.model.Country
-import com.example.rentalreview.model.FeedAd
+import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.model.State
 import com.example.rentalreview.screen.home.ReviewUiState
 import com.example.rentalreview.ui.theme.RentalReviewTheme
@@ -73,8 +73,8 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 
 /**
- * One column on phones, more as the screen gets wider. One of the [ads] goes after every
- * [REVIEWS_PER_AD] reviews.
+ * One column on phones, more as the screen gets wider. The [ads] go after the first
+ * [REVIEWS_BEFORE_FIRST_AD] reviews and then after every [REVIEWS_BETWEEN_ADS].
  */
 @Composable
 fun ReviewsGrid(
@@ -82,13 +82,15 @@ fun ReviewsGrid(
     modifier: Modifier = Modifier,
     header: (@Composable () -> Unit)? = null,
     onLoadNextPage: () -> Unit = {},
-    ads: List<FeedAd> = emptyList(),
+    ads: List<InlineAd> = emptyList(),
     card: @Composable (index: Int, review: ReviewUiState) -> Unit
 ) {
     val adCount = minOf(ads.size, adSlots(reviews.size))
-    val block = REVIEWS_PER_AD + 1
-    fun adAt(position: Int) = (position / block).takeIf { position % block == REVIEWS_PER_AD && it < adCount }
-    fun reviewAt(position: Int) = position - minOf(adCount, (position + 1) / block)
+    val block = REVIEWS_BETWEEN_ADS + 1
+    fun adAt(position: Int) =
+        (position / block).takeIf { position % block == REVIEWS_BEFORE_FIRST_AD && it < adCount }
+    fun reviewAt(position: Int) =
+        position - minOf(adCount, (position + block - REVIEWS_BEFORE_FIRST_AD - 1) / block)
 
     LazyVerticalStaggeredGrid(
         columns = StaggeredGridCells.Adaptive(minSize = 320.dp),

@@ -1,6 +1,5 @@
 package com.example.rentalreview.screen.home
 
-import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -30,7 +29,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.example.rentalreview.model.FeedAd
+import com.example.rentalreview.model.InlineAd
+import com.example.rentalreview.screen.ads.adsFor
 import com.example.rentalreview.screen.perfil.ProfileScreen
 import com.example.rentalreview.screen.review.ReviewEntryScreen
 import com.example.rentalreview.screen.search.SearchScreen
@@ -38,6 +38,7 @@ import com.example.rentalreview.ui.components.EmptyState
 import com.example.rentalreview.ui.components.LoadingState
 import com.example.rentalreview.ui.components.ReviewCard
 import com.example.rentalreview.ui.components.ReviewsGrid
+import com.example.rentalreview.ui.components.adSlots
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
 @Composable
@@ -48,15 +49,10 @@ fun FeedScreen(
     onSettingsClick: () -> Unit,
     onReviewClick: (String) -> Unit,
     navAfterLogOut: () -> Unit,
-    viewModel: FeedScreenViewModel = hiltViewModel(),
-    adsViewModel: FeedAdsViewModel = hiltViewModel()
+    viewModel: FeedScreenViewModel = hiltViewModel()
 ){
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
-    val ads by adsViewModel.ads.collectAsStateWithLifecycle()
-
-    val activity = LocalActivity.current
-    LaunchedEffect(activity) { activity?.let { adsViewModel.start(it) } }
-    LaunchedEffect(uiState.reviews.size) { adsViewModel.onReviewsLoaded(uiState.reviews.size) }
+    val ads = adsFor(adSlots(uiState.reviews.size))
 
     HomeScaffold(uiState.navItems, uiState.selectedItem, viewModel::onNavItemClicked) { page ->
         when(page){
@@ -129,7 +125,7 @@ fun HomeScaffold(
 @Composable
 fun FeedContent(
     uiState: FeedScreenUiState,
-    ads: List<FeedAd> = emptyList(),
+    ads: List<InlineAd> = emptyList(),
     onRefresh: () -> Unit = {},
     onLoadNextPage: () -> Unit = {},
     onLike: (id: String, index: Int) -> Unit = { _, _ -> },

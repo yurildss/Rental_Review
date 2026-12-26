@@ -59,7 +59,7 @@ There are two different `ReviewUiState` classes: `screen/home` (shared by all li
 
 **List interactions** (like, favorite, comment) are optimistic: UI state is updated by list index first, then the service is called, with no rollback on failure. Deleting (My Reviews only) is the opposite: the review leaves the list, by id, only after the service confirms.
 
-**Ads** are AdMob native ads in the feed only: `FeedAdsViewModel` loads them through `AdsService`, and `ReviewsGrid` places one after every seven reviews. Debug builds always use Google's test ads. A release has ads only when `adMobAppId` and `adMobNativeAdUnitId` are set in `gradle.properties`. Ads are not personalized on purpose, because Google has no consent form for Brazil's LGPD. SDK callbacks arrive on background threads.
+**Ads** are AdMob native ads in the feed, the search results (both placed by `ReviewsGrid`) and the review detail, never in forms, login or account screens. `adsFor(slots)` loads them through `AdsViewModel` and `AdsService`; one ad cannot be in two places, so the home tabs need their own ViewModel key. Debug builds always use Google's test ads. A release has ads only when `adMobAppId` and `adMobNativeAdUnitId` are set in `gradle.properties`. Ads are not personalized on purpose, because Google has no consent form for Brazil's LGPD. SDK callbacks arrive on background threads.
 
 **Review forms:** `ReviewScreenState` is shared by the create and edit ViewModels, which duplicate validation. "Date not chosen" is detected by comparing with the defaults (`LocalDate.now()` for start, 2025-12-31 for end). In edit, `imageGallery` mixes remote `http(s)` URIs (kept) and local URIs (uploaded).
 

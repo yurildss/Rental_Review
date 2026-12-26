@@ -2,7 +2,7 @@ package com.example.rentalreview
 
 import android.app.Activity
 import android.net.Uri
-import com.example.rentalreview.model.FeedAd
+import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.network.BundledGeoService
 import com.example.rentalreview.network.GeoApiService
 import com.example.rentalreview.service.AccountService
@@ -49,7 +49,7 @@ class FakeAdsService @Inject constructor() : AdsService {
 
     override suspend fun prepare(activity: Activity) = true
 
-    override suspend fun loadAd() = FeedAd("Fake ad", "Nothing for sale", "Open", "Tests")
+    override suspend fun loadAd() = InlineAd("Fake ad", "Nothing for sale", "Open", "Tests")
 
     override fun showPrivacyOptions(activity: Activity) = Unit
 }

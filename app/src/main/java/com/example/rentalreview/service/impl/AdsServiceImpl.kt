@@ -4,7 +4,7 @@ import android.app.Activity
 import android.content.Context
 import android.util.Log
 import com.example.rentalreview.BuildConfig
-import com.example.rentalreview.model.FeedAd
+import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.service.AdsService
 import com.google.android.libraries.ads.mobile.sdk.MobileAds
 import com.google.android.libraries.ads.mobile.sdk.common.LoadAdError
@@ -55,7 +55,7 @@ class AdsServiceImpl @Inject constructor(
         return true
     }
 
-    override suspend fun loadAd(): FeedAd? {
+    override suspend fun loadAd(): InlineAd? {
         if (!consent.canRequestAds() || !MobileAds.isInitialized) return null
         val request = NativeAdRequest.Builder(BuildConfig.NATIVE_AD_UNIT_ID, listOf(NativeAd.NativeAdType.NATIVE))
             .setMediaAspectRatio(NativeAd.NativeMediaAspectRatio.LANDSCAPE)
@@ -73,7 +73,7 @@ class AdsServiceImpl @Inject constructor(
             })
         }
         return ad?.let {
-            FeedAd(
+            InlineAd(
                 headline = it.headline.orEmpty(),
                 body = it.body.orEmpty(),
                 callToAction = it.callToAction.orEmpty(),

@@ -144,26 +144,28 @@ class EndToEndTest {
     @Test
     fun adsGoBetweenReviewsAndAreLabelled() {
         val ana = LocalFirebase.createUser("ana@example.com", "Ana")
-        for (i in 1..9) LocalFirebase.addReview("Review number $i", ana, minutesAgo = i)
+        for (i in 1..11) LocalFirebase.addReview("Review number $i", ana, minutesAgo = i)
         launchApp()
 
         waitFor(hasText("Review number 1"))
-        // Loaded with the second page
-        compose.waitUntil(TIMEOUT) {
-            runCatching {
-                compose.onNode(hasTestTag("homeScreen") and hasScrollToNode).performScrollToNode(hasTestTag("adCard"))
-            }.isSuccess
-        }
-        onView(withText("Ad")).check(matches(isDisplayed()))
-        val ad = compose.onNodeWithTag("adCard").fetchSemanticsNode().positionInRoot.y
-        assertTrue(!exists(hasText("Review number 7")) || top("Review number 7") < ad)
-        assertTrue(topOrBelow("Review number 8") > ad)
-
-        // The cards after the ad still act on their own review
-        compose.onNode(hasTestTag("homeScreen") and hasScrollToNode).performScrollToNode(hasText("Review number 9"))
-        click(hasText("Review number 9"))
+        assertAdBetween("homeScreen", "Review number 3", "Review number 4")
+        // The cards after the second ad still act on their own review
+        compose.waitUntil(TIMEOUT) { runCatching { scrollList("homeScreen", hasText("Review number 11")) }.isSuccess }
+        click(hasText("Review number 11"))
         waitFor(hasContentDescription("Rental period"))
-        assertTrue(exists(hasText("Review number 9")))
+        assertTrue(exists(hasText("Review number 11")))
+        waitForAd()
+        onView(withText("Ad")).check(matches(isDisplayed()))
+        scrollTo(hasText("No comments yet", substring = true))
+        click(hasContentDescription("Back"))
+
+        click(hasTestTag("searchScreen"))
+        pick("Country", "Brazil")
+        pick("State", "São Paulo")
+        pick("City", "Campinas")
+        click(hasTestTag("searchButton"))
+        waitFor(hasTestTag("searchResults"))
+        assertAdBetween("searchResults", "Review number 3", "Review number 4")
     }
 
     @Test
@@ -495,6 +497,24 @@ class EndToEndTest {
         compose.onNode(hasScrollToNode).performScrollToNode(matcher)
     }
 
+    private fun scrollList(tag: String, matcher: SemanticsMatcher) {
+        compose.onNode(hasTestTag(tag) and hasScrollToNode).performScrollToNode(matcher)
+    }
+
+    /** Ads load after the reviews, so the list may not have it at first. */
+    private fun assertAdBetween(list: String, before: String, after: String) {
+        compose.waitUntil(TIMEOUT) { runCatching { scrollList(list, hasTestTag("adCard")) }.isSuccess }
+        onView(withText("Ad")).check(matches(isDisplayed()))
+        val ad = compose.onAllNodes(hasTestTag("adCard")).onFirst().fetchSemanticsNode().positionInRoot.y
+        placedTop(before)?.let { assertTrue("$before is above the ad", it < ad) }
+        placedTop(after)?.let { assertTrue("$after is below the ad", it > ad) }
+        // Otherwise nothing was compared
+        assertTrue(placedTop(before) != null || placedTop(after) != null)
+    }
+
+    private fun waitForAd() =
+        compose.waitUntil(TIMEOUT) { runCatching { scrollTo(hasTestTag("adCard")) }.isSuccess }
+
     /** The second tap lands before the screen has time to go away. */
     private fun tapBackTwice() {
         waitFor(hasContentDescription("Back"))
@@ -546,6 +566,11 @@ class EndToEndTest {
     private fun waitForData(condition: () -> Boolean) = compose.waitUntil(TIMEOUT, condition)
 
     private fun top(text: String) = compose.onAllNodes(hasText(text)).onFirst().fetchSemanticsNode().positionInRoot.y
+
+    /** Null outside the screen. The list also prepares the next card, whose position is still zero. */
+    private fun placedTop(text: String) = compose.onAllNodes(hasText(text))
+        .fetchSemanticsNodes(atLeastOneRootRequired = false)
+        .firstOrNull { it.layoutInfo.isPlaced }?.positionInRoot?.y
 
     /** A card further down the list may not be composed yet. */
     private fun topOrBelow(text: String) = if (exists(hasText(text))) top(text) else Float.MAX_VALUE

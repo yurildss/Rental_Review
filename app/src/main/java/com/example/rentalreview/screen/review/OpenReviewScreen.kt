@@ -35,6 +35,9 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.rentalreview.model.airbnbListingUrl
+import com.example.rentalreview.model.InlineAd
+import com.example.rentalreview.screen.ads.adsFor
+import com.example.rentalreview.ui.components.AdCard
 import com.example.rentalreview.ui.components.AddressLine
 import com.example.rentalreview.ui.components.BackTopBar
 import com.example.rentalreview.ui.components.CommentInput
@@ -58,6 +61,7 @@ fun OpenReviewScreen(
 
     OpenReviewContent(
         uiState = uiState,
+        ad = adsFor(if (uiState.id.isEmpty() || uiState.notFound) 0 else 1).firstOrNull(),
         onBackClick = onBackClick,
         onLike = viewModel::likeReview,
         onFavorite = viewModel::addFavorite,
@@ -69,6 +73,7 @@ fun OpenReviewScreen(
 @Composable
 fun OpenReviewContent(
     uiState: ReviewUiState,
+    ad: InlineAd? = null,
     onBackClick: () -> Unit = {},
     onLike: () -> Unit = {},
     onFavorite: () -> Unit = {},
@@ -118,10 +123,10 @@ fun OpenReviewContent(
                             .padding(bottom = 24.dp)
                             .clip(MaterialTheme.shapes.large)
                     )
-                    ReviewDetails(uiState, onLike, onFavorite, Modifier.weight(1f), showImages = false)
+                    ReviewDetails(uiState, ad, onLike, onFavorite, Modifier.weight(1f), showImages = false)
                 }
             } else {
-                ReviewDetails(uiState, onLike, onFavorite, Modifier.fillMaxSize(), showImages = true)
+                ReviewDetails(uiState, ad, onLike, onFavorite, Modifier.fillMaxSize(), showImages = true)
             }
         }
     }
@@ -130,16 +135,18 @@ fun OpenReviewContent(
 @Composable
 private fun ReviewDetails(
     uiState: ReviewUiState,
+    ad: InlineAd?,
     onLike: () -> Unit,
     onFavorite: () -> Unit,
     modifier: Modifier,
     showImages: Boolean
 ) {
     LazyColumn(modifier, contentPadding = PaddingValues(bottom = 24.dp)) {
-        if (showImages) item {
+        // With keys, an ad arriving late does not move what is being read
+        if (showImages) item("images") {
             ReviewImages(uiState.imageUrl, Modifier.fillMaxWidth().aspectRatio(4f / 3f))
         }
-        item {
+        item("review") {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(uiState.title, style = MaterialTheme.typography.headlineMedium)
                 Row(
@@ -175,19 +182,25 @@ private fun ReviewDetails(
                 }
             }
         }
-        item {
+        item("actions") {
             Row(Modifier.padding(horizontal = 4.dp)) {
                 LikeButton(uiState.likesIds, uiState.userId, onLike)
                 FavoriteButton(uiState.userId in uiState.favoriteIds, onFavorite)
             }
             HorizontalDivider(Modifier.padding(16.dp), color = MaterialTheme.colorScheme.outlineVariant)
+        }
+        // Below the divider, away from the like and save buttons
+        ad?.let {
+            item("ad") { AdCard(it, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 24.dp)) }
+        }
+        item("commentsTitle") {
             Text(
                 "Comments (${uiState.comments.size})",
                 style = MaterialTheme.typography.titleLarge,
                 modifier = Modifier.padding(horizontal = 16.dp)
             )
         }
-        if (uiState.comments.isEmpty()) item {
+        if (uiState.comments.isEmpty()) item("noComments") {
             Text(
                 "No comments yet. Ask something about this place.",
                 color = MaterialTheme.colorScheme.onSurfaceVariant,

@@ -1,7 +1,7 @@
 package com.example.rentalreview.service
 
 import android.app.Activity
-import com.example.rentalreview.model.FeedAd
+import com.example.rentalreview.model.InlineAd
 
 interface AdsService {
     /** Whether the law where the user is requires a way to change the ad consent. */
@@ -11,7 +11,7 @@ interface AdsService {
     suspend fun prepare(activity: Activity): Boolean
 
     /** Null when there is no ad to show. The caller must destroy the ad. */
-    suspend fun loadAd(): FeedAd?
+    suspend fun loadAd(): InlineAd?
 
     fun showPrivacyOptions(activity: Activity)
 }
