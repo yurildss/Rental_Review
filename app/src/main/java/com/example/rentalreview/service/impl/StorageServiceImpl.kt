@@ -6,6 +6,8 @@ import com.example.rentalreview.model.Review
 import com.example.rentalreview.service.StorageService
 import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.Query
+import com.google.firebase.firestore.QuerySnapshot
 import kotlinx.coroutines.tasks.await
 import java.util.Date
 import javax.inject.Inject
@@ -20,14 +22,14 @@ class StorageServiceImpl @Inject constructor(
     }
 
     override suspend fun getReviews(): List<Review?> {
-        val first = firestore.collection(REVIEWS).orderBy(CREATE_AT).limit(6).get().await()
+        val first = firestore.collection(REVIEWS).orderBy(CREATE_AT, Query.Direction.DESCENDING).limit(6).get().await()
         return first.documents.map {
             it.toReview()
         }
     }
 
     override suspend fun getMoreReviews(lastReview: Review): List<Review?> {
-        val snapshot = firestore.collection(REVIEWS).orderBy(CREATE_AT).startAfter(lastReview.timestamp).limit(6).get().await()
+        val snapshot = firestore.collection(REVIEWS).orderBy(CREATE_AT, Query.Direction.DESCENDING).startAfter(lastReview.timestamp).limit(6).get().await()
         return snapshot.documents.map { it.toReview() }
     }
 
@@ -76,7 +78,7 @@ class StorageServiceImpl @Inject constructor(
 
     override suspend fun findMyReviews(userId: String): List<Review?> {
         val myReviews = firestore.collection(REVIEWS).orderBy(CREATE_AT).whereEqualTo("userId", userId).get().await()
-        return myReviews.documents.map { it.toReview() }
+        return myReviews.toReviewsNewestFirst()
     }
 
     override suspend fun getReviewById(reviewId: String): Review? {
@@ -113,7 +115,7 @@ class StorageServiceImpl @Inject constructor(
             .whereArrayContains(FAVORITES, userId)
             .get()
             .await()
-        return result.documents.map { it.toReview() }
+        return result.toReviewsNewestFirst()
     }
 
     override suspend fun getReviewsByCity(city: String): List<Review?> {
@@ -122,8 +124,15 @@ class StorageServiceImpl @Inject constructor(
             .whereEqualTo(CITY, city)
             .get()
             .await()
-        return result.documents.map { it.toReview() }
+        return result.toReviewsNewestFirst()
     }
+
+    /**
+     * For filtered queries, which return every match: sorting here avoids a composite index
+     * for each filter.
+     */
+    private fun QuerySnapshot.toReviewsNewestFirst(): List<Review> =
+        documents.map { it.toReview() }.sortedByDescending { it.timestamp }
 
     companion object Collections{
         const val REVIEWS = "reviews"
