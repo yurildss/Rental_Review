@@ -19,6 +19,7 @@ import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.TestDispatcher
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -26,8 +27,11 @@ import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.mockStatic
 import org.mockito.kotlin.whenever
 import java.time.LocalDate
+import java.time.ZoneId
+import java.util.Date
 
 @androidx.test.filters.SdkSuppress(minSdkVersion = Build.VERSION_CODES.O)
 class EditReviewViewModelUnitTest {
@@ -51,9 +55,9 @@ class EditReviewViewModelUnitTest {
             street = "Av. Paulista",
             number = "1000",
             city = City(1, "São Paulo"),
-            state = State("SP", "São Paulo", "BR"),
+            state = State(countryCode = "BR", name = "São Paulo", iso2 = "SP"),
             zip = "01310-100",
-            country = Country("BR", "Brasil", "Brazil"),
+            country = Country(name = "Brasil", iso2 = "BR", iso3 = "BRA"),
             countryCode = "BR"
         ),
         likesIds = mutableListOf(),
@@ -61,13 +65,14 @@ class EditReviewViewModelUnitTest {
         favoriteIdsUsers = mutableListOf(),
         userId = "user_1",
         imageUri = mutableListOf("https://example.com/image1.jpg", "https://example.com/image2.jpg"),
-        timestamp = 1234567890L
+        timestamp = Date(1234567890L)
     )
 
     @OptIn(ExperimentalCoroutinesApi::class)
     @Before
     fun setup() {
         testDispatcher = StandardTestDispatcher()
+        Dispatchers.setMain(testDispatcher)
         storageService = mock<StorageService>()
         accountService = mock<AccountService>()
         uploadImageService = mock<UploadImageService>()
@@ -93,11 +98,14 @@ class EditReviewViewModelUnitTest {
         Dispatchers.resetMain()
     }
 
+    private fun millisOf(date: LocalDate): Long =
+        date.atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
+
     @Test
     fun `onImageSelect updates imageGallery in state`() {
         val images = listOf(
-            Uri.parse("content://media/external/images/media/1"),
-            Uri.parse("content://media/external/images/media/2")
+            mock<Uri>(),
+            mock<Uri>()
         )
 
         viewModel.onImageSelect(images)
@@ -109,9 +117,9 @@ class EditReviewViewModelUnitTest {
     @Test
     fun `removeImage removes image at specified index`() {
         val images = listOf(
-            Uri.parse("content://media/external/images/media/1"),
-            Uri.parse("content://media/external/images/media/2"),
-            Uri.parse("content://media/external/images/media/3")
+            mock<Uri>(),
+            mock<Uri>(),
+            mock<Uri>()
         )
         viewModel.onImageSelect(images)
 
@@ -124,7 +132,7 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `removeImage does nothing when index is out of bounds`() {
-        val images = listOf(Uri.parse("content://media/external/images/media/1"))
+        val images = listOf(mock<Uri>())
         viewModel.onImageSelect(images)
 
         viewModel.removeImage(5)
@@ -320,7 +328,7 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `isFormValid returns false when state is not selected`() {
-        val selectedCountry = Country("BR", "Brasil", "Brazil")
+        val selectedCountry = Country(name = "Brasil", iso2 = "BR", iso3 = "BRA")
         val state = viewModel.uiState.value.copy(
             title = "Valid Title",
             type = "Apartment",
@@ -338,8 +346,8 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `isFormValid returns false when city is not selected`() {
-        val selectedCountry = Country("BR", "Brasil", "Brazil")
-        val selectedState = State("SP", "São Paulo", "BR")
+        val selectedCountry = Country(name = "Brasil", iso2 = "BR", iso3 = "BRA")
+        val selectedState = State(countryCode = "BR", name = "São Paulo", iso2 = "SP")
         val state = viewModel.uiState.value.copy(
             title = "Valid Title",
             type = "Apartment",
@@ -358,8 +366,8 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `isFormValid returns true when all fields are valid`() {
-        val selectedCountry = Country("BR", "Brasil", "Brazil")
-        val selectedState = State("SP", "São Paulo", "BR")
+        val selectedCountry = Country(name = "Brasil", iso2 = "BR", iso3 = "BRA")
+        val selectedState = State(countryCode = "BR", name = "São Paulo", iso2 = "SP")
         val selectedCity = City(1, "São Paulo")
         val state = viewModel.uiState.value.copy(
             title = "Valid Title",
@@ -379,8 +387,8 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `onDateRangeSelected updates both startDate and endDate`() = runTest {
-        val startMillis = 1736438400000L // 2025-01-10
-        val endMillis = 1736956800000L   // 2025-01-16
+        val startMillis = millisOf(LocalDate.of(2025, 1, 10))
+        val endMillis = millisOf(LocalDate.of(2025, 1, 16))
 
         viewModel.onDateRangeSelected(startMillis, endMillis)
 
@@ -390,7 +398,7 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `onDateRangeSelected handles null startDate`() = runTest {
-        val endMillis = 1736956800000L
+        val endMillis = millisOf(LocalDate.of(2025, 1, 16))
 
         viewModel.onDateRangeSelected(null, endMillis)
 
@@ -400,7 +408,7 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `onDateRangeSelected handles null endDate`() = runTest {
-        val startMillis = 1736438400000L
+        val startMillis = millisOf(LocalDate.of(2025, 1, 10))
 
         viewModel.onDateRangeSelected(startMillis, null)
 
@@ -411,6 +419,7 @@ class EditReviewViewModelUnitTest {
     @Test
     fun `getReviewById loads review data into state`() = runTest {
         viewModel.getReviewById("review_1")
+        viewModel.awaitLaunched()
 
         assertEquals(viewModel.uiState.value.title, "Beautiful Apartment")
         assertEquals(viewModel.uiState.value.type, "Apartment")
@@ -420,15 +429,24 @@ class EditReviewViewModelUnitTest {
 
     @Test
     fun `getReviewById loads image URIs from review`() = runTest {
-        viewModel.getReviewById("review_1")
+        // android.net.Uri is only a stub in local unit tests
+        val uris = mockReview.imageUri.associateWith { mock<Uri>() }
+        mockStatic(Uri::class.java).use { uriStatic ->
+            uris.forEach { (url, uri) ->
+                uriStatic.`when`<Uri> { Uri.parse(url) }.thenReturn(uri)
+            }
 
-        assertTrue(viewModel.uiState.value.imageGallery.size >= 2)
+            viewModel.getReviewById("review_1")
+            viewModel.awaitLaunched()
+        }
+
+        assertEquals(uris.values.toList(), viewModel.uiState.value.imageGallery)
     }
 
     @Test
     fun `toAddress creates correct Address from state`() {
-        val country = Country("BR", "Brasil", "Brazil")
-        val state = State("SP", "São Paulo", "BR")
+        val country = Country(name = "Brasil", iso2 = "BR", iso3 = "BRA")
+        val state = State(countryCode = "BR", name = "São Paulo", iso2 = "SP")
         val city = City(1, "São Paulo")
 
         viewModel.onCountryChanged(country)
@@ -438,16 +456,7 @@ class EditReviewViewModelUnitTest {
         viewModel.onNumberChanged("1000")
         viewModel.onZipChanged("01310-100")
 
-        val address = viewModel.uiState.value.run {
-            Address(
-                street = this.street,
-                number = this.number,
-                city = this.selectedCityItem,
-                state = this.selectedStateItem,
-                zip = this.zip,
-                country = this.selectedCountryItem
-            )
-        }
+        val address = with(viewModel) { uiState.value.toAddress() }
 
         assertEquals(address.street, "Av. Paulista")
         assertEquals(address.number, "1000")
@@ -455,6 +464,7 @@ class EditReviewViewModelUnitTest {
         assertEquals(address.country.iso2, "BR")
         assertEquals(address.state.iso2, "SP")
         assertEquals(address.city.id, 1)
+        assertEquals(address.countryCode, "BR")
     }
 }
 
