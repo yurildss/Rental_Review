@@ -55,6 +55,10 @@ class EditReviewViewModel
     @RequiresApi(Build.VERSION_CODES.O)
     val endDate: StateFlow<LocalDate?> = _endDate.asStateFlow()
 
+    private val _notFound = MutableStateFlow(false)
+    /** The review was deleted, so there is nothing to edit. */
+    val notFound: StateFlow<Boolean> = _notFound.asStateFlow()
+
     private val reviewId: String = checkNotNull(savedStateHandle["reviewId"])
 
     init {
@@ -225,27 +229,31 @@ class EditReviewViewModel
         launchCatching {
 
             val review = withContext(Dispatchers.IO) { storageService.getReviewById(reviewId) }
+            if (review == null) {
+                _notFound.value = true
+                return@launchCatching
+            }
 
             _uiState.value = _uiState.value.copy(
-                title = review?.title ?: "",
-                street = review?.address?.street ?: "",
-                number = review?.address?.number ?: "",
-                selectedCityItem = review?.address?.city ?: City(0, ""),
-                selectedStateItem = review?.address?.state ?: State("", "", ""),
-                zip = review?.address?.zip ?: "",
-                selectedCountryItem = review?.address?.country ?: Country("", "", ""),
-                type = review?.type ?: "",
-                rating = review?.rating ?: 0,
-                review = review?.review ?: "",
-                userId = review?.userId ?: ""
+                title = review.title,
+                street = review.address.street,
+                number = review.address.number,
+                selectedCityItem = review.address.city,
+                selectedStateItem = review.address.state,
+                zip = review.address.zip,
+                selectedCountryItem = review.address.country,
+                type = review.type,
+                rating = review.rating,
+                review = review.review,
+                userId = review.userId
             )
-            _startDate.value = runCatching{ LocalDate.parse(review?.startDate) }.getOrNull()
-            _endDate.value = runCatching{ LocalDate.parse(review?.endDate) }.getOrNull()
+            _startDate.value = runCatching{ LocalDate.parse(review.startDate) }.getOrNull()
+            _endDate.value = runCatching{ LocalDate.parse(review.endDate) }.getOrNull()
 
             // populate image gallery from existing image urls
-            val images = review?.imageUri?.mapNotNull {
+            val images = review.imageUri.mapNotNull {
                 runCatching { Uri.parse(it) }.getOrNull()
-            } ?: emptyList()
+            }
             _uiState.value = _uiState.value.copy(imageGallery = images)
 
             // Options for changing the location, starting from the saved one

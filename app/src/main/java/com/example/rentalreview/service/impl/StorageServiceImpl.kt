@@ -109,6 +109,11 @@ class StorageServiceImpl @Inject constructor(
             .await()
     }
 
+    /** Likes, comments and favorites live in the document and go with it; the photos stay on Cloudinary. */
+    override suspend fun deleteReview(reviewId: String) {
+        firestore.collection(REVIEWS).document(reviewId).delete().await()
+    }
+
     override suspend fun getFavoriteReviews(userId: String): List<Review?> {
         val result = firestore
             .collection(REVIEWS)

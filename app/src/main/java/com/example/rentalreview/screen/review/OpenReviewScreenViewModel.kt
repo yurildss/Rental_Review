@@ -34,20 +34,24 @@ class OpenReviewScreenViewModel @Inject constructor(
     private fun getReviewById(){
         launchCatching {
             val review = withContext(Dispatchers.IO) {storageService.getReviewById(idReview)}
+            if (review == null) {
+                _uiState.update { it.copy(notFound = true) }
+                return@launchCatching
+            }
             _uiState.value = _uiState.value.copy(
-                id = review?.id ?: "",
-                title = review?.title ?: "",
-                rating = review?.rating ?: 0,
-                review = review?.review ?: "",
-                type = review?.type ?: "",
-                startDate = review?.startDate ?: "",
-                endDate = review?.endDate ?: "",
-                address = review?.address ?: Address(),
-                likesIds = review?.likesIds ?: mutableListOf(),
-                comments = review?.comments ?: mutableListOf(),
-                favoriteIds = review?.favoriteIdsUsers ?: mutableListOf(),
-                timestamp = review?.timestamp ?: Date(),
-                imageUrl = review?.imageUri ?: mutableListOf(),
+                id = review.id,
+                title = review.title,
+                rating = review.rating,
+                review = review.review,
+                type = review.type,
+                startDate = review.startDate,
+                endDate = review.endDate,
+                address = review.address,
+                likesIds = review.likesIds,
+                comments = review.comments,
+                favoriteIds = review.favoriteIdsUsers,
+                timestamp = review.timestamp ?: Date(),
+                imageUrl = review.imageUri,
                 userId = accountService.currentUserId
             )
         }
@@ -125,5 +129,7 @@ data class ReviewUiState(
     val showComment: Boolean = true,
     val imageUrl: List<String> = mutableListOf(),
     val userId: String = "",
-    val commentEntry: String = ""
+    val commentEntry: String = "",
+    // The review was deleted, maybe while a list was still showing it
+    val notFound: Boolean = false
 )
