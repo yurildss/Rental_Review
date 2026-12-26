@@ -1,6 +1,7 @@
 package com.example.rentalreview.screen.search
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -11,6 +12,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -24,6 +26,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.State
@@ -48,7 +51,8 @@ fun SearchScreen(
             onNewSearch = viewModel::onNewSearch,
             onFavorite = viewModel::addFavorite,
             onRemoveFavorite = viewModel::removeFavorite,
-            onReviewClick = onReviewClick
+            onReviewClick = onReviewClick,
+            onPlatformFilter = viewModel::onPlatformFilter
         )
     }else{
         SearchFilters(
@@ -150,7 +154,8 @@ fun SearchResults(
     onNewSearch: () -> Unit = {},
     onFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
     onRemoveFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
-    onReviewClick: (String) -> Unit = {}
+    onReviewClick: (String) -> Unit = {},
+    onPlatformFilter: (String?) -> Unit = {}
 ) {
     if (uiState.reviews.isEmpty()) {
         EmptyState(
@@ -162,18 +167,28 @@ fun SearchResults(
         return
     }
     ReviewsGrid(
-        reviews = uiState.reviews,
+        reviews = uiState.reviews.filter {
+            uiState.platformFilter == null || it?.platform == uiState.platformFilter
+        },
         header = {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    uiState.selectedCityItem.name,
-                    style = MaterialTheme.typography.headlineMedium,
-                    modifier = Modifier.weight(1f)
-                )
-                TextButton(onClick = onNewSearch) { Text("New search") }
+            Column {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        uiState.selectedCityItem.name,
+                        style = MaterialTheme.typography.headlineMedium,
+                        modifier = Modifier.weight(1f)
+                    )
+                    TextButton(onClick = onNewSearch) { Text("New search") }
+                }
+                // Only when there is something to separate
+                if (uiState.reviews.mapNotNull { it?.platform }.distinct().size > 1) {
+                    PlatformFilters(uiState.platformFilter, onPlatformFilter)
+                }
             }
         }
-    ) { index, review ->
+    ) { _, review ->
+        // The actions use the position in the whole list, not in the filtered one
+        val index = uiState.reviews.indexOfFirst { it?.id == review.id }
         ReviewCard(
             review = review,
             userId = uiState.userId,
@@ -183,6 +198,15 @@ fun SearchResults(
                 else onFavorite(review.id, index)
             }
         )
+    }
+}
+
+@Composable
+private fun PlatformFilters(selected: String?, onSelected: (String?) -> Unit) {
+    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        listOf(null to "All", "" to "Regular rentals", AIRBNB to "Airbnb stays").forEach { (platform, label) ->
+            FilterChip(selected == platform, { onSelected(platform) }, { Text(label) })
+        }
     }
 }
 

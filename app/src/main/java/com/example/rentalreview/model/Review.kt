@@ -14,6 +14,8 @@ data class Review(
     val rating: Int = 0,
     val review: String = "",
     val type: String = "",
+    val platform: String = "",
+    val listingUrl: String = "",
     val startDate: String = "",
     val endDate: String = "",
     val address: Address = Address(),

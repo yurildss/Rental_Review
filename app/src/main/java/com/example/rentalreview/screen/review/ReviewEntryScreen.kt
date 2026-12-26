@@ -40,6 +40,9 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.SegmentedButton
+import androidx.compose.material3.SegmentedButtonDefaults
+import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -52,11 +55,13 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil.compose.AsyncImage
+import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.State
@@ -95,6 +100,8 @@ fun ReviewEntryScreen(
         updateReview = viewModel::updateReview,
         onDateRangeSelected = viewModel::onDateRangeSelected,
         onTitleChanged = viewModel::onTitleChanged,
+        onPlatformChanged = viewModel::onPlatformChanged,
+        onListingUrlChanged = viewModel::onListingUrlChanged,
         onStreetChanged = viewModel::onStreetChanged,
         onNumberChanged = viewModel::onNumberChanged,
         onCountrySelected = viewModel::onCountryChanged,
@@ -134,6 +141,8 @@ fun ReviewEntryForm(
     onDateRangeSelected: (Long?, Long?) -> Unit = { _, _ -> },
     onSaved: () -> Unit = {},
     onTitleChanged: (String) -> Unit = {},
+    onPlatformChanged: (String) -> Unit = {},
+    onListingUrlChanged: (String) -> Unit = {},
     onImageSelect: (List<Uri>) -> Unit = {}
 ){
     val sentences = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences)
@@ -166,7 +175,7 @@ fun ReviewEntryForm(
                 OutlinedTextField(
                     value = uiState.review,
                     onValueChange = updateReview,
-                    label = { Text("What was it like to live there?") },
+                    label = { Text(if (uiState.isAirbnb) "How was your stay?" else "What was it like to live there?") },
                     minLines = 4,
                     shape = MaterialTheme.shapes.medium,
                     keyboardOptions = sentences,
@@ -185,6 +194,7 @@ fun ReviewEntryForm(
             }
 
             FormSection("Property") {
+                PlatformSelector(uiState.platform, onPlatformChanged)
                 SelectField(
                     label = "Property type",
                     options = uiState.options.filter { it.isNotBlank() },
@@ -212,7 +222,8 @@ fun ReviewEntryForm(
                     onStateSelected = onStateSelected,
                     onCitySelected = onCitySelected
                 )
-                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (uiState.isAirbnb) ListingField(uiState, onListingUrlChanged)
+                else Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     OutlinedTextField(
                         value = uiState.street,
                         onValueChange = onStreetChanged,
@@ -270,6 +281,42 @@ private fun FormSection(title: String, content: @Composable ColumnScope.() -> Un
             content()
         }
     }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun PlatformSelector(platform: String, onPlatformChanged: (String) -> Unit) {
+    val options = listOf("" to "Regular rental", AIRBNB to "Airbnb stay")
+    SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+        options.forEachIndexed { index, (value, label) ->
+            SegmentedButton(
+                selected = platform == value,
+                onClick = { onPlatformChanged(value) },
+                shape = SegmentedButtonDefaults.itemShape(index, options.size)
+            ) { Text(label) }
+        }
+    }
+}
+
+@Composable
+private fun ListingField(uiState: ReviewScreenState, onListingUrlChanged: (String) -> Unit) {
+    val valid = uiState.isListingValid()
+    OutlinedTextField(
+        value = uiState.listingUrl,
+        onValueChange = onListingUrlChanged,
+        label = { Text("Listing link (optional)") },
+        supportingText = {
+            Text(
+                if (valid) "The exact address is not shown, to protect the host. RentalReview is not affiliated with Airbnb."
+                else "Paste the link of an Airbnb listing"
+            )
+        },
+        isError = !valid,
+        singleLine = true,
+        shape = MaterialTheme.shapes.medium,
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+        modifier = Modifier.fillMaxWidth().testTag("listingEntry")
+    )
 }
 
 @Composable

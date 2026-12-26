@@ -51,6 +51,10 @@ Unit test setup: call `Dispatchers.setMain(StandardTestDispatcher())` before cre
 - `StorageServiceImpl.updateReview`, which updates only an explicit list of form fields so that likes, comments, favorites, author and timestamp survive an edit
 - the `Review(...)` construction in both `ReviewScreenViewModel.onSave` and `EditReviewViewModel.onSave`
 
+**Airbnb stays** are reviews with `platform = "Airbnb"` (empty for regular rentals and older reviews). Their street and number are never saved, because reviews are public, and `listingUrl` only holds what `airbnbListingUrl()` (`model/Airbnb.kt`) returns. Airbnb's guidelines allow naming it, but not using its logo or suggesting a partnership.
+
+**Deleting an account** (`SettingsViewModel`) confirms the password, then runs `StorageService.deleteUserData`, then deletes the login. New places that store a user id must be added to `deleteUserData`.
+
 There are two different `ReviewUiState` classes: `screen/home` (shared by all list screens) and `screen/review` (detail screen only). Check the import.
 
 **List interactions** (like, favorite, comment) are optimistic: UI state is updated by list index first, then the service is called, with no rollback on failure. Deleting (My Reviews only) is the opposite: the review leaves the list, by id, only after the service confirms.
