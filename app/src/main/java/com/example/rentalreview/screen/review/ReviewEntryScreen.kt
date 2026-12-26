@@ -307,7 +307,7 @@ private fun ListingField(uiState: ReviewScreenState, onListingUrlChanged: (Strin
         label = { Text("Listing link (optional)") },
         supportingText = {
             Text(
-                if (valid) "The exact address is not shown, to protect the host. RentalReview is not affiliated with Airbnb."
+                if (valid) "The exact address is not shown, to protect the host. Habitold is not affiliated with Airbnb."
                 else "Paste the link of an Airbnb listing"
             )
         },

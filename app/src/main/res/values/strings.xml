@@ -1,7 +1,6 @@
 <resources>
-    <string name="app_name">Rental Review</string>
-    <string name="rental_reviews">Rental Reviews</string>
-    <string name="welcome">Welcome to Rental Reviews</string>
+    <string name="app_name">Habitold</string>
+    <string name="welcome">Welcome to Habitold</string>
     <string name="description">Read and share house and apartment rental experiences</string>
     <string name="get_started">Get Started</string>
     <string name="generic_error">Something wrong happened. Please try again.</string>
