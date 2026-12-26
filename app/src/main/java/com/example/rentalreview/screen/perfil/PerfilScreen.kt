@@ -36,17 +36,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.text.LinkAnnotation
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextDecoration
-import androidx.compose.ui.text.withLink
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.ui.components.appendLink
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
 @Composable
@@ -128,17 +124,15 @@ fun ProfileMenu(
 /** Notice required by the license of the files in `assets/locations`. */
 @Composable
 private fun LocationDataCredit(modifier: Modifier = Modifier) {
-    val linkStyle = TextLinkStyles(SpanStyle(textDecoration = TextDecoration.Underline))
     Text(
         buildAnnotatedString {
             append("Contains information from ")
-            withLink(LinkAnnotation.Url("https://github.com/dr5hn/countries-states-cities-database", linkStyle)) {
-                append("Countries States Cities Database")
-            }
+            appendLink(
+                "Countries States Cities Database",
+                "https://github.com/dr5hn/countries-states-cities-database"
+            )
             append(", which is made available here under the ")
-            withLink(LinkAnnotation.Url("https://opendatacommons.org/licenses/odbl/1-0/", linkStyle)) {
-                append("Open Database License (ODbL)")
-            }
+            appendLink("Open Database License (ODbL)", "https://opendatacommons.org/licenses/odbl/1-0/")
             append(".")
         },
         style = MaterialTheme.typography.bodySmall,

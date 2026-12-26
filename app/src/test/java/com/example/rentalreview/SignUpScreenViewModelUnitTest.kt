@@ -16,6 +16,8 @@ import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
 import org.mockito.kotlin.any
+import org.mockito.kotlin.never
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
 class SignUpScreenViewModelUnitTest {
@@ -120,6 +122,17 @@ class SignUpScreenViewModelUnitTest {
 
     }
 
+    @Test fun `don't register without accepting the terms`() = runTest{
+        viewModel.onNameChange("Unit Test")
+        viewModel.onEmailChange("test@test.com")
+        viewModel.onPasswordChange("88295886yY")
+        viewModel.onRepeatPasswordChange("88295886yY")
+        viewModel.onSignUpClick {}
+        viewModel.awaitLaunched()
+
+        verify(accountService, never()).register(any(), any(), any())
+    }
+
     @OptIn(ExperimentalCoroutinesApi::class)
     @Test fun `register with valid inputs`() = runTest{
         var wasCalled = false
@@ -129,6 +142,7 @@ class SignUpScreenViewModelUnitTest {
         viewModel.onPasswordChange("88295886yY")
         viewModel.onRepeatPasswordChange("88295886yY")
 
+        viewModel.onAcceptTermsChange(true)
         viewModel.onSignUpClick {
             wasCalled = true
         }

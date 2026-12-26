@@ -88,6 +88,9 @@ class EndToEndTest {
         type("passwordTextField", LocalFirebase.PASSWORD)
         type("repeatPasswordTextField", LocalFirebase.PASSWORD)
         click(hasTestTag("signUpButton"))
+        waitFor(hasText("Accept the terms to create your account"))
+        click(hasTestTag("acceptTerms"))
+        click(hasTestTag("signUpButton"))
 
         waitFor(hasTestTag("loginScreen"))
         logIn("ana@example.com")

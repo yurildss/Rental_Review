@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
@@ -29,11 +30,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.common.Website
 import com.example.rentalreview.screen.perfil.MenuCard
 import com.example.rentalreview.screen.perfil.MenuItem
 import com.example.rentalreview.ui.components.BackTopBar
@@ -106,6 +109,12 @@ fun SettingsContent(
                         MenuItem("Ad privacy choices", Icons.Default.Info, it)
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
+                    val uriHandler = LocalUriHandler.current
+                    // Without a browser, opening a page fails
+                    MenuItem("Terms of use", Icons.AutoMirrored.Filled.List, { runCatching { uriHandler.openUri(Website.terms) } })
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    MenuItem("Privacy policy", Icons.Default.Info, { runCatching { uriHandler.openUri(Website.privacy) } })
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     MenuItem(
                         "Delete account",
                         Icons.Default.Delete,

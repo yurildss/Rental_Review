@@ -1,10 +1,12 @@
 package com.example.rentalreview.screen.signUp
 
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Person
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -13,17 +15,23 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.common.Website
 import com.example.rentalreview.ui.components.AuthLayout
 import com.example.rentalreview.ui.components.PasswordField
 import com.example.rentalreview.ui.components.PrimaryButton
+import com.example.rentalreview.ui.components.appendLink
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
 @Composable
@@ -40,6 +48,7 @@ fun SignUpScreen(
         onEmailChange = viewModel::onEmailChange,
         onPasswordChange = viewModel::onPasswordChange,
         onRepeatPasswordChange = viewModel::onRepeatPasswordChange,
+        onAcceptTermsChange = viewModel::onAcceptTermsChange,
         onLoginClick = onLoginClick,
         onSignUpClick = { viewModel.onSignUpClick(onSignUpSuccess) }
     )
@@ -52,6 +61,7 @@ fun SignUpForm(
     onEmailChange: (String) -> Unit = {},
     onPasswordChange: (String) -> Unit = {},
     onRepeatPasswordChange: (String) -> Unit = {},
+    onAcceptTermsChange: (Boolean) -> Unit = {},
     onLoginClick: () -> Unit = {},
     onSignUpClick: () -> Unit = {},
 ) {
@@ -105,6 +115,23 @@ fun SignUpForm(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.fillMaxWidth()
         )
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            // The text does not toggle it: a tap there may be meant for a link
+            Checkbox(
+                signUpUiState.acceptedTerms,
+                onAcceptTermsChange,
+                Modifier.testTag("acceptTerms").semantics { contentDescription = "Accept the terms" }
+            )
+            Text(
+                buildAnnotatedString {
+                    append("I am 18 or older and agree to the ")
+                    appendLink("Terms of use", Website.terms)
+                    append(" and the ")
+                    appendLink("Privacy policy", Website.privacy)
+                },
+                style = MaterialTheme.typography.bodyMedium
+            )
+        }
         PrimaryButton(
             "Sign up",
             onClick = onSignUpClick,
