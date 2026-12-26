@@ -21,6 +21,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.printToString
@@ -234,6 +235,28 @@ class EndToEndTest {
     }
 
     @Test
+    fun tappingBackTwiceClosesOnlyOneScreen() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.addReview("Ana's house", ana)
+        launchApp()
+        openMyReviews()
+        tapBackTwice()
+        click(hasText("Favorites"))
+        tapBackTwice()
+        click(hasText("Settings"))
+        tapBackTwice()
+
+        click(hasTestTag("myReviewsTag"))
+        click(hasText("Ana's house"))
+        waitFor(hasContentDescription("Rental period"))
+        tapBackTwice()
+        click(hasContentDescription("Edit review"))
+        waitFor(hasText("Edit review"))
+        tapBackTwice()
+        waitFor(hasContentDescription("Delete review"))
+    }
+
+    @Test
     fun likeCommentAndFavorite() {
         val ana = LocalFirebase.createUser("ana@example.com", "Ana")
         val id = LocalFirebase.addReview("Bia's house", "bia")
@@ -441,6 +464,13 @@ class EndToEndTest {
     private fun scrollTo(matcher: SemanticsMatcher) {
         waitFor(hasContentDescription("Rental period") or matcher)
         compose.onNode(hasScrollToNode).performScrollToNode(matcher)
+    }
+
+    /** The second tap lands before the screen has time to go away. */
+    private fun tapBackTwice() {
+        waitFor(hasContentDescription("Back"))
+        compose.onNode(hasContentDescription("Back")).performSemanticsAction(SemanticsActions.OnClick) { it(); it() }
+        compose.waitForIdle()
     }
 
     private fun assertBackLeavesTheApp() {
