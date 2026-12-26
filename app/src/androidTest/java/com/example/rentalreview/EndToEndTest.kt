@@ -31,12 +31,12 @@ import androidx.test.espresso.intent.Intents
 import androidx.test.espresso.intent.Intents.intending
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
 import com.example.rentalreview.common.SnackbarManager
-import com.google.firebase.firestore.DocumentSnapshot
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
@@ -150,14 +150,14 @@ class EndToEndTest {
         waitFor(hasText("Flat with a view"))
         assertTrue("Newest must come first", top("Flat with a view") < topOrBelow("Older review"))
         val saved = LocalFirebase.reviewTitled("Flat with a view")
-        assertEquals(ana, saved.getString("userId"))
-        assertEquals(5L, saved.getLong("rating"))
-        assertEquals("Apartment", saved.getString("type"))
-        assertEquals("Campinas", saved.getString("address.city.name"))
-        assertEquals("BR", saved.getString("address.countryCode"))
-        assertEquals(dates.first.toString(), saved.getString("startDate"))
-        assertEquals(dates.second.toString(), saved.getString("endDate"))
-        assertEquals(listOf("https://photos.invalid/view.jpg"), saved.get("imageUri"))
+        assertEquals(ana, saved["userId"])
+        assertEquals(5L, saved["rating"])
+        assertEquals("Apartment", saved["type"])
+        assertEquals("Campinas", saved.address("city.name"))
+        assertEquals("BR", saved.address("countryCode"))
+        assertEquals(dates.first.toString(), saved["startDate"])
+        assertEquals(dates.second.toString(), saved["endDate"])
+        assertEquals(listOf("https://photos.invalid/view.jpg"), saved["imageUri"])
 
         click(hasTestTag("searchScreen"))
         pick("Country", "Brazil")
@@ -202,14 +202,14 @@ class EndToEndTest {
         waitFor(hasText("My reviews"))
         waitFor(hasText("Sintra", substring = true))
 
-        val saved = LocalFirebase.review(id)
-        assertEquals("Portugal", saved.getString("address.country.name"))
-        assertEquals("Sintra", saved.getString("address.city.name"))
-        assertEquals("My old place", saved.getString("title"))
-        assertEquals("2024-01-10", saved.getString("startDate"))
-        assertEquals(listOf("bia"), saved.get("likesIds"))
-        assertEquals(1, (saved.get("comments") as List<*>).size)
-        assertEquals(ana, saved.getString("userId"))
+        val saved = LocalFirebase.review(id)!!
+        assertEquals("Portugal", saved.address("country.name"))
+        assertEquals("Sintra", saved.address("city.name"))
+        assertEquals("My old place", saved["title"])
+        assertEquals("2024-01-10", saved["startDate"])
+        assertEquals(listOf("bia"), saved["likesIds"])
+        assertEquals(1, (saved["comments"] as List<*>).size)
+        assertEquals(ana, saved["userId"])
     }
 
     @Test
@@ -224,13 +224,13 @@ class EndToEndTest {
 
         click(hasContentDescription("Delete review"))
         click(hasText("Cancel"))
-        assertTrue(LocalFirebase.review(removed).exists())
+        assertTrue(LocalFirebase.review(removed) != null)
 
         click(hasContentDescription("Delete review"))
         click(hasText("Delete") and hasClickAction())
         waitUntilGone(hasContentDescription("Delete review"))
-        assertFalse(LocalFirebase.review(removed).exists())
-        assertTrue(LocalFirebase.review(kept).exists())
+        assertNull(LocalFirebase.review(removed))
+        assertTrue(LocalFirebase.review(kept) != null)
     }
 
     @Test
@@ -248,15 +248,15 @@ class EndToEndTest {
         waitFor(hasSetTextAction())
         compose.onNode(hasSetTextAction()).performScrollTo().performTextInput("Is it noisy?")
         click(hasContentDescription("Send comment"))
-        waitForData { LocalFirebase.review(id).comments().contains("Is it noisy?") }
-        waitForData { LocalFirebase.review(id).get("likesIds") == listOf(ana) }
-        waitForData { LocalFirebase.review(id).get("favoriteIdsUsers") == listOf(ana) }
+        waitForData { LocalFirebase.review(id)!!.comments().contains("Is it noisy?") }
+        waitForData { LocalFirebase.review(id)!!["likesIds"] == listOf(ana) }
+        waitForData { LocalFirebase.review(id)!!["favoriteIdsUsers"] == listOf(ana) }
 
         click(hasTestTag("accountScreen"))
         click(hasText("Favorites"))
         waitFor(hasText("Bia's house"))
         click(hasText("Saved"))
-        waitForData { LocalFirebase.review(id).get("favoriteIdsUsers") == emptyList<String>() }
+        waitForData { LocalFirebase.review(id)!!["favoriteIdsUsers"] == emptyList<String>() }
 
         click(hasText("Bia's house"))
         scrollTo(hasText("Is it noisy?"))
@@ -273,7 +273,7 @@ class EndToEndTest {
         waitFor(hasSetTextAction())
         compose.onNode(hasSetTextAction()).performTextInput("Loved the garden")
         click(hasContentDescription("Send comment"))
-        waitForData { LocalFirebase.review(id).comments().contains("Loved the garden") }
+        waitForData { LocalFirebase.review(id)!!.comments().contains("Loved the garden") }
         scrollTo(hasText("You"))
         app!!.close()
 
@@ -284,7 +284,7 @@ class EndToEndTest {
         scrollTo(hasText("Ana"))
         scrollTo(hasText("User"))
         assertFalse(exists(hasText("You")))
-        val saved = (LocalFirebase.review(id).get("comments") as List<*>).last() as Map<*, *>
+        val saved = (LocalFirebase.review(id)!!["comments"] as List<*>).last() as Map<*, *>
         assertEquals(ana, saved["userId"])
     }
 
@@ -301,19 +301,19 @@ class EndToEndTest {
         type("deleteAccountPassword", "wrong", scroll = false)
         click(hasTestTag("confirmDeleteAccount"), scroll = false)
         waitFor(hasTestTag("confirmDeleteAccount") and isEnabled())
-        assertTrue("Wrong password deletes nothing", LocalFirebase.review(mine).exists())
+        assertTrue("Wrong password deletes nothing", LocalFirebase.review(mine) != null)
 
         compose.onNodeWithTag("deleteAccountPassword").performTextClearance()
         type("deleteAccountPassword", LocalFirebase.PASSWORD, scroll = false)
         click(hasTestTag("confirmDeleteAccount"), scroll = false)
         waitFor(hasTestTag("loginScreen"))
 
-        assertFalse(LocalFirebase.review(mine).exists())
+        assertNull(LocalFirebase.review(mine))
         assertFalse(LocalFirebase.profileExists(ana))
-        val kept = LocalFirebase.review(other)
-        assertEquals("Bia's review", kept.getString("title"))
-        assertEquals(listOf("carla"), kept.get("likesIds"))
-        assertEquals(listOf("carla"), kept.get("favoriteIdsUsers"))
+        val kept = LocalFirebase.review(other)!!
+        assertEquals("Bia's review", kept["title"])
+        assertEquals(listOf("carla"), kept["likesIds"])
+        assertEquals(listOf("carla"), kept["favoriteIdsUsers"])
         assertEquals(listOf("Keep me"), kept.comments())
 
         logIn("ana@example.com")
@@ -339,10 +339,10 @@ class EndToEndTest {
 
         waitFor(hasText("Beach week"))
         val saved = LocalFirebase.reviewTitled("Beach week")
-        assertEquals("Airbnb", saved.getString("platform"))
-        assertEquals("https://www.airbnb.com/rooms/123", saved.getString("listingUrl"))
-        assertEquals("", saved.getString("address.street"))
-        assertEquals("", saved.getString("address.number"))
+        assertEquals("Airbnb", saved["platform"])
+        assertEquals("https://www.airbnb.com/rooms/123", saved["listingUrl"])
+        assertEquals("", saved.address("street"))
+        assertEquals("", saved.address("number"))
 
         click(hasTestTag("searchScreen"))
         pick("Country", "Brazil")
@@ -354,8 +354,8 @@ class EndToEndTest {
         assertTrue(exists(hasText("Regular house")))
         // First in the filtered list, but second in the whole list
         click(hasText("Save"))
-        waitForData { LocalFirebase.reviewTitled("Regular house").get("favoriteIdsUsers") == listOf(ana) }
-        assertEquals(emptyList<String>(), LocalFirebase.reviewTitled("Beach week").get("favoriteIdsUsers"))
+        waitForData { LocalFirebase.reviewTitled("Regular house")["favoriteIdsUsers"] == listOf(ana) }
+        assertEquals(emptyList<String>(), LocalFirebase.reviewTitled("Beach week")["favoriteIdsUsers"])
         click(hasText("Airbnb stays"))
         waitFor(hasText("Beach week"))
         assertFalse(exists(hasText("Regular house")))
@@ -488,8 +488,11 @@ class EndToEndTest {
     /** A card further down the list may not be composed yet. */
     private fun topOrBelow(text: String) = if (exists(hasText(text))) top(text) else Float.MAX_VALUE
 
-    private fun DocumentSnapshot.comments() =
-        (get("comments") as List<*>).map { (it as Map<*, *>)["comment"] }
+    private fun Map<String, Any?>.comments() =
+        (this["comments"] as List<*>).map { (it as Map<*, *>)["comment"] }
+
+    private fun Map<String, Any?>.address(path: String): Any? =
+        path.split(".").fold(this["address"]) { value, key -> (value as Map<*, *>)[key] }
 
     private companion object {
         const val TIMEOUT = 20_000L
