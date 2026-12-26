@@ -9,6 +9,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.navigation.NavBackStackEntry
 import androidx.navigation.NavController
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
@@ -118,9 +119,9 @@ fun RentalReviewApp(
                 )
             }
 
-            composable(route = Screens.SETTINGS_SCREEN.name){
+            composable(route = Screens.SETTINGS_SCREEN.name){ entry ->
                 SettingsScreen(
-                    onBackClick = { navController.popBackStack() },
+                    onBackClick = { navController.close(entry) },
                     onAccountDeleted = {
                         navController.navigateAndClearBackStack(Screens.LOGIN_SCREEN.name)
                     }
@@ -133,25 +134,25 @@ fun RentalReviewApp(
 
             composable(route = "${Screens.EDIT_REVIEW_SCREEN.name}/{reviewId}",
                 arguments = listOf(navArgument("reviewId"){type = NavType.StringType})
-            ) {
+            ) { entry ->
                 ReviewEditEntryScreen(
                     onSaved = {
-                        navController.popBackStack()
+                        navController.close(entry)
                     },
-                    onBackClick = { navController.popBackStack() }
+                    onBackClick = { navController.close(entry) }
                 )
             }
 
-            composable(route = Screens.FAVORITES_SCREEN.name){
+            composable(route = Screens.FAVORITES_SCREEN.name){ entry ->
                 FavoritesScreen(
                     onReviewClick = {
                         navController.navigate("${Screens.REVIEW_DETAIL_SCREEN.name}/$it")
                     },
-                    onBackClick = { navController.popBackStack() }
+                    onBackClick = { navController.close(entry) }
                 )
             }
 
-            composable(route = Screens.MY_REVIEWS_SCREEN.name){
+            composable(route = Screens.MY_REVIEWS_SCREEN.name){ entry ->
                 MyReviewsScreen(
                     onEditReviewClick = {
                         navController.navigate("${Screens.EDIT_REVIEW_SCREEN.name}/$it")
@@ -160,16 +161,16 @@ fun RentalReviewApp(
                         navController.navigate("${Screens.REVIEW_DETAIL_SCREEN.name}/$it")
                     },
                     onBackClick = {
-                        navController.popBackStack()
+                        navController.close(entry)
                     }
                 )
             }
 
             composable(route = "${Screens.REVIEW_DETAIL_SCREEN.name}/{idReview}",
                 arguments = listOf(navArgument("idReview"){type = NavType.StringType})
-            ) {
+            ) { entry ->
                 OpenReviewScreen(
-                    onBackClick = { navController.popBackStack() }
+                    onBackClick = { navController.close(entry) }
                 )
             }
         }
@@ -192,4 +193,12 @@ internal fun NavController.navigateAndClearBackStack(route: String) {
     navigate(route) {
         popUpTo(graph.id) { inclusive = true }
     }
+}
+
+/**
+ * Goes back from the screen in [entry]. A plain popBackStack() closes whatever is on top, so a second
+ * tap while the screen was still going away also closed the feed, leaving the app empty.
+ */
+internal fun NavController.close(entry: NavBackStackEntry) {
+    if (currentBackStackEntry?.id == entry.id) popBackStack()
 }
