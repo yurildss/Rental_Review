@@ -30,6 +30,7 @@ import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.ThumbUp
 import androidx.compose.material.icons.outlined.ThumbUp
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledIconButton
@@ -40,7 +41,6 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
@@ -67,6 +67,10 @@ import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.model.State
 import com.example.rentalreview.screen.home.ReviewUiState
+import com.example.rentalreview.screen.moderation.ModerationActions
+import com.example.rentalreview.screen.moderation.ModerationMenu
+import com.example.rentalreview.screen.moderation.commentTarget
+import com.example.rentalreview.screen.moderation.reviewTarget
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 import java.text.DateFormat
 import java.text.SimpleDateFormat
@@ -118,7 +122,7 @@ fun ReviewsGrid(
 
 /**
  * Review summary shared by every list. An action without a callback is read-only (likes and
- * comments show just the count) or hidden (favorite).
+ * comments show just the count) or hidden (favorite, and reporting or blocking with [moderation]).
  */
 @Composable
 fun ReviewCard(
@@ -132,7 +136,10 @@ fun ReviewCard(
     comment: String = "",
     onCommentChange: (String) -> Unit = {},
     onSendComment: () -> Unit = {},
-    menu: (@Composable () -> Unit)? = null
+    moderation: ModerationActions? = null,
+    menu: (@Composable () -> Unit)? = moderation?.takeIf { review.authorId != userId }?.let {
+        { ModerationMenu(reviewTarget(review.id, review.authorId, review.title), userId, it) }
+    }
 ) {
     Card(
         onClick = onClick,
@@ -203,7 +210,11 @@ fun ReviewCard(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                review.comments.takeLast(PREVIEW_COMMENTS).forEach { CommentItem(it, userId) }
+                review.comments.takeLast(PREVIEW_COMMENTS).forEach { comment ->
+                    CommentItem(comment, userId) {
+                        moderation?.let { ModerationMenu(commentTarget(review.id, comment), userId, it) }
+                    }
+                }
                 if (review.comments.size > PREVIEW_COMMENTS) {
                     TextButton(onClick = onClick) { Text("View all ${review.comments.size} comments") }
                 }
@@ -358,7 +369,12 @@ private fun ActionButton(
 }
 
 @Composable
-fun CommentItem(comment: Comments, currentUserId: String, modifier: Modifier = Modifier) {
+fun CommentItem(
+    comment: Comments,
+    currentUserId: String,
+    modifier: Modifier = Modifier,
+    menu: @Composable () -> Unit = {}
+) {
     Row(modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Icon(
             Icons.Default.Person,
@@ -370,7 +386,7 @@ fun CommentItem(comment: Comments, currentUserId: String, modifier: Modifier = M
                 .background(MaterialTheme.colorScheme.primaryContainer)
                 .padding(6.dp)
         )
-        Column {
+        Column(Modifier.weight(1f)) {
             Text(
                 if (comment.userId == currentUserId) "You" else comment.userName.ifBlank { "User" },
                 maxLines = 1,
@@ -379,6 +395,7 @@ fun CommentItem(comment: Comments, currentUserId: String, modifier: Modifier = M
             )
             Text(comment.comment, style = MaterialTheme.typography.bodyMedium)
         }
+        menu()
     }
 }
 

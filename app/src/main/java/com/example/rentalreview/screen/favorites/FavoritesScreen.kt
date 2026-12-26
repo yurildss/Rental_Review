@@ -9,6 +9,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.screen.moderation.ModerationDialogs
+import com.example.rentalreview.screen.moderation.ModerationViewModel
 import com.example.rentalreview.ui.components.BackTopBar
 import com.example.rentalreview.ui.components.EmptyState
 import com.example.rentalreview.ui.components.LoadingState
@@ -18,6 +20,7 @@ import com.example.rentalreview.ui.components.ReviewsGrid
 @Composable
 fun FavoritesScreen(
     viewModel: FavoritesViewModel = hiltViewModel(),
+    moderation: ModerationViewModel = hiltViewModel(),
     onReviewClick: (String) -> Unit,
     onBackClick: () -> Unit
 ){
@@ -26,6 +29,7 @@ fun FavoritesScreen(
     // Also reloads when coming back from a review
     LaunchedEffect(Unit) { viewModel.getMyFavsReviews() }
 
+    ModerationDialogs(moderation, viewModel::hideBlocked)
     Scaffold(topBar = { BackTopBar("Favorites", onBackClick) }) { innerPadding ->
         val modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
         when {
@@ -52,7 +56,8 @@ fun FavoritesScreen(
                     onToggleComments = { viewModel.onShowCommentClick(index) },
                     comment = uiState.comment,
                     onCommentChange = viewModel::onCommentChange,
-                    onSendComment = { viewModel.addNewComment(review.id, index) }
+                    onSendComment = { viewModel.addNewComment(review.id, index) },
+                    moderation = moderation
                 )
             }
         }

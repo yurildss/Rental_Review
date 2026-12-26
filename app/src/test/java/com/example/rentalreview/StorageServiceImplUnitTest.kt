@@ -1,6 +1,7 @@
 package com.example.rentalreview
 
 import com.example.rentalreview.model.Review
+import com.example.rentalreview.service.ModerationService
 import com.example.rentalreview.service.impl.StorageServiceImpl
 import com.google.android.gms.tasks.Tasks
 import com.google.firebase.Timestamp
@@ -10,6 +11,8 @@ import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Query
 import com.google.firebase.firestore.QuerySnapshot
+import java.util.Date
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Before
@@ -19,17 +22,18 @@ import org.mockito.kotlin.any
 import org.mockito.kotlin.never
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
-import java.util.Date
 
 class StorageServiceImplUnitTest {
 
     private val firestore = mock<FirebaseFirestore>()
     private val reviews = mock<CollectionReference>()
     private val query = mock<Query>()
-    private val service = StorageServiceImpl(firestore)
+    private val moderationService = mock<ModerationService>()
+    private val service = StorageServiceImpl(firestore, moderationService)
 
     @Before
-    fun setup() {
+    fun setup() = runBlocking<Unit> {
+        whenever(moderationService.loadBlocked()).thenReturn(emptyMap())
         val documents = listOf(document("old", 1), document("new", 3), document("middle", 2))
         val snapshot = mock<QuerySnapshot>()
         whenever(snapshot.documents).thenReturn(documents)
@@ -45,9 +49,10 @@ class StorageServiceImplUnitTest {
         whenever(query.get()).thenReturn(Tasks.forResult(snapshot))
     }
 
-    private fun document(id: String, seconds: Long): DocumentSnapshot {
+    private fun document(id: String, seconds: Long, author: String = "user_1"): DocumentSnapshot {
         val document = mock<DocumentSnapshot>()
         whenever(document.id).thenReturn(id)
+        whenever(document.getString("userId")).thenReturn(author)
         whenever(document.getTimestamp("timestamp")).thenReturn(Timestamp(seconds, 0))
         return document
     }
@@ -64,6 +69,27 @@ class StorageServiceImplUnitTest {
         service.getMoreReviews(Review(timestamp = last))
         verify(reviews).orderBy("timestamp", Query.Direction.DESCENDING)
         verify(query).startAfter(last)
+    }
+
+    @Test
+    fun `blocked people do not shorten the page and their comments are hidden`() = runTest {
+        whenever(moderationService.loadBlocked()).thenReturn(mapOf("bia" to "Bia"))
+        val first = List(6) { document("blocked $it", 20L - it, "bia") }
+        val second = List(2) { document("visible $it", 10L - it, "ana") }
+        whenever(second[0].get("comments")).thenReturn(
+            listOf(mapOf("userId" to "bia", "comment" to "Hidden"), mapOf("userId" to "ana", "comment" to "Shown"))
+        )
+        val pages = listOf(first, second).map { page ->
+            Tasks.forResult(mock<QuerySnapshot>().also { whenever(it.documents).thenReturn(page) })
+        }
+        whenever(query.startAfter(any<DocumentSnapshot>())).thenReturn(query)
+        whenever(query.get()).thenReturn(pages[0], pages[1])
+
+        val reviews = service.getReviews()
+
+        assertEquals(listOf("visible 0", "visible 1"), reviews.map { it?.id })
+        assertEquals(listOf("Shown"), reviews[0]?.comments?.map { it.comment })
+        verify(query).startAfter(first.last())
     }
 
     @Test

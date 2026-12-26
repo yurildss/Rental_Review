@@ -4,6 +4,7 @@ import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -15,6 +16,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -45,13 +47,17 @@ fun SettingsScreen(
     viewModel: SettingsViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val blocked by viewModel.blocked.collectAsStateWithLifecycle()
     val activity = LocalActivity.current
+
+    if (uiState.showingBlocked) BlockedDialog(blocked, viewModel::unblock, viewModel::closeBlocked)
 
     SettingsContent(
         uiState = uiState,
         onBackClick = onBackClick,
         onChangePassword = viewModel::changePassword,
         onAdPrivacy = activity?.takeIf { viewModel.showAdPrivacy }?.let { { viewModel.openAdPrivacy(it) } },
+        onBlocked = viewModel::openBlocked,
         onDeleteAccount = viewModel::openDeleteDialog,
         onPasswordChange = viewModel::onPasswordChange,
         onConfirmDelete = { viewModel.deleteAccount(onAccountDeleted) },
@@ -65,6 +71,7 @@ fun SettingsContent(
     onBackClick: () -> Unit = {},
     onChangePassword: () -> Unit = {},
     onAdPrivacy: (() -> Unit)? = null,
+    onBlocked: () -> Unit = {},
     onDeleteAccount: () -> Unit = {},
     onPasswordChange: (String) -> Unit = {},
     onConfirmDelete: () -> Unit = {},
@@ -93,6 +100,8 @@ fun SettingsContent(
                         supportingText = "We will email you a link"
                     )
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    MenuItem("Blocked people", Icons.Default.Person, onBlocked)
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     onAdPrivacy?.let {
                         MenuItem("Ad privacy choices", Icons.Default.Info, it)
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
@@ -107,6 +116,27 @@ fun SettingsContent(
             }
         }
     }
+}
+
+/** From id to name. */
+@Composable
+private fun BlockedDialog(blocked: Map<String, String>, onUnblock: (String) -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Blocked people") },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                if (blocked.isEmpty()) Text("You have not blocked anyone.")
+                blocked.forEach { (id, name) ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(name, Modifier.weight(1f))
+                        TextButton(onClick = { onUnblock(id) }) { Text("Unblock") }
+                    }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } }
+    )
 }
 
 @Composable

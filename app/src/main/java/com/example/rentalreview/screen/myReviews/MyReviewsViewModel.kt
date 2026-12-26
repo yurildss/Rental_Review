@@ -111,7 +111,8 @@ class MyReviewsViewModel @Inject constructor(
             comments = comments,
             timestamp = timestamp,
             favoriteIds = favoriteIdsUsers,
-            imageUrl = imageUri
+            imageUrl = imageUri,
+            authorId = userId
         )
     }
 

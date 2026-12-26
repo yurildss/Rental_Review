@@ -54,7 +54,8 @@ class OpenReviewScreenViewModel @Inject constructor(
                 favoriteIds = review.favoriteIdsUsers,
                 timestamp = review.timestamp ?: Date(),
                 imageUrl = review.imageUri,
-                userId = accountService.currentUserId
+                userId = accountService.currentUserId,
+                authorId = review.userId
             )
         }
     }
@@ -87,6 +88,10 @@ class OpenReviewScreenViewModel @Inject constructor(
                 withContext(Dispatchers.IO) { storageService.addFavorite(reviewId, currentUserId) }
             }
         }
+    }
+
+    fun hideBlocked(blocked: Set<String>) = _uiState.update { state ->
+        state.copy(comments = state.comments.filterNot { it.userId in blocked }.toMutableList())
     }
 
     fun onCommentChange(comment: String) {
@@ -133,6 +138,7 @@ data class ReviewUiState(
     val showComment: Boolean = true,
     val imageUrl: List<String> = mutableListOf(),
     val userId: String = "",
+    val authorId: String = "",
     val commentEntry: String = "",
     // The review was deleted, maybe while a list was still showing it
     val notFound: Boolean = false

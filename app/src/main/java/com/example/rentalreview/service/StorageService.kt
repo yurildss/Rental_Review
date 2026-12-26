@@ -2,6 +2,7 @@ package com.example.rentalreview.service
 
 import com.example.rentalreview.model.Review
 
+/** What it returns leaves out reviews and comments of the people blocked in [ModerationService]. */
 interface StorageService {
 
     suspend fun saveReview(review: Review)
@@ -16,7 +17,7 @@ interface StorageService {
     suspend fun getReviewById(reviewId: String): Review?
     suspend fun updateReview(reviewId: String, review: Review)
     suspend fun deleteReview(reviewId: String)
-    /** Deletes the user's reviews and removes their likes, favorites and comments from the others. */
+    /** Deletes the user's reviews and reports, and removes their likes, favorites and comments from the others. */
     suspend fun deleteUserData(userId: String)
     suspend fun getFavoriteReviews(userId: String): List<Review?>
     suspend fun getReviewsByCity(city: String): List<Review?>

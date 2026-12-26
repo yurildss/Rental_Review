@@ -4,15 +4,16 @@ import com.example.rentalreview.model.Comments
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.screen.home.ReviewUiState
+import com.example.rentalreview.screen.home.without
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
 import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
-import javax.inject.Inject
 
 @HiltViewModel
 class FavoritesViewModel @Inject constructor(
@@ -43,6 +44,8 @@ class FavoritesViewModel @Inject constructor(
             }
         }
     }
+
+    fun hideBlocked(blocked: Set<String>) = _uiState.update { it.copy(reviews = it.reviews.without(blocked)) }
 
     /**
      * Add a new comment to a review
@@ -223,7 +226,8 @@ class FavoritesViewModel @Inject constructor(
             comments = comments,
             timestamp = timestamp,
             favoriteIds = favoriteIdsUsers,
-            imageUrl = imageUri
+            imageUrl = imageUri,
+            authorId = userId
         )
     }
 

@@ -89,6 +89,26 @@ class SecurityRulesTest {
     }
 
     @Test
+    fun reportsAreSentInOnesOwnNameAndArePrivate() {
+        val reports = FirebaseFirestore.getInstance().collection("reports")
+        val report = mapOf(
+            "reporterId" to ana, "reportedUserId" to bia, "reviewId" to biasReview, "comment" to "",
+            "reason" to "Spam", "timestamp" to FieldValue.serverTimestamp()
+        )
+        allowed { reports.document("mine").set(report) }
+        denied("report as Bia") { reports.add(report + ("reporterId" to bia)) }
+        denied("no reason") { reports.add(report + ("reason" to "")) }
+        denied("fake date") { reports.add(report + ("timestamp" to Date())) }
+        denied("extra data") { reports.add(report + ("extra" to "x")) }
+        denied("change a report") { reports.document("mine").update("reason", "Other") }
+
+        LocalFirebase.signIn("bia@example.com")
+        denied("see who reported me") { reports.document("mine").get() }
+        denied("list reports") { reports.get() }
+        denied("delete a report about me") { reports.document("mine").delete() }
+    }
+
+    @Test
     fun reviewsArePublishedInTheAuthorsNameAndWithoutLikes() {
         allowed { reviews.add(review()) }
         denied("publish as Bia") { reviews.add(review() + ("userId" to bia)) }
