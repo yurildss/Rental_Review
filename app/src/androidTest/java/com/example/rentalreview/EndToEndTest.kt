@@ -435,13 +435,14 @@ class EndToEndTest {
         click(hasText("Report review"), scroll = false)
         click(hasText("False or misleading"))
         click(hasText("Send report"), scroll = false)
-        waitUntilGone(hasText("Send report"))
+        waitUntilDialogCloses()
         val report = LocalFirebase.reports().single()
         assertEquals(listOf(ana, bia, "False or misleading"), listOf("reporterId", "reportedUserId", "reason").map(report::get))
 
         click(hasContentDescription("Review options"))
         click(hasText("Block author"), scroll = false)
         click(hasText("Block"), scroll = false)
+        waitUntilDialogCloses()
         waitForCard("Carla's house")
         assertFalse(exists(hasText("Bia's house", substring = true)))
         assertEquals(setOf(bia), LocalFirebase.blockedBy(ana).keys)
@@ -470,6 +471,7 @@ class EndToEndTest {
         click(hasContentDescription("Comment options"))
         click(hasText("Block user"), scroll = false)
         click(hasText("Block"), scroll = false)
+        waitUntilDialogCloses()
         waitUntilGone(hasText("Keep me"))
         scrollTo(hasText("Second"))
         assertEquals("Only hidden", 3, (LocalFirebase.review(review)!!["comments"] as List<*>).size)
@@ -477,6 +479,7 @@ class EndToEndTest {
         click(hasContentDescription("Review options"))
         click(hasText("Block author"), scroll = false)
         click(hasText("Block"), scroll = false)
+        waitUntilDialogCloses()
         waitFor(hasText("No reviews yet"))
         assertEquals(setOf("bia", "carla"), LocalFirebase.blockedBy(ana).keys)
     }
@@ -618,6 +621,9 @@ class EndToEndTest {
 
     private fun waitUntilGone(matcher: SemanticsMatcher) =
         waitUntil("${matcher.description} is gone") { !exists(matcher) }
+
+    /** Its confirm button is not enough: it turns into a progress indicator while sending. */
+    private fun waitUntilDialogCloses() = waitUntilGone(hasText("Cancel"))
 
     /** On failure, tells what was on the screen: there is no one watching these tests. */
     private fun waitUntil(description: String, condition: () -> Boolean) {
