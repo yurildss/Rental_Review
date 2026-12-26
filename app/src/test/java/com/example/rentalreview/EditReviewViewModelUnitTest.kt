@@ -12,6 +12,8 @@ import com.example.rentalreview.screen.myReviews.EditReviewViewModel
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
 import com.example.rentalreview.service.UploadImageService
+import com.example.rentalreview.network.GeoApiService
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.runBlocking
@@ -28,7 +30,12 @@ import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.mockStatic
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.eq
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
+import org.mockito.kotlin.wheneverBlocking
 import java.time.LocalDate
 import java.time.ZoneId
 import java.util.Date
@@ -40,8 +47,15 @@ class EditReviewViewModelUnitTest {
     private lateinit var storageService: StorageService
     private lateinit var accountService: AccountService
     private lateinit var uploadImageService: UploadImageService
+    private lateinit var geoApiService: GeoApiService
     private lateinit var savedStateHandle: SavedStateHandle
     private lateinit var testDispatcher: TestDispatcher
+
+    private val brazil = Country(name = "Brasil", iso2 = "BR", iso3 = "BRA")
+    private val portugal = Country(name = "Portugal", iso2 = "PT", iso3 = "PRT")
+    private val saoPaulo = State(name = "São Paulo", iso2 = "SP")
+    private val rio = State(name = "Rio de Janeiro", iso2 = "RJ")
+    private val lisbon = State(name = "Lisbon", iso2 = "11")
 
     private val mockReview = Review(
         id = "review_1",
@@ -76,18 +90,28 @@ class EditReviewViewModelUnitTest {
         storageService = mock<StorageService>()
         accountService = mock<AccountService>()
         uploadImageService = mock<UploadImageService>()
+        geoApiService = mock<GeoApiService>()
         savedStateHandle = SavedStateHandle()
         savedStateHandle["reviewId"] = "review_1"
 
         runBlocking {
             whenever(storageService.getReviewById("review_1")).thenReturn(mockReview)
             whenever(accountService.currentUserId).thenReturn("user_1")
+            whenever(geoApiService.getCountry()).thenReturn(listOf(brazil, portugal))
+            whenever(geoApiService.getState(any())).thenReturn(emptyList())
+            whenever(geoApiService.getCities(any(), any())).thenReturn(emptyList())
+            whenever(geoApiService.getState("BR")).thenReturn(listOf(saoPaulo, rio))
+            whenever(geoApiService.getState("PT")).thenReturn(listOf(lisbon))
+            whenever(geoApiService.getCities("BR", "SP")).thenReturn(listOf(City(1, "São Paulo"), City(2, "Campinas")))
+            whenever(geoApiService.getCities("BR", "RJ")).thenReturn(listOf(City(3, "Niterói")))
+            whenever(geoApiService.getCities("PT", "11")).thenReturn(listOf(City(4, "Sintra")))
         }
 
         viewModel = EditReviewViewModel(
             storageService = storageService,
             accountService = accountService,
             uploadImageService = uploadImageService,
+            geoApiService = geoApiService,
             savedStateHandle = savedStateHandle
         )
     }
@@ -95,6 +119,8 @@ class EditReviewViewModelUnitTest {
     @OptIn(ExperimentalCoroutinesApi::class)
     @After
     fun tearDown() {
+        // Work still running after resetMain() would fail the next test
+        runTest { viewModel.awaitLaunched() }
         Dispatchers.resetMain()
     }
 
@@ -194,7 +220,7 @@ class EditReviewViewModelUnitTest {
     @Test
     fun `onStateChanged updates state in UI state`() {
         val newState = State("CA", "California", "USA")
-        viewModel.onStateChanged(newState)
+        viewModel.onStateSelected(newState)
 
         assertEquals(viewModel.uiState.value.selectedStateItem, newState)
     }
@@ -202,7 +228,7 @@ class EditReviewViewModelUnitTest {
     @Test
     fun `onCityChanged updates city in state`() {
         val newCity = City(100, "Los Angeles")
-        viewModel.onCityChanged(newCity)
+        viewModel.onCitySelected(newCity)
 
         assertEquals(viewModel.uiState.value.selectedCityItem, newCity)
     }
@@ -450,8 +476,8 @@ class EditReviewViewModelUnitTest {
         val city = City(1, "São Paulo")
 
         viewModel.onCountryChanged(country)
-        viewModel.onStateChanged(state)
-        viewModel.onCityChanged(city)
+        viewModel.onStateSelected(state)
+        viewModel.onCitySelected(city)
         viewModel.onStreetChanged("Av. Paulista")
         viewModel.onNumberChanged("1000")
         viewModel.onZipChanged("01310-100")
@@ -466,5 +492,77 @@ class EditReviewViewModelUnitTest {
         assertEquals(address.city.id, 1)
         assertEquals(address.countryCode, "BR")
     }
-}
 
+    @Test
+    fun `loading a review keeps its location and loads the options to change it`() = runTest {
+        viewModel.awaitLaunched()
+
+        val state = viewModel.uiState.value
+        assertEquals(mockReview.address.country, state.selectedCountryItem)
+        assertEquals(mockReview.address.state, state.selectedStateItem)
+        assertEquals(mockReview.address.city, state.selectedCityItem)
+        assertEquals(listOf(brazil, portugal), state.listOfCountries)
+        assertEquals(listOf(saoPaulo, rio), state.listOfStates)
+        assertEquals(listOf("São Paulo", "Campinas"), state.listOfCities.map { it.name })
+    }
+
+    @Test
+    fun `changing the country clears state and city and blocks saving`() = runTest {
+        viewModel.awaitLaunched()
+        viewModel.onCountryChanged(portugal)
+
+        assertEquals(State(), viewModel.uiState.value.selectedStateItem)
+        assertEquals(City(), viewModel.uiState.value.selectedCityItem)
+        assertTrue(viewModel.uiState.value.listOfCities.isEmpty())
+        assertFalse(viewModel.isFormValid(viewModel.startDate.value, viewModel.endDate.value, viewModel.uiState.value))
+
+        viewModel.awaitLaunched()
+        assertEquals(listOf(lisbon), viewModel.uiState.value.listOfStates)
+    }
+
+    @Test
+    fun `changing the state clears the city and loads the new cities`() = runTest {
+        viewModel.awaitLaunched()
+        viewModel.onStateSelected(rio)
+
+        assertEquals(City(), viewModel.uiState.value.selectedCityItem)
+        viewModel.awaitLaunched()
+        assertEquals(listOf(City(3, "Niterói")), viewModel.uiState.value.listOfCities)
+    }
+
+    @Test
+    fun `states of a country that is no longer selected are ignored`() = runTest {
+        viewModel.awaitLaunched()
+        val slow = CompletableDeferred<List<State>>()
+        wheneverBlocking { geoApiService.getState("PT") }.thenAnswer { runBlocking { slow.await() } }
+
+        viewModel.onCountryChanged(portugal)
+        testDispatcher.scheduler.runCurrent()
+        viewModel.onCountryChanged(brazil)
+        slow.complete(listOf(lisbon))
+        viewModel.awaitLaunched()
+
+        assertEquals(listOf(saoPaulo, rio), viewModel.uiState.value.listOfStates)
+    }
+
+    @Test
+    fun `saving sends the new location`() = runTest {
+        viewModel.awaitLaunched()
+        viewModel.onCountryChanged(portugal)
+        viewModel.onStateSelected(lisbon)
+        viewModel.onCitySelected(City(4, "Sintra"))
+        viewModel.onImageSelect(emptyList())
+
+        viewModel.onSave()
+        viewModel.awaitLaunched()
+
+        val saved = argumentCaptor<Review>()
+        verify(storageService).updateReview(eq("review_1"), saved.capture())
+        val address = saved.firstValue.address
+        assertEquals(portugal, address.country)
+        assertEquals("PT", address.countryCode)
+        assertEquals(lisbon, address.state)
+        assertEquals(City(4, "Sintra"), address.city)
+        assertEquals("Av. Paulista", address.street)
+    }
+}
