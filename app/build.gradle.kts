@@ -21,7 +21,8 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.rentalreview"
+        // Can never change once published. The code keeps its package (the namespace)
+        applicationId = "com.habitold.app"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

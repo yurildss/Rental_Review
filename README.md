@@ -1,6 +1,6 @@
-# 🏡 RentalReview
+# 🏡 Habitold
 
-**RentalReview** é um aplicativo Android nativo desenvolvido em **Kotlin** com **Jetpack Compose**, que permite aos usuários registrarem e consultarem **avaliações de casas e apartamentos para aluguel**, baseando-se em **localização geográfica** (país, região, cidade) usando dados incluídos no próprio app.
+**Habitold** (antes RentalReview) é um aplicativo Android nativo desenvolvido em **Kotlin** com **Jetpack Compose**, que permite aos usuários registrarem e consultarem **avaliações de casas e apartamentos para aluguel**, baseando-se em **localização geográfica** (país, região, cidade) usando dados incluídos no próprio app.
 
 ---
 

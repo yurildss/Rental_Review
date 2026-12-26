@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-RentalReview is a native Android app (Kotlin, Jetpack Compose, single `:app` module) where users publish and browse reviews of rental properties by country/state/city. Backend is Firebase Auth + Firestore, images go to Cloudinary, and locations come from files bundled in the app.
+Habitold (called RentalReview in the code and the repository) is a native Android app (Kotlin, Jetpack Compose, single `:app` module) where users publish and browse reviews of rental properties by country/state/city. Backend is Firebase Auth + Firestore, images go to Cloudinary, and locations come from files bundled in the app.
 
 `AGENTS.md` covers similar ground. Where it disagrees with this file (e.g. Kotlin version, "Gradle 8.9.2"), trust this file and the build scripts.
 
@@ -30,6 +30,8 @@ e2e/run.sh EndToEndTest#deleteOnlyTheChosenReview
 **End-to-end tests** (`EndToEndTest`) drive the whole app against local Firebase emulators. `e2e/run.sh` starts them together with its own windowless Android emulator (`rental_e2e`), so it never touches a connected device; it needs Node 22+, Java 21+ and the API 35 `google_apis` image. `HiltTestRunner` points Firebase to the emulators before any test, so real data is unreachable. Only Cloudinary and AdMob are replaced (`TestServiceModule`, which must bind the same services as `ServiceModule`). The local Firestore enforces `e2e/firestore.rules`, attacked by `SecurityRulesTest`, but not composite indexes. Those rules are published by hand in the Firebase console, so the real project may have others. A new field on `Review` that the edit form changes must also be added to them. GitHub runs them, the unit tests and lint on every pull request (`.github/workflows/checks.yml`).
 
 Unit test setup: call `Dispatchers.setMain(StandardTestDispatcher())` before creating the ViewModel. Service calls run on the real `Dispatchers.IO`, so inside `runTest` wait with `viewModel.awaitLaunched()` (`ViewModelTestUtils.kt`) before asserting. `android.net.Uri` is only a stub there: use `mock<Uri>()` or `mockStatic`.
+
+The application id is `com.habitold.app`, which `app/google-services.json` must contain; the code package is still `com.example.rentalreview`.
 
 ## Architecture
 
