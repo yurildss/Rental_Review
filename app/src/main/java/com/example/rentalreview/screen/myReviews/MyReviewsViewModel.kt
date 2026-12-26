@@ -6,6 +6,8 @@ import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.AddCircle
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Search
+import com.example.rentalreview.common.SnackbarManager
+import com.example.rentalreview.common.SnackbarMessage
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.screen.home.NavItem
@@ -13,6 +15,7 @@ import com.example.rentalreview.screen.home.ReviewUiState
 import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.update
@@ -61,6 +64,35 @@ class MyReviewsViewModel @Inject constructor(
 
     }
 
+    /**
+     * Delete one of my reviews. It leaves the list only after the service confirms,
+     * and taps on a review that is already being deleted are ignored.
+     */
+    fun deleteReview(reviewId: String){
+        val state = _uiState.value
+        if (reviewId in state.deletingIds || state.reviews.none { it?.id == reviewId }) return
+
+        _uiState.update { it.copy(deletingIds = it.deletingIds + reviewId) }
+        launchCatching {
+            try {
+                withContext(Dispatchers.IO) { storageService.deleteReview(reviewId) }
+                _uiState.update { current ->
+                    current.copy(reviews = current.reviews.filterNot { it?.id == reviewId }.toMutableList())
+                }
+                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review deleted"))
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.e("MyReviewsViewModel", "Failed to delete review: ${e.message}")
+                SnackbarManager.showMessage(
+                    SnackbarMessage.StringSnackbar("Failed to delete review. Please try again.")
+                )
+            } finally {
+                _uiState.update { it.copy(deletingIds = it.deletingIds - reviewId) }
+            }
+        }
+    }
+
     /***
      * Convert to data class ReviewUiState
      */
@@ -91,6 +123,7 @@ class MyReviewsViewModel @Inject constructor(
  * @property otherReviews list of other users reviews
  * @property showComment show comment section
  * @property showOtherUsersComments show other users comments
+ * @property deletingIds reviews waiting for the service to delete them
  */
 data class ReviewScreenUiState(
     val userId: String = "",
@@ -98,6 +131,7 @@ data class ReviewScreenUiState(
     val otherReviews: List<Review?> = emptyList(),
     val showComment: Boolean = false,
     val showOtherUsersComments: Boolean = false,
+    val deletingIds: Set<String> = emptySet(),
     // The screen loads the list as soon as it opens
     val isLoading: Boolean = true
 )

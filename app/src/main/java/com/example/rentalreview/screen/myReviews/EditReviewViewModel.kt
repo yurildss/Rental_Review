@@ -1,9 +1,7 @@
 package com.example.rentalreview.screen.myReviews
 
-import android.os.Build
 import android.net.Uri
 import android.util.Log
-import androidx.annotation.RequiresApi
 import androidx.lifecycle.SavedStateHandle
 import com.example.rentalreview.common.SnackbarManager
 import com.example.rentalreview.common.SnackbarMessage
@@ -31,7 +29,6 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import javax.inject.Inject
 
-@RequiresApi(Build.VERSION_CODES.O)
 @HiltViewModel
 class EditReviewViewModel
 @Inject constructor (
@@ -45,15 +42,15 @@ class EditReviewViewModel
     private val _uiState = MutableStateFlow(ReviewScreenState())
     val uiState: StateFlow<ReviewScreenState> = _uiState.asStateFlow()
 
-    @RequiresApi(Build.VERSION_CODES.O)
     private val _startDate = MutableStateFlow<LocalDate?>(LocalDate.now())
-    @RequiresApi(Build.VERSION_CODES.O)
     val startDate: StateFlow<LocalDate?> = _startDate.asStateFlow()
 
-    @RequiresApi(Build.VERSION_CODES.O)
     private val _endDate = MutableStateFlow<LocalDate?>(LocalDate.of(2025, 12, 31))
-    @RequiresApi(Build.VERSION_CODES.O)
     val endDate: StateFlow<LocalDate?> = _endDate.asStateFlow()
+
+    private val _notFound = MutableStateFlow(false)
+    /** The review was deleted, so there is nothing to edit. */
+    val notFound: StateFlow<Boolean> = _notFound.asStateFlow()
 
     private val reviewId: String = checkNotNull(savedStateHandle["reviewId"])
 
@@ -121,7 +118,6 @@ class EditReviewViewModel
         }
     }
 
-    @RequiresApi(Build.VERSION_CODES.O)
     fun onDateRangeSelected(startMillis: Long?, endMillis: Long?) {
         val zoneId = ZoneId.systemDefault()
         _startDate.value = startMillis?.let { millis ->
@@ -219,33 +215,36 @@ class EditReviewViewModel
         countryCode = selectedCountryItem.iso2
     )
 
-    @RequiresApi(Build.VERSION_CODES.O)
     fun getReviewById(reviewId: String){
 
         launchCatching {
 
             val review = withContext(Dispatchers.IO) { storageService.getReviewById(reviewId) }
+            if (review == null) {
+                _notFound.value = true
+                return@launchCatching
+            }
 
             _uiState.value = _uiState.value.copy(
-                title = review?.title ?: "",
-                street = review?.address?.street ?: "",
-                number = review?.address?.number ?: "",
-                selectedCityItem = review?.address?.city ?: City(0, ""),
-                selectedStateItem = review?.address?.state ?: State("", "", ""),
-                zip = review?.address?.zip ?: "",
-                selectedCountryItem = review?.address?.country ?: Country("", "", ""),
-                type = review?.type ?: "",
-                rating = review?.rating ?: 0,
-                review = review?.review ?: "",
-                userId = review?.userId ?: ""
+                title = review.title,
+                street = review.address.street,
+                number = review.address.number,
+                selectedCityItem = review.address.city,
+                selectedStateItem = review.address.state,
+                zip = review.address.zip,
+                selectedCountryItem = review.address.country,
+                type = review.type,
+                rating = review.rating,
+                review = review.review,
+                userId = review.userId
             )
-            _startDate.value = runCatching{ LocalDate.parse(review?.startDate) }.getOrNull()
-            _endDate.value = runCatching{ LocalDate.parse(review?.endDate) }.getOrNull()
+            _startDate.value = runCatching{ LocalDate.parse(review.startDate) }.getOrNull()
+            _endDate.value = runCatching{ LocalDate.parse(review.endDate) }.getOrNull()
 
             // populate image gallery from existing image urls
-            val images = review?.imageUri?.mapNotNull {
+            val images = review.imageUri.mapNotNull {
                 runCatching { Uri.parse(it) }.getOrNull()
-            } ?: emptyList()
+            }
             _uiState.value = _uiState.value.copy(imageGallery = images)
 
             // Options for changing the location, starting from the saved one
@@ -256,7 +255,6 @@ class EditReviewViewModel
 
     }
 
-    @RequiresApi(Build.VERSION_CODES.O)
     fun onSave(onSaved: () -> Unit = {}){
         launchCatching {
             _uiState.value = _uiState.value.copy(buttonClick = true)

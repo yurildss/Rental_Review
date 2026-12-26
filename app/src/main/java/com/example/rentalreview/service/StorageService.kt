@@ -15,6 +15,7 @@ interface StorageService {
     suspend fun findMyReviews(userId: String): List<Review?>
     suspend fun getReviewById(reviewId: String): Review?
     suspend fun updateReview(reviewId: String, review: Review)
+    suspend fun deleteReview(reviewId: String)
     suspend fun getFavoriteReviews(userId: String): List<Review?>
     suspend fun getReviewsByCity(city: String): List<Review?>
 }

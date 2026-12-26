@@ -454,6 +454,18 @@ class EditReviewViewModelUnitTest {
     }
 
     @Test
+    fun `a deleted review is reported as not found`() = runTest {
+        viewModel.awaitLaunched()
+        assertFalse(viewModel.notFound.value)
+        whenever(storageService.getReviewById("review_1")).thenReturn(null)
+
+        viewModel.getReviewById("review_1")
+        viewModel.awaitLaunched()
+
+        assertTrue(viewModel.notFound.value)
+    }
+
+    @Test
     fun `getReviewById loads image URIs from review`() = runTest {
         // android.net.Uri is only a stub in local unit tests
         val uris = mockReview.imageUri.associateWith { mock<Uri>() }
