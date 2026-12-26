@@ -70,13 +70,14 @@ object LocalFirebase {
         return id
     }
 
-    /** Adds a review published [minutesAgo] in Campinas, Brazil, and returns its id. */
+    /** Adds a review published [minutesAgo] in Campinas, Brazil, and returns its id. [fields] replace the usual ones. */
     fun addReview(
         title: String,
         userId: String,
         minutesAgo: Int = 0,
         likes: List<String> = emptyList(),
-        comments: List<String> = emptyList()
+        comments: List<String> = emptyList(),
+        fields: Map<String, Any?> = emptyMap()
     ): String {
         val id = UUID.randomUUID().toString()
         write(
@@ -103,7 +104,7 @@ object LocalFirebase {
                 "favoriteIdsUsers" to emptyList<String>(),
                 "userId" to userId,
                 "imageUri" to emptyList<String>()
-            )
+            ) + fields
         )
         return id
     }

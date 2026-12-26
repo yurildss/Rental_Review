@@ -3,6 +3,7 @@ package com.example.rentalreview
 import android.app.Activity
 import android.app.Instrumentation.ActivityResult
 import android.content.Intent
+import android.graphics.Bitmap
 import android.net.Uri
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ComposeTimeoutException
@@ -25,30 +26,36 @@ import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.printToString
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
+import androidx.test.espresso.Espresso
 import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.Espresso.pressBackUnconditionally
 import androidx.test.espresso.assertion.ViewAssertions.matches
-import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
-import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.espresso.intent.Intents
 import androidx.test.espresso.intent.Intents.intending
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
+import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
+import androidx.test.espresso.matcher.ViewMatchers.withText
+import androidx.test.platform.app.InstrumentationRegistry
 import com.example.rentalreview.common.SnackbarManager
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
+import java.io.File
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.util.Locale
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
-import java.util.Locale
 
 /**
  * Uses the whole app as a person would, against a local Firebase. Run with `e2e/run.sh`.
@@ -487,6 +494,94 @@ class EndToEndTest {
         assertEquals(setOf("bia", "carla"), LocalFirebase.blockedBy(ana).keys)
     }
 
+    /** Not a test: takes the pictures of the store page. See `store/README.md`. */
+    @Test
+    fun storeScreenshots() {
+        val arguments = InstrumentationRegistry.getArguments()
+        assumeTrue(arguments.getString("class").orEmpty().endsWith("#storeScreenshots"))
+        val folder = File(arguments.getString("additionalTestOutputDir")!!)
+        fun picture(name: String) {
+            compose.waitForIdle()
+            Thread.sleep(2000) // Photos fading in and the list settling
+            val screen = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot()
+            var statusBar = 0
+            app!!.onActivity {
+                statusBar = ViewCompat.getRootWindowInsets(it.window.decorView)!!
+                    .getInsets(WindowInsetsCompat.Type.statusBars()).top
+            }
+            val bitmap = Bitmap.createBitmap(screen, 0, statusBar, screen.width, screen.height - statusBar)
+            File(folder, "$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        }
+        fun photo(name: String): String {
+            val context = InstrumentationRegistry.getInstrumentation()
+            val file = File(context.targetContext.cacheDir, name)
+            context.context.assets.open(name).use { input -> file.outputStream().use(input::copyTo) }
+            return "file://${file.path}"
+        }
+        fun comment(name: String, text: String) = mapOf("userId" to name, "userName" to name, "comment" to text)
+
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.addReview(
+            "Bright apartment near the park", "marina", minutesAgo = 5, likes = listOf(ana, "leo", "rafa", "bia"),
+            fields = mapOf(
+                "review" to "Quiet building and quick repairs. The metro is a ten minute walk. Water pressure is weak on the top floors.",
+                "type" to "Apartment", "imageUri" to listOf(photo("city.webp"), photo("room.webp")),
+                "favoriteIdsUsers" to listOf(ana),
+                "comments" to listOf(
+                    comment("Leo", "Is it noisy at night?"),
+                    comment("Marina", "Not at all, the street is calm after eight."),
+                    comment("Rafa", "Thanks, this helped me decide!")
+                )
+            )
+        )
+        LocalFirebase.addReview(
+            "Beach house for the holidays", "leo", minutesAgo = 60, likes = listOf("bia", "rafa"),
+            fields = mapOf(
+                "review" to "Steps from the sand and a great kitchen. Bring insect repellent.", "rating" to 5,
+                "platform" to "Airbnb", "imageUri" to listOf(photo("beach.webp")),
+                // As the app saves these stays, without the street
+                "address" to mapOf(
+                    "city" to mapOf("id" to 1, "name" to "Campinas"), "state" to mapOf("name" to "São Paulo"),
+                    "country" to mapOf("name" to "Brazil")
+                )
+            )
+        )
+        LocalFirebase.addReview(
+            "Cozy place, small kitchen", "bia", minutesAgo = 120, likes = listOf("leo"),
+            fields = mapOf(
+                "review" to "The living room is lovely and the landlord answers fast.", "type" to "Apartment",
+                "imageUri" to listOf(photo("room.webp"))
+            )
+        )
+        FakeAdsService.enabled = false
+        try {
+            launchApp()
+            waitForCard("Bright apartment near the park")
+            picture("feed")
+            click(hasTestTag("reviewCard") and hasText("Bright apartment near the park"))
+            scrollTo(hasText("Thanks, this helped me decide!"))
+            picture("review")
+            click(hasContentDescription("Back"))
+            click(hasTestTag("searchScreen"))
+            pick("Country", "Brazil")
+            pick("State", "São Paulo")
+            pick("City", "Campinas")
+            picture("search")
+            click(hasTestTag("searchButton"))
+            click(hasText("Airbnb stays"))
+            waitFor(hasText("Beach house for the holidays"))
+            picture("results")
+            click(hasTestTag("addScreen"))
+            click(hasContentDescription("Rate 4 out of 5"))
+            type("titleEntry", "Sunny flat with a view")
+            type("reviewEntry", "Great light all day and friendly neighbors.")
+            Espresso.closeSoftKeyboard()
+            picture("write")
+        } finally {
+            FakeAdsService.enabled = true
+        }
+    }
+
     // Steps
 
     private fun launchApp() {
@@ -565,7 +660,8 @@ class EndToEndTest {
     /** Finds something in the open review, which only has what fits on the screen. */
     private fun scrollTo(matcher: SemanticsMatcher) {
         waitFor(hasContentDescription("Rental period") or matcher)
-        compose.onNode(hasScrollToNode).performScrollToNode(matcher)
+        // The first is the page; the photos also scroll
+        compose.onAllNodes(hasScrollToNode).onFirst().performScrollToNode(matcher)
     }
 
     private fun scrollList(tag: String, matcher: SemanticsMatcher) {
