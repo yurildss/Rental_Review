@@ -13,6 +13,8 @@ import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.model.State
 import com.example.rentalreview.network.GeoApiService
+import com.example.rentalreview.network.citiesOf
+import com.example.rentalreview.network.statesOf
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.screen.review.ReviewScreenState
 import com.example.rentalreview.service.AccountService
@@ -99,7 +101,7 @@ class EditReviewViewModel
         val country = _uiState.value.selectedCountryItem
         if(country.iso2.isEmpty()) return
         launchCatching {
-            val states = withContext(Dispatchers.IO) { geoApiService.getState(country.iso2) }
+            val states = withContext(Dispatchers.IO) { geoApiService.statesOf(country) }
             // Ignore a late response for a country that is no longer selected
             if(_uiState.value.selectedCountryItem == country){
                 _uiState.value = _uiState.value.copy(listOfStates = states)
@@ -112,7 +114,7 @@ class EditReviewViewModel
         val state = _uiState.value.selectedStateItem
         if(country.iso2.isEmpty() || state.iso2.isEmpty()) return
         launchCatching {
-            val cities = withContext(Dispatchers.IO) { geoApiService.getCities(country.iso2, state.iso2) }
+            val cities = withContext(Dispatchers.IO) { geoApiService.citiesOf(country, state) }
             if(_uiState.value.selectedCountryItem == country && _uiState.value.selectedStateItem == state){
                 _uiState.value = _uiState.value.copy(listOfCities = cities)
             }
