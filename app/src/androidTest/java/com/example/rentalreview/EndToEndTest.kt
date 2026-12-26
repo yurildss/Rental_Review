@@ -332,7 +332,7 @@ class EndToEndTest {
         fillReview("Beach week", "Brazil", "São Paulo", "Campinas", address = false)
         type("listingEntry", "https://example.com/rooms/1")
         click(hasTestTag("saveReview"))
-        waitForCard("Paste the link of an Airbnb listing")
+        waitFor(hasText("Paste the link of an Airbnb listing"))
         compose.onNodeWithTag("listingEntry").performTextClearance()
         type("listingEntry", "https://www.airbnb.com.br/rooms/123?unique_share_id=abc")
         click(hasTestTag("saveReview"))
