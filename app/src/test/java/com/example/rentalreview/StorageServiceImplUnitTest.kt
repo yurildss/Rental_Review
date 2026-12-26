@@ -5,6 +5,7 @@ import com.example.rentalreview.service.impl.StorageServiceImpl
 import com.google.android.gms.tasks.Tasks
 import com.google.firebase.Timestamp
 import com.google.firebase.firestore.CollectionReference
+import com.google.firebase.firestore.DocumentReference
 import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Query
@@ -15,11 +16,11 @@ import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
 import org.mockito.kotlin.any
+import org.mockito.kotlin.never
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import java.util.Date
 
-/** Newest reviews come first in every list. */
 class StorageServiceImplUnitTest {
 
     private val firestore = mock<FirebaseFirestore>()
@@ -63,6 +64,20 @@ class StorageServiceImplUnitTest {
         service.getMoreReviews(Review(timestamp = last))
         verify(reviews).orderBy("timestamp", Query.Direction.DESCENDING)
         verify(query).startAfter(last)
+    }
+
+    @Test
+    fun `delete removes only the document of the review`() = runTest {
+        val target = mock<DocumentReference>()
+        val other = mock<DocumentReference>()
+        whenever(target.delete()).thenReturn(Tasks.forResult(null))
+        whenever(reviews.document(any())).thenReturn(other)
+        whenever(reviews.document("review_1")).thenReturn(target)
+
+        service.deleteReview("review_1")
+
+        verify(target).delete()
+        verify(other, never()).delete()
     }
 
     @Test

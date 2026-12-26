@@ -36,6 +36,7 @@ import com.example.rentalreview.ui.components.AddressLine
 import com.example.rentalreview.ui.components.BackTopBar
 import com.example.rentalreview.ui.components.CommentInput
 import com.example.rentalreview.ui.components.CommentItem
+import com.example.rentalreview.ui.components.EmptyState
 import com.example.rentalreview.ui.components.FavoriteButton
 import com.example.rentalreview.ui.components.LikeButton
 import com.example.rentalreview.ui.components.LoadingState
@@ -74,7 +75,7 @@ fun OpenReviewContent(
     Scaffold(
         topBar = { BackTopBar("Review", onBackClick) },
         bottomBar = {
-            Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
+            if (!uiState.notFound) Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
                 CommentInput(
                     comment = uiState.commentEntry,
                     onCommentChange = onCommentChange,
@@ -88,6 +89,14 @@ fun OpenReviewContent(
         }
     ) { innerPadding ->
         val modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
+        if (uiState.notFound) {
+            EmptyState(
+                title = "Review not available",
+                description = "It may have been deleted by its author.",
+                modifier = modifier
+            )
+            return@Scaffold
+        }
         if (uiState.id.isEmpty()) {
             LoadingState(modifier)
             return@Scaffold
