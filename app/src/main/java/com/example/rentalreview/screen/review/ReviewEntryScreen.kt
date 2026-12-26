@@ -1,11 +1,9 @@
 package com.example.rentalreview.screen.review
 
 import android.net.Uri
-import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.annotation.RequiresApi
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -73,7 +71,6 @@ import java.time.ZoneId
 import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun ReviewEntryScreen(
     onSaved: () -> Unit = {},
@@ -111,7 +108,6 @@ fun ReviewEntryScreen(
 }
 
 /** Form shared by the new review and edit review screens. */
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun ReviewEntryForm(
     uiState: ReviewScreenState,
@@ -293,7 +289,6 @@ private fun RatingInput(rating: Int, onRatingChanged: (Int) -> Unit) {
     }
 }
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Composable
 fun DateRangeSelector(
     openDialog: Boolean = false,
@@ -330,12 +325,10 @@ fun DateRangeSelector(
 }
 
 /** The picker returns midnight in UTC, but the ViewModels read the date in the device time zone. */
-@RequiresApi(Build.VERSION_CODES.O)
 private fun Long.utcToLocalMidnight(): Long =
     Instant.ofEpochMilli(this).atZone(ZoneOffset.UTC).toLocalDate()
         .atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
 
-@RequiresApi(Build.VERSION_CODES.O)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DateRangePickerModal(
@@ -425,7 +418,6 @@ fun PropertyImageSelect(
     }
 }
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Preview
 @Composable
 fun ReviewEntryScreenPreview(){
@@ -434,7 +426,6 @@ fun ReviewEntryScreenPreview(){
     }
 }
 
-@RequiresApi(Build.VERSION_CODES.O)
 @Preview
 @Composable
 fun ReviewEntryDarkScreenPreview(){

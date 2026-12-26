@@ -1,8 +1,6 @@
 package com.example.rentalreview.screen.review
 
 import android.net.Uri
-import android.os.Build
-import androidx.annotation.RequiresApi
 import com.example.rentalreview.common.SnackbarManager
 import com.example.rentalreview.common.SnackbarMessage
 import com.example.rentalreview.model.Address
@@ -40,14 +38,10 @@ class ReviewScreenViewModel @Inject constructor(
     private val _uiState = MutableStateFlow(ReviewScreenState())
     val uiState: StateFlow<ReviewScreenState> = _uiState.asStateFlow()
 
-    @RequiresApi(Build.VERSION_CODES.O)
     private val _startDate = MutableStateFlow<LocalDate?>(LocalDate.now())
-    @RequiresApi(Build.VERSION_CODES.O)
     val startDate: StateFlow<LocalDate?> = _startDate.asStateFlow()
 
-    @RequiresApi(Build.VERSION_CODES.O)
     private val _endDate = MutableStateFlow<LocalDate?>(LocalDate.of(2025, 12, 31))
-    @RequiresApi(Build.VERSION_CODES.O)
     val endDate: StateFlow<LocalDate?> = _endDate.asStateFlow()
 
     private val _uploadState = MutableStateFlow(ImageUploadState())
@@ -89,7 +83,6 @@ class ReviewScreenViewModel @Inject constructor(
         }
     }
 
-    @RequiresApi(Build.VERSION_CODES.O)
     fun onDateRangeSelected(startMillis: Long?, endMillis: Long?) {
         val zoneId = ZoneId.systemDefault()
         _startDate.value = startMillis?.let { millis ->
@@ -176,7 +169,6 @@ class ReviewScreenViewModel @Inject constructor(
         _uiState.value = _uiState.value.copy(imageGallery = imageGallery)
     }
 
-    @RequiresApi(Build.VERSION_CODES.O)
     fun onSave(onSaved: () -> Unit = {}){
         launchCatching {
             _uiState.value = _uiState.value.copy(buttonClick = true)
