@@ -68,7 +68,7 @@ jobs:
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" emulator platform-tools \
-            "system-images;android-35;google_apis;x86_64" >/dev/null
+            "system-images;android-36;google_apis;x86_64" >/dev/null
       - name: Build
         run: ./gradlew assembleDebug assembleDebugAndroidTest
       - name: End-to-end tests

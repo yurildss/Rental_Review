@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -18,17 +20,30 @@ val testNativeAdUnitId = "/21775744923/example/native"
 
 android {
     namespace = "com.example.rentalreview"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         // Can never change once published. The code keeps its package (the namespace)
         applicationId = "com.habitold.app"
         minSdk = 24
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
         testInstrumentationRunner = "com.example.rentalreview.HiltTestRunner"
+    }
+
+    signingConfigs {
+        // The key stays out of the repository. Without the property the release is not signed
+        providers.gradleProperty("uploadKeyProperties").orNull?.let { path ->
+            val key = Properties().apply { file(path).inputStream().use(::load) }
+            create("upload") {
+                storeFile = file(key.getProperty("storeFile"))
+                storePassword = key.getProperty("password")
+                keyAlias = key.getProperty("keyAlias")
+                keyPassword = key.getProperty("password")
+            }
+        }
     }
 
     buildTypes {
@@ -44,6 +59,7 @@ android {
             manifestPlaceholders["adMobAppId"] = appId.ifEmpty { testAdMobAppId }
             buildConfigField("String", "ADMOB_APP_ID", "\"$appId\"")
             buildConfigField("String", "NATIVE_AD_UNIT_ID", "\"$adUnitId\"")
+            signingConfig = signingConfigs.findByName("upload")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
@@ -96,7 +112,7 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation("androidx.test.espresso:espresso-intents:3.6.1")
+    androidTestImplementation("androidx.test.espresso:espresso-intents:3.7.0")
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)

@@ -11,8 +11,8 @@ export ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
 # avdmanager and the emulator do not always agree on the default
 export ANDROID_AVD_HOME="${ANDROID_AVD_HOME:-$HOME/.android/avd}"
 mkdir -p "$ANDROID_AVD_HOME"
-IMAGE="system-images;android-35;google_apis;x86_64"
-AVD=rental_e2e
+IMAGE="system-images;android-36;google_apis;x86_64"
+AVD=rental_e2e_36 # a new image needs a new name, or the old device is reused
 PORT=5584
 export ANDROID_SERIAL="emulator-$PORT" # Gradle must not touch any other connected device
 ADB="$ANDROID_HOME/platform-tools/adb"
@@ -29,7 +29,7 @@ fi
 
 # Behind UTC on purpose: dates picked in the calendar were once saved a day early there
 "$ANDROID_HOME/emulator/emulator" -avd "$AVD" -port "$PORT" -no-window -no-audio -no-boot-anim \
-    -no-snapshot -wipe-data -memory 2048 -gpu swiftshader -timezone America/Sao_Paulo >"$LOG" 2>&1 &
+    -no-snapshot -wipe-data -partition-size 4096 -memory 2048 -gpu swiftshader -timezone America/Sao_Paulo >"$LOG" 2>&1 &
 EMULATOR_PID=$!
 stop_emulator() {
     trap - EXIT INT TERM
