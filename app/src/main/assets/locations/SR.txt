@@ -1,0 +1,24 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BR	Brokopondo
+	104822	Brokopondo
+	104823	Brownsweg
+CM	Commewijne
+	104826	Mariënburg
+	104828	Nieuw Amsterdam
+CR	Coronie
+	104832	Totness
+MA	Marowijne
+	104821	Albina
+	104827	Moengo
+NI	Nickerie
+	104829	Nieuw Nickerie
+	104833	Wageningen
+PR	Para
+	104830	Onverwacht
+PM	Paramaribo
+	104831	Paramaribo
+SA	Saramacca
+	104824	Groningen
+SI	Sipaliwini
+WA	Wanica
+	104825	Lelydorp

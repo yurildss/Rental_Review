@@ -1,0 +1,1372 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+201	Benešov
+	22121	Benešov
+	22185	Bystřice
+	23364	Čechtice
+	23382	Čerčany
+	22255	Divišov
+	22751	Načeradec
+	22763	Netvořice
+	22764	Neveklov
+	22967	Poříčí nad Sázavou
+	22958	Postupice
+	22991	Pyšely
+	23154	Sázava
+	23174	Trhový Štěpánov
+	23193	Týnec nad Sázavou
+	23281	Vlašim
+	23290	Votice
+202	Beroun
+	22126	Beroun
+	22241	Chyňava
+	22408	Hořovice
+	22401	Hostomice
+	22432	Hudlice
+	22441	Hýskov
+	22531	Komárov
+	22566	Králův Dvůr
+	22628	Lochovice
+	22629	Loděnice
+	22768	Nižbor
+	23324	Zaječov
+	23335	Zdice
+	23441	Žebrák
+641	Blansko
+	22107	Adamov
+	22129	Blansko
+	22155	Bořitov
+	22152	Boskovice
+	23375	Černá Hora
+	22305	Doubravice nad Svitavou
+	22463	Jedovnice
+	22574	Kunštát
+	22599	Letovice
+	22619	Lipovec
+	22621	Lipůvka
+	22659	Lysice
+	22885	Olešnice
+	22908	Ostrov u Macochy
+	23055	Rájec-Jestřebí
+	23056	Ráječko
+	23150	Svitávka
+	23245	Velké Opatovice
+644	Břeclav
+	22154	Bořetice
+	22204	Břeclav
+	22213	Březí
+	22281	Dolní Dunajovice
+	22308	Drnholec
+	22354	Hlohovec
+	22426	Hrušky
+	22437	Hustopeče
+	22516	Klobouky u Brna
+	22525	Kobylí
+	22542	Kostice
+	22585	Křepice
+	22562	Krumvíř
+	22591	Lanžhot
+	22594	Lednice
+	22685	Mikulov
+	22717	Moravská Nová Ves
+	22723	Moravský Žižkov
+	22771	Novosedly
+	22945	Podivín
+	23020	Rakvice
+	23408	Šakvice
+	23416	Šitbořice
+	23188	Tvrdonice
+	23191	Týnec
+	23221	Valtice
+	23236	Velké Bílovice
+	23244	Velké Němčice
+	23246	Velké Pavlovice
+	23295	Vrbice
+	23325	Zaječí
+642	Brno-město
+	22166	Brno
+	22712	Mokrá Hora
+643	Brno-venkov
+	22196	Bílovice nad Svitavou
+	22131	Blažovice
+	22134	Blučina
+	23363	Čebín
+	22283	Dolní Kounice
+	22285	Dolní Loućky
+	22310	Drásov
+	22428	Hrušovany u Brna
+	22444	Ivančice
+	22577	Kuřim
+	22595	Lelekovice
+	22632	Lomnice
+	22737	Měnín
+	22709	Modřice
+	22715	Moravany
+	22729	Moutnice
+	22755	Nedvědice
+	22769	Nosislav
+	22916	Ořechov
+	22901	Oslavany
+	22903	Ostopovice
+	22946	Podolí
+	22948	Pohořelice
+	22964	Pozořice
+	22997	Předklášteří
+	23017	Rajhrad
+	23018	Rajhradice
+	23407	Říčany
+	23035	Rosice
+	23417	Šlapanice
+	23093	Sokolnice
+	23137	Střelice
+	23158	Telnice
+	23195	Těšany
+	23166	Tišnov
+	23180	Troubsko
+	23187	Tvarožná
+	23264	Veverská Bítýška
+	23273	Viničné Šumice
+	23287	Vojkovice
+	23292	Vranovice
+	23435	Žabčice
+	23326	Zastávka
+	23330	Zbraslav
+	23332	Zbýšov
+	23446	Želešice
+	23449	Židlochovice
+801	Bruntál
+	22161	Brantice
+	22214	Břidličná
+	22172	Bruntál
+	22318	Dvorce
+	22374	Horní Benešov
+	22384	Horní Město
+	22475	Jindřichov
+	22497	Karlovice
+	22559	Krnov
+	22614	Lichnov
+	22741	Město Albrechtice
+	22902	Osoblaha
+	23057	Rýmařov
+	23297	Vrbno pod Pradědem
+	23352	Zátor
+511	Česká Lípa
+	22165	Brniště
+	23384	Česká Lípa
+	22245	Cvikov
+	22269	Doksy
+	22314	Dubá
+	22491	Kamenický Šenov
+	22694	Mimoň
+	22785	Nový Bor
+	23128	Stráž pod Ralskem
+	23350	Zákupy
+	23438	Žandov
+311	České Budějovice
+	22147	Borek
+	22149	Borovany
+	23388	České Budějovice
+	22277	Dolní Bukovsko
+	22324	Dřiteň
+	22313	Dubné
+	22355	Hluboká nad Vltavou
+	22390	Horní Stropnice
+	22418	Hrdějovice
+	22494	Kamenný Újezd
+	22592	Ledenice
+	22627	Lišov
+	22626	Litvínovice
+	22777	Nové Hrady
+	23049	Rudolfov
+	23414	Ševětín
+	23098	Srubec
+	23173	Trhové Sviny
+	23190	Týn nad Vltavou
+	23313	Včelná
+	23341	Zliv
+312	Český Krumlov
+	22123	Benešov nad Černou
+	22164	Brloh
+	23393	Český Krumlov
+	22240	Chvalšiny
+	22282	Dolní Dvořiště
+	22328	Frymburk
+	22385	Horní Planá
+	22582	Kájov
+	22495	Kaplice
+	22583	Křemže
+	22640	Loučovice
+	22670	Malonty
+	23063	Sedlice
+	23228	Velešín
+	23315	Větřní
+	23309	Vyšší Brod
+411	Cheb
+	22110	Aš
+	22217	Cheb
+	22299	Dolní Žandov
+	22326	Františkovy Lázně
+	22346	Hazlov
+	22416	Hranice
+	22664	Lázně Kynžvart
+	22644	Luby
+	22676	Mariánské Lázně
+	22940	Plesná
+	23073	Skalná
+	23233	Velká Hleďsebe
+422	Chomutov
+	22207	Březno
+	22226	Chomutov
+	22477	Jirkov
+	22487	Kadaň
+	22519	Klášterec nad Ohří
+	22546	Kovářská
+	22568	Krásná Lípa
+	22927	Perštejn
+	23014	Radonice
+	23353	Údlice
+	23225	Vejprty
+531	Chrudim
+	22231	Chrast
+	22234	Chroustovice
+	22235	Chrudim
+	22352	Heřmanův Městec
+	22353	Hlinsko
+	22420	Hrochův Týnec
+	22561	Krouna
+	22655	Luže
+	22700	Miřetice
+	22750	Nasavrky
+	22969	Prachovice
+	22978	Proseč
+	23032	Ronov nad Doubravou
+	23034	Rosice
+	23072	Seč
+	23076	Skuteč
+	23079	Slatiňany
+	23202	Třemošnice
+421	Děčín
+	22122	Benešov nad Ploučnicí
+	23383	Česká Kamenice
+	22244	Chřibská
+	22322	Děčín
+	22288	Dolní Podluží
+	22289	Dolní Poustevna
+	22485	Jílové
+	22482	Jiříkov
+	22687	Mikulášovice
+	23050	Rumburk
+	23418	Šluknov
+	23104	Staré Křečany
+	23223	Varnsdorf
+	23255	Velký Šenov
+	23260	Verneřice
+	23269	Vilémov
+321	Domažlice
+	22201	Bělá nad Radbuzou
+	22135	Blížejov
+	22303	Domažlice
+	22396	Horšovský Týn
+	22402	Hostouň
+	22508	Kdyně
+	22514	Klenčí pod Čerchovem
+	22543	Kout na Šumavě
+	22678	Meclov
+	22731	Mrákov
+	22943	Poběžovice
+	22959	Postřekov
+	23114	Staňkov
+802	Frýdek-Místek
+	22116	Baška
+	22173	Brušperk
+	22179	Bukovec
+	22186	Bystřice
+	23367	Čeladná
+	22262	Dobrá
+	22257	Dobratice
+	22329	Fryčovice
+	22331	Frýdek-Místek
+	22333	Frýdlant nad Ostravicí
+	22429	Hrádek
+	22433	Hukvaldy
+	22449	Jablunkov
+	22454	Janovice
+	22530	Komorní Lhotka
+	22547	Kozlovice
+	22558	Krmelín
+	22572	Kunčice pod Ondřejníkem
+	22653	Lučina
+	22682	Metylovice
+	22692	Milíkov
+	22724	Morávka
+	22728	Mosty u Jablunkova
+	22796	Návsí
+	22797	Nýdek
+	22905	Ostravice
+	22918	Palkovice
+	22921	Paskov
+	22992	Písek
+	22975	Pražmo
+	23026	Raškovice
+	23401	Řepiště
+	23033	Ropice
+	23064	Sedliště
+	23105	Staré Město
+	23116	Staříč
+	23148	Sviadnov
+	23205	Třinec
+	23259	Vendryně
+631	Havlíčkův Brod
+	22228	Chotěboř
+	22335	Golčův Jeníkov
+	22338	Habry
+	22344	Havlíčkův Brod
+	22589	Krucemburk
+	22593	Ledeč nad Sázavou
+	22667	Lípa
+	22881	Okrouhlice
+	23004	Přibyslav
+	23421	Štoky
+	23153	Světlá nad Sázavou
+	23270	Vilémov
+645	Hodonín
+	22190	Bzenec
+	23366	Čejč
+	23365	Čejkovice
+	22249	Dambořice
+	22275	Dolní Bojanovice
+	22302	Domanín
+	22316	Dubňany
+	22365	Hodonín
+	22404	Hovorany
+	22424	Hroznová Lhota
+	22520	Kněždub
+	22580	Kyjov
+	22618	Lipov
+	22636	Louka
+	22657	Lužice
+	22688	Mikulčice
+	22690	Milotice
+	22722	Moravský Písek
+	22733	Mutěnice
+	22928	Petrov
+	22985	Prušánky
+	23025	Ratíškovice
+	23027	Rohatec
+	23410	Šardice
+	23129	Strážnice
+	23145	Sudoměřice
+	23213	Vacenovice
+	23235	Velká nad Veličkou
+	23262	Veselí nad Moravou
+	23282	Vlkoš
+	23285	Vnorovy
+	23291	Vracov
+	23440	Ždánice
+	23448	Žeravice
+521	Hradec Králové
+	23370	Černilov
+	23374	Černožice
+	22221	Chlumec nad Cidlinou
+	22298	Dolní Černilov
+	22412	Hradec Králové
+	22752	Nechanice
+	22786	Nový Bydžov
+	22998	Předměřice nad Labem
+	23086	Smidary
+	23087	Smiřice
+	23109	Staré Nechanice
+	23136	Stěžery
+	23197	Třebechovice pod Orebem
+	23320	Všestary
+512	Jablonec nad Nisou
+	22254	Desná
+	22342	Harrachov
+	22446	Jablonec nad Nisou
+	22453	Janov nad Nisou
+	22483	Josefův Důl
+	22549	Kořenov
+	22652	Lučany nad Nisou
+	22671	Malá Skála
+	22996	Pěnčín
+	22938	Plavy
+	23089	Smržovka
+	23156	Tanvald
+	23238	Velké Hamry
+	23445	Železný Brod
+711	Jeseník
+	23387	Česká Ves
+	22461	Javorník
+	22467	Jeseník
+	22686	Mikulovice
+	22994	Písečná
+	23311	Vápenná
+	23266	Vidnava
+	23339	Zlaté Hory
+	23457	Žulová
+522	Jičín
+	22407	Hořice
+	22481	Jičín
+	22533	Kopidlno
+	22663	Lázně Bělohrad
+	22611	Libáň
+	22774	Nová Paka
+	22906	Ostroměř
+	22924	Pecka
+	23090	Sobotka
+	23101	Stará Paka
+	23219	Valdice
+	23443	Železnice
+632	Jihlava
+	22114	Batelov
+	22170	Brtnice
+	22259	Dobronín
+	22279	Dolní Cerekev
+	22488	Kamenice
+	22521	Kněžice
+	22647	Luka nad Jihlavou
+	22953	Polná
+	23159	Telč
+	23204	Třešť
+	23251	Velký Beranov
+31	Jihočeský kraj
+64	Jihomoravský kraj
+313	Jindřichův Hradec
+	23390	České Velenice
+	23394	Český Rudolec
+	22219	Chlum u Třeboně
+	22252	Dačice
+	22460	Jarošov nad Nežárkou
+	22476	Jindřichův Hradec
+	22496	Kardašova Řečice
+	22575	Kunžak
+	22634	Lomnice nad Lužnicí
+	22772	Nová Bystřice
+	22776	Nová Včelnice
+	23083	Slavonice
+	23123	Strmilov
+	23133	Studená
+	23141	Suchdol nad Lužnicí
+	23200	Třeboň
+41	Karlovarský kraj
+	22518	Klášter
+	22740	Město
+412	Karlovy Vary
+	22106	Abertamy
+	22137	Bochov
+	22248	Dalovice
+	22425	Hroznětín
+	22484	Jáchymov
+	22498	Karlovy Vary
+	22681	Merklín
+	22757	Nejdek
+	22775	Nová Role
+	22907	Ostrov
+	23058	Sadov
+	23170	Toužim
+	23456	Žlutice
+803	Karviná
+	22108	Albrechtice
+	22139	Bohumín
+	23395	Český Těšín
+	22229	Chotěbuz
+	22321	Dětmarovice
+	22286	Dolní Lutyně
+	22304	Doubrava
+	22345	Havířov
+	22376	Horní Bludovice
+	22391	Horní Suchá
+	22392	Horní Těrlicko
+	22501	Karviná
+	22895	Orlová
+	22930	Petrovice u Karviné
+	22931	Petřvald
+	23054	Rychvald
+	23110	Starý Bohumín
+	23119	Stonava
+	23296	Vrbice
+203	Kladno
+	22160	Brandýsek
+	22181	Buštěhrad
+	22268	Doksy
+	22442	Hřebeč
+	22505	Kačice
+	22492	Kamenné Žehrovice
+	22510	Kladno
+	22517	Klobuky
+	22661	Lány
+	22610	Libušín
+	22923	Pchery
+	23077	Slaný
+	23085	Smečno
+	23117	Stochov
+	23183	Tuchlovice
+	23210	Unhošť
+	23232	Velká Dobrá
+	23258	Velvary
+	23272	Vinařice
+	23342	Zlonice
+322	Klatovy
+	22343	Hartmanice
+	22372	Horažďovice
+	22455	Janovice nad Úhlavou
+	22506	Kašperské Hory
+	22512	Klatovy
+	22528	Kolinec
+	22745	Měčín
+	22798	Nýrsko
+	22942	Plánice
+	23131	Strážov
+	23146	Sušice
+	23433	Švihov
+	23444	Železná Ruda
+204	Kolín
+	22215	Cerhenice
+	23380	Červené Pečky
+	23391	Český Brod
+	22529	Kolín
+	22544	Kouřim
+	22932	Pečky
+	22939	Plaňany
+	22966	Poříčany
+	23112	Starý Kolín
+	23192	Týnec nad Labem
+	23229	Velim
+	23252	Velký Osek
+	23256	Veltruby
+	23351	Zásmuky
+	23453	Žiželice
+63	Kraj Vysočina
+	22471	Jihlava
+	22823	Okres Jihlava
+52	Královéhradecký kraj
+	22983	Provodov-Šonov
+721	Kroměříž
+	22188	Bystřice pod Hostýnem
+	22233	Chropyně
+	22239	Chvalčov
+	22368	Holešov
+	22434	Hulín
+	22535	Koryčany
+	22560	Kroměříž
+	22578	Kvasice
+	22984	Prusinovice
+	23023	Rataje
+	23329	Zborovice
+	23336	Zdounky
+205	Kutná Hora
+	23398	Čáslav
+	22246	Církvice
+	22576	Kutná Hora
+	23062	Sedlec
+	23140	Suchdol
+	23209	Uhlířské Janovice
+	23301	Vrdy
+	23331	Zbraslavice
+	23454	Žleby
+	23345	Zruč nad Sázavou
+513	Liberec
+	23392	Český Dub
+	22232	Chrastava
+	22332	Frýdlant
+	22348	Hejnice
+	22362	Hodkovice nad Mohelkou
+	22431	Hrádek nad Nisou
+	22448	Jablonné v Podještědí
+	22604	Liberec
+	22706	Mníšek
+	22780	Nové Město pod Smrkem
+	22899	Osečná
+	23010	Příšovice
+	23022	Raspenava
+	23127	Stráž nad Nisou
+	23276	Višňová
+51	Liberecký kraj
+423	Litoměřice
+	22117	Bechlín
+	22143	Bohušovice nad Ohří
+	22177	Budyně nad Ohří
+	23399	Čížkovice
+	22409	Hošťka
+	22586	Křešice
+	22613	Liběšice
+	22608	Libochovice
+	22623	Litoměřice
+	22641	Lovosice
+	22949	Polepy
+	23038	Roudnice nad Labem
+	23430	Štětí
+	23162	Terezín
+	23198	Třebenice
+	23361	Úštěk
+	23227	Velemín
+	23452	Žitenice
+424	Louny
+	23377	Černčice
+	22258	Dobroměřice
+	22564	Kryry
+	22596	Lenešice
+	22637	Louny
+	22643	Lubenec
+	22735	Měcholupy
+	22926	Peruc
+	22944	Podbořany
+	22957	Postoloprty
+	23302	Vroutek
+	23439	Žatec
+206	Mělník
+	22189	Byšice
+	22247	Cítov
+	22273	Dolní Beřkovice
+	22386	Horní Počaply
+	22539	Kostelec nad Labem
+	22555	Kralupy nad Vltavou
+	22607	Libiš
+	22656	Lužec nad Vltavou
+	22736	Mělník
+	22748	Mšeno
+	22758	Nelahozeves
+	22760	Neratovice
+	23165	Tišice
+	23257	Veltrusy
+	23321	Všetaty
+207	Mladá Boleslav
+	22112	Bakov nad Jizerou
+	22202	Bělá pod Bezdězem
+	22124	Benátky nad Jizerou
+	22260	Dobrovice
+	22276	Dolní Bousov
+	22522	Kněžmost
+	22536	Kosmonosy
+	22654	Luštěnice
+	22701	Mladá Boleslav
+	22705	Mnichovo Hradiště
+	23458	Žďár
+80	Moravskoslezský kraj
+	22359	Hnojník
+425	Most
+	22128	Bečov
+	22163	Braňany
+	22381	Horní Jiřetín
+	22625	Litvínov
+	22631	Lom
+	22683	Meziboři
+	22725	Most
+	22802	Obrnice
+523	Náchod
+	22169	Broumov
+	23381	Červený Kostelec
+	23385	Česká Skalice
+	22422	Hronov
+	22456	Jaroměř
+	22668	Machov
+	22684	Meziměstí
+	22792	Náchod
+	22779	Nové Město nad Metují
+	22951	Police nad Metují
+	23161	Teplice nad Metují
+	23248	Velké Poříčí
+804	Nový Jičín
+	22113	Bartošovice
+	22194	Bílovec
+	22327	Frenštát pod Radhoštěm
+	22334	Fulnek
+	22366	Hodslavice
+	22468	Jeseník nad Odrou
+	22480	Jistebník
+	22534	Kopřivnice
+	22571	Kunín
+	22615	Lichnov (o. Nový Jičín)
+	22730	Mořkov
+	22788	Nový Jičín
+	22804	Odry
+	23007	Příbor
+	23052	Rybí
+	23065	Sedlnice
+	23111	Starý Jičín
+	23422	Štramberk
+	23134	Studénka
+	23164	Tichá
+	23177	Trojanovice
+	23265	Veřovice
+	23283	Vlčnov
+208	Nymburk
+	22587	Křinec
+	22606	Libice nad Cidlinou
+	22638	Loučeň
+	22660	Lysá nad Labem
+	22738	Městec Králové
+	22691	Milovice
+	22791	Nymburk
+	22947	Poděbrady
+	23002	Přerov nad Labem
+	23044	Rožďalovice
+	23059	Sadská
+712	Olomouc
+	22197	Bílá Lhota
+	22142	Bohuňovice
+	22153	Bouzov
+	23378	Červenka
+	22270	Dolany
+	22301	Doloplazy
+	22307	Drahanovice
+	22311	Dub nad Moravou
+	22336	Grygov
+	22356	Hlubočky
+	22360	Hněvotín
+	22373	Horka nad Moravou
+	22624	Litovel
+	22651	Lutín
+	22669	Majetín
+	22679	Medlov
+	22743	Město Libavá
+	22720	Moravský Beroun
+	22793	Náklo
+	22794	Náměšť na Hané
+	22886	Olomouc
+	22920	Paseka
+	23006	Přáslavice
+	23009	Příkazy
+	23060	Samotíšky
+	23068	Senice na Hané
+	23074	Skrbeň
+	23078	Slatinice
+	23429	Štěpánov
+	23420	Šternberk
+	23196	Těšetice
+	23178	Troubelice
+	23182	Tršice
+	23355	Újezd
+	23211	Uničov
+	23230	Velká Bystřice
+	23253	Velký Týnec
+	23254	Velký Újezd
+	23314	Věrovany
+71	Olomoucký kraj
+	23130	Strážná
+805	Opava
+	22140	Bohuslavice
+	22145	Bolatice
+	22210	Březová
+	22171	Brumovice
+	22176	Budišov nad Budišovkou
+	22218	Chlebičov
+	22237	Chuchelná
+	22250	Darkovice
+	22271	Dolní Benešov
+	22300	Dolní Životice
+	22440	Háj ve Slezsku
+	22347	Hať
+	22358	Hlučín
+	22361	Hněvošice
+	22367	Holasovice
+	22411	Hrabyně
+	22413	Hradec nad Moravicí
+	22451	Jakartovice
+	22524	Kobeřice
+	22548	Kozmice
+	22557	Kravaře
+	22645	Ludgeřovice
+	22677	Markvartovice
+	22713	Mokré Lazce
+	22884	Oldřišov
+	22892	Opava
+	22913	Otice
+	22995	Píšť
+	22990	Pustá Polom
+	23415	Šilheřovice
+	23081	Slavkov
+	23135	Stěbořice
+	23428	Štěpánkovice
+	23423	Štítina
+	23239	Velké Heraltice
+	23240	Velké Hoštice
+	23312	Vítkov
+806	Ostrava-město
+	22284	Dolní Lhota
+	22515	Klimkovice
+	22904	Ostrava
+	23412	Šenov
+	23102	Stará Ves nad Ondřejnicí
+	23310	Václavovice
+	23234	Velká Polom
+	23294	Vratimov
+	23316	Vřesina
+532	Pardubice
+	22199	Býšť
+	22238	Chvaletice
+	22253	Dašice
+	22291	Dolní Roveň
+	22369	Holice
+	22380	Horní Jelení
+	22662	Lázně Bohdaneč
+	22714	Moravany
+	22891	Opatovice nad Labem
+	22919	Pardubice
+	22999	Přelouč
+	23404	Řečany nad Labem
+	23051	Rybitví
+	23070	Sezemice
+	23103	Staré Hradiště
+53	Pardubický kraj
+633	Pelhřimov
+	23371	Černovice
+	22379	Horní Cerekev
+	22435	Humpolec
+	22490	Kamenice nad Lipou
+	22648	Lukavec
+	22773	Nová Cerekev
+	22917	Pacov
+	22925	Pelhřimov
+	22965	Počátky
+	23447	Želiv
+	23451	Žirovnice
+314	Písek
+	22125	Bernartice
+	22242	Chyšky
+	23396	Čimelice
+	22545	Kovářov
+	22689	Milevsko
+	22696	Mirotice
+	22697	Mirovice
+	22993	Písek
+	22982	Protivín
+	23069	Sepekov
+324	Plzeň-jih
+	22132	Blovice
+	22222	Chlumčany
+	22230	Chotěšov
+	22263	Dobřany
+	22371	Holýšov
+	22502	Kasejovice
+	22680	Merklín
+	22759	Nepomuk
+	23003	Přeštice
+	23097	Spálené Poříčí
+	23427	Štěnovice
+	23118	Stod
+323	Plzeň-město
+	22236	Chrást
+	22320	Dýšina
+	22766	Nezvěstice
+	22934	Pilsen
+	23434	Šťáhlavy
+	23113	Starý Plzenec
+325	Plzeň-sever
+	22351	Heřmanova Huť
+	22378	Horní Bříza
+	22421	Hromnice
+	22504	Kaznějov
+	22552	Kožlany
+	22554	Kralovice
+	22666	Líně
+	22675	Manětín
+	22744	Město Touškov
+	22799	Nýřany
+	22937	Plasy
+	23168	Tlučná
+	23203	Třemošná
+	23224	Vejprnice
+	23319	Všeruby
+	23333	Zbůch
+	23450	Žihle
+32	Plzeňský kraj
+315	Prachatice
+	22150	Borová Lada
+	23397	Čkyně
+	22436	Husinec
+	22603	Lhenice
+	22762	Netolice
+	22968	Prachatice
+	23099	Stachy
+	23124	Strunkovice nad Blanicí
+	23214	Vacov
+	23271	Vimperk
+	23279	Vlachovo Březí
+	23288	Volary
+	23337	Zdíkov
+209	Praha-východ
+	22158	Brandýs nad Labem-Stará Boleslav
+	23369	Čelákovice
+	22405	Hovorčovice
+	22478	Jirny
+	22489	Kamenice
+	22513	Klecany
+	22541	Kostelec nad Černými lesy
+	22665	Líbeznice
+	22747	Měšice
+	22704	Mnichovice
+	22732	Mukařov
+	22756	Nehvizdy
+	22803	Odolena Voda
+	22889	Ondřejov
+	23405	Řež
+	23406	Říčany
+	23413	Šestajovice
+	23121	Strančice
+	23360	Úvaly
+	23247	Velké Popovice
+	23334	Zdiby
+	23338	Zeleneč
+20A	Praha-západ
+	23372	Černošice
+	22251	Davle
+	22264	Dobřichovice
+	22278	Dolní Břežany
+	22395	Horoměřice
+	22399	Hostivice
+	22465	Jeneč
+	22466	Jesenice
+	22486	Jílové u Prahy
+	22493	Kamenný Přívoz
+	22612	Libčice nad Vltavou
+	22707	Mníšek pod Brdy
+	22986	Průhonice
+	22987	Psáry
+	23402	Řevnice
+	23041	Roztoky
+	23047	Rudná
+	23426	Štěchovice
+	23199	Třebotov
+	23184	Tuchoměřice
+	23249	Velké Přílepy
+	23263	Vestec
+	23293	Vrané nad Vltavou
+	23318	Všenory
+	23347	Zvole
+10	Praha, Hlavní město
+	22162	Braník
+	23376	Černý Most
+	22290	Dolní Počernice
+	22363	Hodkovičky
+	22387	Horní Počernice
+	22397	Hostavice
+	22499	Karlín
+	22507	Kbely
+	22600	Letňany
+	22605	Libeň
+	22672	Malá Strana
+	22708	Modřany
+	22970	Prague
+	22971	Praha 1
+	22972	Praha 16
+	22973	Praha 20
+	22974	Praha 21
+	22977	Prosek
+	23061	Satalice
+	23106	Staré Město
+	23139	Střížkov
+	23304	Vyšehrad
+	23307	Vysočany
+714	Přerov
+	22200	Bělotín
+	22168	Brodek u Přerova
+	22295	Dolní Újezd
+	22323	Dřevohostice
+	22383	Horní Moštěnice
+	22417	Hranice
+	22438	Hustopeče Nad Bečvou
+	22526	Kojetín
+	22527	Kokory
+	22617	Lipník nad Bečvou
+	22898	Osek nad Bečvou
+	22961	Potštát
+	23001	Přerov
+	23015	Radslavice
+	23029	Rokytnice
+	23171	Tovačov
+	23179	Troubky
+20B	Příbram
+	22141	Bohutín
+	22206	Březnice
+	22266	Dobříš
+	22474	Jince
+	22537	Kosova Hora
+	22567	Krásná Hora nad Vltavou
+	22693	Milín
+	22789	Nový Knín
+	22801	Obecnice
+	22929	Petrovice
+	23008	Příbram
+	23042	Rožmitál pod Třemšínem
+	23066	Sedlčany
+	23100	Stará Huť
+713	Prostějov
+	22119	Bedihošť
+	23368	Čelechovice na Hané
+	22394	Horní Štěpánov
+	22532	Konice
+	22538	Kostelec na Hané
+	22553	Kralice na Hané
+	22727	Mostkovice
+	22800	Němčice nad Hanou
+	22765	Nezamyslice
+	22912	Otaslavice
+	22941	Plumlov
+	23000	Přemyslovice
+	22979	Prostějov
+	22981	Protivanov
+	22988	Ptení
+	23088	Smržice
+	23212	Určice
+	23299	Vrbátky
+20C	Rakovník
+	22658	Lužná
+	22782	Nové Strašecí
+	22922	Pavlíkov
+	23019	Rakovník
+	23403	Řevničov
+326	Rokycany
+	22203	Břasy
+	22265	Dobřív
+	22370	Holoubkov
+	22430	Hrádek
+	22698	Mirošov
+	22734	Mýto
+	22896	Osek
+	23012	Radnice
+	23028	Rokycany
+	23122	Strašice
+	23328	Zbiroh
+524	Rychnov nad Kněžnou
+	22109	Albrechtice nad Orlicí
+	22148	Borohrádek
+	23362	Častolovice
+	23389	České Meziříčí
+	22261	Dobruška
+	22306	Doudleby nad Orlicí
+	22540	Kostelec nad Orlicí
+	22579	Kvasiny
+	22894	Opočno
+	23031	Rokytnice v Orlických Horách
+	23053	Rychnov nad Kněžnou
+	23075	Skuhrov nad Bělou
+	23095	Solnice
+	23194	Týniště nad Orlicí
+	23222	Vamberk
+514	Semily
+	22120	Benecko
+	22377	Horní Branná
+	22445	Jablonec nad Jizerou
+	22472	Jilemnice
+	22551	Košťálov
+	22635	Lomnice nad Popelkou
+	22805	Ohrazenice
+	22955	Poniklá
+	23030	Rokytnice nad Jizerou
+	23040	Rovensko pod Troskami
+	23067	Semily
+	23132	Studenec
+	23186	Turnov
+	23220	Valdice
+	23306	Vysoké nad Jizerou
+413	Sokolov
+	22209	Březová
+	22178	Bukovany
+	22224	Chodov
+	22292	Dolní Rychnov
+	22337	Habartov
+	22388	Horní Slavkov
+	22556	Kraslice
+	22581	Kynšperk nad Ohří
+	22630	Loket
+	22633	Lomnice
+	22781	Nové Sedlo
+	22887	Oloví
+	23036	Rotava
+	23094	Sokolov
+	23147	Svatava
+	23274	Vintířov
+316	Strakonice
+	22115	Bavorov
+	22130	Blatná
+	22503	Katovice
+	23013	Radomyšl
+	23120	Strakonice
+	23286	Vodňany
+	23289	Volyně
+20	Středočeský kraj
+	22415	Hradištko
+715	Šumperk
+	22133	Bludov
+	22274	Bohdíkov
+	22294	Dolní Studénky
+	22312	Dubicko
+	22341	Hanušovice
+	22602	Leština
+	22642	Loštice
+	22639	Loučná nad Desnou
+	22710	Mohelnice
+	22716	Moravičany
+	22790	Nový Malín
+	22888	Olšany
+	22900	Oskava
+	22960	Postřelmov
+	23021	Rapotín
+	23046	Ruda nad Moravou
+	23091	Sobotín
+	23108	Staré Město
+	23425	Štíty
+	23144	Sudkov
+	23432	Šumperk
+	23358	Úsov
+	23242	Velké Losiny
+	23268	Vikýřovice
+	23348	Zábřeh
+533	Svitavy
+	22212	Březová nad Svitavou
+	22167	Brněnec
+	22182	Bystré
+	22293	Dolní Sloupnice
+	22296	Dolní Újezd
+	22389	Horní Sloupnice
+	22414	Hradec nad Svitavou
+	22457	Jaroměřice
+	22462	Jedlová
+	22470	Jevíčko
+	22573	Kunčina
+	22622	Litomyšl
+	22739	Městečko Trnávka
+	22718	Moravská Třebová
+	22890	Opatov
+	22911	Osík
+	22952	Polička
+	22954	Pomezí
+	23011	Radiměř
+	23149	Svitavy
+317	Tábor
+	22118	Bechyně
+	22227	Chotoviny
+	22243	Chýnov
+	22479	Jistebnice
+	22674	Malšice
+	22702	Mladá Vožice
+	22893	Opařany
+	22936	Planá nad Lužnicí
+	23071	Sezimovo Ústí
+	23092	Soběslav
+	23189	Tábor
+	23261	Veselí nad Lužnicí
+327	Tachov
+	22127	Bezdružice
+	22146	Bor
+	23373	Černošín
+	22225	Chodová Planá
+	22511	Kladruby
+	22935	Planá
+	23005	Přimda
+	23126	Stráž
+	23138	Stříbro
+	23155	Tachov
+426	Teplice
+	22192	Bílina
+	22183	Bystřany
+	22315	Dubí
+	22317	Duchcov
+	22400	Hostomice
+	22419	Hrob
+	22550	Košťany
+	22563	Krupka
+	22770	Novosedlice
+	22897	Osek
+	22976	Proboštov
+	23160	Teplice
+	23322	Zabrušany
+634	Třebíč
+	22175	Budišov
+	22423	Hrotovice
+	22458	Jaroměřice nad Rokytnou
+	22464	Jemnice
+	22711	Mohelno
+	22719	Moravské Budějovice
+	22795	Náměšť nad Oslavou
+	22783	Nové Syrovice
+	22882	Okříšky
+	23037	Rouchovany
+	23115	Stařeč
+	23201	Třebíč
+	23280	Vladislav
+	23442	Želetava
+525	Trutnov
+	22198	Bílá Třemešná
+	22319	Dvůr Králové nad Labem
+	22398	Hostinné
+	22673	Malé Svatoňovice
+	22703	Mladé Buky
+	22726	Mostek
+	22933	Pilníkov
+	23016	Radvanice
+	23045	Rtyně v Podkrkonoší
+	23048	Rudník
+	23419	Špindlerův Mlýn
+	23151	Svoboda nad Úpou
+	23181	Trutnov
+	23357	Úpice
+	23250	Velké Svatoňovice
+	23300	Vrchlabí
+	23436	Žacléř
+	23323	Zadní Mostek
+722	Uherské Hradiště
+	22111	Babice
+	22191	Bánov
+	22195	Bílovice
+	22144	Bojkovice
+	22151	Boršice
+	22208	Březolupy
+	22211	Březová
+	22174	Buchlovice
+	22287	Dolní Němčí
+	22357	Hluk
+	22452	Jalubí
+	22523	Kněžpole
+	22569	Kunovice
+	22699	Mistřice
+	22753	Nedakonice
+	22767	Nivnice
+	22909	Ostrožská Lhota
+	22910	Ostrožská Nová Ves
+	22950	Polešovice
+	22956	Popovice
+	23107	Staré Město
+	23125	Strání
+	23143	Suchá Loz
+	23431	Šumice
+	23169	Topolná
+	23172	Traplice
+	23185	Tupesy
+	23206	Uherské Hradiště
+	23207	Uherský Brod
+	23208	Uherský Ostroh
+	23226	Velehrad
+	23284	Vlčnov
+	23349	Záhorovice
+	23340	Zlechov
+42	Ústecký kraj
+	22193	Bílina Kyselka
+	22874	Okres Ústí nad Labem
+427	Ústí nad Labem
+	22216	Chabařovice
+	22220	Chlumec
+	22609	Libouchec
+	22962	Povrly
+	23400	Řehlovice
+	23175	Trmice
+	23237	Velké Březno
+534	Ústí nad Orlicí
+	22159	Brandýs nad Orlicí
+	22184	Bystřec
+	23379	Červená Voda
+	23386	Česká Třebová
+	22223	Choceň
+	22256	Dlouhá Třebová
+	22297	Dolní Čermná
+	22280	Dolní Dobrouč
+	22393	Horní Čermná
+	22447	Jablonné nad Orlicí
+	22565	Králíky
+	22570	Kunvald
+	22590	Lanškroun
+	22597	Letohrad
+	22649	Lukavice
+	23359	Ústí nad Orlicí
+	23305	Vysoké Mýto
+	23437	Žamberk
+723	Vsetín
+	22272	Dolní Bečva
+	22325	Francova Lhota
+	22339	Halenkov
+	22375	Horní Bečva
+	22382	Horní Lideč
+	22410	Hošťálková
+	22406	Hovězí
+	22450	Jablůnka
+	22500	Karolinka
+	22509	Kelč
+	22601	Lešná
+	22616	Lidečko
+	22620	Liptál
+	22787	Nový Hrozenkov
+	22980	Prostřední Bečva
+	23024	Ratiboř
+	23043	Rožnov pod Radhoštěm
+	23215	Valašská Bystřice
+	23216	Valašská Polanka
+	23218	Valašské Meziříčí
+	23241	Velké Karlovice
+	23267	Vidče
+	23303	Vsetín
+	23327	Zašová
+	23346	Zubří
+646	Vyškov
+	22156	Bošovice
+	22180	Bučovice
+	22309	Drnovice
+	22443	Ivanovice na Hané
+	22584	Křenovice
+	22598	Letonice
+	22761	Nesovice
+	22914	Otnice
+	22989	Pustiměř
+	23039	Rousínov
+	23082	Slavkov u Brna
+	23308	Vyškov
+635	Žďár nad Sázavou
+	22138	Bohdalov
+	22187	Bystřice nad Pernštejnem
+	22349	Herálec
+	22473	Jimramov
+	22588	Křižanov
+	22746	Měřín
+	22778	Nové Město na Moravě
+	22784	Nové Veselí
+	23152	Svratka
+	23231	Velká Bíteš
+	23243	Velké Meziříčí
+	23459	Žďár nad Sázavou
+	23460	Žďár nad Sázavou Druhy
+724	Zlín
+	22205	Březnice
+	22330	Fryšták
+	22340	Halenkovice
+	22439	Hvozdná
+	22646	Luhačovice
+	22650	Lukov
+	22749	Napajedla
+	22754	Nedašov
+	22915	Otrokovice
+	22963	Pozlovice
+	23080	Slavičín
+	23084	Slušovice
+	23096	Spytihněv
+	23424	Štítná nad Vláří
+	23163	Tečovice
+	23167	Tlumačov
+	23176	Trnava
+	23354	Újezd
+	23217	Valašské Klobouky
+	23275	Vizovice
+	23278	Vlachovice
+	23317	Všemina
+	23343	Zlín
+	23455	Žlutava
+72	Zlínský kraj
+647	Znojmo
+	22136	Blížkovice
+	22157	Božice
+	22267	Dobšice
+	22350	Hevlín
+	22364	Hodonice
+	22403	Hostěradice
+	22427	Hrušovany nad Jevišovkou
+	22459	Jaroslavice
+	22469	Jevišovice
+	22695	Miroslav
+	22721	Moravský Krumlov
+	22883	Olbramovice
+	23409	Šanov
+	23411	Šatov
+	23142	Suchohrdly
+	23157	Tasovice
+	23356	Únanov
+	23277	Višňové
+	23298	Vrbovec
+	23344	Znojmo

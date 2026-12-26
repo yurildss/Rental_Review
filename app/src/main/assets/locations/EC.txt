@@ -1,0 +1,158 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+A	Azuay
+	31493	Cantón San Fernando
+	31501	Cuenca
+	31507	Gualaceo
+	31519	La Unión
+	31521	Llacao
+	31535	Nulti
+B	Bolívar
+	164625	Chillanes
+	164627	Echeandía
+	31510	Guaranda
+	31569	San Miguel
+F	Cañar
+	31484	Azogues
+	31496	Cañar
+	31518	La Troncal
+C	Carchi
+	31503	El Ángel
+	31567	San Gabriel
+	31583	Tulcán
+H	Chimborazo
+	31479	Alausí
+	164626	Cumandá
+	31509	Guano
+	31562	Riobamba
+X	Cotopaxi
+	164628	El Corazón
+	31517	La Maná
+	31520	Latacunga
+	31556	Pujilí
+	31570	San Miguel de Salcedo
+	31578	Saquisilí
+	164635	Sigchos
+O	El Oro
+	164619	Guabo
+	31512	Huaquillas
+	31526	Machala
+	31542	Pasaje
+	31547	Piñas
+	31549	Portovelo
+	31553	Puerto Bolívar
+	31576	Santa Rosa
+	31592	Zaruma
+E	Esmeraldas
+	164624	Atacames
+	31505	Esmeraldas
+	31531	Muisne
+	31541	Pampanal de Bolívar
+	31561	Rio Verde
+	31564	Rosa Zarate
+	31568	San Lorenzo de Esmeraldas
+	31585	Valdez
+W	Galápagos
+	31551	Puerto Ayora
+	31552	Puerto Baquerizo Moreno
+	31555	Puerto Villamil
+G	Guayas
+	31480	Alfredo Baquerizo Moreno
+	31488	Baláo
+	31487	Balzar
+	31498	Colimes
+	31499	Coronel Marcelino Maridueña
+	164618	Daule
+	31502	El Triunfo
+	31504	Eloy Alfaro
+	31511	Guayaquil
+	164629	Isidro Ayora
+	31522	Lomas de Sargentillo
+	31528	Milagro
+	31532	Naranjal
+	31533	Naranjito
+	31539	Palestina
+	31544	Pedro Carbo
+	31548	Playas
+	31566	Samborondón
+	31575	Santa Lucía
+	164636	Simón Bolívar
+	31586	Velasco Ibarra
+	31589	Yaguachi Nuevo
+I	Imbabura
+	31483	Atuntaqui
+	31500	Cotacachi
+	31513	Ibarra
+	31536	Otavalo
+	31546	Pimampiro
+L	Loja
+	164622	Cariamanga
+	164623	Catacocha
+	164621	Catamayo
+	149262	Loja
+	164634	Saraguro
+R	Los Ríos
+	31485	Babahoyo
+	31494	Catarama
+	31529	Montalvo
+	31538	Palenque
+	31559	Quevedo
+	164633	San Jacinto de Buena Fé
+	164620	Valencia
+	31587	Ventanas
+	31588	Vinces
+M	Manabí
+	31486	Bahía de Caráquez
+	31491	Calceta
+	31492	Cantón Portoviejo
+	31497	Chone
+	164630	Jama
+	31514	Jipijapa
+	31515	Junín
+	31527	Manta
+	31530	Montecristi
+	31537	Paján
+	31543	Pedernales
+	31550	Portoviejo
+	164632	Puerto López
+	31563	Rocafuerte
+	31571	San Vicente
+	31573	Santa Ana
+	31579	Sucre
+	31582	Tosagua
+S	Morona-Santiago
+	31508	Gualaquiza
+	31524	Macas
+	31540	Palora
+	31580	Sucúa
+N	Napo
+	31482	Archidona
+	31581	Tena
+D	Orellana
+	31490	Boca Suno
+	31506	Francisco de Orellana Canton
+	31523	Loreto Canton
+	31554	Puerto Francisco de Orellana
+Y	Pastaza
+	31557	Puyo
+P	Pichincha
+	31495	Cayambe
+	31525	Machachi
+	31560	Quito
+	31572	Sangolquí
+SE	Santa Elena
+	31516	La Libertad
+	31565	Salinas
+	31574	Santa Elena
+SD	Santo Domingo de los Tsáchilas
+	164631	La Concordia
+	31577	Santo Domingo de los Colorados
+U	Sucumbíos
+	31534	Nueva Loja
+T	Tungurahua
+	31481	Ambato
+	31489	Baños
+	31545	Pelileo
+	31558	Píllaro
+Z	Zamora Chinchipe
+	31590	Yantzaza
+	31591	Zamora

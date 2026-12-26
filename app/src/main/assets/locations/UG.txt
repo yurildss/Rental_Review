@@ -1,0 +1,269 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+314	Abim
+301	Adjumani
+	110874	Adjumani
+322	Agago
+	165663	Agago
+323	Alebtong
+315	Amolatar
+	165664	Amolatar
+324	Amudat
+216	Amuria
+	165665	Amuria
+316	Amuru
+302	Apac
+303	Arua
+217	Budaka
+218	Bududa
+	165666	Bududa
+201	Bugiri
+235	Bugweri
+	110884	Busembatia
+420	Buhweju
+117	Buikwe
+	165660	Buikwe
+219	Bukedea
+118	Bukomansimbi
+220	Bukwo
+225	Bulambuli
+416	Buliisa
+401	Bundibugyo
+	110883	Bundibugyo
+430	Bunyangabu
+402	Bushenyi
+	165667	Bushenyi
+202	Busia
+221	Butaleja
+	165654	Butaleja
+119	Butambala
+233	Butebo
+120	Buvuma
+226	Buyende
+	165648	Buyende
+C	Central
+	110880	Bukomansimbi
+	110886	Buvuma
+	110888	Bweyogerere
+	110893	Gomba
+	110902	Kajansi
+	110904	Kampala District
+	110911	Kayunga
+	110917	Kireka
+	110924	Kyotera
+	110926	Lugazi
+	110927	Luwero
+	110928	Lyantonde
+	110930	Masaka
+	110940	Mubende
+	110941	Mubende District
+	110943	Mukono
+	110945	Namasuba
+	110947	Njeru
+	110957	Sembabule
+	110961	Wakiso
+	110962	Wakiso District
+317	Dokolo
+E	Eastern
+	110878	Bugembe
+	110879	Bugiri
+	110881	Bukwa
+	110882	Bulambuli
+	110885	Busia
+	110887	Buwenge
+	110898	Iganga
+	110899	Jinja
+	110905	Kamuli
+	110909	Kapchorwa
+	110914	Kibuku
+	110922	Kumi
+	110933	Mayuge
+	110934	Mbale
+	110955	Pallisa
+	110959	Soroti
+	110960	Tororo
+121	Gomba
+	110907	Kanoni
+304	Gulu
+403	Hoima
+417	Ibanda
+203	Iganga
+418	Isingiro
+	165647	Isingiro
+204	Jinja
+	165646	Kakira
+318	Kaabong
+404	Kabale
+405	Kabarole
+213	Kaberamaido
+427	Kagadi
+428	Kakumiro
+237	Kalaki
+101	Kalangala
+	165668	Kalangala
+222	Kaliro
+	165659	Kaliro
+122	Kalungu
+	165669	Kalungu
+	165652	Lukaya
+102	Kampala
+	110903	Kampala
+205	Kamuli
+413	Kamwenge
+414	Kanungu
+	165658	Kihihi
+206	Kapchorwa
+236	Kapelebyong
+335	Karenga
+126	Kasanda
+406	Kasese
+207	Katakwi
+112	Kayunga
+433	Kazo
+407	Kibaale
+103	Kiboga
+	110913	Kiboga
+227	Kibuku
+432	Kikuube
+419	Kiruhura
+	110918	Kiruhura
+421	Kiryandongo
+	165670	Kiryandongo
+	110932	Masindi Port
+408	Kisoro
+434	Kitagwenda
+305	Kitgum
+319	Koboko
+	165645	Koboko
+325	Kole
+	165671	Kole
+306	Kotido
+208	Kumi
+333	Kwania
+228	Kween
+123	Kyankwanzi
+	165672	Kyankwanzi
+422	Kyegegwa
+415	Kyenjojo
+	110923	Kyenjojo
+125	Kyotera
+326	Lamwo
+	165673	Lamwo
+307	Lira
+229	Luuka
+	165674	Luuka Town
+104	Luwero
+	165649	Bombo
+	110963	Wobulenzi
+124	Lwengo
+	165662	Lwengo
+114	Lyantonde
+336	Madi-Okollo
+223	Manafwa
+320	Maracha
+105	Masaka
+409	Masindi
+214	Mayuge
+209	Mbale
+410	Mbarara
+423	Mitooma
+115	Mityana
+	110936	Mityana
+308	Moroto
+309	Moyo
+106	Mpigi
+	110939	Mpigi
+107	Mubende
+	165651	Bukuya
+108	Mukono
+334	Nabilatuk
+311	Nakapiripirit
+116	Nakaseke
+	165675	Nakaseke
+109	Nakasongola
+	110944	Nakasongola
+230	Namayingo
+234	Namisindwa
+224	Namutumba
+	165656	Namutumba
+327	Napak
+	165676	Napak
+310	Nebbi
+231	Ngora
+	165661	Ngora
+N	Northern
+	110875	Amudat
+	110876	Apac
+	110877	Arua
+	110894	Gulu
+	110920	Kitgum
+	110921	Kotido
+	110925	Lira
+	110937	Moroto
+	110938	Moyo
+	110946	Nebbi
+	110950	Otuke
+	110952	Pader
+	110953	Pader Palwo
+	110954	Paidha
+424	Ntoroko
+411	Ntungamo
+328	Nwoya
+	165653	Anaka
+	165677	Nwoya
+337	Obongi
+331	Omoro
+329	Otuke
+321	Oyam
+	110951	Oyam
+312	Pader
+332	Pakwach
+	165650	Pakwach
+210	Pallisa
+110	Rakai
+	110890	Byakabanda
+429	Rubanda
+	165655	Rubanda
+425	Rubirizi
+431	Rukiga
+412	Rukungiri
+435	Rwampara
+111	Sembabule
+232	Serere
+426	Sheema
+215	Sironko
+	110958	Sironko
+211	Soroti
+212	Tororo
+113	Wakiso
+	110891	Entebbe
+	165644	Kasangati
+	165642	Kira
+	165643	Kyengera
+	165657	Namayumba
+	165641	Nansana
+W	Western
+	110889	Bwizibwera
+	110892	Fort Portal
+	110895	Hoima
+	110896	Ibanda
+	110897	Ibanda District
+	110900	Kabale
+	110901	Kagadi
+	110906	Kamwenge
+	110908	Kanungu
+	110910	Kasese
+	110912	Kibale
+	110915	Kigorobya
+	110916	Kilembe
+	110919	Kisoro
+	110929	Margherita
+	110931	Masindi
+	110935	Mbarara
+	110942	Muhororo
+	110948	Ntungamo
+	110949	Nyachera
+	110956	Rukungiri
+313	Yumbe
+	110964	Yumbe
+330	Zombo
+	165678	Zombo

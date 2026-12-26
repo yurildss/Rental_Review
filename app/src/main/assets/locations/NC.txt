@@ -1,0 +1,14 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+03	Loyalty Islands Province
+	153638	Lifou
+	153639	Maré
+02	North Province
+	153637	Houaïlou
+	153635	Koné
+	153636	Poindimié
+01	South Province
+	153634	Bourail
+	153632	Dumbéa
+	153631	Le Mont-Dore
+	153630	Nouméa
+	153633	Païta

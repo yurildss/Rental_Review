@@ -1,0 +1,32 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AA	A'ana
+	130647	Fasito‘outa
+	130649	Leulumoega
+	130655	Nofoali‘i
+	130658	Satapuala
+AL	Aiga-i-le-Tai
+	130654	Mulifanua
+AT	Atua
+	130646	Falefa
+	130650	Lotofagā
+	130651	Lufilufi
+	130659	Solosolo
+FA	Fa'asaleleaga
+GE	Gaga'emauga
+GI	Gaga'ifomauga
+	130653	Matavai
+	130656	Safotu
+PA	Palauli
+	130648	Gataivai
+	130661	Vailoa
+SA	Satupa'itea
+TU	Tuamasaga
+	130643	Afega
+	130644	Apia
+	130652	Malie
+	130660	Vailima
+	130662	Vaiusu
+VF	Va'a-o-Fonoti
+	130657	Samamea
+VS	Vaisigano
+	130645	Asau

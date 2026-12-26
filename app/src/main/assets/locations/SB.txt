@@ -1,0 +1,18 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+CE	Central
+	102905	Tulagi
+CH	Choiseul
+GU	Guadalcanal
+CT	Honiara
+	102902	Honiara
+IS	Isabel
+	102900	Buala
+MK	Makira-Ulawa
+	102903	Kirakira
+ML	Malaita
+	102899	Auki
+RB	Rennell and Bellona
+TE	Temotu
+	102904	Lata
+WE	Western
+	102901	Gizo

@@ -1,0 +1,19 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AS	Ali Sabieh
+	30561	Ali Sabieh
+	30567	Goubétto
+	30569	Holhol
+AR	Arta
+	30563	Arta
+DI	Dikhil
+	30564	Dikhil
+	30568	Gâlâfi
+DJ	Djibouti
+	30565	Djibouti
+	30570	Loyada
+OB	Obock
+	30562	Alaïli Ḏaḏḏa‘
+	30571	Obock
+TA	Tadjourah
+	30566	Dorra
+	30572	Tadjoura

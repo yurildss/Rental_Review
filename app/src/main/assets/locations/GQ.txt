@@ -1,0 +1,37 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AN	Annobón
+	52397	San Antonio de Palé
+BN	Bioko Norte
+	52387	Malabo
+	52395	Rebola
+	52398	Santiago de Baney
+BS	Bioko Sur
+	52385	Luba
+CS	Centro Sur
+	52376	Acurenam
+	52380	Bicurga
+	52384	Evinayong
+DJ	Djibloho
+	160040	Ciudad de la Paz
+	160135	Mengomeyén
+I	Insular
+KN	Kié-Ntem
+	52383	Ebebiyin
+	52390	Mikomeseng
+	52392	Ncue
+	52393	Nsang
+LI	Litoral
+	52379	Bata
+	52381	Bitica
+	52382	Cogo
+	52386	Machinda
+	52388	Mbini
+	52396	Río Campo
+C	Río Muni
+WN	Wele-Nzas
+	52375	Aconibe
+	52378	Añisoc
+	52377	Ayene
+	52389	Mengomeyén
+	52391	Mongomo
+	52394	Nsok

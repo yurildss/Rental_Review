@@ -1,0 +1,96 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+CE	Central
+	164515	Bobonong
+	15738	Gobojango
+	15739	Gweta
+	15742	Kalamare
+	15750	Letlhakane
+	15752	Letsheng
+	15753	Maapi
+	15754	Machaneng
+	15755	Mahalapye
+	15757	Makobeng
+	15758	Makwata
+	15761	Mathakola
+	15762	Mathambgwane
+	15763	Mathathane
+	15765	Maunatlala
+	15770	Mogapi
+	15772	Moijabana
+	15774	Mookane
+	15775	Mopipi
+	15776	Mosetse
+	15778	Nata
+	15781	Orapa
+	15783	Palapye
+	15786	Pilikwe
+	15787	Rakops
+	15788	Ramokgonami
+	15790	Ratholo
+	15792	Sefophe
+	15795	Serowe
+	15797	Sua
+	15798	Tamasane
+	15800	Tobane
+	15801	Tonota
+	164516	Tutume
+CH	Chobe
+	164517	Kasane
+FR	Francistown
+GA	Gaborone
+GH	Ghanzi
+	15731	Dekar
+	15737	Ghanzi
+JW	Jwaneng
+KG	Kgalagadi
+	15740	Hukuntsi
+	15743	Kang
+	15748	Lehututu
+	15759	Manyana
+	15802	Tshabong
+	15803	Werda
+KL	Kgatleng
+	15729	Bokaa
+	15767	Mmathubudukwane
+	15769	Mochudi
+	15785	Pilane
+KW	Kweneng
+	15730	Botlhapatlou
+	15733	Dutlwe
+	15734	Gabane
+	15736	Gaphatshwe
+	15746	Khudumelapye
+	15749	Lenchwe Le Tau
+	15751	Letlhakeng
+	15766	Metsemotlhaba
+	15768	Mmopone
+	15771	Mogoditshane
+	15773	Molepolole
+	15779	Nkoyaphiri
+	15799	Thamaga
+LO	Lobatse
+NE	North-East
+	15732	Dukwe
+	15756	Makaleng
+	15760	Masunga
+	15791	Sebina
+NW	North-West
+	15764	Maun
+	15780	Nokaneng
+	15784	Pandamatenga
+	15793	Sehithwa
+	15796	Shakawe
+SP	Selibe Phikwe
+SE	South-East
+	15735	Gaborone
+	15741	Janeng
+	15747	Kopong
+	15782	Otse
+	15789	Ramotswa
+	164514	Tlokweng
+SO	Southern
+	15744	Kanye
+	15745	Khakhea
+	15777	Mosopa
+	15794	Sekoma
+ST	Sowa Town

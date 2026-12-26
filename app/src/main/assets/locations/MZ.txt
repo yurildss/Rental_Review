@@ -1,0 +1,63 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+P	Cabo Delgado
+	76595	Chiure
+	76614	Mocímboa
+	76615	Montepuez
+	76621	Pemba
+G	Gaza
+	76592	Chibuto
+	76596	Chokwé
+	76604	Macia
+	76625	Xai-Xai
+I	Inhambane
+	76601	Inhambane
+	76612	Maxixe
+	165291	Vilankulo
+B	Manica
+	165295	Catandica
+	76593	Chimoio
+	165299	Machipanda
+	165292	Manica
+L	Maputo
+	76591	Boane
+	76597	Concelho de Matola
+	76605	Magude
+	76607	Manhica
+	76609	Marracuene
+	76610	Matola
+	76611	Matutiune
+	76613	Moamba
+	76618	Namaacha
+	76623	Ressano Garcia
+MPM	Maputo
+	76602	KaTembe
+	76608	Maputo
+N	Nampula
+	76589	Angoche
+	76600	Ilha de Moçambique
+	76616	Mutuáli
+	76617	Nacala
+	165293	Namialo
+	76619	Nampula
+A	Niassa
+	76598	Cuamba
+	76603	Lichinga
+	76606	Mandimba
+S	Sofala
+	76590	Beira
+	165298	Caia
+	76599	Dondo
+	165297	Gorongosa
+	165289	Marromeu
+	76620	Nhamatanda
+T	Tete
+	165290	Moatize
+	165294	Songo
+	76624	Tete
+Q	Zambezia
+	76588	Alto Molócuè
+	76594	Chinde
+	165288	Gurúè
+	165287	Mocuba
+	165296	Namacurra
+	76622	Quelimane

@@ -1,0 +1,110 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BU	Bas-Uélé
+	17225	Aketi
+	17232	Bondo
+	17241	Buta
+EQ	Équateur
+	164543	Basankusu
+	17274	Lukolela
+	17279	Mbandaka
+HK	Haut-Katanga
+	164531	Kambove
+	164530	Kipushi
+	17268	Likasi
+	17272	Lubumbashi
+	164544	Pweto
+HL	Haut-Lomami
+	17235	Bukama
+	17256	Kamina
+	164533	Mulongo
+HU	Haut-Uélé
+	17250	Isiro
+	17291	Wamba
+	17292	Watsa
+IT	Ituri
+	17239	Bunia
+KS	Kasaï
+	17248	Ilebo
+	17273	Luebo
+	17284	Mweka
+	17289	Tshikapa
+KC	Kasaï Central
+	164529	Kananga
+KE	Kasaï Oriental
+	17281	Mbuji-Mayi
+	164537	Miabi
+KN	Kinshasa
+	17263	Kinshasa
+BC	Kongo Central
+	17231	Boma
+	17258	Kasangulu
+	164538	Kimpese
+	17278	Matadi
+	17280	Mbanza-Ngungu
+	17282	Moanda
+	17288	Tshela
+KG	Kwango
+	17260	Kasongo-Lunda
+KL	Kwilu
+	17226	Bandundu
+	17237	Bulungu
+	164540	Dibaya-Lubwe
+	164534	Idiofa
+	17261	Kikwit
+	17276	Mangai
+LO	Lomami
+	17243	Gandajika
+	17253	Kabinda
+	17271	Lubao
+	17285	Mwene-Ditu
+LU	Lualaba
+	164541	Fungurume
+	153949	Kasaji
+	153948	Kolwezi
+MN	Mai-Ndombe
+	17230	Bolobo
+	17249	Inongo
+	17283	Mushie
+	17286	Nioki
+MA	Maniema
+	17257	Kampene
+	17259	Kasongo
+	17262	Kindu
+MO	Mongala
+	164532	Binga
+	17238	Bumba
+	17269	Lisala
+NK	Nord-Kivu
+	17228	Beni
+	17242	Butembo
+	17246	Goma
+	164542	Kanyobagonga
+	164535	Rutshuru
+	17287	Sake
+NU	Nord-Ubangi
+	17234	Bosobolo
+	17240	Businga
+	17244	Gbadolite
+SA	Sankuru
+	17270	Lodja
+	17275	Lusambo
+SK	Sud-Kivu
+	17236	Bukavu
+	17252	Kabare
+	17290	Uvira
+SU	Sud-Ubangi
+	17233	Bongandanga
+	17245	Gemena
+	17267	Libenge
+TA	Tanganyika
+	17251	Kabalo
+	17254	Kalemie
+	17266	Kongolo
+	164536	Manono
+	164539	Nyunzu
+TO	Tshopo
+	17227	Basoko
+	17265	Kisangani
+	17293	Yangambi
+TU	Tshuapa
+	17229	Boende

@@ -1,0 +1,19 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Acquaviva
+	104693	Acquaviva
+06	Borgo Maggiore
+	104694	Borgo Maggiore
+02	Chiesanuova
+	104699	Poggio di Chiesanuova
+03	Domagnano
+	104695	Domagnano
+04	Faetano
+	104696	Faetano
+05	Fiorentino
+	104697	Fiorentino
+08	Montegiardino
+	104698	Monte Giardino
+07	San Marino
+	104700	San Marino
+09	Serravalle
+	104701	Serravalle

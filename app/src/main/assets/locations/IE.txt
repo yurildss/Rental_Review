@@ -1,0 +1,402 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+CW	Carlow
+	57087	Bagenalstown
+	57144	Carlow
+	57423	Tullow
+CN	Cavan
+	57088	Bailieborough
+	57104	Ballyconnell
+	57108	Ballyjamesduff
+	57124	Belturbet
+	57166	Cavan
+	57191	Cootehill
+	57292	Kingscourt
+	57427	Virginia
+CE	Clare
+	57075	Ardnacrusha
+	57242	Ennis
+	57281	Killaloe
+	57290	Kilrush
+	57348	Newmarket on Fergus
+	57395	Shannon
+	57396	Sixmilebridge
+C	Connacht
+	57097	Ballinrobe
+	57107	Ballyhaunis
+	57111	Ballymote
+	57187	Collooney
+	57197	County Galway
+	57198	County Leitrim
+	57321	Mayo
+	57357	Oughterard
+	57385	Roscommon
+	57400	Sligo
+	57404	Strandhill
+	57406	Swinford
+CO	Cork
+	57065	Aghada
+	164827	Ballincollig
+	57118	Bandon
+	57119	Bantry
+	57128	Blarney
+	57150	Carrigaline
+	57151	Carrigtwohill
+	57162	Castlemartyr
+	57388	Charleville
+	57184	Cloyne
+	57186	Cobh
+	57192	Cork
+	57233	Dunmanway
+	57247	Fermoy
+	57284	Killumney
+	57295	Kinsale
+	57315	Macroom
+	57317	Mallow
+	57322	Midleton
+	57323	Millstreet
+	57325	Mitchelstown
+	57359	Passage West
+	57373	Rathcormac
+	57398	Skibbereen
+	57417	Tower
+	57429	Watergrasshill
+	57433	Youghal
+DL	Donegal
+	57102	Ballybofey
+	57114	Ballyshannon
+	57135	Buncrana
+	57136	Bundoran
+	57145	Carndonagh
+	57189	Convoy
+	57211	Derrybeg
+	57216	Donegal
+	57230	Dungloe
+	57285	Killybegs
+	57301	Leifear
+	57303	Letterkenny
+	57336	Moville
+	57339	Muff
+	57350	Newtown Cunningham
+	57369	Ramelton
+	57370	Raphoe
+D	Dublin
+	57072	An Ros
+	57077	Artane
+	57090	Balbriggan
+	57105	Ballyfermot
+	57112	Ballymun
+	57115	Balrothery
+	57122	Beaumont
+	57126	Blackrock
+	57138	Cabra
+	57168	Chapelizod
+	57190	Coolock
+	57205	Crumlin
+	57214	Donabate
+	57217	Donnybrook
+	57218	Donnycarney
+	57222	Drumcondra
+	57223	Dublin
+	57245	Fairview
+	57251	Finglas
+	57257	Glasnevin
+	57296	Kinsealy-Drinan
+	57313	Lusk
+	57316	Malahide
+	57319	Marino
+	57364	Portmarnock
+	57365	Portraine
+	57368	Raheny
+	57376	Rathgar
+	57378	Rathmines
+	57383	Ringsend
+	57393	Sandymount
+	57407	Swords
+	57411	Terenure
+G	Galway
+	57082	Athenry
+	57095	Ballinasloe
+	57121	Bearna
+	57176	Claregalway
+	57178	Clifden
+	57255	Galway
+	57256	Galway
+	57259	Gort
+	57310	Loughrea
+	57337	Moycullen
+	57356	Oranmore
+	57366	Portumna
+	57421	Tuam
+KY	Kerry
+	57103	Ballybunnion
+	57140	Cahersiveen
+	57160	Castleisland
+	57212	Dingle
+	57272	Kenmare
+	57173	Killarney
+	57283	Killorglin
+	57304	Listowel
+	57418	Tralee
+KE	Kildare
+	57083	Athgarvan
+	57085	Athy
+	57159	Castledermot
+	57167	Celbridge
+	57174	Clane
+	57209	Derrinturn
+	57220	Droichead Nua
+	57238	Eadestown
+	57275	Kilcock
+	57277	Kilcullen
+	57280	Kill
+	57302	Leixlip
+	57320	Maynooth
+	57328	Monasterevin
+	57341	Naas
+	57367	Prosperous
+	57371	Rathangan
+	57390	Sallins
+KK	Kilkenny
+	57113	Ballyragget
+	57142	Callan
+	57157	Castlecomer
+	57260	Graiguenamanagh
+	57413	Thomastown
+LS	Laois
+	57063	Abbeyleix
+	57109	Ballylinan
+	57334	Mountmellick
+	57361	Portarlington
+	57362	Portlaoise
+	57374	Rathdowney
+L	Leinster
+	57068	An Iarmhí
+	57069	An Longfort
+	57070	An Mhí
+	57079	Ashford
+	57086	Aughrim
+	57089	Balally
+	57091	Baldoyle
+	57096	Ballinroad
+	57098	Ballinteer
+	57100	Ballivor
+	57101	Ballyboden
+	57106	Ballygerry
+	57116	Baltinglass
+	57120	Bayside
+	57127	Blanchardstown
+	57130	Bonnybrook
+	57131	Booterstown
+	57137	Cabinteely
+	57146	Carnew
+	57154	Castlebellingham
+	57161	Castleknock
+	57165	Castletown
+	57169	Charlesland
+	57170	Cherry Orchard
+	57171	Cherryville
+	57181	Clondalkin
+	57183	Clonskeagh
+	57188	Confey
+	57194	County Carlow
+	57207	Dalkey
+	57208	Darndale
+	57213	Dollymount
+	57215	Donaghmede
+	57236	Dún Laoghaire
+	57237	Dún Laoghaire-Rathdown
+	57228	Dundrum
+	57231	Dunleer
+	57248	Ferns
+	57250	Fingal
+	57252	Firhouse
+	57254	Foxrock
+	57262	Greenhills
+	57265	Hartstown
+	57266	Howth
+	57268	Jobstown
+	57269	Johnstown
+	57278	Kildare
+	57279	Kilkenny
+	57282	Killester
+	57286	Kilmacanoge
+	57288	Kilpedder
+	57289	Kilquade
+	57294	Kinnegad
+	57297	Knocklyon
+	57299	Laois
+	57305	Little Bray
+	57306	Loch Garman
+	57308	Longwood
+	57309	Loughlinstown
+	57314	Lú
+	57311	Lucan
+	57324	Milltown
+	57329	Monkstown
+	57330	Mooncoin
+	57331	Moone
+	57333	Mount Merrion
+	57335	Mountrath
+	57346	Newcastle
+	57351	Newtown Trim
+	57353	Old Kilcullen
+	57354	Oldbawn
+	57358	Palmerstown
+	57360	Piltown
+	57372	Rathcoole
+	57375	Rathdrum
+	57382	Rialto
+	57387	Rosslare
+	57389	Saggart
+	57391	Sallynoggin
+	57392	Sandyford
+	57394	Shankill
+	57397	Skerries
+	57401	South Dublin
+	57403	Stradbally
+	57405	Sutton
+	57408	Tallaght
+	57410	Templeogue
+	57425	Uíbh Fhailí
+	57426	Valleymount
+	57432	Wicklow
+LM	Leitrim
+	57147	Carrick-on-Shannon
+	57293	Kinlough
+	57318	Manorhamilton
+LK	Limerick
+	57062	Abbeyfeale
+	57064	Adare
+	57073	Annacotty
+	57080	Askeaton
+	57139	Caherconlish
+	57158	Castleconnell
+	57202	Croom
+	57312	Limerick
+	57332	Moroe
+	57347	Newcastle West
+	57377	Rathkeale
+LD	Longford
+	57110	Ballymahon
+	57240	Edgeworthstown
+	57261	Granard
+	57298	Lanesborough
+	57307	Longford
+LH	Louth
+	57074	Ardee
+	57143	Carlingford
+	57179	Clogherhead
+	57219	Drogheda
+	57221	Dromiskin
+	57227	Dundalk
+	57412	Termonfeckin
+	57424	Tullyallen
+MO	Mayo
+	57093	Ballina
+	57123	Belmullet
+	57153	Castlebar
+	57177	Claremorris
+	57204	Crossmolina
+	57253	Foxford
+	57291	Kiltamagh
+	57430	Westport
+MH	Meath
+	57078	Ashbourne
+	57081	Athboy
+	57225	Duleek
+	57226	Dunboyne
+	57235	Dunshaughlin
+	57241	Enfield
+	57271	Kells
+	57273	Kentstown
+	57300	Laytown
+	57342	Navan
+	57355	Oldcastle
+	57381	Ratoath
+	57399	Slane
+	57402	Stamullin
+	57419	Trim
+MN	Monaghan
+	57149	Carrickmacross
+	57155	Castleblayney
+	57182	Clones
+	57327	Monaghan
+M	Munster
+	57067	An Clár
+	57172	Ciarraí
+	57180	Clonakilty
+	57195	County Cork
+	57200	County Tipperary
+	57203	Crosshaven
+	57210	Derry
+	57270	Kanturk
+	57287	Kilmallock
+	57338	Moyross
+	57344	Nenagh Bridge
+	57431	Whitegate
+OY	Offaly
+	57117	Banagher
+	57125	Birr
+	57175	Clara
+	57206	Daingean
+	57239	Edenderry
+	57246	Ferbane
+	57422	Tullamore
+RN	Roscommon
+	57092	Ballaghaderreen
+	57132	Boyle
+	57164	Castlerea
+SO	Sligo
+	57099	Ballisodare
+	57267	Inishcrone
+	57416	Tobercurry
+TA	Tipperary
+	57094	Ballina
+	57141	Cahir
+	57148	Carrick-on-Suir
+	57152	Cashel
+	57185	Cluain Meala
+	57249	Fethard
+	57343	Nenagh
+	57349	Newport
+	57386	Roscrea
+	57409	Templemore
+	57414	Thurles
+	57415	Tipperary
+U	Ulster
+	57066	An Cabhán
+	57196	County Donegal
+	57199	County Monaghan
+	57232	Dunlewy
+	57264	Gweedore
+	57340	Mullagh
+WD	Waterford
+	57229	Dungarvan
+	57234	Dunmore East
+	57363	Portlaw
+	57420	Trá Mhór
+	57428	Waterford
+WH	Westmeath
+	57071	An Muileann gCearr
+	57084	Athlone
+	57163	Castlepollard
+	57274	Kilbeggan
+	57326	Moate
+	57380	Rathwire
+	57384	Rochfortbridge
+WX	Wexford
+	57134	Bunclody
+	57156	Castlebridge
+	57201	Courtown
+	57243	Enniscorthy
+	57258	Gorey
+	57345	New Ross
+WW	Wicklow
+	57076	Arklow
+	57129	Blessington
+	57133	Bray
+	57244	Enniskerry
+	57263	Greystones
+	57276	Kilcoole
+	57352	Newtownmountkennedy
+	57379	Rathnew

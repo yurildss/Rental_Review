@@ -1,0 +1,203 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Baringo
+	64774	Baringo
+	64781	Eldama Ravine
+	64790	Kabarnet
+02	Bomet
+	64870	Sotik
+	64871	Sotik Post
+03	Bungoma
+	64776	Bungoma
+	64827	Malikisi
+	64877	Webuye
+04	Busia
+	64777	Busia
+	64821	Luanda
+	64822	Lugulu
+	64826	Malaba
+	64848	Nambare
+	64861	Port Victoria
+05	Elgeyo-Marakwet
+	154645	Chebiemit
+	154648	Chepkorio
+	154649	Chesoi
+	154650	Chesongoch
+	154656	Flax
+	154642	Iten
+	64789	Iten
+	154646	Kapcherop
+	154651	Kapsait
+	154643	Kapsowar
+	64797	Kapsowar
+	154652	Kaptalamwa
+	154647	Kaptarakwa
+	154653	Kapyego
+	154654	Kipmwarer
+	154655	Kocholwo
+	154644	Tambach
+06	Embu
+	64783	Embu
+07	Garissa
+	64784	Garissa
+08	Homa Bay
+	64787	Homa Bay
+	64860	Oyugis
+	64863	Rachuonyo
+09	Isiolo
+	64788	Isiolo
+10	Kajiado
+	64791	Kajiado
+	165126	Kiserian
+	64824	Magadi
+	64853	Ngong
+	165123	Ongata Rongai
+11	Kakamega
+	64778	Butere
+	64792	Kakamega
+	64842	Mumias
+12	Kericho
+	64799	Kericho
+	64809	Kipkelion
+	64818	Litein
+	64820	Londiani
+13	Kiambu
+	165124	Juja
+	64802	Kiambu
+	64805	Kikuyu
+	64817	Limuru
+	64874	Thika
+14	Kilifi
+	64806	Kilifi
+	64828	Malindi
+	64832	Mariakani
+	64872	Takaungu
+	165130	Watamu
+15	Kirinyaga
+	64801	Kerugoya
+	64866	Sagana
+16	Kisii
+	64810	Kisii
+	64857	Ogembo
+17	Kisumu
+	64772	Ahero
+	64811	Kisumu
+	64841	Muhoroni
+18	Kitui
+	64813	Kitui
+	64844	Mwingi
+19	Kwale
+	64785	Gazi
+	64807	Kinango
+	64815	Kwale
+	165122	Matuga
+	64867	Sawa Sawa
+	64868	Shimoni
+	165125	Ukunda
+20	Laikipia
+	64850	Nanyuki
+	64854	Nyahururu
+	64865	Rumuruti
+21	Lamu
+	64816	Lamu
+	64878	Witu
+22	Machakos
+	64773	Athi River
+	64794	Kangundo
+	64814	Konza
+	64823	Machakos
+23	Makueni
+	165132	Emali
+	165134	Makindu
+	64825	Makueni Boma
+	64840	Mtito Andei
+	64879	Wote
+24	Mandera
+	64829	Mandera
+25	Marsabit
+	64833	Marsabit
+	64839	Moyale
+26	Meru
+	64834	Maua
+	64835	Meru
+27	Migori
+	64803	Kihancha
+	64836	Migori
+28	Mombasa
+	64838	Mombasa
+29	Murang'a
+	64793	Kangema
+	64798	Karuri
+	64830	Maragua
+	64843	Murang’a
+30	Nairobi City
+	64845	Nairobi
+	64862	Pumwani
+31	Nakuru
+	165129	Elburgon
+	64804	Kijabe
+	64837	Molo
+	64846	Naivasha
+	64847	Nakuru
+	64864	Rongai
+32	Nandi
+	64796	Kapsabet
+	64849	Nandi Hills
+33	Narok
+	64852	Narok
+34	Nyamira
+	64800	Keroka
+	64855	Nyamira
+35	Nyandarua
+	64858	Ol Kalou
+36	Nyeri
+	64851	Naro Moru
+	64856	Nyeri
+	64859	Othaya
+	165128	Tetu
+37	Samburu
+	64831	Maralal
+38	Siaya
+	64775	Bondo
+	64869	Siaya
+	64881	Yala
+39	Taita–Taveta
+	154626	Bura
+	154631	Chala
+	154627	Maktau
+	154588	Mgange
+	154589	Mwanda
+	154583	Mwatate
+	64873	Taveta
+	64875	Voi
+	154628	Wesu
+	64880	Wundanyi
+40	Tana River
+	64786	Hola
+	64808	Kipini
+41	Tharaka-Nithi
+	64780	Chuka
+42	Trans Nzoia
+	64812	Kitale
+43	Turkana
+	165131	Kakuma
+	64819	Lodwar
+44	Uasin Gishu
+	64782	Eldoret
+	165133	Moi‘s Bridge
+45	Vihiga
+	154634	Chavakali
+	154641	Esabalu
+	154640	Gambogi
+	154639	Kilingili
+	154633	Luanda
+	154635	Majengo
+	154636	Maseno
+	154632	Mbale
+	154637	Mudete
+	154638	Serem
+46	Wajir
+	165127	Habaswein
+	64876	Wajir
+47	West Pokot
+	64779	Chepareria
+	64795	Kapenguria

@@ -1,0 +1,23 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Balzers
+	66437	Balzers
+02	Eschen
+	66438	Eschen
+03	Gamprin
+	66439	Gamprin
+04	Mauren
+	66440	Mauren
+05	Planken
+	66441	Planken
+06	Ruggell
+	66442	Ruggell
+07	Schaan
+	66443	Schaan
+08	Schellenberg
+	66444	Schellenberg
+09	Triesen
+	66445	Triesen
+10	Triesenberg
+	66446	Triesenberg
+11	Vaduz
+	66447	Vaduz

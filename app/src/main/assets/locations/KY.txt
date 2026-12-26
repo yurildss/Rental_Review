@@ -1,0 +1,11 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+02	Cayman Brac
+	153943	Cayman Brac
+01	Grand Cayman
+	153938	Bodden Town
+	153939	East End
+	153940	George Town
+	153941	North Side
+	153942	West Bay
+03	Little Cayman
+	153944	Little Cayman

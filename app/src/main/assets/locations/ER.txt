@@ -1,0 +1,18 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AN	Anseba
+	31888	Keren
+DU	Debub
+	31881	Adi Keyh
+	31886	Dek’emhāre
+	31890	Mendefera
+GB	Gash-Barka
+	31882	Ak’ordat
+	31885	Barentu
+	31891	Teseney
+MA	Maekel
+	31883	Asmara
+SK	Northern Red Sea
+	31889	Massawa
+DK	Southern Red Sea
+	31884	Assab
+	31887	Edd

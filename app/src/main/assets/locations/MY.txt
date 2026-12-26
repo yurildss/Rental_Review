@@ -1,0 +1,267 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Johor
+	76416	Bakri
+	76424	Batu Pahat
+	165269	Bukit Gambir
+	76433	Buloh Kasap
+	76435	Chaah
+	76437	Daerah Batu Pahat
+	76438	Daerah Johor Baharu
+	76439	Daerah Keluang
+	76440	Daerah Kota Tinggi
+	76441	Daerah Mersing
+	76442	Daerah Muar
+	76443	Daerah Pontian
+	76444	Daerah Segamat
+	76455	Johor Bahru
+	76473	Kampung Pasir Gudang Baru
+	76474	Kampung Simpang Renggam
+	76480	Kelapa Sawit
+	76487	Kluang
+	76491	Kota Tinggi
+	76508	Kulai
+	76510	Labis
+	76524	Mersing
+	76526	Muar
+	165262	Pagoh
+	76535	Parit Raja
+	165264	Parit Sulung
+	165260	Pasir Gudang
+	76538	Pekan Nenas
+	76544	Pontian Kechil
+	76556	Segamat
+	76565	Skudai
+	76573	Taman Senai
+	76576	Tangkak
+	76586	Ulu Tiram
+	76587	Yong Peng
+02	Kedah
+	76410	Alor Setar
+	76412	Ayer Hangat
+	76426	Bedong
+	165281	Changloon
+	76449	Gurun
+	76454	Jitra
+	76470	Kampung Kilim
+	76471	Kampung Kok
+	76492	Kuah
+	76495	Kuala Kedah
+	76503	Kuala Teriang
+	76509	Kulim
+	76514	Langkawi
+	165282	Lunas
+	76529	Padang Mat Sirat
+	76531	Pantai Cenang
+	76569	Sungai Petani
+	165275	Tokai
+03	Kelantan
+	76448	Gua Musang
+	76460	Kampong Kadok
+	76462	Kampong Pangkal Kalong
+	76489	Kota Bharu
+	76536	Pasir Mas
+	76541	Peringat
+	76585	Tumpat
+	165283	Wakaf Baharu
+14	Kuala Lumpur
+	76497	Kuala Lumpur
+15	Labuan
+	76511	Labuan
+04	Malacca
+	76409	Alor Gajah
+	76421	Batu Berendam
+	76427	Bemban
+	76432	Bukit Rambai
+	165267	Durian Tunggal
+	76461	Kampong Masjid Tanah
+	76463	Kampung Ayer Keroh
+	76464	Kampung Ayer Molek
+	76468	Kampung Bukit Baharu
+	76486	Klebang Besar
+	76501	Kuala Sungai Baru
+	76520	Malacca
+	76546	Pulau Sebang
+	76570	Sungai Udang
+05	Negeri Sembilan
+	76415	Bahau
+	76465	Kampung Baharu Nilai
+	76499	Kuala Pilah
+	76545	Port Dickson
+	165268	Rompin
+	76559	Seremban
+	76574	Tampin
+06	Pahang
+	76428	Bentong Town
+	76452	Jerantut
+	76469	Kampung Bukit Tinggi Bentong
+	76477	Kampung Tekek
+	76496	Kuala Lipis
+	76505	Kuantan
+	76523	Mentakab
+	76537	Pekan
+	76551	Raub
+	76575	Tanah Rata
+	76584	Temerluh
+07	Penang
+	76422	Batu Feringgi
+	76431	Bukit Mertajam
+	76434	Butterworth
+	76447	George Town
+	165271	Jawi
+	76456	Juru
+	76467	Kampung Batu Feringgi
+	76475	Kampung Sungai Ara
+	76482	Kepala Batas
+	76528	Nibong Tebal
+	76540	Perai
+	76542	Permatang Kuching
+	76555	Seberang Perai
+	76578	Tanjung Tokong
+	76580	Tasek Glugor
+	76582	Telaga Batu
+	165263	Val Dor
+08	Perak
+	76414	Bagan Serai
+	76423	Batu Gajah
+	76429	Bidur
+	165276	Hutan Melintang
+	76450	Ipoh
+	76457	Kampar
+	165273	Kamunting
+	76494	Kuala Kangsar
+	76519	Lumut
+	165270	Padang Rengas
+	76532	Pantai Remis
+	165265	Parit
+	76534	Parit Buntar
+	165261	Seri Manjung
+	76564	Simpang Empat
+	76571	Taiping
+	76579	Tapah Road
+	76583	Teluk Intan
+09	Perlis
+	76478	Kangar
+	76498	Kuala Perlis
+16	Putrajaya
+	76549	Putrajaya
+12	Sabah
+	76417	Bandar Labuan
+	76425	Beaufort
+	76446	Donggongon
+	76481	Keningau
+	76484	Kinarut
+	76488	Kota Belud
+	76490	Kota Kinabalu
+	165279	Kuala Penyu
+	76507	Kudat
+	76513	Lahad Datu
+	76533	Papar
+	76547	Putatan
+	76550	Ranau
+	76553	Sandakan
+	76558	Semporna
+	76572	Taman Rajawali
+	76581	Tawau
+13	Sarawak
+	165272	Betong
+	76430	Bintulu
+	76445	Data Kakus
+	165286	Engkilili
+	165285	Julau
+	165278	Kanowit
+	76479	Kapit
+	76506	Kuching
+	76515	Lawas
+	76516	Lidung Jelo
+	76517	Limbang
+	76518	Long Ampan Aing or Abanang
+	165277	Lundu
+	76522	Marudi
+	76525	Miri
+	76527	Mukah
+	165284	Pakan
+	165280	Saratok
+	76554	Sarikei
+	76562	Sibu
+	76563	Simanggang
+	165274	Tatau
+10	Selangor
+	76411	Ampang
+	161559	Ampang Jaya
+	161560	Assam Jawa
+	76413	Bagan Pulau Ketam
+	161561	Bandar Baru Selayang
+	161562	Bandar Kundang
+	161563	Bangi
+	76418	Banting
+	76419	Batang Berjuntai
+	161564	Batang Kali
+	76420	Batu Arang
+	161565	Batu Caves
+	161566	Beranang
+	161567	Bestari Jaya
+	161568	Broga
+	161569	Bukit Rotan
+	161570	Cyberjaya
+	165266	Elmina
+	161571	Gombak
+	161572	Jenjarom
+	76451	Jenjarum
+	161573	Kajang
+	76458	Kampong Baharu Balakong
+	76459	Kampong Dungun
+	76466	Kampung Baru Subang
+	161574	Kampung Kuantan
+	76476	Kampung Tanjung Karang
+	161575	Kapar
+	76485	Klang
+	161576	Kuala Kubu Bharu
+	76500	Kuala Selangor
+	161577	Kuala Sungai Buloh
+	76504	Kuang
+	76512	Ladang Seri Kundang
+	161578	Lagong
+	161579	Meru
+	161580	Mutiara Damansara
+	161581	Padang Jawa
+	161582	Pandamaran
+	161583	Paya Jaras
+	76539	Pelabuhan Klang
+	76543	Petaling Jaya
+	161584	Port Klang
+	153725	Puchong
+	76548	Putra Heights
+	76552	Rawang
+	161585	Sabak
+	161586	Salak Tinggi
+	161587	Sekinchan
+	161588	Selayang
+	76557	Semenyih
+	161589	Sepang
+	76560	Serendah
+	161590	Seri Kembangan
+	76561	Shah Alam
+	76566	Subang Jaya
+	161591	Sungai Air Tawar
+	76567	Sungai Besar
+	161592	Sungai Buaya
+	161593	Sungai Burong
+	161594	Sungai Choh
+	161595	Sungai Pelek
+	76568	Sungai Pelek New Village
+	161596	Sungai Pelong
+	161597	Sungai Tengi
+	161598	Taman Melawati
+	161599	Taman Tasik Semenyih
+	76577	Tanjung Sepat
+	161600	Teluk Datok
+	161601	Ulu Yam
+11	Terengganu
+	76436	Cukai
+	76453	Jertih
+	76472	Kampung Kuala Besut
+	76483	Kertih
+	76493	Kuala Besut
+	76502	Kuala Terengganu
+	76521	Marang
+	76530	Paka

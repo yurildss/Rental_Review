@@ -1,0 +1,24 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+SC	Saint Croix
+	149573	Christiansted
+	149574	East End
+	149575	Frederiksted
+	149572	Good Hope
+	149576	Northcentral
+	149577	Northwest
+	149578	Sion Farm
+	149579	Southcentral
+	149580	Southwest
+SJ	Saint John
+	149568	Central
+	149569	Coral Bay
+	149570	Cruz Bay
+	149571	East End
+ST	Saint Thomas
+	149561	Charlotte Amalie
+	149562	East End
+	149563	Northside
+	149564	Southside
+	149565	Tutu
+	149566	Water Island
+	149567	West End

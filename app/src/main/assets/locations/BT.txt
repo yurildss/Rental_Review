@@ -1,0 +1,78 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+33	Bumthang
+	15709	Jakar
+	153824	Tang Valley
+12	Chukha
+	153825	Chapchha
+	15706	Daphu
+	153827	Khitokha
+	153826	Lobnig
+	15726	Pachu
+	15716	Phuntsholing
+22	Dagana
+	15705	Daga
+	15728	Sibsu
+	153828	Thumgaon
+GA	Gasa
+	15707	Gasa
+13	Haa
+	15708	Ha
+	153829	Naktsang
+	153830	Sangkari
+44	Lhuntse
+	15710	Lhuentse
+42	Mongar
+	153832	Kengkhar
+	15711	Mongar
+	153831	Thebong
+11	Paro
+	15714	Paro
+	153834	Suchha
+	153833	Tshalunang
+43	Pemagatshel
+	153835	Nganglam
+	15715	Pemagatshel
+23	Punakha
+	15712	Pajo
+	15717	Punākha
+45	Samdrup Jongkhar
+	15718	Samdrup Jongkhar
+14	Samtse
+	153838	Denchukha
+	153837	Dorokha
+	15719	Samtse
+	153836	Tendu
+31	Sarpang
+	153841	Bhurgaon
+	153840	Galechugaon
+	153839	Geylegphug
+	15720	Sarpang
+15	Thimphu
+	15722	Thimphu
+TY	Trashi Yangtse
+	153842	Shali
+	153843	Trashi Yangtse
+	153844	Yalang
+41	Trashigang
+	153850	Balfai
+	153846	Ghunkarah
+	153845	Ngalangkang
+	153847	Rungzyung
+	153851	Sassi
+	153849	Thrimshing
+	15724	Trashigang
+	153848	Wamrong
+32	Trongsa
+	153852	Trongsa
+21	Tsirang
+	153854	Beteni
+	153853	Dagapela
+	15725	Damphu
+	15727	Tsirang
+24	Wangdue Phodrang
+	153856	Manikyangsa
+	153855	Ritang
+	15723	Wangdue Phodrang
+34	Zhemgang
+	15713	Panbang
+	15721	Zhemgang

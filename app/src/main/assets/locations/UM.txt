@@ -1,0 +1,10 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+81	Baker Island
+84	Howland Island
+86	Jarvis Island
+67	Johnston Atoll
+89	Kingman Reef
+71	Midway Islands
+76	Navassa Island
+95	Palmyra Atoll
+79	Wake Island

@@ -1,0 +1,39 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Fort-de-France
+	154980	Fort-de-France
+	154981	Le Lamentin
+	154982	Saint-Joseph
+	154983	Schœlcher
+02	La Trinité
+	154985	Basse-Pointe
+	154986	Grand'Rivière
+	154987	Gros-Morne
+	154984	L'Ajoupa-Bouillon
+	154993	La Trinité
+	154988	Le Lorrain
+	154990	Le Marigot
+	154991	Le Robert
+	154989	Macouba
+	154992	Sainte-Marie
+03	Le Marin
+	154996	Ducos
+	154995	Le Diamant
+	154997	Le François
+	154998	Le Marin
+	155005	Le Vauclin
+	154994	Les Anses-d'Arlet
+	155004	Les Trois-Îlets
+	154999	Rivière-Pilote
+	155000	Rivière-Salée
+	155001	Saint-Esprit
+	155002	Sainte-Anne
+	155003	Sainte-Luce
+04	Saint-Pierre
+	155006	Bellefontaine
+	155008	Case-Pilote
+	155009	Fonds-Saint-Denis
+	155007	Le Carbet
+	155010	Le Morne-Rouge
+	155011	Le Morne-Vert
+	155012	Le Prêcheur
+	155013	Saint-Pierre

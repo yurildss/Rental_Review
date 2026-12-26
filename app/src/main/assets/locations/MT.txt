@@ -1,0 +1,162 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Attard
+	67758	Attard
+02	Balzan
+	67759	Balzan
+03	Birgu
+	67817	Birgu (Vittoriosa)
+04	Birkirkara
+	67760	Birkirkara
+	153733	Fleur De Lys
+	153742	Swatar
+05	Birżebbuġa
+	67761	Birżebbuġa
+	153734	Ħal Far
+06	Cospicua
+	67762	Cospicua
+07	Dingli
+	67763	Dingli
+R02	Eastern Region
+08	Fgura
+	67764	Fgura
+09	Floriana
+	67765	Floriana
+10	Fontana
+	67766	Fontana
+13	Għajnsielem
+	67768	Għajnsielem
+	67772	Ħal Għargħur
+14	Għarb
+15	Għargħur
+	67770	Ħal Għaxaq
+16	Għasri
+17	Għaxaq
+R06	Gozo Region
+11	Gudja
+	67767	Gudja
+12	Gżira
+	67769	Għarb
+	67771	Gżira
+18	Ħamrun
+	153730	Blata l' Bajda
+	67821	Ħamrun
+19	Iklin
+	67781	L-Iklin
+21	Kalkara
+	67777	Imġarr
+	67778	Kalkara
+	67791	Mġarr
+22	Kerċem
+23	Kirkop
+	67775	Imsida
+	67780	Kirkop
+24	Lija
+	67782	Ħal Lija
+	67776	Imtarfa
+25	Luqa
+	67783	Ħal Luqa
+26	Marsa
+	67784	Marsa
+27	Marsaskala
+	67779	Kerċem
+	67785	Marsaskala
+28	Marsaxlokk
+	67786	Marsaxlokk
+29	Mdina
+	67774	Imdina
+30	Mellieħa
+	153737	Manikata
+31	Mġarr
+32	Mosta
+	153728	Bidnija
+	67788	Mosta
+33	Mqabba
+	67789	Mqabba
+34	Msida
+	67787	Mellieħa
+35	Mtarfa
+36	Munxar
+	67790	Munxar
+37	Nadur
+	67792	Nadur
+38	Naxxar
+	153726	Baħar iċ-Ċagħaq
+	153736	Magħtab
+	67793	Naxxar
+	153741	Salina
+R01	Northern Region
+39	Paola
+	67794	Paola
+40	Pembroke
+	67795	Pembroke
+41	Pietà
+	67796	Pietà
+R04	Port Region
+42	Qala
+	67797	Qala
+43	Qormi
+	67798	Qormi
+44	Qrendi
+	67799	Qrendi
+46	Rabat
+	153727	Baħrija
+	153729	Binġemma
+	67800	Rabat
+47	Safi
+	153740	Ħal Safi
+49	San Ġwann
+	67805	San Ġiljan (St. Julian's)
+	67801	San Ġwann
+50	San Lawrenz
+	67803	San Lawrenz
+52	Sannat
+	67804	San Pawl il-Baħar
+	67806	Sannat
+53	Santa Luċija
+54	Santa Venera
+	67808	Santa Venera
+20	Senglea
+	67809	Senglea
+55	Siġġiewi
+	67810	Siġġiewi
+56	Sliema
+	67811	Sliema
+R05	Southern Region
+48	St. Julian's
+	153738	Paceville
+51	St. Paul's Bay
+	153731	Buġibba
+	153732	Burmarrad
+	153739	Qawra
+	67802	Santa Luċija
+	67807	Santa Luċija, Gozo
+	153743	Wardija
+	153744	Xemxija
+57	Swieqi
+	153735	Madliena
+	67812	Swieqi
+58	Ta' Xbiex
+	67814	Ta’ Xbiex
+59	Tarxien
+	67813	Ħal Tarxien
+60	Valletta
+	67815	Valletta
+45	Victoria
+	67816	Victoria
+R03	Western Region
+61	Xagħra
+	67818	Xagħra
+62	Xewkija
+	67819	Xewkija
+63	Xgħajra
+	67820	Xgħajra
+64	Żabbar
+	67822	Żabbar
+65	Żebbuġ Gozo
+66	Żebbuġ Malta
+	67773	Ħaż-Żebbuġ
+	67823	Żebbuġ
+67	Żejtun
+	67824	Żejtun
+68	Żurrieq
+	67825	Żurrieq

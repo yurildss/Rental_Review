@@ -1,0 +1,20 @@
+The location files in this directory (countries.txt and one file per country) contain information
+from the Countries States Cities Database, which is made available here under the
+Open Database License (ODbL) v1.0.
+
+Database: https://github.com/dr5hn/countries-states-cities-database
+License:  https://opendatacommons.org/licenses/odbl/1-0/
+
+These files are a derivative database and are available under the same license, whatever the
+license of the rest of the app. Changes: only the names and codes of countries and states and the
+ids and names of cities were kept, and they were converted to text files. The release used is
+named in the first line of each file, and scripts/generate_locations.py in the app's repository
+is the method used to generate them.
+
+Some records carry names from:
+- GeoNames (https://www.geonames.org/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- (c) OpenStreetMap contributors (https://www.openstreetmap.org/copyright), ODbL v1.0
+- Wikidata (https://www.wikidata.org/wiki/Wikidata:Licensing), CC0
+
+The credits of all sources of the database are in NOTICE-SOURCES.txt, copied unmodified from the
+same release.

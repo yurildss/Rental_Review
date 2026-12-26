@@ -1,0 +1,756 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AC	Aceh
+	56193	Banda Aceh
+	56223	Bireun
+	166680	Blangkejeren
+	166617	Blangpidie
+	164815	Calang
+	166623	Idi Rayeuk
+	166618	Jantho
+	166620	Karang Baru
+	166622	Kutacane
+	56837	Langsa
+	56844	Lhokseumawe
+	166624	Lhoksukon
+	56872	Meulaboh
+	56955	Reuleuet
+	56957	Sabang
+	56976	Sigli
+	164824	Simpang Tiga Redelong
+	56979	Sinabang
+	56982	Singkil
+	166769	Suka Makmue
+	166621	Takengon
+	166619	Tapaktuan
+BA	Bali
+	56179	Amlapura
+	166634	Bangli
+	56200	Banjar
+	56201	Banjar Wangsian
+	56213	Bedugul
+	164806	Dalung
+	56263	Denpasar
+	166681	Gianyar
+	56302	Jimbaran
+	56658	Kabupaten Tabanan
+	56720	Klungkung
+	56827	Kuta
+	56841	Legian
+	56846	Lovina
+	166627	Mangupura
+	56879	Munduk
+	56884	Negara
+	56890	Nusa Dua
+	166711	Semarapura
+	56970	Seririt
+	56981	Singaraja
+	57013	Tabanan
+	57046	Ubud
+BT	Banten
+	166812	Ciruas
+	56257	Kota Cilegon
+	56969	Kota Serang
+	56996	Kota Tangerang Selatan
+	56905	Pamulang
+	166784	Pandeglang
+	166729	Rangkasbitung
+	56971	Serpong
+	57014	Tangerang
+	166834	Tigaraksa
+BE	Bengkulu
+	166648	Arga Makmur
+	56217	Bengkulu
+	166699	Bintuhan
+	56258	Curup
+	166647	Karang Tinggi
+	166703	Kepahiang
+	166646	Manna
+	166764	Mukomuko
+	166810	Tais
+	166730	Tubei
+YO	DI Yogyakarta
+	166637	Bantul
+	164800	Gamping Lor
+	164802	Pandak
+	164799	Sewon
+	166818	Sleman
+	166719	Wates
+	166683	Wonosari
+	57061	Yogyakarta
+JK	DKI Jakarta
+	154474	Jakarta Barat
+	154470	Jakarta Pusat
+	154471	Jakarta Selatan
+	154473	Jakarta Timur
+	154472	Jakarta Utara
+GO	Gorontalo
+	56285	Gorontalo
+	56410	Kabupaten Gorontalo
+	166682	Kwandang
+	166799	Marisa
+	166658	Suwawa
+	166653	Tilamuta
+JA	Jambi
+	166757	Bangko
+	56214	Bejubang Dua
+	56294	Jambi City
+	56822	Kuala Tungkal
+	56869	Mendaha
+	166643	Muara Bulian
+	166661	Muara Bungo
+	166836	Muara Sabak
+	166838	Muara Tebo
+	166809	Sarolangun
+	166763	Sengeti
+	56978	Simpang
+	166710	Siulak
+	57008	Sungai Penuh
+JW	Jawa
+JB	Jawa Barat
+	56182	Arjawinangun
+	56183	Astanajapura
+	56196	Bandung
+	56199	Banjar
+	56202	Banjaran
+	56215	Bekasi
+	56226	Bogor
+	56237	Caringin
+	56240	Ciamis
+	56241	Ciampea
+	166669	Cianjur
+	56242	Cibinong
+	56243	Cicurug
+	56244	Cikampek
+	56245	Cikarang
+	56246	Cikupa
+	56247	Cileungsir
+	56248	Cileunyi
+	56249	Cimahi
+	56250	Ciputat
+	56251	Ciranjang-hilir
+	56252	Cirebon
+	56253	Citeureup
+	56265	Depok
+	166679	Garut
+	56291	Indramayu
+	56296	Jatibarang
+	56298	Jatiwangi
+	56698	Karangampel
+	56700	Karangsembung
+	166697	Karawang
+	56704	Kawalu
+	56718	Klangenan
+	56819	Kresek
+	56825	Kuningan
+	56842	Lembang
+	56852	Majalengka
+	56861	Margahayukencana
+	166629	Ngamprah
+	56892	Padalarang
+	56899	Palimanan
+	56902	Pamanukan
+	56904	Pameungpeuk
+	166785	Parigi
+	56918	Parung
+	56919	Pasarkemis
+	56920	Paseh
+	56928	Pelabuhanratu
+	56934	Plumbon
+	56945	Purwakarta
+	56948	Rajapolah
+	56954	Rengasdengklok
+	56962	Sawangan
+	56968	Sepatan
+	56980	Singaparna
+	56994	Soreang
+	166821	Subang
+	57001	Sukabumi
+	57003	Sumber
+	57005	Sumedang
+	57006	Sumedang Utara
+	57025	Tasikmalaya
+	57030	Teluknaga
+	57050	Wanaraja
+	57056	Weru
+JT	Jawa Tengah
+	56174	Adiwerna
+	56176	Ambarawa
+	56186	Baekrajan
+	56187	Baki
+	56189	Balapulang
+	166635	Banjarnegara
+	56205	Banyumas
+	56209	Batang
+	56211	Baturaden
+	56225	Blora
+	56230	Boyolali
+	166659	Brebes
+	56232	Buaran
+	56235	Bulakamba
+	56236	Candi Prambanan
+	56238	Ceper
+	56239	Cepu
+	166670	Cilacap
+	56255	Colomadu
+	56256	Comal
+	56260	Delanggu
+	56262	Demak
+	56269	Dukuhturi
+	56277	Gatak
+	56278	Gebog
+	56283	Gombong
+	56288	Grogol
+	56289	Gunung Kendil
+	56295	Jaten
+	56297	Jatiroto
+	56300	Jekulo
+	166694	Jepara
+	56303	Jogonalan
+	56305	Juwana
+	56346	Kabupaten Batang
+	166792	Kajen
+	56699	Karanganom
+	166696	Karanganyar
+	56701	Kartasura
+	56706	Kebonarun
+	166700	Kebumen
+	56709	Kedungwuni
+	166702	Kendal
+	56715	Ketanggungan
+	56719	Klaten
+	56821	Kroya
+	56824	Kudus
+	56828	Kutoarjo
+	56838	Lasem
+	56840	Lebaksiu
+	56851	Magelang
+	56853	Majenang
+	56862	Margasari
+	56870	Mertoyudan
+	56873	Mlonggo
+	56877	Mranggen
+	166740	Mungkid
+	56880	Muntilan
+	56887	Ngemplak
+	56922	Pati
+	56924	Pecangaan
+	56925	Pekalongan
+	56929	Pemalang
+	56944	Purbalingga
+	56946	Purwodadi
+	56947	Purwokerto
+	166803	Purworejo
+	56949	Randudongkal
+	166805	Rembang
+	56953	Rembangan
+	56958	Salatiga
+	56964	Selogiri
+	56965	Semarang
+	56974	Sidareja
+	56987	Slawi
+	56991	Sokaraja
+	56997	Sragen
+	166822	Sukoharjo
+	57012	Surakarta
+	57024	Tarub
+	57026	Tayu
+	57028	Tegal
+	166841	Temanggung
+	57040	Trucuk
+	57047	Ungaran
+	57051	Wangon
+	57053	Wedi
+	57054	Welahan
+	57055	Weleri
+	57057	Wiradesa
+	166847	Wonogiri
+	57059	Wonopringgo
+	57060	Wonosobo
+JI	Jawa Timur
+	56185	Babat
+	56191	Balung
+	56197	Bangil
+	56198	Bangkalan
+	56206	Banyuwangi
+	56210	Batu
+	56219	Besuki
+	56224	Blitar
+	56227	Bojonegoro
+	56228	Bondowoso
+	56231	Boyolangu
+	56233	Buduran
+	166739	Caruban
+	56259	Dampit
+	56266	Diwek
+	56268	Driyorejo
+	56274	Gambiran Satu
+	56275	Gampengrejo
+	56279	Gedangan
+	56280	Genteng
+	56284	Gongdanglegi Kulon
+	56286	Gresik
+	56301	Jember
+	56304	Jombang
+	56446	Kabupaten Kediri
+	56540	Kabupaten Mojokerto
+	56655	Kabupaten Sumenep
+	56696	Kalianget
+	56697	Kamal
+	166652	Kanigoro
+	56705	Kebomas
+	56707	Kediri
+	56708	Kedungwaru
+	56711	Kencong
+	56713	Kepanjen
+	56714	Kertosono
+	56818	Kraksaan
+	56820	Krian
+	56836	Lamongan
+	56839	Lawang
+	56848	Lumajang
+	56850	Madiun
+	166741	Magetan
+	56856	Malang
+	56874	Mojoagung
+	56875	Mojokerto
+	56878	Muncar
+	56885	Nganjuk
+	56886	Ngawi
+	56888	Ngoro
+	56889	Ngunut
+	56891	Paciran
+	166780	Pacitan
+	56896	Pakisaji
+	56903	Pamekasan
+	56906	Panarukan
+	56907	Pandaan
+	56913	Panji
+	56915	Pare
+	56921	Pasuruan
+	56936	Ponorogo
+	56941	Prigen
+	56942	Probolinggo
+	56960	Sampang
+	56975	Sidoarjo
+	56983	Singojuruh
+	56984	Singosari
+	56986	Situbondo
+	56992	Soko
+	56999	Srono
+	57004	Sumberpucung
+	57007	Sumenep
+	57011	Surabaya
+	57015	Tanggul
+	57016	Tanggulangin
+	57039	Trenggalek
+	57042	Tuban
+	57044	Tulangan Utara
+	57045	Tulungagung
+	57058	Wongsorejo
+KA	Kalimantan
+KB	Kalimantan Barat
+	150090	Bengkayang
+	150092	Kayong Utara
+	150093	Ketapang
+	150096	Manismata
+	167607	Mempawah
+	168150	Nanga Pinoh
+	150095	Ngabang
+	150099	Pemangkat
+	150100	Pontianak
+	168149	Putussibau
+	150101	Sambas
+	150102	Sanggau
+	150103	Sekadau
+	150104	Singkawang
+	150105	Sintang
+	150094	Sungai Raya
+KS	Kalimantan Selatan
+	56181	Amuntai
+	164797	Banjarbaru
+	56203	Banjarmasin
+	56207	Barabai
+	166832	Batulicin
+	56421	Hulu Sungai Tengah
+	166687	Kandangan
+	166716	Kotabaru
+	166638	Marabahan
+	56864	Martapura
+	166628	Paringin
+	166833	Pelaihari
+	166837	Rantau
+	166827	Tanjung
+KT	Kalimantan Tengah
+	166639	Buntok
+	166698	Kasongan
+	166684	Kuala Kurun
+	166814	Kuala Pembuang
+	56823	Kualakapuas
+	166641	Muara Teweh
+	166724	Nanga Bulik
+	56897	Palangkaraya
+	166717	Pangkalan Bun
+	56911	Pangkalanbuun
+	166801	Pulang Pisau
+	166767	Puruk Cahu
+	56961	Sampit
+	56646	Sukamara
+	166640	Tamiang Layang
+KI	Kalimantan Timur
+	56190	Balikpapan
+	56229	Bontang
+	56254	City of Balikpapan
+	56478	Kutai Timur
+	56845	Loa Janan
+	56507	Mahakam Hulu
+	166794	Penajam
+	56959	Samarinda
+	166720	Sendawar
+	166790	Tana Paser
+	166649	Tanjung Redeb
+	166721	Tenggarong
+KU	Kalimantan Utara
+	166742	Malinau
+	166775	Nunukan
+	57019	Tanjung Selor
+	57023	Tarakan
+	166830	Tideng Pale
+BB	Kepulauan Bangka Belitung
+	166633	Koba
+	56859	Manggar
+	166631	Mentok
+	56881	Muntok
+	56912	Pangkalpinang
+	57009	Sungailiat
+	57017	Tanjung Pandan
+	166632	Toboali
+KR	Kepulauan Riau
+	166651	Bandar Seri Bentan
+	56208	Batam
+	166733	Daik Lingga
+	56716	Kijang
+	166771	Ranai
+	164803	Tanjung Balai
+	57018	Tanjung Pinang
+	166704	Tarempa
+LA	Lampung
+	56195	Bandar Lampung
+	166846	Blambangan Umpu
+	166796	Gedong Tataan
+	166726	Gunung Sugih
+	166725	Kalianda
+	166835	Kota Agung
+	56817	Kotabumi
+	166797	Krui
+	164817	Liwa
+	166844	Menggala
+	56534	Mesuji
+	56871	Metro
+	166800	Pringsewu
+	166727	Sukadana
+	57031	Terbanggi Besar
+ML	Maluku
+MA	Maluku
+	56175	Amahai
+	56178	Ambon
+	166811	Dataran Hunimoa
+	166705	Dobo
+	166745	Langgur
+	166744	Masohi
+	166663	Namlea
+	166664	Namrole
+	166746	Saumlaki
+	56621	Seram Bagian Barat
+	166743	Tiakur
+	57041	Tual
+MU	Maluku Utara
+	166685	Jailolo
+	164809	Labuha
+	166616	Maba
+	56602	Pulau Morotai
+	56603	Pulau Taliabu
+	166708	Sanana
+	56990	Sofifi
+	57032	Ternate
+	57033	Tobelo
+	166686	Weda
+NU	Nusa Tenggara
+NB	Nusa Tenggara Barat
+	56221	Bima
+	56267	Dompu
+	164816	Gerung
+	56281	Gili Air
+	56831	Labuan Lombok
+	56843	Lembar
+	56496	Lombok Barat
+	56865	Mataram
+	56931	Pemenang
+	56938	Pototano
+	56940	Praya
+	166734	Selong
+	56966	Senggigi
+	57002	Sumbawa Besar
+	166825	Taliwang
+	166735	Tanjung
+	166650	Woha
+NT	Nusa Tenggara Timur
+	56184	Atambua
+	166806	Baa
+	164812	Bajawa
+	166753	Borong
+	56272	Ende
+	56475	Kabupaten Kupang
+	164808	Kalabahi
+	56710	Kefamenanu
+	56721	Komodo
+	56826	Kupang
+	56830	Labuan Bajo
+	166678	Larantuka
+	166731	Lewoleba
+	56510	Malaka
+	56866	Maumere
+	166770	Mbay
+	56883	Naisano Dua
+	56956	Ruteng
+	56614	Sabu Raijua
+	56989	Soe
+	164805	Tambolaka
+	56681	Timor Tengah Utara
+	166824	Waibakul
+	166823	Waikabubak
+	57048	Waingapu
+PA	Papua
+	56173	Abepura
+	56220	Biak
+	166845	Botawa
+	166748	Burmeso
+	56292	Insrom
+	56299	Jayapura
+	56428	Kabupaten Jayapura
+	166808	Sarmi
+	166709	Serui
+	166826	Sorendiweri
+	166701	Waris
+PP	Papua
+PB	Papua Barat
+	166839	Bintuni
+	166677	Fak Fak
+	166695	Kaimana
+	56860	Manokwari
+	166754	Ransiki
+	166840	Rasiei
+PD	Papua Barat Daya
+	166756	Aifat
+	166829	Fef
+	56641	Kabupaten Sorong
+	56995	Sorong
+	166820	Teminabuan
+	166804	Waisai
+PE	Papua Pegunungan
+	166849	Elelim
+	166843	Karubaga
+	166772	Kenyam
+	166749	Kobakma
+	166791	Oksibil
+	166848	Sumohai
+	166728	Tiom
+	166692	Wamena
+PS	Papua Selatan
+	166626	Agats
+	166755	Kepi
+	166758	Merauke
+	164825	Tanah Merah
+PT	Papua Tengah
+	56395	Deiyai
+	166787	Enarotali
+	166802	Ilaga
+	166673	Kigamani
+	167608	Kota Mulia
+	56882	Nabire
+	166691	Sugapa
+	166759	Timika
+RI	Riau
+	164811	Bagan Si Api-api
+	56188	Balaipungut
+	164813	Bangkinang
+	166645	Bengkalis
+	56270	Dumai
+	56453	Kepulauan Meranti
+	166793	Pangkalan Kerinci
+	56927	Pekanbaru
+	166690	Rengat
+	56612	Rokan Hulu
+	164820	Selat Panjang
+	164821	Siak Sri Indrapura
+	166718	Teluk Kuantan
+	166689	Tembilahan
+SL	Sulawesi
+SR	Sulawesi Barat
+	56854	Majene
+	166747	Mamasa
+	56857	Mamuju
+	166751	Pasangkayu
+	56935	Polewali
+	166750	Tobadak
+SN	Sulawesi Selatan
+	166636	Bantaeng
+	166642	Barru
+	166736	Belopa
+	166850	Benteng
+	166660	Bulukumba
+	166676	Enrekang
+	56273	Galesong
+	56412	Gowa
+	166693	Jeneponto
+	166831	Makale
+	56855	Makassar
+	166737	Malili
+	56863	Maros
+	166738	Masamba
+	56900	Palopo
+	166786	Pangkajene
+	166816	Pangkajene Sidenreng
+	56916	Parepare
+	166798	Pinrang
+	56952	Rantepao
+	56967	Sengkang
+	56985	Sinjai
+	166828	Takalar
+	57052	Watampone
+	164826	Watansoppeng
+ST	Sulawesi Tengah
+	166851	Ampana
+	56328	Banggai Laut
+	166842	Baolan
+	164807	Bungku
+	166662	Buol
+	166674	Donggala
+	56849	Luwuk
+	56541	Morowali Utara
+	56901	Palu
+	166788	Parigi
+	56937	Poso
+	166630	Salakan
+	166817	Sigi Biromaru
+SG	Sulawesi Tenggara
+	166666	Batauga
+	166668	Buranga
+	56703	Katabu
+	56712	Kendari
+	166712	Kolaka
+	56462	Kolaka Timur
+	56465	Konawe Kepulauan
+	56466	Konawe Selatan
+	166667	Lakudo
+	166713	Lasusua
+	166665	Pasar Wajo
+	166765	Raha
+	166657	Rumbia
+	166766	Sawerigadi
+	166714	Unaaha
+	57049	Wakatobi Regency
+	166715	Wanggudu
+SA	Sulawesi Utara
+	166761	Air Madidi
+	56369	Bolaang Mongondow Selatan
+	166656	Boroko
+	56456	Kepulauan Talaud
+	164798	Kotamobagu
+	56835	Laikit Laikit II (Dimembe)
+	166654	Lolak
+	56858	Manado
+	56537	Minahasa Selatan
+	166815	Ondong Siau
+	166760	Ratahan
+	166707	Tahuna
+	57035	Tomohon
+	57037	Tondano
+	166655	Tutuyan
+SM	Sumatera
+SB	Sumatera Barat
+	164810	Arosuka
+	164814	Batusangkar
+	56234	Bukittinggi
+	56631	Kabupaten Sijunjung
+	166625	Lubuk Basung
+	166789	Lubuk Sikaping
+	56893	Padang
+	166819	Padang Aro
+	164801	Padangpanjang
+	164819	Painan
+	56917	Pariaman
+	166782	Parik Malintang
+	56923	Payakumbuh
+	166672	Pulau Punjung
+	166732	Sarilamak
+	56977	Sijunjung
+	164823	Simpang Empat
+	56993	Solok
+	166706	Tuapejat
+SS	Sumatera Selatan
+	56212	Baturaja
+	166776	Indralaya
+	166777	Kayu Agung
+	56833	Lahat
+	56847	Lubuklinggau
+	166779	Martapura
+	166762	Muara Enim
+	166778	Muaradua
+	56549	Musi Rawas
+	56550	Musi Rawas Utara
+	56895	Pagar Alam
+	56898	Palembang
+	56939	Prabumulih
+	166768	Sekayu
+	166795	Talang Ubi
+	57020	Tanjungagung
+	166675	Tebing Tinggi
+SU	Sumatera Utara
+	166723	Aek Kanopan
+	56177	Ambarita
+	56194	Bandar
+	56216	Belawan
+	56218	Berastagi
+	56222	Binjai
+	56261	Deli Tua
+	166688	Dolok Sanggul
+	166773	Gido
+	166781	Gunung Tua
+	56290	Gunungsitoli
+	56306	Kabanjahe
+	56717	Kisaran
+	166722	Kotapinang
+	56832	Labuhan Deli
+	166644	Lima Puluh
+	166774	Lotu
+	164818	Lubuk Pakam
+	56867	Medan
+	56560	Nias Barat
+	56894	Padangsidempuan
+	56910	Pangkalan Brandan
+	166807	Pangururan
+	166752	Panyabungan
+	56914	Parapat
+	56926	Pekan Bahapal
+	56930	Pematangsiantar
+	56932	Perbaungan
+	56933	Percut
+	56951	Rantauprapat
+	166783	Salak
+	166813	Sei Rampah
+	56973	Sibolga
+	164822	Sibuhuan
+	166671	Sidikalang
+	56633	Simalungun
+	57000	Stabat
+	57010	Sunggal
+	57021	Tanjungbalai
+	57022	Tanjungtiram
+	56670	Tapanuli Selatan
+	56671	Tapanuli Tengah
+	164804	Tarutung
+	57027	Tebingtinggi
+	57029	Teluk Nibung
+	57036	Tomok Bolon
+	57038	Tongging
+	57043	Tuktuk Sonak

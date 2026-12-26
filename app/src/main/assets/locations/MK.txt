@@ -1,0 +1,276 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+801	Aerodrom
+	67546	Usje
+802	Aračinovo
+	67574	Арачиново
+201	Berovo
+	67390	Berovo
+	67519	Rusinovo
+	67556	Vladimirovo
+501	Bitola
+	67391	Bistrica
+	67392	Bitola
+	67403	Capari
+	67420	Dolno Orizari
+	67464	Kukurečani
+	67472	Logovardi
+401	Bogdanci
+	67394	Bogdanci
+	67534	Stojakovo
+601	Bogovinje
+	67396	Bogovinje
+	67421	Dolno Palčište
+	67447	Kamenjane
+402	Bosilovo
+	67398	Bosilovo
+	67441	Ilovica
+	67523	Sekirnik
+602	Brvenica
+	67399	Brvenica
+	67568	Čelopek
+	67439	Gurgurnica
+	67483	Miletino
+803	Butel
+	67401	Butel
+	67512	Radishani
+815	Čair
+	67566	Čair
+109	Čaška
+	67395	Bogomila
+	67567	Čaška
+814	Centar
+313	Centar Župa
+	67405	Centar Župa
+210	Češinovo-Obleševo
+	67569	Češinovo
+	67494	Oblesevo
+816	Čučer-Sandevo
+	67582	Чучер - Сандево
+303	Debar
+	165192	Debar
+304	Debarca
+	67388	Belčišta
+	67481	Mešeišta
+203	Delčevo
+	67408	Delcevo
+502	Demir Hisar
+	67410	Demir Hisar
+	67528	Slepče
+	67529	Sopotnica
+103	Demir Kapija
+	67411	Demir Kapija
+406	Dojran
+	67533	Star Dojran
+503	Dolneni
+	67407	Crnilište
+	67412	Desovo
+	67418	Dolneni
+	67468	Lažani
+	67572	Žitoše
+804	Gazi Baba
+	67406	Cresevo
+405	Gevgelija
+	67427	Gevgelija
+	67484	Miravci
+805	Gjorče Petrov
+	67428	Gjorče Petro
+604	Gostivar
+	67404	Cegrane
+	67417	Dolna Banjica
+	67426	Forino
+	67433	Gostivar
+	67531	Srbinovo
+	67560	Vrutok
+102	Gradsko
+	67436	Gradsko
+807	Ilinden
+	67440	Ilinden
+	67446	Kadino
+	67478	Marino
+	67482	Miladinovci
+	67575	Идризово
+	67573	Јурумлери
+606	Jegunovce
+	67445	Jegunovce
+	67559	Vratnica
+205	Karbinci
+	67449	Karbinci
+808	Karpoš
+	67526	Skopje
+104	Kavadarci
+	67450	Kavadarci
+	67550	Vataša
+307	Kičevo
+	67424	Drugovo
+	67452	Kičevo
+	67530	Srbica
+	67535	Strelci
+	67545	Tuin
+	67557	Vraneštica
+	67561	Zajas
+809	Kisela Voda
+	67423	Dračevo
+	67451	Kisela Voda
+206	Kočani
+	67453	Kochani
+	67501	Orizari
+407	Konče
+	67455	Konče
+701	Kratovo
+	67458	Kratovo
+702	Kriva Palanka
+	67459	Kriva Palanka
+504	Krivogaštani
+	67460	Krivogashtani
+	67495	Obršani
+505	Kruševo
+	67402	Bučin
+	67461	Krusevo
+703	Kumanovo
+	67387	Bedinje
+	67576	Klečevce
+	67465	Kumanovo
+	67516	Romanovci
+704	Lipkovo
+	67443	Izvor
+	67469	Lipkovo
+	67473	Lojane
+	67480	Matejce
+	67502	Otlja
+	67547	Vaksince
+	67579	Слупчане
+105	Lozovo
+	67474	Lozovo
+207	Makedonska Kamenica
+	67476	Makedonska Kamenica
+308	Makedonski Brod
+	67477	Makedonski Brod
+	67520	Samokov
+607	Mavrovo and Rostuša
+	67518	Rostusa
+506	Mogila
+	67389	Beranci
+	67416	Dobruševo
+	67422	Dolno Srpci
+	67486	Mogila
+106	Negotino
+	67489	Negotino
+507	Novaci
+	67492	Novaci
+408	Novo Selo
+	67493	Novo Selo
+	67540	Sušica
+310	Ohrid
+	67456	Kosel
+	67496	Ohrid
+	67497	Ohrid Opština
+208	Pehčevo
+	67503	Pehčevo
+810	Petrovec
+	67532	Sredno Konjari
+	67577	Петровец
+311	Plasnica
+	67470	Lisičani
+	67506	Plasnica
+508	Prilep
+	67448	Kanatlarci
+	67479	Markov Grad
+	67509	Prilep
+	67544	Topolčani
+209	Probištip
+	67510	Probishtip
+	67564	Zletovo
+409	Radoviš
+	67499	Oraovica
+	67507	Podareš
+	67514	Radovis
+705	Rankovce
+	67578	Rankovce
+509	Resen
+	67437	Grnčari
+	67444	Jankovec
+	67457	Krani
+	67515	Resen
+107	Rosoman
+	67517	Rosoman
+811	Saraj
+	67397	Bojane
+	67400	Bukovik
+	67438	Grčec
+	67454	Kondovo
+	67462	Krušopek
+	67471	Ljubin
+	67521	Saraj
+812	Sopište
+	67580	Sopište
+706	Staro Nagoričane
+	67581	Старо Нагоричане
+211	Štip
+	67525	Shtip
+312	Struga
+	67409	Delogožda
+	67466	Labunista
+	67475	Lukovo
+	67485	Mislesevo
+	67498	Oktisi
+	67513	Radolista
+	67537	Struga
+	67552	Velesta
+410	Strumica
+	67463	Kuklis
+	67488	Murtino
+	67538	Strumica
+	67553	Veljusa
+813	Studeničani
+	67386	Batinci
+	67419	Dolno Količani
+	67487	Morani
+	67539	Studeničani
+817	Šuto Orizari
+	67571	Šuto Orizare
+108	Sveti Nikole
+	67432	Gorobinci
+	67541	Sveti Nikole
+608	Tearce
+	67491	Nerašte
+	67500	Orashac
+	67511	Pršovce
+	67527	Slatino
+	67542	Tearce
+609	Tetovo
+	67415	Dobrošte
+	67425	Džepčište
+	67429	Golema Rečica
+	67505	Pirok
+	67508	Poroj
+	67524	Selce
+	67570	Šipkovica
+	67543	Tetovo
+403	Valandovo
+	67504	Pirava
+	67548	Valandovo
+404	Vasilevo
+	67549	Vasilevo
+101	Veles
+	67430	Gorno Orizari
+	67442	Ivankovci
+	67551	Veles
+301	Vevčani
+	67554	Vevčani
+202	Vinica
+	67393	Blatec
+	67434	Gradec
+	67555	Vinica
+603	Vrapčište
+	67414	Dobri Dol
+	67558	Vrapčište
+806	Zelenikovo
+	67562	Zelenikovo
+605	Želino
+	67413	Dobarce
+	67467	Larce
+	67522	Sedlarevo
+	67536	Strimnica
+	67563	Zelino
+204	Zrnovci
+	67565	Zrnovci

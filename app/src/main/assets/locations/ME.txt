@@ -1,0 +1,67 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Andrijevica
+	67343	Andrijevica
+02	Bar
+	67344	Bar
+	67369	Stari Bar
+	67375	Šušanj
+	67370	Sutomore
+03	Berane
+	67345	Berane
+04	Bijelo Polje
+	67346	Bijelo Polje
+05	Budva
+	67347	Budva
+	67360	Petrovac na Moru
+07	Danilovgrad
+	67349	Danilovgrad
+	67368	Spuž
+22	Gusinje
+	67353	Gusinje
+08	Herceg-Novi
+	160067	Bijela
+	160064	Herceg Novi
+	160065	Igalo
+	160066	Kamenari
+09	Kolašin
+	67354	Kolašin
+10	Kotor
+	67350	Dobrota
+	67355	Kotor
+	67365	Prčanj
+	67366	Risan
+11	Mojkovac
+	67358	Mojkovac
+12	Nikšić
+	67359	Nikšić
+06	Old Royal Capital Cetinje
+	67348	Cetinje
+23	Petnjica
+	165191	Petnjica
+13	Plav
+	67361	Plav
+14	Pljevlja
+	67362	Pljevlja
+15	Plužine
+	67363	Plužine
+16	Podgorica
+	67352	Goričani
+	67357	Mojanovići
+	67364	Podgorica
+17	Rožaje
+	67367	Rožaje
+18	Šavnik
+	67374	Šavnik
+19	Tivat
+	67371	Tivat
+24	Tuzi
+	160068	Dinoša
+	67356	Mataguži
+	67372	Tuzi
+20	Ulcinj
+	67373	Ulcinj
+21	Žabljak
+	67376	Žabljak
+25	Zeta
+	67351	Golubovci
+	160069	Ponari

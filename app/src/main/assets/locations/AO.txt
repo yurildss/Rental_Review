@@ -1,0 +1,103 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BGO	Bengo
+	153645	Ambriz
+	153646	Bula Atumba
+	164392	Canacassala
+	598	Caxito
+	153647	Dande
+	153648	Muxima
+	153649	Nambuangongo
+	153650	Pango Aluquém
+	164391	Piri
+	153651	Úcua
+BGU	Benguela
+	153653	Baía Farta
+	153654	Balombo
+	590	Benguela
+	153656	Bocoio
+	153659	Caimbambo
+	597	Catumbela
+	153655	Chongoroi
+	153658	Cubal
+	153657	Ganda
+	613	Lobito
+BIE	Bié
+	595	Camacupa
+	596	Catabola
+	605	Chissamba
+	606	Cuito
+CAB	Cabinda
+	164389	Buco Zau
+	591	Cabinda
+	164393	Cacongo
+CUB	Cuando
+CNO	Cuanza Norte
+	594	Camabatela
+	164388	Dondo
+	627	N’dalatando
+CUS	Cuanza Sul
+	164385	Gabela
+	164386	Porto Amboim
+	629	Quibala
+	634	Sumbe
+	153660	Sumbe
+	635	Uacu Cungo
+CBG	Cubango
+	625	Menongue
+CNN	Cunene
+	628	Ondjiva
+	164390	Xangongo
+HUA	Huambo
+	600	Caála
+	601	Chela
+	609	Huambo
+	614	Longonjo
+HUI	Huíla
+	592	Caconda
+	593	Caluquembe
+	602	Chibia
+	603	Chicomba
+	604	Chipindo
+	607	Cuvango
+	608	Gambos
+	610	Humpata
+	612	Jamba
+	617	Lubango
+	623	Matala
+	630	Quilengues
+	631	Quipungo
+LUA	Luanda
+	589	Belas
+	153641	Cacuaco
+	153642	Cazenga
+	611	Icolo e Bengo
+	615	Luanda
+	153643	Talatona
+	153644	Viana
+LNO	Lunda Norte
+	164387	Cafunfo
+	164384	Dundo
+	618	Lucapa
+	164394	Nzaji
+LSU	Lunda Sul
+	599	Cazaji
+	632	Saurimo
+MAL	Malanje
+	622	Malanje
+MOX	Moxico
+	621	Léua
+	616	Luau
+	619	Luena
+	620	Lumeje
+NAM	Namibe
+	157070	Bibala
+	157072	Camucuio
+	157068	Namibe
+	157069	Tombua
+	157071	Virei
+UIG	Uíge
+	636	Uíge
+ZAI	Zaire
+	624	Mbanza Congo
+	626	N'zeto
+	633	Soyo

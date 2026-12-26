@@ -1,0 +1,22 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Aiwo
+	79762	Arijejen
+02	Anabar
+	79761	Anabar
+03	Anetan
+04	Anibare
+05	Baiti
+	79763	Baiti
+06	Boe
+07	Buada
+08	Denigomodu
+09	Ewa
+10	Ijuw
+	79764	Ijuw
+11	Meneng
+	79765	Menen
+12	Nibok
+13	Uaboe
+	79766	Uaboe
+14	Yaren
+	79767	Yaren

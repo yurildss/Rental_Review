@@ -1,0 +1,14 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BE	Belait
+	9820	Kuala Belait
+	9823	Seria
+BM	Brunei-Muara
+	9816	Bandar Seri Begawan
+	9818	Berakas A
+	9819	Kapok
+	9821	Mentiri
+	9822	Serasa
+TE	Temburong
+	9817	Bangar
+TU	Tutong
+	9824	Tutong

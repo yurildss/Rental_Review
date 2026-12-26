@@ -1,0 +1,15 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+14	Alofi North
+13	Alofi South
+11	Avatele
+09	Hakupu
+04	Hikutavake
+07	Lakepa
+08	Liku
+01	Makefu
+06	Mutalau
+03	Namukulu
+12	Tamakautoga
+05	Toi
+02	Tuapa
+10	Vaiea

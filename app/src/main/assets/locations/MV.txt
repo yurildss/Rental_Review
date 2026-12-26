@@ -1,0 +1,43 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Addu
+	67929	Hithadhoo
+	67937	Meedhoo
+02	Alif Alif
+00	Alif Dhaal
+	67934	Mahibadhoo
+20	Baa
+17	Dhaalu
+	67931	Kudahuvadhoo
+14	Faafu
+27	Gaafu Alif
+	67943	Viligili
+28	Gaafu Dhaalu
+	67940	Thinadhoo
+29	Gnaviyani
+	67927	Fuvahmulah
+07	Haa Alif
+	67923	Dhidhdhoo
+23	Haa Dhaalu
+	67932	Kulhudhuffushi
+26	Kaafu
+	67928	Guraidhoo
+	67930	Hulhumale
+	67933	Maafushi
+	67935	Male
+05	Laamu
+	67925	Fonadhoo
+03	Lhaviyani
+	67939	Naifaru
+MLE	Malé
+12	Meemu
+	67938	Muli
+25	Noonu
+	67936	Manadhoo
+13	Raa
+	67941	Ugoofaaru
+24	Shaviyani
+	67926	Funadhoo
+08	Thaa
+	67942	Veymandoo
+04	Vaavu
+	67924	Felidhoo

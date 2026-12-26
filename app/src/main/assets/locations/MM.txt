@@ -1,0 +1,132 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+07	Ayeyarwady
+	67633	Bogale
+	67639	Hinthada
+	67646	Kyaiklat
+	165219	Labutta
+	67656	Maubin
+	67659	Mawlamyinegyunn
+	67666	Myanaung
+	165204	Myaungmya
+	67673	Nyaungdon
+	67677	Pathein
+	67680	Pyapon
+	67701	Wakema
+	165232	Zalun
+02	Bago
+	67631	Bago
+	67651	Letpandan
+	67674	Nyaunglebin
+	67678	Paungde
+	67681	Pyay
+	67684	Pyu
+	165226	Shwegyin
+	67694	Taungoo
+	67695	Thanatpin
+	67696	Tharyarwady
+	165227	Yedashe
+14	Chin
+	67637	Falam
+	67638	Hakha
+11	Kachin
+	67632	Bhamo
+	165230	Hopin
+	165202	Hpākān
+	165215	Mohnyin
+	67671	Myitkyina
+	165203	Shwegu
+12	Kayah
+	67652	Loikaw
+13	Kayin
+	67636	Dellok
+	67640	Hpa-An
+	165208	Kawkareik
+	67644	Klonhtoug
+	67648	Kyain Seikgyi Township
+	67661	Mikenaungea
+	67667	Myawadi
+	165222	Payathonzu
+	67679	Pulei
+	67690	Tagondaing
+	67691	Tamoowoug
+03	Magway
+	67634	Chauk
+	67653	Magway
+	67662	Minbu
+	67668	Myaydo
+	67676	Pakokku
+	67692	Taungdwingyi
+	67698	Thayetmyo
+	67704	Yenangyaung
+	165231	Yesagyo
+04	Mandalay
+	165929	Amarapura
+	67649	Kyaukse
+	67654	Mandalay
+	67660	Meiktila
+	67663	Mogok
+	67670	Myingyan
+	165207	Nyaung-U
+	67675	Nyaungshwe
+	67682	Pyin Oo Lwin
+	165216	Wundwin
+	67702	Yamethin
+15	Mon State
+	67645	Kyaikkami
+	67647	Kyaikto
+	67655	Martaban
+	67658	Mawlamyine
+	67665	Mudon
+	165221	Paung
+	67697	Thaton
+18	Naypyidaw
+	165218	Lewe
+	67672	Nay Pyi Taw
+	67683	Pyinmana
+16	Rakhine
+	165199	Ann
+	165205	Buthidaung Town
+	165201	Gwa
+	165197	Kyaukpyu
+	165229	Kyeintali
+	165206	Manaung
+	165213	Mrauk U
+	67687	Sittwe
+	165224	Taungup
+	165198	Thandwe
+01	Sagaing
+	165196	Kalemyo
+	165225	Katha
+	67657	Mawlaik
+	67664	Monywa
+	67685	Sagaing
+	67686	Shwebo
+	165234	Ye-u
+17	Shan
+	165217	Aungban
+	165233	Hsipaw
+	165200	Kalaw
+	165210	Kyaukme
+	67650	Lashio
+	165220	Lawksawk
+	165209	Möng La
+	165211	Möng Yawng
+	165214	Namhkam
+	165228	Nansang
+	165236	Pangkham
+	165223	Panglong
+	165235	Pangtara
+	67689	Tachilek
+	67693	Taunggyi
+05	Tanintharyi
+	67635	Dawei
+	67642	Kawthoung
+	67669	Myeik
+06	Yangon
+	165212	Hlegu
+	67641	Kanbe
+	67643	Kayan
+	67688	Syriam
+	67699	Thongwa
+	67700	Twante
+	67703	Yangon

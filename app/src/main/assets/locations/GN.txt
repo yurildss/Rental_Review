@@ -1,0 +1,101 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BE	Beyla
+BF	Boffa
+B	Boké
+	52323	Boffa
+	52325	Boké
+	52324	Boke Prefecture
+	52332	Fria
+	52333	Gaoual
+	52334	Gaoual Prefecture
+	52339	Kimbo
+	52342	Koundara
+	52343	Koundara Prefecture
+	52364	Sanguéya
+	52374	Youkounkoun
+BK	Boké
+C	Conakry
+	52326	Camayenne
+	52327	Conakry
+CO	Coyah
+DB	Dabola
+	164775	Bissikrima
+	164774	Dabola
+DL	Dalaba
+DI	Dinguiraye
+DU	Dubréka
+F	Faranah
+FA	Faranah
+	164773	Faranah
+FO	Forécariah
+FR	Fria
+GA	Gaoual
+GU	Guéckédou
+KA	Kankan
+K	Kankan
+	52336	Kankan
+	52337	Kankan Prefecture
+	52345	Kérouané
+	52338	Kerouane Prefecture
+	52344	Kouroussa
+	52356	Mandiana
+	52357	Mandiana Prefecture
+	52365	Siguiri
+	52366	Siguiri Prefecture
+	52368	Tokonou
+KE	Kérouané
+D	Kindia
+	52328	Coyah
+	52330	Dubréka
+	52331	Forécariah
+	52340	Kindia
+	52361	Préfecture de Dubréka
+	52362	Préfecture de Forécariah
+	52372	Télimélé
+	52367	Telimele Prefecture
+	52369	Tondon
+KD	Kindia
+KS	Kissidougou
+	164772	Kissidougou
+KB	Koubia
+KN	Koundara
+KO	Kouroussa
+	164776	Douako
+LA	Labé
+L	Labé
+	52341	Koubia
+	52347	Labé
+	52346	Labe Prefecture
+	52350	Lélouma
+	52348	Lelouma Prefecture
+	52352	Mali
+	52353	Mali Prefecture
+	52371	Tougué
+	52370	Tougue Prefecture
+LE	Lélouma
+LO	Lola
+MC	Macenta
+ML	Mali
+M	Mamou
+	52329	Dalaba
+	52354	Mamou
+	52355	Mamou Prefecture
+	52360	Pita
+MM	Mamou
+MD	Mandiana
+N	Nzérékoré
+	52321	Beyla
+	52322	Beyla Prefecture
+	52335	Gueckedou
+	52349	Lola
+	52351	Macenta
+	52359	Nzérékoré
+	52358	Nzerekore Prefecture
+	52363	Préfecture de Guékédou
+	52373	Yomou
+NZ	Nzérékoré
+PI	Pita
+SI	Siguiri
+TE	Télimélé
+TO	Tougué
+YO	Yomou

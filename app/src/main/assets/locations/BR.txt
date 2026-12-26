@@ -1,0 +1,5658 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AC	Acre
+	10078	Acrelândia
+	10428	Assis Brasil
+	10774	Brasiléia
+	10819	Bujari
+	11091	Capixaba
+	11498	Cruzeiro do Sul
+	11713	Epitaciolândia
+	11788	Feijó
+	12647	Jordão
+	13291	Mâncio Lima
+	12954	Manoel Urbano
+	13001	Marechal Thaumaturgo
+	13945	Plácido de Castro
+	13993	Porto Acre
+	14022	Porto Walter
+	14263	Rio Branco
+	14333	Rodrigues Alves
+	14547	Santa Rosa do Purus
+	14692	Sena Madureira
+	14700	Senador Guiomard
+	15253	Tarauacá
+	15637	Xapuri
+AL	Alagoas
+	15652	Água Branca
+	10227	Anadia
+	10337	Arapiraca
+	10434	Atalaia
+	10527	Barra de Santo Antônio
+	10529	Barra de São Miguel
+	10581	Batalha
+	10616	Belém
+	10609	Belo Monte
+	10677	Boca da Mata
+	10767	Branquinha
+	10883	Cacimbinhas
+	10919	Cajueiro
+	10957	Campestre
+	10976	Campo Alegre
+	10990	Campo Grande
+	11024	Canapi
+	11066	Capela
+	11160	Carneiros
+	11287	Chã Preta
+	11317	Coité do Nóia
+	11336	Colônia Leopoldina
+	11394	Coqueiro Seco
+	11445	Coruripe
+	11464	Craíbas
+	11569	Delmiro Gouveia
+	11619	Dois Riachos
+	11752	Estrela de Alagoas
+	11789	Feira Grande
+	11799	Feliz Deserto
+	11824	Flexeiras
+	11945	Girau do Ponciano
+	12123	Ibateguara
+	12177	Igaci
+	12193	Igreja Nova
+	12249	Inhapi
+	12522	Jacaré dos Homens
+	12535	Jacuípe
+	12566	Japaratinga
+	12582	Jaramataia
+	12618	Jequiá da Praia
+	12637	Joaquim Gomes
+	12686	Jundiá
+	12688	Junqueiro
+	12749	Lagoa da Canoa
+	12832	Limoeiro de Anadia
+	12896	Maceió
+	12921	Major Isidoro
+	12961	Mar Vermelho
+	12973	Maragogi
+	12985	Maravilha
+	12999	Marechal Deodoro
+	13011	Maribondo
+	13046	Mata Grande
+	13073	Matriz de Camaragibe
+	13106	Messias
+	13121	Minador do Negrão
+	13217	Monteirópolis
+	13280	Murici
+	13468	Novo Lino
+	13497	Olho d'Água das Flores
+	13498	Olho d'Água do Casado
+	13495	Olho d'Água Grande
+	13510	Olivença
+	13539	Ouro Branco
+	13575	Palestina
+	13594	Palmeira dos Índios
+	14119	Pão de Açúcar
+	13671	Pariconha
+	13674	Paripueira
+	13697	Passo de Camaragibe
+	13734	Paulo Jacinto
+	13795	Penedo
+	13827	Piaçabuçu
+	13837	Pilar
+	13852	Pindoba
+	13897	Piranhas
+	14051	Poço das Trincheiras
+	14001	Porto Calvo
+	14026	Porto de Pedras
+	14014	Porto Real do Colégio
+	14136	Quebrangulo
+	14279	Rio Largo
+	14356	Roteiro
+	14495	Santa Luzia do Norte
+	14582	Santana do Ipanema
+	14589	Santana do Mundaú
+	14850	São Brás
+	14944	São José da Laje
+	14947	São José da Tapera
+	15067	São Luís do Quitunde
+	15097	São Miguel dos Campos
+	15098	São Miguel dos Milagres
+	15136	São Sebastião
+	14673	Satuba
+	14706	Senador Rui Palmeira
+	15221	Tanque d'Arca
+	15243	Taquarana
+	15282	Teotônio Vilela
+	15347	Traipu
+	15463	União dos Palmares
+	15606	Viçosa
+AP	Amapá
+	10204	Amapá
+	10933	Calçoene
+	11541	Cutias
+	11812	Ferreira Gomes
+	12462	Itaubal
+	12798	Laranjal do Jari
+	12887	Macapá
+	13088	Mazagão
+	13492	Oiapoque
+	13751	Pedra Branca do Amapari
+	14008	Porto Grande
+	14058	Pracuúba
+	14568	Santana
+	14739	Serra do Navio
+	15255	Tartarugalzinho
+	15602	Vitória do Jari
+AM	Amazonas
+	10191	Alvarães
+	10212	Amaturá
+	10233	Anamã
+	10266	Anori
+	10303	Apuí
+	10436	Atalaia do Norte
+	10454	Autazes
+	10513	Barcelos
+	10553	Barreirinha
+	10626	Benjamin Constant
+	10641	Beruri
+	10674	Boa Vista do Ramos
+	10678	Boca do Acre
+	10749	Borba
+	10841	Caapiranga
+	11059	Canutama
+	11111	Carauari
+	11125	Careiro
+	11126	Careiro da Várzea
+	11304	Coari
+	11313	Codajás
+	11676	Eirunepé
+	11711	Envira
+	11848	Fonte Boa
+	12018	Guajará
+	12110	Humaitá
+	12281	Ipixuna
+	12306	Iranduba
+	12342	Itacoatiara
+	12378	Itamarati
+	12421	Itapiranga
+	12575	Japurá
+	12703	Juruá
+	12710	Jutaí
+	12883	Lábrea
+	12936	Manacapuru
+	12937	Manaquiri
+	12939	Manaus
+	12951	Manicoré
+	12988	Maraã
+	13085	Maués
+	13321	Nhamundá
+	13413	Nova Olinda do Norte
+	13451	Novo Airão
+	13453	Novo Aripuanã
+	13672	Parintins
+	13720	Pauini
+	14082	Presidente Figueiredo
+	14293	Rio Preto da Eva
+	14483	Santa Isabel do Rio Negro
+	14628	Santo Antônio do Içá
+	14909	São Gabriel da Cachoeira
+	15103	São Paulo de Olivença
+	15153	São Sebastião do Uatumã
+	14780	Silves
+	15184	Tabatinga
+	15225	Tapauá
+	15264	Tefé
+	15336	Tonantins
+	15423	Uarini
+	15475	Urucará
+	15477	Urucurituba
+BA	Bahia
+	10061	Abaíra
+	10059	Abaré
+	10069	Acajutiba
+	10084	Adustina
+	15659	Água Fria
+	10103	Aiquara
+	10113	Alagoinhas
+	10118	Alcobaça
+	10139	Almadina
+	10211	Amargosa
+	10223	Amélia Rodrigues
+	10224	América Dourada
+	10228	Anagé
+	10242	Andaraí
+	10244	Andorinha
+	10253	Angical
+	10258	Anguera
+	10268	Antas
+	10272	Antônio Cardoso
+	10276	Antônio Gonçalves
+	10298	Aporá
+	10300	Apuarema
+	10374	Araçás
+	10310	Aracatu
+	10311	Araci
+	10330	Aramari
+	10359	Arataca
+	10362	Aratuípe
+	10447	Aurelino Leal
+	10475	Baianópolis
+	10476	Baixa Grande
+	10504	Banzaê
+	10515	Barra
+	10523	Barra da Estiva
+	10533	Barra do Choça
+	10538	Barra do Mendes
+	10544	Barra do Rocha
+	10551	Barreiras
+	10560	Barro Alto
+	10563	Barro Preto
+	10564	Barrocas
+	10592	Beira Rio
+	10604	Belmonte
+	10606	Belo Campo
+	10654	Biritinga
+	10663	Boa Nova
+	10676	Boa Vista do Tupim
+	10703	Bom Jesus da Lapa
+	10705	Bom Jesus da Serra
+	10735	Boninal
+	10739	Bonito
+	10747	Boquira
+	10760	Botuporã
+	10800	Brejões
+	10798	Brejolândia
+	10808	Brotas de Macaúbas
+	10810	Brumado
+	10817	Buerarema
+	10832	Buritirama
+	10844	Caatiba
+	10846	Cabaceiras do Paraguaçu
+	10861	Cachoeira
+	10887	Caculé
+	11225	Caém
+	10888	Caetanos
+	10890	Caetité
+	10893	Cafarnaum
+	10905	Cairu
+	10927	Caldeirão Grande
+	10934	Camacan
+	10943	Camaçari
+	10937	Camamu
+	10979	Campo Alegre de Lourdes
+	10988	Campo Formoso
+	11060	Canápolis
+	11025	Canarana
+	11029	Canavieiras
+	11032	Candeal
+	11033	Candeias
+	11037	Candiba
+	11549	Cândido Sales
+	11051	Cansanção
+	11057	Canudos
+	11070	Capela do Alto Alegre
+	11075	Capim Grosso
+	11116	Caraíbas
+	11112	Caravelas
+	11121	Cardeal da Silva
+	11131	Carinhanha
+	11173	Casa Nova
+	11192	Castro Alves
+	11204	Catolândia
+	11206	Catu
+	11209	Caturama
+	11238	Central
+	11280	Chorrochó
+	11552	Cícero Dantas
+	11295	Cipó
+	11303	Coaraci
+	11312	Cocos
+	11348	Conceição da Feira
+	11353	Conceição do Almeida
+	11357	Conceição do Coité
+	11358	Conceição do Jacuípe
+	11372	Conde
+	11373	Condeúba
+	11391	Contendas do Sincorá
+	11397	Coração de Maria
+	11400	Cordeiros
+	11408	Coribe
+	11423	Coronel João Sá
+	11436	Correntina
+	11451	Cotegipe
+	11463	Cravolândia
+	11482	Crisópolis
+	11480	Cristópolis
+	11491	Cruz das Almas
+	11521	Curaçá
+	11671	Dário Meira
+	11591	Dias d'Ávila
+	11623	Dom Basílio
+	11631	Dom Macedo Costa
+	11685	Elísio Medrado
+	11696	Encruzilhada
+	11705	Entre Rios
+	15682	Érico Cardoso
+	11737	Esplanada
+	11759	Euclides da Cunha
+	11763	Eunápolis
+	11907	Fátima
+	11793	Feira da Mata
+	11794	Feira de Santana
+	11821	Filadélfia
+	11822	Firmino Alves
+	11836	Floresta Azul
+	11855	Formosa do Rio Preto
+	11918	Gandu
+	11930	Gavião
+	11941	Gentio do Ouro
+	11950	Glória
+	11972	Gongogi
+	11987	Governador Mangabeira
+	12021	Guajeru
+	12024	Guanambi
+	12057	Guaratinga
+	12095	Heliópolis
+	12119	Iaçu
+	12131	Ibiassucê
+	12134	Ibicaraí
+	12136	Ibicoara
+	12138	Ibicuí
+	12140	Ibipeba
+	12141	Ibipitanga
+	12143	Ibiquera
+	12149	Ibirapitanga
+	12151	Ibirapuã
+	12153	Ibirataia
+	12158	Ibitiara
+	12161	Ibititá
+	12166	Ibotirama
+	12171	Ichu
+	12178	Igaporã
+	12192	Igrapiúna
+	12203	Iguaí
+	12214	Ilhéus
+	12247	Inhambupe
+	12268	Ipecaetá
+	12272	Ipiaú
+	12280	Ipirá
+	12297	Ipupiara
+	12304	Irajuba
+	12305	Iramaia
+	12310	Iraquara
+	12311	Irará
+	12317	Irecê
+	12328	Itabela
+	12329	Itaberaba
+	12337	Itabuna
+	12341	Itacaré
+	12346	Itaeté
+	12347	Itagi
+	12348	Itagibá
+	12349	Itagimirim
+	12356	Itaguaçu da Bahia
+	12369	Itaju do Colônia
+	12371	Itajuípe
+	12376	Itamaraju
+	12380	Itamari
+	12383	Itambé
+	12389	Itanagra
+	12394	Itanhém
+	12402	Itaparica
+	12441	Itapé
+	12403	Itapebi
+	12413	Itapetinga
+	12418	Itapicuru
+	12427	Itapitanga
+	12443	Itaquara
+	12448	Itarantim
+	12458	Itatim
+	12478	Itiruçu
+	12479	Itiúba
+	12481	Itororó
+	12483	Ituaçu
+	12484	Ituberá
+	12497	Iuiu
+	12510	Jaborandi
+	12517	Jacaraci
+	12527	Jacobina
+	12537	Jaguaquara
+	12538	Jaguarari
+	12545	Jaguaripe
+	12559	Jandaíra
+	12619	Jequié
+	12620	Jeremoabo
+	12632	Jiquiriçá
+	12633	Jitaúna
+	12661	João Dourado
+	12673	Juazeiro
+	12678	Jucuruçu
+	12705	Jussara
+	12708	Jussari
+	12709	Jussiape
+	12724	Lafaiete Coutinho
+	12742	Lagoa Real
+	12773	Laje
+	12783	Lajedão
+	12780	Lajedinho
+	12782	Lajedo do Tabocal
+	12787	Lamarão
+	12793	Lapão
+	12806	Lauro de Freitas
+	12817	Lençóis
+	12825	Licínio de Almeida
+	12843	Livramento de Nossa Senhora
+	12844	Livramento do Brumado
+	12881	Luís Eduardo Magalhães
+	12884	Macajuba
+	12888	Macarani
+	12894	Macaúbas
+	12904	Macururé
+	12907	Madre de Deus
+	12909	Maetinga
+	12915	Maiquinique
+	12916	Mairi
+	12925	Malhada
+	12926	Malhada de Pedras
+	12956	Manoel Vitorino
+	12957	Mansidão
+	12972	Maracás
+	12974	Maragogipe
+	12989	Maraú
+	12994	Marcionílio Souza
+	13040	Mascote
+	13049	Mata de São João
+	13059	Matina
+	13091	Medeiros Neto
+	13110	Miguel Calmon
+	13115	Milagres
+	13143	Mirangaba
+	13145	Mirante
+	13208	Monte Santo
+	13234	Morpará
+	13248	Morro do Chapéu
+	13252	Mortugaba
+	13261	Mucugê
+	13262	Mucuri
+	13268	Mulungu do Morro
+	13269	Mundo Novo
+	13274	Muniz Ferreira
+	13277	Muquém de São Francisco
+	13283	Muritiba
+	13287	Mutuípe
+	13311	Nazaré
+	13324	Nilo Peçanha
+	13334	Nordestina
+	13363	Nova Canaã
+	13381	Nova Fátima
+	13388	Nova Ibiá
+	13395	Nova Itarana
+	13425	Nova Redenção
+	13437	Nova Soure
+	13447	Nova Viçosa
+	13461	Novo Horizonte
+	13481	Novo Triunfo
+	13504	Olindina
+	13509	Oliveira dos Brejinhos
+	13536	Ouriçangas
+	13551	Ourolândia
+	13588	Palmas de Monte Alto
+	13597	Palmeiras
+	13634	Paramirim
+	13653	Paratinga
+	13673	Paripiranga
+	13714	Pau Brasil
+	13731	Paulo Afonso
+	14120	Pé de Serra
+	13786	Pedrão
+	13773	Pedro Alexandre
+	13825	Piatã
+	13840	Pilão Arcado
+	13851	Pindaí
+	13853	Pindobaçu
+	13875	Pintadas
+	13911	Piraí do Norte
+	13918	Piripá
+	13919	Piritiba
+	13936	Planaltino
+	13937	Planalto
+	14056	Poções
+	13949	Pojuca
+	13977	Ponto Novo
+	14017	Porto Seguro
+	14031	Posto da Mata
+	14034	Potiraguá
+	14059	Prado
+	14080	Presidente Dutra
+	14086	Presidente Jânio Quadros
+	14097	Presidente Tancredo Neves
+	14139	Queimadas
+	14148	Quijingue
+	14160	Quixabeira
+	14167	Rafael Jambeiro
+	14193	Remanso
+	14207	Retirolândia
+	14222	Riachão das Neves
+	14225	Riachão do Jacuípe
+	14213	Riacho de Santana
+	14232	Ribeira do Amparo
+	14234	Ribeira do Pombal
+	14248	Ribeirão do Largo
+	14308	Rio de Contas
+	14310	Rio do Antônio
+	14314	Rio do Pires
+	14295	Rio Real
+	14331	Rodelas
+	14364	Ruy Barbosa
+	14388	Salinas da Margarida
+	14404	Salvador
+	14422	Santa Bárbara
+	14421	Santa Brígida
+	14441	Santa Cruz Cabrália
+	14445	Santa Cruz da Vitória
+	14476	Santa Inês
+	14492	Santa Luzia
+	14507	Santa Maria da Vitória
+	14528	Santa Rita de Cássia
+	157015	Santa Teresinha
+	14557	Santa Terezinha
+	14567	Santaluz
+	14569	Santana
+	14597	Santanópolis
+	14603	Santo Amaro
+	14617	Santo Antônio de Jesus
+	14646	Santo Estêvão
+	14860	São Desidério
+	14863	São Domingos
+	14875	São Felipe
+	14899	São Félix
+	14903	São Félix do Coribe
+	14891	São Francisco do Conde
+	14907	São Gabriel
+	14926	São Gonçalo dos Campos
+	14949	São José da Vitória
+	14976	São José do Jacuípe
+	15082	São Miguel das Matas
+	15149	São Sebastião do Passé
+	14656	Sapeaçu
+	14830	Sátiro Dias
+	14675	Saubara
+	14678	Saúde
+	14680	Seabra
+	14684	Sebastião Laranjeiras
+	14710	Senhor do Bonfim
+	14715	Sento Sé
+	14740	Serra do Ramalho
+	14727	Serra Dourada
+	14732	Serra Preta
+	14751	Serrinha
+	14756	Serrolândia
+	14789	Simões Filho
+	15180	Sítio do Mato
+	15181	Sítio do Quinto
+	14795	Sobradinho
+	14816	Souto Soares
+	15188	Tabocas do Brejo Velho
+	15219	Tanhaçu
+	15220	Tanque Novo
+	15223	Tanquinho
+	15231	Taperoá
+	15235	Tapiramutá
+	15267	Teixeira de Freitas
+	15278	Teodoro Sampaio
+	15280	Teofilândia
+	15281	Teolândia
+	15292	Terra Nova
+	15353	Tremedal
+	15386	Tucano
+	15424	Uauá
+	15432	Ubaíra
+	15425	Ubaitaba
+	15430	Ubatã
+	15440	Uibaí
+	15447	Umburanas
+	15452	Una
+	15465	Urandi
+	15486	Uruçuca
+	15489	Utinga
+	15499	Valença
+	15497	Valente
+	15622	Várzea da Roça
+	15623	Várzea do Poço
+	15619	Várzea Nova
+	15522	Varzedo
+	15533	Vera Cruz
+	15541	Vereda
+	15599	Vitória da Conquista
+	15624	Wagner
+	15626	Wanderley
+	15630	Wenceslau Guimarães
+	15642	Xique Xique
+CE	Ceará
+	10058	Abaiara
+	10070	Acarape
+	10071	Acaraú
+	10076	Acopiara
+	10104	Aiuaba
+	10120	Alcântaras
+	10156	Altaneira
+	10183	Alto Santo
+	10216	Amontada
+	10270	Antonina do Norte
+	10302	Apuiarés
+	10306	Aquiraz
+	10309	Aracati
+	10313	Aracoiaba
+	10351	Ararendá
+	10354	Araripe
+	10361	Aratuba
+	10403	Arneiroz
+	10425	Assaré
+	10450	Aurora
+	10478	Baixio
+	10494	Banabuiú
+	10508	Barbalha
+	10550	Barreira
+	10559	Barro
+	10566	Barroquinha
+	10585	Baturité
+	10591	Beberibe
+	10593	Bela Cruz
+	10666	Boa Viagem
+	10792	Brejo Santo
+	10953	Camocim
+	11015	Campos Sales
+	11046	Canindé
+	11079	Capistrano
+	11129	Caridade
+	11135	Cariré
+	11134	Caririaçu
+	11136	Cariús
+	11155	Carnaubal
+	11177	Cascavel
+	11198	Catarina
+	11208	Catunda
+	11214	Caucaia
+	11230	Cedro
+	11273	Chaval
+	11281	Choró
+	11279	Chorozinho
+	11405	Coreaú
+	11460	Crateús
+	11461	Crato
+	11485	Croatá
+	11488	Cruz
+	11574	Deputado Irapuan Pinheiro
+	11717	Ererê
+	11764	Eusébio
+	11775	Farias Brito
+	11861	Forquilha
+	11863	Fortaleza
+	11868	Fortim
+	11888	Frecheirinha
+	11939	General Sampaio
+	12003	Graça
+	11998	Granja
+	11999	Granjeiro
+	12005	Groaíras
+	12017	Guaiúba
+	12039	Guaraciaba do Norte
+	12041	Guaramiranga
+	12101	Hidrolândia
+	12105	Horizonte
+	12122	Ibaretama
+	12129	Ibiapina
+	12137	Ibicuitinga
+	12167	Icapuí
+	12174	Icó
+	12201	Iguatu
+	12234	Independência
+	12263	Ipaporanga
+	12265	Ipaumirim
+	12288	Ipu
+	12293	Ipueiras
+	12300	Iracema
+	12314	Irauçuba
+	12364	Itaiçaba
+	12362	Itaitinga
+	12400	Itapagé
+	12401	Itapajé
+	12419	Itapipoca
+	12428	Itapiúna
+	12450	Itarema
+	12460	Itatira
+	12540	Jaguaretama
+	12543	Jaguaribara
+	12544	Jaguaribe
+	12547	Jaguaruana
+	12584	Jardim
+	12601	Jati
+	12631	Jijoca de Jericoacoara
+	12714	Juá dos Vieiras
+	12674	Juazeiro do Norte
+	12679	Jucás
+	12809	Lavras da Mangabeira
+	12834	Limoeiro do Norte
+	12905	Madalena
+	12968	Maracanaú
+	12977	Maranguape
+	12995	Marco
+	13034	Martinópole
+	13041	Massapê
+	13082	Mauriti
+	13103	Meruoca
+	13114	Milagres
+	13117	Milhã
+	13154	Miraíma
+	13158	Missão Velha
+	13172	Mombaça
+	13180	Monsenhor Tabosa
+	13227	Morada Nova
+	13229	Moraújo
+	13236	Morrinhos
+	13260	Mucambo
+	13267	Mulungu
+	13411	Nova Olinda
+	13430	Nova Russas
+	13471	Novo Oriente
+	13488	Ocara
+	13526	Orós
+	13555	Pacajus
+	13557	Pacatuba
+	13559	Pacoti
+	13560	Pacujá
+	13579	Palhano
+	13609	Palmácia
+	13625	Paracuru
+	13631	Paraipaba
+	13633	Parambu
+	13635	Paramoti
+	13749	Pedra Branca
+	13792	Penaforte
+	13797	Pentecoste
+	13807	Pereiro
+	13856	Pindoretama
+	13881	Piquet Carneiro
+	13915	Pires Ferreira
+	13981	Poranga
+	13987	Porteiras
+	14032	Potengi
+	14036	Potiretama
+	14157	Quiterianópolis
+	14161	Quixadá
+	14162	Quixelô
+	14163	Quixeramobim
+	14164	Quixeré
+	14183	Redenção
+	14196	Reriutaba
+	14363	Russas
+	14369	Saboeiro
+	14390	Salitre
+	14522	Santa Quitéria
+	14577	Santana do Acaraú
+	14579	Santana do Cariri
+	14831	São Benedito
+	14918	São Gonçalo do Amarante
+	15031	São João do Jaguaribe
+	15048	São João dos Inhamuns
+	15066	São Luís do Curu
+	14705	Senador Pompeu
+	14708	Senador Sá
+	14798	Sobral
+	14806	Solonópole
+	15192	Tabuleiro do Norte
+	15212	Tamboril
+	15254	Tarrafas
+	15261	Tauá
+	15271	Tejuçuoca
+	15303	Tianguá
+	15348	Trairi
+	15415	Tururu
+	15426	Ubajara
+	15444	Umari
+	15450	Umirim
+	15474	Uruburetama
+	15480	Uruoca
+	15518	Varjota
+	15615	Várzea Alegre
+	15608	Viçosa do Ceará
+DF	Distrito Federal
+	10776	Brasília
+	13934	Planaltina
+ES	Espírito Santo
+	10087	Afonso Cláudio
+	15658	Água Doce do Norte
+	15676	Águia Branca
+	10123	Alegre
+	10131	Alfredo Chaves
+	10182	Alto Rio Novo
+	10240	Anchieta
+	10292	Apiacá
+	10314	Aracruz
+	10441	Atílio Vivacqua
+	10479	Baixo Guandu
+	10528	Barra de São Francisco
+	10657	Boa Esperança
+	10712	Bom Jesus do Norte
+	10784	Brejetuba
+	10879	Cachoeiro de Itapemirim
+	11127	Cariacica
+	11187	Castelo
+	11320	Colatina
+	11346	Conceição da Barra
+	11356	Conceição do Castelo
+	11602	Divino de São Lourenço
+	11637	Domingos Martins
+	11646	Dores do Rio Preto
+	11673	Ecoporanga
+	11904	Fundão
+	11985	Governador Lindenberg
+	12075	Guaçuí
+	12051	Guarapari
+	12124	Ibatiba
+	12154	Ibiraçu
+	12160	Ibitirama
+	12172	Iconha
+	12321	Irupi
+	12355	Itaguaçu
+	12409	Itapemirim
+	12447	Itarana
+	12507	Iúna
+	12550	Jaguaré
+	12624	Jerônimo Monteiro
+	12628	Jetibá
+	12664	João Neiva
+	12794	Laranja da Terra
+	12840	Linhares
+	12959	Mantenópolis
+	12981	Marataizes
+	13000	Marechal Floriano
+	13016	Marilândia
+	13120	Mimoso do Sul
+	13183	Montanha
+	13263	Mucurici
+	13275	Muniz Freire
+	13276	Muqui
+	13446	Nova Venécia
+	13614	Pancas
+	13775	Pedro Canário
+	13872	Pinheiros
+	13931	Piúma
+	13975	Ponto Belo
+	14087	Presidente Kennedy
+	14259	Rio Bananal
+	14286	Rio Novo do Sul
+	14487	Santa Leopoldina
+	14510	Santa Maria de Jetibá
+	14551	Santa Teresa
+	14872	São Domingos do Norte
+	14910	São Gabriel da Palha
+	14964	São José do Calçado
+	15075	São Mateus
+	15133	São Roque do Canaã
+	14721	Serra
+	14810	Sooretama
+	15509	Vargem Alta
+	15526	Venda Nova do Imigrante
+	15553	Viana
+	15574	Vila Pavão
+	15577	Vila Valério
+	15578	Vila Velha
+	15597	Vitória
+GO	Goiás
+	10053	Abadia de Goiás
+	10055	Abadiânia
+	10079	Acreúna
+	10081	Adelândia
+	15660	Água Fria de Goiás
+	15661	Água Limpa
+	15668	Águas Lindas de Goiás
+	10129	Alexânia
+	10146	Aloândia
+	10171	Alto Horizonte
+	10178	Alto Paraíso de Goiás
+	10199	Alvorada do Norte
+	10208	Amaralina
+	10214	Americano do Brasil
+	10217	Amorinópolis
+	10282	Anápolis
+	10260	Anhanguera
+	10263	Anicuns
+	10287	Aparecida de Goiânia
+	10288	Aparecida do Rio Doce
+	10299	Aporé
+	10372	Araçu
+	10315	Aragarças
+	10316	Aragoiânia
+	10323	Araguapaz
+	10391	Arenópolis
+	10418	Aruanã
+	10449	Aurilândia
+	10460	Avelinópolis
+	10483	Baliza
+	10561	Barro Alto
+	10596	Bela Vista de Goiás
+	10696	Bom Jardim de Goiás
+	10707	Bom Jesus de Goiás
+	10733	Bonfinópolis
+	10742	Bonópolis
+	10778	Brazabrantes
+	10803	Britânia
+	10824	Buriti Alegre
+	10826	Buriti de Goiás
+	10831	Buritinópolis
+	10848	Cabeceiras
+	10862	Cachoeira Alta
+	10868	Cachoeira de Goiás
+	10864	Cachoeira Dourada
+	11224	Caçu
+	10900	Caiapônia
+	10925	Caldas Novas
+	10926	Caldazinha
+	10960	Campestre de Goiás
+	10973	Campinaçu
+	10974	Campinorte
+	10978	Campo Alegre de Goiás
+	10995	Campo Limpo de Goiás
+	11009	Campos Belos
+	11016	Campos Verdes
+	11149	Carmo do Rio Verde
+	11189	Castelândia
+	11194	Catalão
+	11210	Caturaí
+	11215	Cavalcante
+	11245	Ceres
+	11257	Cezarina
+	11266	Chapadão do Céu
+	11291	Cidade Ocidental
+	11311	Cocalzinho de Goiás
+	11324	Colinas do Sul
+	11557	Córrego do Ouro
+	11443	Corumbá de Goiás
+	11440	Corumbaíba
+	11471	Cristalina
+	11475	Cristianópolis
+	11483	Crixás
+	11486	Cromínia
+	11512	Cumari
+	11559	Damianópolis
+	11561	Damolândia
+	11566	Davinópolis
+	11596	Diorama
+	11607	Divinópolis de Goiás
+	11661	Doverlândia
+	11674	Edealina
+	11675	Edéia
+	11755	Estrela do Norte
+	11772	Faina
+	11785	Fazenda Nova
+	11823	Firminópolis
+	11832	Flores de Goiás
+	11852	Formosa
+	11858	Formoso
+	11916	Gameleira de Goiás
+	11963	Goianápolis
+	11958	Goiandira
+	11964	Goianésia
+	11971	Goiânia
+	11960	Goianira
+	11970	Goiás
+	11967	Goiatuba
+	11977	Gouvelândia
+	12033	Guapó
+	12062	Guaraíta
+	12046	Guarani de Goiás
+	12067	Guarinos
+	12093	Heitoraí
+	12102	Hidrolândia
+	12100	Hidrolina
+	12114	Iaciara
+	12227	Inaciolândia
+	12240	Indiara
+	12253	Inhumas
+	12260	Ipameri
+	12276	Ipiranga de Goiás
+	12285	Iporá
+	12323	Israelândia
+	12330	Itaberaí
+	12352	Itaguari
+	12353	Itaguaru
+	12373	Itajá
+	12398	Itapaci
+	12423	Itapirapuã
+	12438	Itapuranga
+	12452	Itarumã
+	12464	Itauçu
+	12487	Itumbiara
+	12503	Ivolândia
+	12556	Jandaia
+	12580	Jaraguá
+	12598	Jataí
+	12605	Jaupaci
+	12627	Jesúpolis
+	12656	Joviânia
+	12707	Jussara
+	12745	Lagoa Santa
+	12821	Leopoldo de Bulhões
+	12877	Luziânia
+	12919	Mairipotaba
+	12932	Mambaí
+	12963	Mara Rosa
+	13038	Marzagão
+	13072	Matrinchã
+	13080	Maurilândia
+	13119	Mimoso de Goiás
+	13124	Minaçu
+	13126	Mineiros
+	13168	Moiporá
+	13188	Monte Alegre de Goiás
+	13221	Montes Claros de Goiás
+	13223	Montividiu
+	13224	Montividiu do Norte
+	13237	Morrinhos
+	13240	Morro Agudo de Goiás
+	13255	Mossâmedes
+	13258	Mozarlândia
+	13271	Mundo Novo
+	13286	Mutunópolis
+	13316	Nazário
+	13318	Nerópolis
+	13330	Niquelândia
+	13349	Nova América
+	13354	Nova Aurora
+	13370	Nova Crixás
+	13383	Nova Glória
+	13390	Nova Iguaçu de Goiás
+	13427	Nova Roma
+	13445	Nova Veneza
+	13455	Novo Brasil
+	13458	Novo Gama
+	13474	Novo Planalto
+	13519	Orizona
+	13547	Ouro Verde de Goiás
+	13553	Ouvidor
+	13561	Padre Bernardo
+	13577	Palestina de Goiás
+	13598	Palmeiras de Goiás
+	13603	Palmelo
+	13604	Palminópolis
+	13613	Panamá
+	13638	Paranaiguara
+	13666	Paraúna
+	13813	Perolândia
+	13818	Petrolina de Goiás
+	13838	Pilar de Goiás
+	13884	Piracanjuba
+	13896	Piranhas
+	13914	Pirenópolis
+	13916	Pires do Rio
+	13933	Planaltina
+	13963	Pontalina
+	13983	Porangatu
+	13989	Porteirão
+	13991	Portelândia
+	14030	Posse
+	14108	Professor Jamil
+	14154	Quirinópolis
+	14227	Rialma
+	14228	Rianápolis
+	14294	Rio Quente
+	14300	Rio Verde
+	14358	Rubiataba
+	14411	Sanclerlândia
+	14425	Santa Bárbara de Goiás
+	14447	Santa Cruz de Goiás
+	14465	Santa Fé de Goiás
+	14474	Santa Helena de Goiás
+	14481	Santa Isabel
+	14532	Santa Rita do Araguaia
+	14534	Santa Rita do Novo Destino
+	14542	Santa Rosa de Goiás
+	14554	Santa Tereza de Goiás
+	14561	Santa Terezinha de Goiás
+	14612	Santo Antônio da Barra
+	14616	Santo Antônio de Goiás
+	14625	Santo Antônio do Descoberto
+	14861	São Domingos
+	14885	São Francisco de Goiás
+	15005	São João d'Aliança
+	15012	São João da Paraúna
+	15065	São Luís de Montes Belos
+	15061	São Luiz do Norte
+	15087	São Miguel do Araguaia
+	15094	São Miguel do Passa Quatro
+	15100	São Patrício
+	15157	São Simão
+	14695	Senador Canedo
+	14747	Serranópolis
+	14782	Silvânia
+	14783	Simolândia
+	15179	Sítio d'Abadia
+	15242	Taquaral de Goiás
+	15285	Teresina de Goiás
+	15288	Terezópolis de Goiás
+	15382	Três Ranchos
+	15358	Trindade
+	15367	Trombas
+	15421	Turvânia
+	15417	Turvelândia
+	15441	Uirapuru
+	15472	Uruaçu
+	15469	Uruana
+	15485	Urutaí
+	15504	Valparaíso de Goiás
+	15519	Varjão
+	15554	Vianópolis
+	15557	Vicentinópolis
+	15566	Vila Boa
+	15575	Vila Propício
+MA	Maranhão
+	10463	Açailândia
+	10088	Afonso Cunha
+	15657	Água Doce do Maranhão
+	10119	Alcântara
+	10121	Aldeias Altas
+	10154	Altamira do Maranhão
+	10162	Alto Alegre do Maranhão
+	10163	Alto Alegre do Pindaré
+	10179	Alto Parnaíba
+	10205	Amapá do Maranhão
+	10210	Amarante do Maranhão
+	10230	Anajatuba
+	10237	Anapurus
+	10295	Apicum-Açu
+	10321	Araguanã
+	10328	Araioses
+	10332	Arame
+	10352	Arari
+	10440	Atins
+	10461	Axixá
+	10467	Bacabal
+	10468	Bacabeira
+	10469	Bacuri
+	10470	Bacurituba
+	10492	Balsas
+	10574	Barão de Grajaú
+	10534	Barra do Corda
+	10554	Barreirinhas
+	10598	Bela Vista do Maranhão
+	10613	Belágua
+	10623	Benedito Leite
+	10631	Bequimão
+	10637	Bernardo do Mearim
+	10672	Boa Vista do Gurupi
+	10693	Bom Jardim
+	10706	Bom Jesus das Selvas
+	10718	Bom Lugar
+	10788	Brejo
+	10794	Brejo de Areia
+	10823	Buriti
+	10825	Buriti Bravo
+	10830	Buriticupu
+	10833	Buritirana
+	10865	Cachoeira Grande
+	10912	Cajapió
+	10913	Cajari
+	10961	Campestre do Maranhão
+	11546	Cândido Mendes
+	11055	Cantanhede
+	11077	Capinzal do Norte
+	11161	Carolina
+	11167	Carutapera
+	11218	Caxias
+	11228	Cedral
+	11240	Central do Maranhão
+	11243	Centro do Guilherme
+	11242	Centro Novo do Maranhão
+	11265	Chapadinha
+	11292	Cidelândia
+	11314	Codó
+	11315	Coelho Neto
+	11322	Colinas
+	11359	Conceição do Lago-Açu
+	11413	Coroatá
+	11535	Cururupu
+	11565	Davinópolis
+	11633	Dom Pedro
+	11668	Duque Bacelar
+	11730	Esperantinópolis
+	11747	Estreito
+	11792	Feira Nova do Maranhão
+	11804	Fernando Falcão
+	11853	Formosa da Serra Negra
+	11866	Fortaleza dos Nogueiras
+	11869	Fortuna
+	11954	Godofredo Viana
+	11975	Gonçalves Dias
+	11978	Governador Archer
+	11982	Governador Edison Lobão
+	11983	Governador Eugênio Barros
+	11986	Governador Luiz Rocha
+	11988	Governador Newton Bello
+	11989	Governador Nunes Freire
+	12004	Graça Aranha
+	11992	Grajaú
+	12082	Guimarães
+	12112	Humberto de Campos
+	12170	Icatu
+	12185	Igarapé do Meio
+	12183	Igarapé Grande
+	12226	Imperatriz
+	12359	Itaipava do Grajaú
+	12406	Itapecuru Mirim
+	12474	Itinga do Maranhão
+	12603	Jatobá
+	12613	Jenipapo dos Vieiras
+	12662	João Lisboa
+	12648	Joselândia
+	12682	Junco do Maranhão
+	12729	Lago da Pedra
+	12730	Lago do Junco
+	12731	Lago dos Rodrigues
+	12728	Lago Verde
+	12760	Lagoa do Mato
+	12740	Lagoa Grande do Maranhão
+	12778	Lajeado Novo
+	12827	Lima Campos
+	12853	Loreto
+	12880	Luís Domingues
+	12912	Magalhães de Almeida
+	12970	Maracaçumé
+	12976	Marajá do Sena
+	12978	Maranhãozinho
+	13047	Mata Roma
+	13060	Matinha
+	13078	Matões
+	13079	Matões do Norte
+	13116	Milagres do Maranhão
+	13134	Mirador
+	13139	Miranda do Norte
+	13156	Mirinzal
+	13225	Monção
+	13219	Montes Altos
+	13251	Morros
+	13326	Nina Rodrigues
+	13369	Nova Colinas
+	13392	Nova Iorque
+	13412	Nova Olinda do Maranhão
+	13496	Olho d'Água das Cunhãs
+	13503	Olinda Nova do Maranhão
+	13742	Paço do Lumiar
+	13601	Palmeirândia
+	13629	Paraibano
+	13681	Parnarama
+	13693	Passagem Franca
+	13702	Pastos Bons
+	13724	Paulino Neves
+	13736	Paulo Ramos
+	13768	Pedreiras
+	13785	Pedro do Rosário
+	13793	Penalva
+	13808	Peri Mirim
+	13811	Peritoró
+	13849	Pindaré-Mirim
+	13868	Pinheiro
+	13879	Pio XII
+	13898	Pirapemas
+	14055	Poção de Pedras
+	14007	Porto Franco
+	14016	Porto Rico do Maranhão
+	14079	Presidente Dutra
+	14084	Presidente Juscelino
+	14092	Presidente Médici
+	14096	Presidente Sarney
+	14098	Presidente Vargas
+	14104	Primeira Cruz
+	14174	Raposa
+	14220	Riachão
+	14229	Ribamar Fiquene
+	14350	Rosário
+	14408	Sambaíba
+	14463	Santa Filomena do Maranhão
+	14470	Santa Helena
+	14477	Santa Inês
+	14491	Santa Luzia
+	14496	Santa Luzia do Paruá
+	14523	Santa Quitéria do Maranhão
+	14524	Santa Rita
+	14587	Santana do Maranhão
+	14606	Santo Amaro do Maranhão
+	14642	Santo Antônio dos Lopes
+	14832	São Benedito do Rio Preto
+	14835	São Bento
+	14845	São Bernardo
+	14868	São Domingos do Azeitão
+	14871	São Domingos do Maranhão
+	14900	São Félix de Balsas
+	14890	São Francisco do Brejão
+	14894	São Francisco do Maranhão
+	15000	São João Batista
+	15028	São João do Carú
+	15037	São João do Paraíso
+	15044	São João do Soter
+	15049	São João dos Patos
+	14957	São José de Ribamar
+	14992	São José dos Basílios
+	15063	São Luís
+	15064	São Luís Gonzaga do Maranhão
+	15076	São Mateus do Maranhão
+	15112	São Pedro da Água Branca
+	15123	São Pedro dos Crentes
+	15127	São Raimundo das Mangabeiras
+	15128	São Raimundo do Doca Bezerra
+	15129	São Roberto
+	15170	São Vicente Ferrer
+	14674	Satubinha
+	14693	Senador Alexandre Costa
+	14703	Senador La Rocque
+	14745	Serrano do Maranhão
+	15176	Sítio Novo
+	14818	Sucupira do Norte
+	14819	Sucupira do Riachão
+	15258	Tasso Fragoso
+	15313	Timbiras
+	15318	Timon
+	15366	Trizidela do Vale
+	15390	Tufilândia
+	15396	Tuntum
+	15410	Turiaçu
+	15411	Turilândia
+	15422	Tutóia
+	15467	Urbano Santos
+	15512	Vargem Grande
+	15552	Viana
+	15573	Vila Nova dos Martírios
+	15603	Vitória do Mearim
+	15596	Vitorino Freire
+	15647	Zé Doca
+MT	Mato Grosso
+	10077	Acorizal
+	15649	Água Boa
+	10150	Alta Floresta
+	10165	Alto Araguaia
+	10167	Alto Boa Vista
+	10170	Alto Garças
+	10174	Alto Paraguai
+	10184	Alto Taquari
+	10293	Apiacás
+	10319	Araguaiana
+	10320	Araguainha
+	10343	Araputanga
+	10390	Arenápolis
+	10395	Aripuanã
+	10575	Barão de Melgaço
+	10531	Barra do Bugres
+	10535	Barra do Garças
+	202855	Boa Esperança do Norte
+	10709	Bom Jesus do Araguaia
+	10775	Brasnorte
+	11542	Cáceres
+	10975	Campinápolis
+	11001	Campo Novo do Parecis
+	11004	Campo Verde
+	11017	Campos de Júlio
+	11022	CanaBrava do Norte
+	11026	Canarana
+	11137	Carlinda
+	11185	Castanheira
+	11264	Chapada dos Guimarães
+	11301	Cláudia
+	11310	Cocalinho
+	11333	Colíder
+	11327	Colniza
+	11343	Comodoro
+	11376	Confresa
+	11383	Conquista D'oeste
+	11454	Cotriguaçu
+	11507	Cuiabá
+	11539	Curvelândia
+	11572	Denise
+	11589	Diamantino
+	11622	Dom Aquino
+	11800	Feliz Natal
+	11819	Figueirópolis d'Oeste
+	11932	Gaúcha do Norte
+	11935	General Carneiro
+	11951	Glória d'Oeste
+	12049	Guarantã do Norte
+	12083	Guiratinga
+	12242	Indiavaí
+	12277	Ipiranga do Norte
+	12391	Itanhangá
+	12470	Itaúba
+	12475	Itiquira
+	12524	Jaciara
+	12562	Jangada
+	12606	Jauru
+	12668	Juara
+	12715	Juína
+	12701	Juruena
+	12704	Juscimeira
+	12789	Lambari d'Oeste
+	12856	Lucas
+	12857	Lucas do Rio Verde
+	12860	Luciara
+	12993	Marcelândia
+	13074	Matupá
+	13150	Mirassol d'Oeste
+	13332	Nobres
+	13335	Nortelândia
+	13342	Nossa Senhora do Livramento
+	13355	Nova Bandeirantes
+	13359	Nova Brasilândia
+	13365	Nova Canaã do Norte
+	13385	Nova Guarita
+	13396	Nova Lacerda
+	13402	Nova Marilândia
+	13403	Nova Maringá
+	13404	Nova Monte Verde
+	13405	Nova Mutum
+	13407	Nova Nazaré
+	13414	Nova Olímpia
+	13432	Nova Santa Helena
+	13441	Nova Ubiratã
+	13448	Nova Xavantina
+	13463	Novo Horizonte do Norte
+	13470	Novo Mundo
+	13478	Novo Santo Antônio
+	13479	Novo São Joaquim
+	13646	Paranaíta
+	13643	Paranatinga
+	13757	Pedra Preta
+	13789	Peixoto de Azevedo
+	13942	Planalto da Serra
+	13947	Poconé
+	13961	Pontal do Araguaia
+	13969	Ponte Branca
+	13974	Pontes e Lacerda
+	13995	Porto Alegre do Norte
+	14028	Porto dos Gaúchos
+	14002	Porto Esperidião
+	14003	Porto Estrela
+	14042	Poxoréu
+	14043	Poxoréu
+	14103	Primavera do Leste
+	14145	Querência
+	14200	Reserva do Cabaçal
+	14239	Ribeirão Cascalheira
+	14252	Ribeirãozinho
+	14264	Rio Branco
+	14343	Rondolândia
+	14346	Rondonópolis
+	14351	Rosário Oeste
+	14400	Salto do Céu
+	14431	Santa Carmem
+	14457	Santa Cruz do Xingu
+	14539	Santa Rita do Trivelato
+	14560	Santa Terezinha
+	14602	Santo Afonso
+	14631	Santo Antônio do Leste
+	14632	Santo Antônio do Leverger
+	14902	São Félix do Araguaia
+	14982	São José do Povo
+	14983	São José do Rio Claro
+	14990	São José do Xingu
+	14996	São José dos Quatro Marcos
+	15109	São Pedro da Cipa
+	14657	Sapezal
+	14731	Serra Nova Dourada
+	14791	Sinop
+	14812	Sorriso
+	15182	Tabaporã
+	15217	Tangará da Serra
+	15239	Tapurah
+	15293	Terra Nova do Norte
+	15299	Tesouro
+	15338	Torixoréu
+	15462	União do Sul
+	15493	Vale de São Domingos
+	15618	Várzea Grande
+	15531	Vera
+	15565	Vila Bela da Santíssima Trindade
+	15576	Vila Rica
+MS	Mato Grosso do Sul
+	15654	Água Clara
+	10117	Alcinópolis
+	10202	Amambai
+	10238	Anastácio
+	10239	Anaurilândia
+	10259	Angélica
+	10277	Antônio João
+	10290	Aparecida do Taboado
+	10305	Aquidauana
+	10329	Aral Moreira
+	10501	Bandeirantes
+	10579	Bataguassu
+	10584	Batayporã
+	10580	Batayporã
+	10594	Bela Vista
+	10686	Bodoquena
+	10737	Bonito
+	10770	Brasilândia
+	10843	Caarapó
+	10939	Camapuã
+	10989	Campo Grande
+	11003	Campo Verde
+	11102	Caracol
+	11183	Cassilândia
+	11268	Chapadão do Sul
+	11407	Corguinho
+	11429	Coronel Sapucaia
+	11442	Corumbá
+	11449	Costa Rica
+	11458	Coxim
+	11573	Deodápolis
+	11616	Dois Irmãos do Buriti
+	11651	Douradina
+	11654	Dourados
+	11677	Eldorado
+	11908	Fátima do Sul
+	11817	Figueirão
+	11952	Glória de Dourados
+	12079	Guia Lopes da Laguna
+	12200	Iguatemi
+	12255	Inocência
+	12433	Itaporã
+	12445	Itaquiraí
+	12502	Ivinhema
+	12574	Japorã
+	12579	Jaraguari
+	12583	Jardim
+	12600	Jateí
+	12711	Juti
+	12723	Ladário
+	12772	Laguna Carapã
+	12966	Maracaju
+	13138	Miranda
+	13270	Mundo Novo
+	13307	Naviraí
+	13328	Nioaque
+	13348	Nova Alvorada do Sul
+	13351	Nova Andradina
+	13465	Novo Horizonte do Sul
+	13661	Paraíso das Águas
+	13645	Paranaíba
+	13647	Paranhos
+	13776	Pedro Gomes
+	13958	Ponta Porã
+	14123	Pôrto Barra do Ivinheima
+	14011	Porto Murtinho
+	14230	Ribas do Rio Pardo
+	14267	Rio Brilhante
+	14284	Rio Negro
+	14301	Rio Verde de Mato Grosso
+	14326	Rochedo
+	14535	Santa Rita do Pardo
+	14911	São Gabriel do Oeste
+	14690	Selvíria
+	14766	Sete Quedas
+	14773	Sidrolândia
+	14809	Sonora
+	15197	Tacuru
+	15250	Taquarussu
+	15283	Terenos
+	15377	Três Lagoas
+	15556	Vicentina
+MG	Minas Gerais
+	10054	Abadia dos Dourados
+	10057	Abaeté
+	10065	Abre Campo
+	10068	Acaiaca
+	10465	Açucena
+	15650	Água Boa
+	15655	Água Comprida
+	10095	Aguanil
+	15666	Águas Formosas
+	15670	Águas Vermelhas
+	10102	Aimorés
+	10105	Aiuruoca
+	10107	Alagoa
+	10115	Albertina
+	10201	Além Paraíba
+	10130	Alfenas
+	10133	Alfredo Vasconcelos
+	10142	Almenara
+	10147	Alpercata
+	10149	Alpinópolis
+	10157	Alterosa
+	10168	Alto Caparaó
+	10172	Alto Jequitibá
+	10181	Alto Rio Doce
+	10190	Alvarenga
+	10193	Alvinópolis
+	10197	Alvorada de Minas
+	10220	Amparo da Serra
+	10245	Andradas
+	10247	Andrelândia
+	10252	Angelândia
+	10273	Antônio Carlos
+	10275	Antônio Dias
+	10281	Antônio Prado de Minas
+	10369	Araçaí
+	10312	Aracitaba
+	10373	Araçuaí
+	10324	Araguari
+	10335	Arantina
+	10339	Araponga
+	10341	Araporã
+	10344	Arapuá
+	10375	Araújos
+	10365	Araxá
+	10376	Arceburgo
+	10378	Arcos
+	10380	Areado
+	10392	Argirita
+	10393	Aricanduva
+	10394	Arinos
+	10432	Astolfo Dutra
+	10438	Ataléia
+	10446	Augusto de Lima
+	10472	Baependi
+	10482	Baldim
+	10493	Bambuí
+	10497	Bandeira
+	10498	Bandeira do Sul
+	10572	Barão de Cocais
+	10576	Barão de Monte Alto
+	10507	Barbacena
+	10519	Barra Longa
+	10555	Barreiro do Jaíba
+	10568	Barroso
+	10597	Bela Vista de Minas
+	10603	Belmiro Braga
+	10607	Belo Horizonte
+	10610	Belo Oriente
+	10611	Belo Vale
+	10632	Berilo
+	10633	Berizal
+	10640	Bertópolis
+	10642	Betim
+	10646	Bias Fortes
+	10647	Bicas
+	10650	Biquinhas
+	10658	Boa Esperança
+	10681	Bocaina de Minas
+	10683	Bocaiúva
+	10691	Bom Despacho
+	10697	Bom Jardim de Minas
+	10704	Bom Jesus da Penha
+	10708	Bom Jesus do Amparo
+	10710	Bom Jesus do Galho
+	10722	Bom Repouso
+	10726	Bom Sucesso
+	10731	Bonfim
+	10734	Bonfinópolis de Minas
+	10740	Bonito de Minas
+	10752	Borda da Mata
+	10757	Botelhos
+	10759	Botumirim
+	10813	Brás Pires
+	10771	Brasilândia de Minas
+	10777	Brasília de Minas
+	10783	Braúnas
+	10779	Brazópolis
+	10809	Brumadinho
+	10814	Bueno Brandão
+	10816	Buenópolis
+	10818	Bugre
+	10835	Buritis
+	10837	Buritizeiro
+	10847	Cabeceira Grande
+	10854	Cabo Verde
+	10867	Cachoeira da Prata
+	10869	Cachoeira de Minas
+	10870	Cachoeira de Pajeú
+	10863	Cachoeira Dourada
+	10889	Caetanópolis
+	10891	Caeté
+	10899	Caiana
+	10921	Cajuri
+	10923	Caldas
+	10935	Camacho
+	10938	Camanducaia
+	10950	Cambuí
+	10949	Cambuquira
+	10956	Campanário
+	10955	Campanha
+	10958	Campestre
+	10964	Campina Verde
+	10981	Campo Azul
+	10982	Campo Belo
+	11006	Campo do Meio
+	10987	Campo Florido
+	11008	Campos Altos
+	11011	Campos Gerais
+	11021	Cana Verde
+	11030	Canaã
+	11061	Canápolis
+	11034	Candeias
+	11053	Cantagalo
+	11064	Caparaó
+	11067	Capela Nova
+	11071	Capelinha
+	11072	Capetinga
+	11074	Capim Branco
+	11078	Capinópolis
+	11081	Capitão Andrade
+	11082	Capitão Enéas
+	11087	Capitólio
+	11093	Caputira
+	11115	Caraí
+	11105	Caranaíba
+	11106	Carandaí
+	11107	Carangola
+	11110	Caratinga
+	11120	Carbonita
+	11124	Careaçu
+	11139	Carlos Chagas
+	11151	Carmésia
+	11143	Carmo da Cachoeira
+	11144	Carmo da Mata
+	11145	Carmo de Minas
+	11146	Carmo do Cajuru
+	11147	Carmo do Paranaíba
+	11148	Carmo do Rio Claro
+	11153	Carmópolis de Minas
+	11159	Carneirinho
+	11163	Carrancas
+	11169	Carvalhópolis
+	11168	Carvalhos
+	11172	Casa Grande
+	11175	Cascalho Rico
+	11543	Cássia
+	11193	Cataguases
+	11199	Catas Altas
+	11200	Catas Altas da Noruega
+	11207	Catuji
+	11212	Catuti
+	11216	Caxambu
+	11233	Cedro do Abaeté
+	11239	Central de Minas
+	11241	Centralina
+	11285	Chácara
+	11258	Chalé
+	11263	Chapada do Norte
+	11260	Chapada Gaúcha
+	11276	Chiador
+	11294	Cipotânea
+	11297	Claraval
+	11298	Claro dos Poções
+	11302	Cláudio
+	11316	Coimbra
+	11332	Coluna
+	11340	Comendador Gomes
+	11342	Comercinho
+	11345	Conceição da Aparecida
+	11347	Conceição da Barra de Minas
+	11349	Conceição das Alagoas
+	11350	Conceição das Pedras
+	11351	Conceição de Ipanema
+	11360	Conceição do Mato Dentro
+	11361	Conceição do Pará
+	11362	Conceição do Rio Verde
+	11364	Conceição dos Ouros
+	11558	Cônego Marinho
+	11375	Confins
+	11378	Congonhal
+	11379	Congonhas
+	11380	Congonhas do Norte
+	11382	Conquista
+	11384	Conselheiro Lafaiete
+	11386	Conselheiro Pena
+	11387	Consolação
+	11389	Contagem
+	11392	Coqueiral
+	11396	Coração de Jesus
+	11403	Cordisburgo
+	11404	Cordislândia
+	11409	Corinto
+	11411	Coroaci
+	11414	Coromandel
+	11419	Coronel Fabriciano
+	11426	Coronel Murta
+	11427	Coronel Pacheco
+	11431	Coronel Xavier Chaves
+	11553	Córrego Danta
+	11556	Córrego do Bom Jesus
+	11554	Córrego Fundo
+	11555	Córrego Novo
+	11456	Couto de Magalhães de Minas
+	11481	Crisólita
+	11467	Cristais
+	11479	Cristália
+	11474	Cristiano Otoni
+	11476	Cristina
+	11487	Crucilândia
+	11495	Cruzeiro da Fortaleza
+	11504	Cruzília
+	11519	Cuparaque
+	11532	Curral de Dentro
+	11538	Curvelo
+	11563	Datas
+	11567	Delfim Moreira
+	11568	Delfinópolis
+	11570	Delta
+	11578	Descoberto
+	11580	Desterro de Entre Rios
+	11581	Desterro do Melo
+	11588	Diamantina
+	11593	Diogo de Vasconcelos
+	11594	Dionísio
+	11605	Divinésia
+	11600	Divino
+	11601	Divino das Laranjeiras
+	11604	Divinolândia de Minas
+	11606	Divinópolis
+	11609	Divisa Alegre
+	11610	Divisa Nova
+	11611	Divisópolis
+	11624	Dom Bosco
+	11625	Dom Cavati
+	11630	Dom Joaquim
+	11635	Dom Silvério
+	11636	Dom Viçoso
+	11640	Dona Eusébia
+	11643	Dores de Campos
+	11644	Dores de Guanhães
+	11645	Dores do Indaiá
+	11647	Dores do Turvo
+	11648	Doresópolis
+	11653	Douradoquara
+	11670	Durandé
+	11686	Elói Mendes
+	11699	Engenheiro Caldas
+	11701	Engenheiro Navarro
+	11704	Entre Folhas
+	11707	Entre Rios de Minas
+	11723	Ervália
+	11726	Esmeraldas
+	11727	Espera Feliz
+	11736	Espinosa
+	11740	Espírito Santo do Dourado
+	11745	Estiva
+	11749	Estrela Dalva
+	11753	Estrela do Indaiá
+	11756	Estrela do Sul
+	11761	Eugenópolis
+	11765	Ewbank da Câmara
+	11767	Extrema
+	11773	Fama
+	11774	Faria Lemos
+	11801	Felício dos Santos
+	11796	Felisburgo
+	11797	Felixlândia
+	11803	Fernandes Tourinho
+	11814	Ferros
+	11815	Fervedouro
+	11839	Florestal
+	11850	Formiga
+	11857	Formoso
+	11864	Fortaleza de Minas
+	11870	Fortuna de Minas
+	11878	Francisco Badaró
+	11881	Francisco Dumont
+	11885	Francisco Sá
+	11886	Franciscópolis
+	11891	Frei Gaspar
+	11892	Frei Inocêncio
+	11893	Frei Lagonegro
+	11898	Fronteira
+	11899	Fronteira dos Vales
+	11901	Fruta de Leite
+	11902	Frutal
+	11905	Funilândia
+	11912	Galiléia
+	11917	Gameleiras
+	11947	Glaucilândia
+	11956	Goiabeira
+	11962	Goianá
+	11974	Gonçalves
+	11973	Gonzaga
+	11976	Gouveia
+	11990	Governador Valadares
+	12008	Grão Mogol
+	12007	Grupiara
+	12025	Guanhães
+	12032	Guapé
+	12037	Guaraciaba
+	12040	Guaraciama
+	12050	Guaranésia
+	12043	Guarani
+	12056	Guarará
+	12063	Guarda-Mor
+	12074	Guaxupé
+	12080	Guidoval
+	12081	Guimarânia
+	12084	Guiricema
+	12085	Gurinhatã
+	12094	Heliodora
+	12116	Iapu
+	12127	Ibertioga
+	12164	Ibiá
+	12133	Ibiaí
+	12144	Ibiracatu
+	12145	Ibiraci
+	12155	Ibirité
+	12162	Ibitiúra de Minas
+	12163	Ibituruna
+	12168	Icaraí de Minas
+	12181	Igarapé
+	12189	Igaratinga
+	12199	Iguatama
+	12204	Ijaci
+	12215	Ilicínea
+	12224	Imbé de Minas
+	12230	Inconfidentes
+	12231	Indaiabira
+	12237	Indianópolis
+	12244	Ingaí
+	12250	Inhapim
+	12251	Inhaúma
+	12254	Inimutaba
+	12259	Ipaba
+	12261	Ipanema
+	12264	Ipatinga
+	12271	Ipiaçu
+	12295	Ipuiúna
+	12316	Iraí de Minas
+	12333	Itabira
+	12334	Itabirinha
+	12335	Itabirito
+	12339	Itacambira
+	12340	Itacarambi
+	12351	Itaguara
+	12361	Itaipé
+	12370	Itajubá
+	12377	Itamarandiba
+	12379	Itamarati de Minas
+	12381	Itambacuri
+	12386	Itambé do Mato Dentro
+	12387	Itamogi
+	12388	Itamonte
+	12390	Itanhandu
+	12393	Itanhomi
+	12395	Itaobim
+	12399	Itapagipe
+	12404	Itapecerica
+	12415	Itapeva
+	12455	Itatiaiuçu
+	12469	Itaú de Minas
+	12471	Itaúna
+	12465	Itaverava
+	12473	Itinga
+	12485	Itueta
+	12486	Ituiutaba
+	12488	Itumirim
+	12492	Iturama
+	12493	Itutinga
+	12516	Jaboticatubas
+	12525	Jacinto
+	12534	Jacuí
+	12533	Jacutinga
+	12539	Jaguaraçu
+	12608	Jaíba
+	12554	Jampruca
+	12555	Janaúba
+	12564	Januária
+	12568	Japaraíba
+	12573	Japonvar
+	12611	Jeceaba
+	12612	Jenipapo de Minas
+	12614	Jequeri
+	12615	Jequitaí
+	12616	Jequitibá
+	12617	Jequitinhonha
+	12625	Jesuânia
+	12642	Joaíma
+	12634	Joanésia
+	12663	João Monlevade
+	12666	João Pinheiro
+	12636	Joaquim Felício
+	12646	Jordânia
+	12652	José Gonçalves de Minas
+	12653	José Raydan
+	12649	Josenópolis
+	12671	Juatuba
+	12680	Juiz de Fora
+	12694	Juramento
+	12700	Juruaia
+	12712	Juvenília
+	12722	Ladainha
+	12725	Lagamar
+	12751	Lagoa da Prata
+	12766	Lagoa dos Patos
+	12736	Lagoa Dourada
+	12737	Lagoa Formosa
+	12739	Lagoa Grande
+	12744	Lagoa Santa
+	12786	Lajinha
+	12788	Lambari
+	12790	Lamim
+	12795	Laranjal
+	12801	Lassance
+	12808	Lavras
+	12813	Leandro Ferreira
+	12816	Leme do Prado
+	12820	Leopoldina
+	12824	Liberdade
+	12828	Lima Duarte
+	12830	Limeira do Oeste
+	12850	Lontra
+	12863	Luisburgo
+	12864	Luislândia
+	12868	Luminárias
+	12873	Luz
+	12897	Machacalis
+	12900	Machado
+	12908	Madre de Deus de Minas
+	12924	Malacacheta
+	12934	Mamonas
+	12946	Manga
+	12949	Manhuaçu
+	12950	Manhumirim
+	12958	Mantena
+	12962	Mar de Espanha
+	12987	Maravilhas
+	13005	Maria da Fé
+	13007	Mariana
+	13013	Marilac
+	13290	Mário Campos
+	13021	Maripá de Minas
+	13026	Marliéria
+	13028	Marmelópolis
+	13031	Martinho Campos
+	13033	Martins Soares
+	13048	Mata Verde
+	13053	Materlândia
+	13054	Mateus Leme
+	13055	Mathias Lobato
+	13056	Matias Barbosa
+	13057	Matias Cardoso
+	13063	Matipó
+	13069	Mato Verde
+	13071	Matozinhos
+	13076	Matutina
+	13090	Medeiros
+	13094	Medina
+	13098	Mendes Pimentel
+	13101	Mercês
+	13105	Mesquita
+	13122	Minas Novas
+	13125	Minduri
+	13130	Mirabela
+	13136	Miradouro
+	13153	Miraí
+	13152	Miravânia
+	13162	Moeda
+	13163	Moema
+	13176	Monjolos
+	13179	Monsenhor Paulo
+	13182	Montalvânia
+	13189	Monte Alegre de Minas
+	13196	Monte Azul
+	13198	Monte Belo
+	13201	Monte Carmelo
+	13204	Monte Formoso
+	13209	Monte Santo de Minas
+	13211	Monte Sião
+	13212	Monte Verde
+	13220	Montes Claros
+	13222	Montezuma
+	13228	Morada Nova de Minas
+	13247	Morro da Garça
+	13250	Morro do Pilar
+	13272	Munhoz
+	13278	Muriaé
+	13285	Mutum
+	13288	Muzambinho
+	13294	Nacip Raydan
+	13296	Nanuque
+	13297	Naque
+	13300	Natalândia
+	13305	Natércia
+	13308	Nazareno
+	13317	Nepomuceno
+	13327	Ninheira
+	13357	Nova Belém
+	13372	Nova Era
+	13398	Nova Lima
+	13406	Nova Módica
+	13419	Nova Ponte
+	13420	Nova Porteirinha
+	13426	Nova Resende
+	13436	Nova Serrana
+	13443	Nova União
+	13457	Novo Cruzeiro
+	13472	Novo Oriente de Minas
+	13483	Novorizonte
+	13493	Olaria
+	13501	Olhos-d'Água
+	13512	Olímpio Noronha
+	13506	Oliveira
+	13507	Oliveira Fortes
+	13514	Onça de Pitangui
+	13515	Oratórios
+	13520	Orizânia
+	13540	Ouro Branco
+	13541	Ouro Fino
+	13542	Ouro Preto
+	13548	Ouro Verde de Minas
+	13562	Padre Carvalho
+	13564	Padre Paraíso
+	13566	Pai Pedro
+	13569	Paineiras
+	13571	Pains
+	13572	Paiva
+	13581	Palma
+	13610	Palmópolis
+	13620	Papagaios
+	13684	Pará de Minas
+	13624	Paracatu
+	13627	Paraguaçu
+	13632	Paraisópolis
+	13650	Paraopeba
+	13685	Passa Quatro
+	13687	Passa Tempo
+	13689	Passa-Vinte
+	13690	Passabém
+	13700	Passos
+	13703	Patis
+	13707	Patos de Minas
+	13709	Patrocínio
+	13711	Patrocínio do Muriaé
+	13721	Paula Cândido
+	13729	Paulistas
+	13741	Pavão
+	13822	Peçanha
+	13746	Pedra Azul
+	13748	Pedra Bonita
+	13758	Pedra do Anta
+	13759	Pedra do Indaiá
+	13752	Pedra Dourada
+	13760	Pedralva
+	13765	Pedras de Maria da Cruz
+	13771	Pedrinópolis
+	13779	Pedro Leopoldo
+	13782	Pedro Teixeira
+	13799	Pequeri
+	13800	Pequi
+	13802	Perdigão
+	13803	Perdizes
+	13804	Perdões
+	13809	Periquito
+	13815	Pescador
+	13826	Piau
+	13832	Piedade de Caratinga
+	13833	Piedade de Ponte Nova
+	13834	Piedade do Rio Grande
+	13835	Piedade dos Gerais
+	13844	Pimenta
+	13857	Pingo-d'Água
+	13877	Pintópolis
+	13885	Piracema
+	13889	Pirajuba
+	13892	Piranga
+	13895	Piranguçu
+	13894	Piranguinho
+	13899	Pirapetinga
+	13900	Pirapora
+	13913	Piraúba
+	13924	Pitangui
+	13927	Piumhi
+	13928	Piumhi
+	13943	Planura
+	14047	Poço Fundo
+	14053	Poços de Caldas
+	13948	Pocrane
+	13955	Pompéu
+	13970	Ponte Nova
+	13976	Ponto Chique
+	13978	Ponto dos Volantes
+	13988	Porteirinha
+	14006	Porto Firme
+	14037	Poté
+	14038	Pouso Alegre
+	14039	Pouso Alto
+	14061	Prados
+	14069	Prata
+	14072	Pratápolis
+	14071	Pratinha
+	14076	Presidente Bernardes
+	14085	Presidente Juscelino
+	14089	Presidente Kubitschek
+	14094	Presidente Olegário
+	14113	Prudente de Morais
+	14127	Quartel Geral
+	14144	Queluzito
+	14175	Raposos
+	14176	Raul Soares
+	14180	Recreio
+	14187	Reduto
+	14198	Resende Costa
+	14203	Resplendor
+	14204	Ressaquinha
+	14209	Riachinho
+	14217	Riacho dos Machados
+	14247	Ribeirão das Neves
+	14245	Ribeirão Vermelho
+	14257	Rio Acima
+	14268	Rio Casca
+	14315	Rio do Prado
+	14272	Rio Doce
+	14273	Rio Espera
+	14280	Rio Manso
+	14285	Rio Novo
+	14287	Rio Paranaíba
+	14289	Rio Pardo de Minas
+	14290	Rio Piracicaba
+	14291	Rio Pomba
+	14292	Rio Preto
+	14302	Rio Vermelho
+	14323	Ritápolis
+	14327	Rochedo de Minas
+	14330	Rodeiro
+	14338	Romaria
+	14352	Rosário da Limeira
+	14357	Rubelita
+	14359	Rubim
+	14366	Sabará
+	14368	Sabinópolis
+	14372	Sacramento
+	14387	Salinas
+	14398	Salto da Divisa
+	14423	Santa Bárbara
+	14426	Santa Bárbara do Leste
+	14427	Santa Bárbara do Monte Verde
+	14430	Santa Bárbara do Tugúrio
+	14448	Santa Cruz de Minas
+	14450	Santa Cruz de Salinas
+	14453	Santa Cruz do Escalvado
+	14459	Santa Efigênia de Minas
+	14466	Santa Fé de Minas
+	14475	Santa Helena de Minas
+	14486	Santa Juliana
+	14490	Santa Luzia
+	14500	Santa Margarida
+	14509	Santa Maria de Itabira
+	14515	Santa Maria do Salto
+	14516	Santa Maria do Suaçuí
+	14527	Santa Rita de Caldas
+	14529	Santa Rita de Ibitipoca
+	14530	Santa Rita de Jacutinga
+	14531	Santa Rita de Minas
+	14533	Santa Rita do Itueto
+	14537	Santa Rita do Sapucaí
+	14541	Santa Rosa da Serra
+	14565	Santa Vitória
+	14572	Santana da Vargem
+	14573	Santana de Cataguases
+	14576	Santana de Pirapama
+	14580	Santana do Deserto
+	14581	Santana do Garambéu
+	14584	Santana do Jacaré
+	14586	Santana do Manhuaçu
+	14590	Santana do Paraíso
+	14592	Santana do Riacho
+	14596	Santana dos Montes
+	14621	Santo Antônio do Amparo
+	14623	Santo Antônio do Aventureiro
+	14626	Santo Antônio do Grama
+	14627	Santo Antônio do Itambé
+	14629	Santo Antônio do Jacinto
+	14633	Santo Antônio do Monte
+	14638	Santo Antônio do Retiro
+	14639	Santo Antônio do Rio Abaixo
+	14649	Santo Hipólito
+	14654	Santos Dumont
+	14837	São Bento Abade
+	14851	São Brás do Suaçuí
+	14866	São Domingos das Dores
+	14873	São Domingos do Prata
+	14901	São Félix de Minas
+	14882	São Francisco
+	14888	São Francisco de Paula
+	14889	São Francisco de Sales
+	14892	São Francisco do Glória
+	14912	São Geraldo
+	14913	São Geraldo da Piedade
+	14915	São Geraldo do Baixio
+	14917	São Gonçalo do Abaeté
+	14921	São Gonçalo do Pará
+	14923	São Gonçalo do Rio Abaixo
+	14924	São Gonçalo do Rio Preto
+	14925	São Gonçalo do Sapucaí
+	14927	São Gotardo
+	15002	São João Batista do Glória
+	15010	São João da Lagoa
+	15011	São João da Mata
+	15014	São João da Ponte
+	15019	São João das Missões
+	15023	São João del Rei
+	15032	São João do Manhuaçu
+	15033	São João do Manteninha
+	15035	São João do Oriente
+	15036	São João do Pacuí
+	15038	São João do Paraíso
+	15003	São João Evangelista
+	15004	São João Nepomuceno
+	14932	São Joaquim de Bicas
+	14939	São José da Barra
+	14945	São José da Lapa
+	14946	São José da Safira
+	14948	São José da Varginha
+	14959	São José do Alegre
+	14969	São José do Divino
+	14971	São José do Goiabal
+	14975	São José do Jacuri
+	14977	São José do Mantimento
+	15052	São Lourenço
+	15086	São Miguel do Anta
+	15111	São Pedro da União
+	15120	São Pedro do Suaçuí
+	15124	São Pedro dos Ferros
+	15130	São Romão
+	15132	São Roque de Minas
+	15138	São Sebastião da Bela Vista
+	15141	São Sebastião da Vargem Alegre
+	15144	São Sebastião do Anta
+	15146	São Sebastião do Maranhão
+	15147	São Sebastião do Oeste
+	15148	São Sebastião do Paraíso
+	15150	São Sebastião do Rio Preto
+	15151	São Sebastião do Rio Verde
+	15158	São Thomé das Letras
+	15159	São Tiago
+	15160	São Tomás de Aquino
+	15172	São Vicente de Minas
+	14664	Sapucaí-Mirim
+	14670	Sardoá
+	14672	Sarzedo
+	14691	Sem-Peixe
+	14694	Senador Amaral
+	14696	Senador Cortes
+	14698	Senador Firmino
+	14701	Senador José Bento
+	14704	Senador Modestino Gonçalves
+	14711	Senhora de Oliveira
+	14712	Senhora do Porto
+	14713	Senhora dos Remédios
+	14717	Sericita
+	14719	Seritinga
+	14724	Serra Azul de Minas
+	14736	Serra da Saudade
+	14741	Serra do Salitre
+	14742	Serra dos Aimorés
+	14744	Serrania
+	14748	Serranópolis de Minas
+	14746	Serranos
+	14755	Serro
+	14765	Sete Lagoas
+	14768	Setubinha
+	14779	Silveirânia
+	14781	Silvianópolis
+	14787	Simão Pereira
+	14784	Simonésia
+	14799	Sobrália
+	14804	Soledade de Minas
+	15191	Tabuleiro
+	15202	Taiobeiras
+	15224	Taparuba
+	15233	Tapira
+	15237	Tapiraí
+	15244	Taquaraçu de Minas
+	15256	Tarumirim
+	15268	Teixeiras
+	15301	Teófilo Otoni
+	15319	Timóteo
+	15321	Tiradentes
+	15323	Tiros
+	15325	Tocantins
+	15328	Tocos do Moji
+	15330	Toledo
+	15333	Tombos
+	15373	Três Corações
+	15378	Três Marias
+	15381	Três Pontas
+	15392	Tumiritinga
+	15398	Tupaciguara
+	15413	Turmalina
+	15420	Turvolândia
+	15438	Ubá
+	15431	Ubaí
+	15427	Ubaporanga
+	15433	Uberaba
+	15434	Uberlândia
+	15448	Umburatiba
+	15453	Unaí
+	15460	União de Minas
+	15470	Uruana de Minas
+	15478	Urucânia
+	15476	Urucuia
+	15508	Vargem Alegre
+	15510	Vargem Bonita
+	15514	Vargem Grande do Rio Pardo
+	15517	Varginha
+	15520	Varjão de MInas
+	15621	Várzea da Palma
+	15523	Varzelândia
+	15525	Vazante
+	15540	Verdelândia
+	15542	Veredinha
+	15547	Veríssimo
+	15543	Vermelho Novo
+	15548	Vespasiano
+	15607	Viçosa
+	15562	Vieiras
+	15582	Virgem da Lapa
+	15585	Virgínia
+	15583	Virginópolis
+	15584	Virgolândia
+	15587	Visconde do Rio Branco
+	15609	Volta Grande
+	15628	Wenceslau Braz
+PA	Pará
+	10056	Abaetetuba
+	10063	Abel Figueiredo
+	10073	Acará
+	10090	Afuá
+	15648	Água Azul do Norte
+	10127	Alenquer
+	10141	Almeirim
+	10153	Altamira
+	10231	Anajás
+	10234	Ananindeua
+	10236	Anapu
+	10443	Augusto Corrêa
+	10452	Aurora do Pará
+	10458	Aveiro
+	10473	Bagre
+	10480	Baião
+	10503	Bannach
+	10511	Barcarena
+	10615	Belém
+	10612	Belterra
+	10625	Benevides
+	10716	Bom Jesus do Tocantins
+	10738	Bonito
+	10765	Bragança
+	10768	Brasil Novo
+	10791	Brejo Grande do Araguaia
+	10801	Breu Branco
+	10802	Breves
+	10820	Bujaru
+	10871	Cachoeira do Arari
+	10872	Cachoeira do Piriá
+	10952	Cametá
+	11031	Canaã dos Carajás
+	11062	Capanema
+	11085	Capitão Poço
+	11184	Castanhal
+	11275	Chaves
+	11319	Colares
+	11354	Conceição do Araguaia
+	11368	Concórdia do Pará
+	11514	Cumaru do Norte
+	11523	Curionópolis
+	11533	Curralinho
+	11536	Curuá
+	11537	Curuçá
+	11626	Dom Eliseu
+	11679	Eldorado do Carajás
+	11776	Faro
+	11837	Floresta do Araguaia
+	11923	Garrafão do Norte
+	11965	Goianésia do Pará
+	12089	Gurupá
+	12182	Igarapé Açu
+	12184	Igarapé Miri
+	12248	Inhangapi
+	12282	Ipixuna do Pará
+	12320	Irituia
+	12363	Itaituba
+	12490	Itupiranga
+	12519	Jacareacanga
+	12530	Jacundá
+	12702	Juruti
+	12833	Limoeiro do Ajuru
+	13293	Mãe do Rio
+	12911	Magalhães Barata
+	12964	Marabá
+	12969	Maracanã
+	12979	Marapanim
+	13022	Marituba
+	13093	Medicilândia
+	13096	Melgaço
+	13159	Mocajuba
+	13170	Moju
+	13171	Mojuí Dos Campos
+	13187	Monte Alegre
+	13259	Muaná
+	13375	Nova Esperança do Piriá
+	13393	Nova Ipixuna
+	13439	Nova Timboteua
+	13475	Novo Progresso
+	13476	Novo Repartimento
+	15683	Óbidos
+	13491	Oeiras do Pará
+	13518	Oriximiná
+	13552	Ourém
+	13533	Ourilândia do Norte
+	13556	Pacajá
+	13578	Palestina do Pará
+	13626	Paragominas
+	13655	Parauapebas
+	13717	Pau d'Arco
+	13788	Peixe-Boi
+	13929	Piçarra
+	13932	Placas
+	13959	Ponta de Pedras
+	13990	Portel
+	14025	Porto de Moz
+	14066	Prainha
+	14100	Primavera
+	14130	Quatipuru
+	14184	Redenção
+	14281	Rio Maria
+	14345	Rondon do Pará
+	14362	Rurópolis
+	14389	Salinópolis
+	14407	Salvaterra
+	14428	Santa Bárbara do Pará
+	14451	Santa Cruz do Arari
+	14485	Santa Izabel do Pará
+	14497	Santa Luzia do Pará
+	14508	Santa Maria das Barreiras
+	14514	Santa Maria do Pará
+	14578	Santana do Araguaia
+	14598	Santarém
+	14599	Santarém Novo
+	14641	Santo Antônio do Tauá
+	14852	São Caetano de Odivelas
+	14867	São Domingos do Araguaia
+	14869	São Domingos do Capim
+	14906	São Félix do Xingu
+	14896	São Francisco do Pará
+	14914	São Geraldo do Araguaia
+	15013	São João da Ponta
+	15022	São João de Pirabas
+	15024	São João do Araguaia
+	15090	São Miguel do Guamá
+	15139	São Sebastião da Boa Vista
+	14661	Sapucaia
+	14702	Senador José Porfírio
+	14814	Soure
+	15201	Tailândia
+	15289	Terra Alta
+	15297	Terra Santa
+	15334	Tomé-Açu
+	15345	Tracuateua
+	15349	Trairão
+	15387	Tucumã
+	15389	Tucuruí
+	15443	Ulianópolis
+	15471	Uruará
+	15564	Vigia
+	15588	Viseu
+	15604	Vitória do Xingu
+	15641	Xinguara
+PB	Paraíba
+	15653	Água Branca
+	10100	Aguiar
+	10108	Alagoa Grande
+	10109	Alagoa Nova
+	10110	Alagoinha
+	10116	Alcantil
+	10135	Algodão de Jandaíra
+	10136	Alhandra
+	10219	Amparo
+	10284	Aparecida
+	10366	Araçagi
+	10347	Arara
+	10357	Araruna
+	10383	Areia
+	10386	Areia de Baraúnas
+	10387	Areial
+	10405	Aroeiras
+	10430	Assunção
+	10589	Baía da Traição
+	10496	Bananeiras
+	10505	Baraúna
+	10525	Barra de Santa Rosa
+	10526	Barra de Santana
+	10530	Barra de São Miguel
+	10587	Bayeux
+	10614	Belém
+	10619	Belém do Brejo do Cruz
+	10634	Bernardino Batista
+	10664	Boa Ventura
+	10667	Boa Vista
+	10700	Bom Jesus
+	10725	Bom Sucesso
+	10741	Bonito de Santa Fé
+	10743	Boqueirão
+	10751	Borborema
+	10795	Brejo do Cruz
+	10797	Brejo dos Santos
+	10842	Caaporã
+	10845	Cabaceiras
+	10850	Cabedelo
+	10874	Cachoeira dos Índios
+	10880	Cacimba de Areia
+	10881	Cacimba de Dentro
+	10882	Cacimbas
+	10907	Caiçara
+	10915	Cajazeiras
+	10917	Cajazeirinhas
+	10924	Caldas Brandão
+	10936	Camalaú
+	10962	Campina Grande
+	11073	Capim
+	11118	Caraúbas
+	11164	Carrapateira
+	11182	Casserengue
+	11203	Catingueira
+	11205	Catolé do Rocha
+	11211	Caturité
+	11344	Conceição
+	11370	Condado
+	11371	Conde
+	11377	Congo
+	11406	Coremas
+	11459	Coxixola
+	11492	Cruz do Espírito Santo
+	11505	Cubati
+	11509	Cuité
+	11510	Cuité de Mamanguape
+	11508	Cuitegi
+	11531	Curral de Cima
+	11530	Curral Velho
+	11560	Damião
+	11579	Desterro
+	11584	Diamante
+	11642	Dona Inês
+	11665	Duas Estradas
+	11687	Emas
+	11731	Esperança
+	11770	Fagundes
+	11894	Frei Martinho
+	11911	Gado Bravo
+	12034	Guarabira
+	12086	Gurinhém
+	12087	Gurjão
+	12130	Ibiara
+	12179	Igaracy
+	12217	Imaculada
+	12245	Ingá
+	12325	Itabaiana
+	12430	Itaporanga
+	12432	Itapororoca
+	12461	Itatuba
+	12518	Jacaraú
+	12621	Jericó
+	12665	João Pessoa
+	12643	Joca Claudino
+	12669	Juarez Távora
+	12672	Juazeirinho
+	12683	Junco do Seridó
+	12698	Juripiranga
+	12699	Juru
+	12733	Lagoa
+	12752	Lagoa de Dentro
+	12746	Lagoa Seca
+	12802	Lastro
+	12842	Livramento
+	12848	Logradouro
+	12858	Lucena
+	13292	Mãe d'Água
+	12930	Malta
+	12931	Mamanguape
+	12940	Manaíra
+	12990	Marcação
+	13003	Mari
+	13023	Marizópolis
+	13043	Massaranduba
+	13050	Mataraca
+	13061	Matinhas
+	13065	Mato Grosso
+	13075	Maturéia
+	13164	Mogeiro
+	13181	Montadas
+	13205	Monte Horebe
+	13215	Monteiro
+	13266	Mulungu
+	13304	Natuba
+	13309	Nazarezinho
+	13379	Nova Floresta
+	13410	Nova Olinda
+	13417	Nova Palmeira
+	13494	Olho d'Água
+	13505	Olivedos
+	13544	Ouro Velho
+	13652	Parari
+	13692	Passagem
+	13706	Patos
+	13726	Paulista
+	13750	Pedra Branca
+	13754	Pedra Lavrada
+	13764	Pedras de Fogo
+	13781	Pedro Régis
+	13824	Piancó
+	13830	Picuí
+	13836	Pilar
+	13841	Pilões
+	13843	Pilõezinhos
+	13920	Pirpirituba
+	13925	Pitimbu
+	13946	Pocinhos
+	14046	Poço Dantas
+	14052	Poço de José de Moura
+	13951	Pombal
+	14068	Prata
+	14107	Princesa Isabel
+	14118	Puxinanã
+	14140	Queimadas
+	14158	Quixaba
+	14194	Remígio
+	14221	Riachão
+	14223	Riachão do Bacamarte
+	14226	Riachão do Poço
+	14215	Riacho de Santo Antônio
+	14216	Riacho dos Cavalos
+	14299	Rio Tinto
+	14382	Salgadinho
+	14385	Salgado de São Félix
+	14433	Santa Cecília
+	14440	Santa Cruz
+	14471	Santa Helena
+	14478	Santa Inês
+	14489	Santa Luzia
+	14525	Santa Rita
+	14552	Santa Teresinha
+	14574	Santana de Mangueira
+	14595	Santana dos Garrotes
+	14608	Santo André
+	14834	São Bentinho
+	14836	São Bento
+	14862	São Domingos
+	14870	São Domingos do Cariri
+	14879	São Francisco
+	15027	São João do Cariri
+	15042	São João do Rio do Peixe
+	15046	São João do Tigre
+	14943	São José da Lagoa Tapada
+	14952	São José de Caiana
+	14953	São José de Espinharas
+	14955	São José de Piranhas
+	14956	São José de Princesa
+	14962	São José do Bonfim
+	14963	São José do Brejo do Cruz
+	14986	São José do Sabugi
+	14994	São José dos Cordeiros
+	14997	São José dos Ramos
+	15068	São Mamede
+	15084	São Miguel de Taipu
+	15142	São Sebastião de Lagoa de Roça
+	15154	São Sebastião do Umbuzeiro
+	15173	São Vicente do Seridó
+	14665	Sapé
+	14725	Serra Branca
+	14735	Serra da Raiz
+	14728	Serra Grande
+	14733	Serra Redonda
+	14750	Serraria
+	14763	Sertãozinho
+	14797	Sobrado
+	14807	Solânea
+	14802	Soledade
+	14813	Sossêgo
+	14815	Sousa
+	14825	Sumé
+	15196	Tacima
+	15230	Taperoá
+	15262	Tavares
+	15265	Teixeira
+	15277	Tenório
+	15362	Triunfo
+	15442	Uiraúna
+	15449	Umbuzeiro
+	15613	Várzea
+	15563	Vieirópolis
+	15593	Vista Serrana
+	15644	Zabelê
+PR	Paraná
+	10060	Abatiá
+	10083	Adrianópolis
+	10099	Agudos do Sul
+	10144	Almirante Tamandaré
+	10155	Altamira do Paraná
+	10177	Alto Paraíso
+	10175	Alto Paraná
+	10180	Alto Piquiri
+	10187	Altônia
+	10188	Altônia
+	10200	Alvorada do Sul
+	10203	Amaporã
+	10222	Ampére
+	10229	Anahy
+	10243	Andirá
+	15681	Ângulo
+	10269	Antonina
+	10279	Antônio Olinto
+	10301	Apucarana
+	10340	Arapongas
+	10342	Arapoti
+	10345	Arapuã
+	10358	Araruna
+	10363	Araucária
+	10398	Ariranha do Ivaí
+	10426	Assaí
+	10429	Assis Chateaubriand
+	10433	Astorga
+	10435	Atalaia
+	10491	Balsa Nova
+	10500	Bandeirantes
+	10510	Barbosa Ferraz
+	10537	Barra do Jacaré
+	10547	Barracão
+	10595	Bela Vista da Caroba
+	10599	Bela Vista do Paraíso
+	10655	Bituruna
+	10659	Boa Esperança
+	10660	Boa Esperança do Iguaçu
+	10665	Boa Ventura de São Roque
+	10668	Boa Vista da Aparecida
+	10684	Bocaiúva do Sul
+	10714	Bom Jesus do Sul
+	10727	Bom Sucesso
+	10729	Bom Sucesso do Sul
+	10754	Borrazópolis
+	10764	Braganey
+	10772	Brasilândia do Sul
+	10894	Cafeara
+	10896	Cafelândia
+	10897	Cafezal do Sul
+	10929	Califórnia
+	10944	Cambará
+	10951	Cambé
+	10946	Cambira
+	10965	Campina da Lagoa
+	10968	Campina do Simão
+	10963	Campina Grande do Sul
+	10985	Campo Bonito
+	11007	Campo do Tenente
+	10992	Campo Largo
+	10996	Campo Magro
+	10998	Campo Mourão
+	11550	Cândido de Abreu
+	11039	Candói
+	11054	Cantagalo
+	11063	Capanema
+	11084	Capitão Leônidas Marques
+	11104	Carambeí
+	11141	Carlópolis
+	11176	Cascavel
+	11191	Castro
+	11196	Catanduvas
+	11237	Centenário do Sul
+	11249	Cerro Azul
+	11551	Céu Azul
+	11278	Chopinzinho
+	11289	Cianorte
+	11290	Cidade Gaúcha
+	11300	Clevelândia
+	11328	Colombo
+	11329	Colorado
+	11381	Congonhinhas
+	11385	Conselheiro Mairinck
+	11390	Contenda
+	11398	Corbélia
+	11410	Cornélio Procópio
+	11417	Coronel Domingos Soares
+	11430	Coronel Vivida
+	11439	Corumbataí do Sul
+	11490	Cruz Machado
+	11496	Cruzeiro do Iguaçu
+	11497	Cruzeiro do Oeste
+	11499	Cruzeiro do Sul
+	11502	Cruzmaltina
+	11524	Curitiba
+	11526	Curiúva
+	11585	Diamante d'Oeste
+	11586	Diamante do Norte
+	11587	Diamante do Sul
+	11620	Dois Vizinhos
+	11650	Douradina
+	11655	Doutor Camargo
+	11660	Doutor Ulysses
+	11712	Enéas Marques
+	11698	Engenheiro Beltrão
+	11708	Entre Rios do Oeste
+	11732	Esperança Nova
+	11734	Espigão Alto do Iguaçu
+	11777	Farol
+	11781	Faxinal
+	11786	Fazenda Rio Grande
+	11909	Fênix
+	11802	Fernandes Pinheiro
+	11816	Figueira
+	11825	Flor da Serra do Sul
+	11828	Floraí
+	11835	Floresta
+	11840	Florestópolis
+	11846	Flórida
+	11854	Formosa do Oeste
+	11871	Foz do Iguaçu
+	11872	Foz do Jordão
+	11876	Francisco Alves
+	11879	Francisco Beltrão
+	11934	General Carneiro
+	11955	Godoy Moreira
+	11968	Goioerê
+	11969	Goioxim
+	11996	Grandes Rios
+	12078	Guaíra
+	12015	Guairaçá
+	12023	Guamiranga
+	12029	Guapirama
+	12030	Guaporema
+	12036	Guaraci
+	12047	Guaraniaçu
+	12052	Guarapuava
+	12053	Guaraqueçaba
+	12059	Guaratuba
+	12104	Honório Serpa
+	12120	Ibaiti
+	12126	Ibema
+	12142	Ibiporã
+	12169	Icaraíma
+	12198	Iguaraçu
+	12202	Iguatu
+	12219	Imbaú
+	12221	Imbituva
+	12256	Inácio Martins
+	12229	Inajá
+	12238	Indianópolis
+	12275	Ipiranga
+	12286	Iporã
+	12301	Iracema do Oeste
+	12312	Irati
+	12318	Iretama
+	12350	Itaguajé
+	12360	Itaipulândia
+	12382	Itambaracá
+	12384	Itambé
+	12407	Itapejara d'Oeste
+	12411	Itaperuçu
+	12472	Itaúna do Sul
+	12501	Ivaí
+	12498	Ivaiporã
+	12500	Ivaté
+	12499	Ivatuba
+	12513	Jaboti
+	12520	Jacarezinho
+	12536	Jaguapitã
+	12542	Jaguariaíva
+	12557	Jandaia do Sul
+	12563	Janiópolis
+	12571	Japira
+	12576	Japurá
+	12585	Jardim Alegre
+	12586	Jardim Olinda
+	12597	Jataizinho
+	12626	Jesuítas
+	12640	Joaquim Távora
+	12685	Jundiaí do Sul
+	12695	Juranda
+	12706	Jussara
+	12720	Kaloré
+	12792	Lapa
+	12796	Laranjal
+	12800	Laranjeiras do Sul
+	12822	Leópolis
+	12826	Lidianópolis
+	12835	Lindoeste
+	12846	Loanda
+	12847	Lobato
+	12849	Londrina
+	12866	Luiziana
+	12869	Lunardelli
+	12870	Lupionópolis
+	12929	Mallet
+	12933	Mamborê
+	12942	Mandaguaçu
+	12941	Mandaguari
+	12943	Mandirituba
+	12945	Manfrinópolis
+	12948	Mangueirinha
+	12953	Manoel Ribas
+	12998	Marechal Cândido Rondon
+	13004	Maria Helena
+	13006	Marialva
+	13017	Marilândia do Sul
+	13014	Marilena
+	13015	Mariluz
+	13018	Maringá
+	13025	Mariópolis
+	13020	Maripá
+	13027	Marmeleiro
+	13030	Marquinho
+	13037	Marumbi
+	13052	Matelândia
+	13062	Matinhos
+	13068	Mato Rico
+	13084	Mauá da Serra
+	13092	Medianeira
+	13100	Mercedes
+	13135	Mirador
+	13148	Miraselva
+	13157	Missal
+	13231	Moreira Sales
+	13235	Morretes
+	13273	Munhoz de Melo
+	13339	Nossa Senhora das Graças
+	13346	Nova Aliança do Ivaí
+	13350	Nova América da Colina
+	13353	Nova Aurora
+	13367	Nova Cantu
+	13374	Nova Esperança
+	13376	Nova Esperança do Sudoeste
+	13382	Nova Fátima
+	13397	Nova Laranjeiras
+	13399	Nova Londrina
+	13415	Nova Olímpia
+	13422	Nova Prata do Iguaçu
+	13431	Nova Santa Bárbara
+	13435	Nova Santa Rosa
+	13438	Nova Tebas
+	13466	Novo Itacolomi
+	13525	Ortigueira
+	13535	Ourizona
+	13549	Ouro Verde do Oeste
+	13573	Paiçandu
+	13586	Palmas
+	13589	Palmeira
+	13606	Palmital
+	13611	Palotina
+	13662	Paraíso do Norte
+	13636	Paranacity
+	13637	Paranaguá
+	13640	Paranapoema
+	13644	Paranavaí
+	13704	Pato Bragado
+	13705	Pato Branco
+	13722	Paula Freitas
+	13733	Paulo Frontin
+	13743	Peabiru
+	13812	Perobal
+	14121	Pérola
+	14122	Pérola d'Oeste
+	13930	Piên
+	13858	Pinhais
+	13862	Pinhal de São Bento
+	13865	Pinhalão
+	13873	Pinhão
+	13912	Piraí do Sul
+	13904	Piraquara
+	13921	Pitanga
+	13922	Pitangueiras
+	13935	Planaltina do Paraná
+	13938	Planalto
+	13957	Ponta Grossa
+	13962	Pontal do Paraná
+	13985	Porecatu
+	13998	Porto Amazonas
+	13999	Porto Barreiro
+	14015	Porto Rico
+	14021	Porto Vitória
+	14060	Prado Ferreira
+	14067	Pranchita
+	14078	Presidente Castelo Branco
+	14105	Primeiro de Maio
+	14114	Prudentópolis
+	14128	Quarto Centenário
+	14129	Quatiguá
+	14132	Quatro Barras
+	14134	Quatro Pontes
+	14137	Quedas do Iguaçu
+	14146	Querência do Norte
+	14150	Quinta do Sol
+	14156	Quitandinha
+	14169	Ramilândia
+	14171	Rancho Alegre
+	14172	Rancho Alegre d'Oeste
+	14177	Realeza
+	14178	Rebouças
+	14195	Renascença
+	14199	Reserva
+	14201	Reserva do Iguaçu
+	14240	Ribeirão Claro
+	14249	Ribeirão do Pinhal
+	14258	Rio Azul
+	14260	Rio Bom
+	14262	Rio Bonito do Iguaçu
+	14265	Rio Branco do Ivaí
+	14266	Rio Branco do Sul
+	14283	Rio Negro
+	14337	Rolândia
+	14340	Roncador
+	14344	Rondon
+	14354	Rosário do Ivaí
+	14370	Sabáudia
+	14384	Salgado Filho
+	14401	Salto do Itararé
+	14403	Salto do Lontra
+	14419	Santa Amélia
+	14434	Santa Cecília do Pavão
+	14449	Santa Cruz de Monte Castelo
+	14464	Santa Fé
+	14472	Santa Helena
+	14479	Santa Inês
+	14482	Santa Isabel do Ivaí
+	14484	Santa Izabel do Oeste
+	14499	Santa Lúcia
+	14513	Santa Maria do Oeste
+	14518	Santa Mariana
+	14521	Santa Mônica
+	14555	Santa Tereza do Oeste
+	14562	Santa Terezinha de Itaipu
+	14583	Santana do Itararé
+	14614	Santo Antônio da Platina
+	14624	Santo Antônio do Caiuá
+	14635	Santo Antônio do Paraíso
+	14640	Santo Antônio do Sudoeste
+	14650	Santo Inácio
+	14857	São Carlos do Ivaí
+	14929	São Jerônimo da Serra
+	14998	São João
+	15026	São João do Caiuá
+	15030	São João do Ivaí
+	15047	São João do Triunfo
+	14935	São Jorge d'Oeste
+	14936	São Jorge do Ivaí
+	14937	São Jorge do Patrocínio
+	14941	São José da Boa Vista
+	14951	São José das Palmeiras
+	14995	São José dos Pinhais
+	15069	São Manoel do Paraná
+	15077	São Mateus do Sul
+	15092	São Miguel do Iguaçu
+	15116	São Pedro do Iguaçu
+	15117	São Pedro do Ivaí
+	15118	São Pedro do Paraná
+	15137	São Sebastião da Amoreira
+	15162	São Tomé
+	14659	Sapopema
+	14668	Sarandi
+	14676	Saudade do Iguaçu
+	14709	Sengés
+	14749	Serranópolis do Iguaçu
+	14757	Sertaneja
+	14758	Sertanópolis
+	14792	Siqueira Campos
+	14822	Sulina
+	15209	Tamarana
+	15211	Tamboara
+	15226	Tapejara
+	15234	Tapira
+	15266	Teixeira Soares
+	15273	Telêmaco Borba
+	15290	Terra Boa
+	15294	Terra Rica
+	15295	Terra Roxa
+	15304	Tibagi
+	15310	Tijucas do Sul
+	15329	Toledo
+	15332	Tomazina
+	15371	Três Barras do Paraná
+	15394	Tunas do Paraná
+	15395	Tuneiras do Oeste
+	15409	Tupãssi
+	15418	Turvo
+	15436	Ubiratã
+	15451	Umuarama
+	15459	União da Vitória
+	15454	Uniflor
+	15466	Uraí
+	15528	Ventania
+	15536	Vera Cruz do Oeste
+	15546	Verê
+	15586	Virmond
+	15595	Vitorino
+	15629	Wenceslau Braz
+	15634	Xambrê
+PE	Pernambuco
+	10066	Abreu e Lima
+	10085	Afogados da Ingazeira
+	10089	Afrânio
+	10091	Agrestina
+	15663	Água Preta
+	15665	Águas Belas
+	10111	Alagoinha
+	10137	Aliança
+	10158	Altinho
+	10206	Amaraji
+	10250	Angelim
+	10370	Araçoiaba
+	10355	Araripina
+	10379	Arcoverde
+	10524	Barra de Guabiraba
+	10556	Barreiros
+	10617	Belém de Maria
+	10618	Belém de São Francisco
+	10621	Belém do São Francisco
+	10608	Belo Jardim
+	10643	Betânia
+	10645	Bezerros
+	10685	Bodocó
+	10690	Bom Conselho
+	10692	Bom Jardim
+	10736	Bonito
+	10799	Brejão
+	10786	Brejinho
+	10793	Brejo da Madre de Deus
+	10815	Buenos Aires
+	10839	Buíque
+	10852	Cabo
+	10855	Cabo de Santo Agostinho
+	10857	Cabrobó
+	10876	Cachoeirinha
+	10892	Caetés
+	10932	Calçado
+	10931	Calumbi
+	10941	Camaragibe
+	10954	Camocim de São Félix
+	11020	Camutanga
+	11045	Canhotinho
+	11092	Capoeiras
+	11157	Carnaíba
+	11156	Carnaubeira da Penha
+	11162	Carpina
+	11166	Caruaru
+	11181	Casinhas
+	11201	Catende
+	11231	Cedro
+	11288	Chã de Alegria
+	11286	Chã Grande
+	11335	Colônia Leopoldina
+	11369	Condado
+	11435	Correntes
+	11437	Cortês
+	11513	Cumaru
+	11520	Cupira
+	11540	Custódia
+	11649	Dormentes
+	11724	Escada
+	11769	Exu
+	11790	Feira Nova
+	11807	Fernando de Noronha
+	11808	Fernando de Noronha (Distrito Estadual)
+	11813	Ferreiros
+	11830	Flores
+	11834	Floresta
+	11895	Frei Miguelinho
+	11915	Gameleira
+	11919	Garanhuns
+	11953	Glória do Goitá
+	11957	Goiana
+	11997	Granito
+	12002	Gravatá
+	12011	Guabiraba
+	12118	Iati
+	12139	Ibimirim
+	12147	Ibirajuba
+	12188	Igarassu
+	12197	Iguaraci
+	12211	Ilha de Itamaracá
+	12228	Inajá
+	12243	Ingazeira
+	12283	Ipojuca
+	12290	Ipubi
+	12344	Itacuruba
+	12467	Itaíba
+	12375	Itamaracá
+	12385	Itambé
+	12412	Itapetim
+	12426	Itapissuma
+	12446	Itaquitinga
+	12508	Jaboatão
+	12509	Jaboatão dos Guararapes
+	12577	Jaqueira
+	12599	Jataúba
+	12602	Jatobá
+	12657	João Alfredo
+	12638	Joaquim Nabuco
+	12676	Jucati
+	12690	Jupi
+	12697	Jurema
+	12753	Lagoa de Itaenga
+	12758	Lagoa do Carro
+	12759	Lagoa do Itaenga
+	12761	Lagoa do Ouro
+	12765	Lagoa dos Gatos
+	12738	Lagoa Grande
+	12781	Lajedo
+	12831	Limoeiro
+	12886	Macaparana
+	12901	Machados
+	12938	Manari
+	12975	Maraial
+	13140	Mirandiba
+	13230	Moreilândia
+	13232	Moreno
+	13313	Nazaré da Mata
+	13502	Olinda
+	13523	Orobó
+	13524	Orocó
+	13532	Ouricuri
+	13583	Palmares
+	13600	Palmeirina
+	13615	Panelas
+	13642	Paranatama
+	13679	Parnamirim
+	13695	Passira
+	13719	Paudalho
+	13725	Paulista
+	13745	Pedra
+	13816	Pesqueira
+	13819	Petrolândia
+	13817	Petrolina
+	14054	Poção
+	13952	Pombos
+	14101	Primavera
+	14153	Quipapá
+	14159	Quixaba
+	14179	Recife
+	14212	Riacho das Almas
+	14236	Ribeirão
+	14274	Rio Formoso
+	14375	Sairé
+	14381	Salgadinho
+	14386	Salgueiro
+	14392	Saloá
+	14415	Sanharó
+	14439	Santa Cruz
+	14442	Santa Cruz da Baixa Verde
+	14452	Santa Cruz do Capibaribe
+	14462	Santa Filomena
+	14505	Santa Maria da Boa Vista
+	14511	Santa Maria do Cambucá
+	14558	Santa Terezinha
+	14833	São Benedito do Sul
+	14843	São Bento do Una
+	14854	São Caitano
+	14999	São João
+	14933	São Joaquim do Monte
+	14942	São José da Coroa Grande
+	14961	São José do Belmonte
+	14970	São José do Egito
+	15053	São Lourenço da Mata
+	15171	São Vicente Férrer
+	14734	Serra Talhada
+	14754	Serrita
+	14759	Sertânia
+	14793	Sirinhaém
+	14805	Solidão
+	14826	Surubim
+	15187	Tabira
+	15193	Tacaimbó
+	15194	Tacaratu
+	15208	Tamandaré
+	15247	Taquaritinga do Norte
+	15287	Terezinha
+	15291	Terra Nova
+	15311	Timbaúba
+	15337	Toritama
+	15346	Tracunhaém
+	15360	Trindade
+	15363	Triunfo
+	15399	Tupanatinga
+	15404	Tuparetama
+	15529	Venturosa
+	15539	Verdejante
+	15544	Vertente do Lério
+	15545	Vertentes
+	15559	Vicência
+	15601	Vitória de Santo Antão
+	15640	Xexéu
+PI	Piauí
+	10074	Acauã
+	10092	Agricolândia
+	15651	Água Branca
+	10112	Alagoinha do Piauí
+	10125	Alegrete do Piauí
+	10173	Alto Longá
+	10186	Altos
+	10198	Alvorada do Gurguéia
+	10209	Amarante
+	10254	Angical do Piauí
+	10283	Anísio de Abreu
+	10271	Antônio Almeida
+	10404	Aroazes
+	10406	Aroeiras do Itaim
+	10407	Arraial
+	10431	Assunção do Piauí
+	10459	Avelino Lopes
+	10477	Baixa Grande do Ribeiro
+	10522	Barra d'Alcântara
+	10549	Barras
+	10552	Barreiras do Piauí
+	10562	Barro Duro
+	10582	Batalha
+	10600	Bela Vista do Piauí
+	10620	Belém do Piauí
+	10622	Beneditinos
+	10639	Bertolínia
+	10644	Betânia do Piauí
+	10662	Boa Hora
+	10679	Bocaina
+	10698	Bom Jesus
+	10720	Bom Princípio do Piauí
+	10732	Bonfim do Piauí
+	10745	Boqueirão do Piauí
+	10769	Brasileira
+	10796	Brejo do Piauí
+	10828	Buriti dos Lopes
+	10829	Buriti dos Montes
+	10849	Cabeceiras do Piauí
+	10916	Cajazeiras do Piauí
+	10920	Cajueiro da Praia
+	10928	Caldeirão Grande do Piauí
+	10971	Campinas do Piauí
+	10980	Campo Alegre do Fidalgo
+	10991	Campo Grande do Piauí
+	10993	Campo Largo do Piauí
+	10997	Campo Maior
+	11028	Canavieira
+	11056	Canto do Buriti
+	11086	Capitão de Campos
+	11083	Capitão Gervásio Oliveira
+	11101	Caracol
+	11119	Caraúbas do Piauí
+	11130	Caridade do Piauí
+	11188	Castelo do Piauí
+	11220	Caxingó
+	11306	Cocal
+	11307	Cocal de Telha
+	11309	Cocal dos Alves
+	11318	Coivaras
+	11337	Colônia do Gurguéia
+	11338	Colônia do Piauí
+	11355	Conceição do Canindé
+	11421	Coronel José Dias
+	11434	Corrente
+	11473	Cristalândia do Piauí
+	11477	Cristino Castro
+	11522	Curimatá
+	11527	Currais
+	11529	Curral Novo do Piauí
+	11534	Curralinhos
+	11571	Demerval Lobão
+	11598	Dirceu Arcoverde
+	11627	Dom Expedito Lopes
+	11629	Dom Inocêncio
+	11638	Domingos Mourão
+	11681	Elesbão Veloso
+	11683	Eliseu Martins
+	11729	Esperantina
+	11780	Fartura do Piauí
+	11833	Flores do Piauí
+	11838	Floresta do Piauí
+	11841	Floriano
+	11875	Francinópolis
+	11877	Francisco Ayres
+	11882	Francisco Macedo
+	11884	Francisco Santos
+	11900	Fronteiras
+	11933	Geminiano
+	11944	Gilbués
+	12013	Guadalupe
+	12066	Guaribas
+	12108	Hugo Napoleão
+	12208	Ilha Grande
+	12252	Inhuma
+	12278	Ipiranga do Piauí
+	12292	Ipueiras
+	12322	Isaías Coelho
+	12358	Itainópolis
+	12463	Itaueira
+	12528	Jacobina do Piauí
+	12551	Jaicós
+	12590	Jardim do Mulato
+	12604	Jatobá do Piauí
+	12623	Jerumenha
+	12658	João Costa
+	12639	Joaquim Pires
+	12644	Joca Marques
+	12655	José de Freitas
+	12675	Juazeiro do Piauí
+	12717	Júlio Borges
+	12696	Jurema
+	12734	Lagoa Alegre
+	12755	Lagoa de São Francisco
+	12757	Lagoa do Barro do Piauí
+	12762	Lagoa do Piauí
+	12763	Lagoa do Sítio
+	12769	Lagoinha do Piauí
+	12791	Landri Sales
+	12879	Luís Correia
+	12875	Luzilândia
+	12906	Madeiro
+	12952	Manoel Emídio
+	12996	Marcolândia
+	12997	Marcos Parente
+	13042	Massapê do Piauí
+	13058	Matias Olímpio
+	13109	Miguel Alves
+	13111	Miguel Leão
+	13118	Milton Brandão
+	13177	Monsenhor Gil
+	13178	Monsenhor Hipólito
+	13191	Monte Alegre do Piauí
+	13241	Morro Cabeça no Tempo
+	13249	Morro do Chapéu do Piauí
+	13281	Murici dos Portelas
+	13314	Nazaré do Piauí
+	13315	Nazária
+	13341	Nossa Senhora de Nazaré
+	13344	Nossa Senhora dos Remédios
+	13433	Nova Santa Rita
+	13473	Novo Oriente do Piauí
+	13477	Novo Santo Antônio
+	13490	Oeiras
+	13499	Olho d'Água do Piauí
+	13563	Padre Marcos
+	13565	Paes Landim
+	13574	Pajeú do Piauí
+	13593	Palmeira do Piauí
+	13595	Palmeirais
+	13622	Paquetá
+	13678	Parnaguá
+	13682	Parnaíba
+	13694	Passagem Franca do Piauí
+	13708	Patos do Piauí
+	13715	Pau D'arco do Piauí
+	13728	Paulistana
+	13740	Pavussu
+	13777	Pedro II
+	13778	Pedro Laurentino
+	13829	Picos
+	13846	Pimenteiras
+	13878	Pio IX
+	13887	Piracuruca
+	13917	Piripiri
+	13992	Porto
+	13996	Porto Alegre do Piauí
+	14070	Prata do Piauí
+	14138	Queimada Nova
+	14186	Redenção do Gurguéia
+	14188	Regeneração
+	14210	Riacho Frio
+	14233	Ribeira do Piauí
+	14235	Ribeiro Gonçalves
+	14278	Rio Grande do Piauí
+	14454	Santa Cruz do Piauí
+	14458	Santa Cruz dos Milagres
+	14461	Santa Filomena
+	14488	Santa Luz
+	14546	Santa Rosa do Piauí
+	14591	Santana do Piauí
+	14618	Santo Antônio de Lisboa
+	14643	Santo Antônio dos Milagres
+	14651	Santo Inácio do Piauí
+	14849	São Braz do Piauí
+	14904	São Félix do Piauí
+	14884	São Francisco de Assis do Piauí
+	14897	São Francisco do Piauí
+	14920	São Gonçalo do Gurguéia
+	14922	São Gonçalo do Piauí
+	15008	São João da Canabrava
+	15009	São João da Fronteira
+	15015	São João da Serra
+	15017	São João da Varjota
+	15025	São João do Arraial
+	15040	São João do Piauí
+	14968	São José do Divino
+	14980	São José do Peixe
+	14981	São José do Piauí
+	15050	São Julião
+	15056	São Lourenço do Piauí
+	15059	São Luis do Piauí
+	15080	São Miguel da Baixa Grande
+	15088	São Miguel do Fidalgo
+	15095	São Miguel do Tapuio
+	15119	São Pedro do Piauí
+	15126	São Raimundo Nonato
+	14683	Sebastião Barros
+	14685	Sebastião Leal
+	14774	Sigefredo Pacheco
+	14788	Simões
+	14785	Simplício Mendes
+	14801	Socorro do Piauí
+	14827	Sussuapara
+	15213	Tamboril do Piauí
+	15222	Tanque do Piauí
+	15284	Teresina
+	15456	União
+	15487	Uruçuí
+	15501	Valença do Piauí
+	15616	Várzea Branca
+	15617	Várzea Grande
+	15537	Vera Mendes
+	15571	Vila Nova do Piauí
+	15625	Wall Ferraz
+RJ	Rio de Janeiro
+	10257	Angra dos Reis
+	10291	Aperibé
+	10356	Araruama
+	10381	Areal
+	10402	Armação dos Búzios
+	10408	Arraial do Cabo
+	10540	Barra do Piraí
+	10520	Barra Mansa
+	10602	Belford Roxo
+	10694	Bom Jardim
+	10711	Bom Jesus do Itabapoana
+	10853	Cabo Frio
+	10875	Cachoeiras de Macacu
+	10948	Cambuci
+	11019	Campos dos Goytacazes
+	11052	Cantagalo
+	11108	Carapebus
+	11123	Cardoso Moreira
+	11142	Carmo
+	11180	Casimiro de Abreu
+	11341	Comendador Levy Gasparian
+	11352	Conceição de Macabu
+	11399	Cordeiro
+	11664	Duas Barras
+	11669	Duque de Caxias
+	11702	Engenheiro Paulo de Frontin
+	12028	Guapimirim
+	12195	Iguaba Grande
+	12207	Ilha Grande
+	12336	Itaboraí
+	12357	Itaguaí
+	12374	Italva
+	12397	Itaocara
+	12410	Itaperuna
+	12454	Itatiaia
+	12569	Japeri
+	12774	Laje do Muriaé
+	12892	Macaé
+	12903	Macuco
+	12914	Magé
+	12947	Mangaratiba
+	13012	Maricá
+	13097	Mendes
+	13104	Mesquita
+	13112	Miguel Pereira
+	13132	Miracema
+	13301	Natividade
+	13325	Nilópolis
+	13331	Niterói
+	13380	Nova Friburgo
+	13389	Nova Iguaçu
+	13623	Paracambi
+	13658	Paraíba do Sul
+	13654	Paraty
+	13713	Paty do Alferes
+	13821	Petrópolis
+	13866	Pinheiral
+	13910	Piraí
+	13984	Porciúncula
+	14013	Porto Real
+	14131	Quatis
+	14141	Queimados
+	14155	Quissamã
+	14197	Resende
+	14261	Rio Bonito
+	14270	Rio Claro
+	14305	Rio das Flores
+	14306	Rio das Ostras
+	14309	Rio de Janeiro
+	14504	Santa Maria Madalena
+	14620	Santo Antônio de Pádua
+	14878	São Fidélis
+	14886	São Francisco de Itabapoana
+	14916	São Gonçalo
+	15006	São João da Barra
+	15021	São João de Meriti
+	14958	São José de Ubá
+	14989	São José do Vale do Rio Preto
+	15105	São Pedro
+	15108	São Pedro da Aldeia
+	15143	São Sebastião do Alto
+	14662	Sapucaia
+	14666	Saquarema
+	14720	Seropédica
+	14775	Silva Jardim
+	14824	Sumidouro
+	15218	Tanguá
+	15286	Teresópolis
+	15350	Trajano de Moraes
+	15383	Três Rios
+	15500	Valença
+	15521	Varre-Sai
+	15524	Vassouras
+	15610	Volta Redonda
+RN	Rio Grande do Norte
+	10072	Acari
+	10464	Açu
+	10086	Afonso Bezerra
+	15662	Água Nova
+	10128	Alexandria
+	10143	Almino Afonso
+	10185	Alto do Rodrigues
+	10256	Angicos
+	10278	Antônio Martins
+	10297	Apodi
+	10384	Areia Branca
+	10422	Arês
+	10588	Baía Formosa
+	10506	Baraúna
+	10512	Barcelona
+	10628	Bento Fernandes
+	12565	Boa Saúde
+	10687	Bodó
+	10699	Bom Jesus
+	10785	Brejinho
+	10909	Caiçara do Norte
+	10910	Caiçara do Rio do Vento
+	10903	Caicó
+	10445	Campo Grande
+	11981	Campo Grande
+	11002	Campo Redondo
+	11042	Canguaretama
+	11117	Caraúbas
+	11158	Carnaúba dos Dantas
+	11154	Carnaubais
+	11226	Ceará Mirim
+	11251	Cerro Corá
+	11418	Coronel Ezequiel
+	11422	Coronel João Pessoa
+	11501	Cruzeta
+	11528	Currais Novos
+	11659	Doutor Severiano
+	11695	Encanto
+	11714	Equador
+	11739	Espírito Santo
+	11768	Extremoz
+	11795	Felipe Guerra
+	11805	Fernando Pedroza
+	11844	Florânia
+	11880	Francisco Dantas
+	11903	Frutuoso Gomes
+	11913	Galinhos
+	11959	Goianinha
+	11980	Governador Dix Sept Rosado
+	12006	Grossos
+	12022	Guamaré
+	12175	Ielmo Marinho
+	12262	Ipanguaçu
+	12291	Ipueira
+	12372	Itajá
+	12468	Itaú
+	12607	Jaçanã
+	12558	Jandaíra
+	12561	Janduís
+	12570	Japi
+	12588	Jardim de Angicos
+	12589	Jardim de Piranhas
+	12591	Jardim do Seridó
+	12659	João Câmara
+	12660	João Dias
+	12654	José da Penha
+	12677	Jucurutu
+	12687	Jundiá
+	12748	Lagoa d'Anta
+	12754	Lagoa de Pedras
+	12756	Lagoa de Velhos
+	12741	Lagoa Nova
+	12743	Lagoa Salgada
+	12784	Lajes
+	12785	Lajes Pintadas
+	12861	Lucrécia
+	12882	Luís Gomes
+	12893	Macaíba
+	12890	Macau
+	12922	Major Sales
+	12992	Marcelino Vieira
+	13032	Martins
+	13086	Maxaranguape
+	13107	Messias Targino
+	13184	Montanhas
+	13186	Monte Alegre
+	13213	Monte das Gameleiras
+	13254	Mossoró
+	13299	Natal
+	13487	Nísia Floresta
+	13371	Nova Cruz
+	13500	Olho-d'Água do Borges
+	13538	Ouro Branco
+	13648	Paraná
+	13665	Paraú
+	13656	Parazinho
+	13670	Parelhas
+	13680	Parnamirim
+	13688	Passa e Fica
+	13691	Passagem
+	13712	Patu
+	13718	Pau dos Ferros
+	13753	Pedra Grande
+	13756	Pedra Preta
+	13774	Pedro Avelino
+	13783	Pedro Velho
+	13794	Pendências
+	13842	Pilões
+	14045	Poço Branco
+	13986	Portalegre
+	14027	Porto do Mangue
+	14116	Pureza
+	14165	Rafael Fernandes
+	14166	Rafael Godeiro
+	14211	Riacho da Cruz
+	14214	Riacho de Santana
+	14219	Riachuelo
+	14312	Rio do Fogo
+	14332	Rodolfo Fernandes
+	14365	Ruy Barbosa
+	14438	Santa Cruz
+	14503	Santa Maria
+	14588	Santana do Matos
+	14593	Santana do Seridó
+	14610	Santo Antônio
+	14838	São Bento do Norte
+	14842	São Bento do Trairí
+	14877	São Fernando
+	14895	São Francisco do Oeste
+	14919	São Gonçalo do Amarante
+	15043	São João do Sabugi
+	14954	São José de Mipibu
+	14965	São José do Campestre
+	14987	São José do Seridó
+	15078	São Miguel
+	15089	São Miguel do Gostoso
+	15104	São Paulo do Potengi
+	15107	São Pedro
+	15125	São Rafael
+	15161	São Tomé
+	15169	São Vicente
+	14697	Senador Elói de Souza
+	14699	Senador Georgino Avelino
+	14726	Serra Caiada
+	14737	Serra de São Bento
+	14738	Serra do Mel
+	14730	Serra Negra do Norte
+	14752	Serrinha
+	14753	Serrinha dos Pintos
+	14769	Severiano Melo
+	15177	Sítio Novo
+	15189	Taboleiro Grande
+	15204	Taipu
+	15215	Tangará
+	15274	Tenente Ananias
+	15275	Tenente Laurentino Cruz
+	15305	Tibau
+	15306	Tibau do Sul
+	15312	Timbaúba dos Batistas
+	15343	Touros
+	15365	Triunfo Potiguar
+	15445	Umarizal
+	15464	Upanema
+	15614	Várzea
+	15527	Venha-Ver
+	15532	Vera Cruz
+	15605	Viçosa
+	15567	Vila Flor
+RS	Rio Grande do Sul
+	10075	Aceguá
+	15664	Água Santa
+	10097	Agudo
+	10106	Ajuricaba
+	10122	Alecrim
+	10124	Alegrete
+	10126	Alegria
+	10145	Almirante Tamandaré do Sul
+	10148	Alpestre
+	10161	Alto Alegre
+	10169	Alto Feliz
+	10195	Alvorada
+	10207	Amaral Ferrador
+	10215	Ametista do Sul
+	10248	André da Rocha
+	10267	Anta Gorda
+	10280	Antônio Prado
+	10331	Arambaré
+	10353	Araricá
+	10360	Aratiba
+	10412	Arroio do Meio
+	10413	Arroio do Padre
+	10414	Arroio do Sal
+	10415	Arroio do Tigre
+	10416	Arroio dos Ratos
+	10410	Arroio Grande
+	10421	Arvorezinha
+	10444	Augusto Pestana
+	15680	Áurea
+	10474	Bagé
+	10488	Balneário Pinhal
+	10570	Barão
+	10573	Barão de Cotegipe
+	10577	Barão do Triunfo
+	10536	Barra do Guarita
+	10541	Barra do Quaraí
+	10542	Barra do Ribeiro
+	10543	Barra do Rio Azul
+	10518	Barra Funda
+	10548	Barracão
+	10567	Barros Cassal
+	10627	Benjamin Constant do Sul
+	10629	Bento Gonçalves
+	10669	Boa Vista das Missões
+	10670	Boa Vista do Buricá
+	10671	Boa Vista do Cadeado
+	10673	Boa Vista do Incra
+	10675	Boa Vista do Sul
+	10701	Bom Jesus
+	10719	Bom Princípio
+	10721	Bom Progresso
+	10724	Bom Retiro do Sul
+	10744	Boqueirão do Leão
+	10756	Bossoroca
+	10762	Bozano
+	10763	Braga
+	10804	Brochier
+	10838	Butiá
+	11223	Caçapava do Sul
+	10860	Cacequi
+	10873	Cachoeira do Sul
+	10877	Cachoeirinha
+	10884	Cacique Doble
+	10901	Caibaté
+	10908	Caiçara
+	10940	Camaquã
+	10942	Camargo
+	10945	Cambará do Sul
+	10959	Campestre da Serra
+	10966	Campina das Missões
+	10972	Campinas do Sul
+	10984	Campo Bom
+	10999	Campo Novo
+	11010	Campos Borges
+	11036	Candelária
+	11545	Cândido Godói
+	11038	Candiota
+	11040	Canela
+	11043	Canguçu
+	11049	Canoas
+	11058	Canudos do Vale
+	11097	Capão Bonito do Sul
+	11098	Capão da Canoa
+	11099	Capão do Cipó
+	11100	Capão do Leão
+	11068	Capela de Santana
+	11080	Capitão
+	11090	Capivari do Sul
+	11114	Caraá
+	11113	Carazinho
+	11138	Carlos Barbosa
+	11140	Carlos Gomes
+	11174	Casca
+	11179	Caseiros
+	11213	Catuípe
+	11219	Caxias do Sul
+	11236	Centenário
+	11248	Cerrito
+	11250	Cerro Branco
+	11252	Cerro Grande
+	11253	Cerro Grande do Sul
+	11254	Cerro Largo
+	11259	Chapada
+	11271	Charqueadas
+	11272	Charrua
+	11277	Chiapetta
+	11284	Chuí
+	11283	Chuvisca
+	11293	Cidreira
+	11296	Ciríaco
+	11323	Colinas
+	11330	Colorado
+	11374	Condor
+	11388	Constantina
+	11393	Coqueiro Baixo
+	11395	Coqueiros do Sul
+	11415	Coronel Barros
+	11416	Coronel Bicaco
+	11428	Coronel Pilar
+	11453	Cotiporã
+	11457	Coxilha
+	11466	Crissiumal
+	11469	Cristal
+	11470	Cristal do Sul
+	11489	Cruz Alta
+	11493	Cruzaltense
+	11500	Cruzeiro do Sul
+	11564	David Canabarro
+	11575	Derrubadas
+	11582	Dezesseis de Novembro
+	11592	Dilermando de Aguiar
+	11614	Dois Irmãos
+	11615	Dois Irmãos das Missões
+	11618	Dois Lajeados
+	11628	Dom Feliciano
+	11632	Dom Pedrito
+	11634	Dom Pedro de Alcântara
+	11641	Dona Francisca
+	11656	Doutor Maurício Cardoso
+	11658	Doutor Ricardo
+	11680	Eldorado do Sul
+	11694	Encantado
+	11697	Encruzilhada do Sul
+	11703	Engenho Velho
+	11709	Entre Rios do Sul
+	11710	Entre-Ijuís
+	11715	Erebango
+	11716	Erechim
+	11719	Ernestina
+	11720	Erval Grande
+	11721	Erval Seco
+	11725	Esmeralda
+	11733	Esperança do Sul
+	11738	Espumoso
+	11743	Estação
+	11758	Estância Velha
+	11744	Esteio
+	11748	Estrela
+	11750	Estrela Velha
+	11762	Eugênio de Castro
+	11771	Fagundes Varela
+	11778	Farroupilha
+	11782	Faxinal do Soturno
+	11784	Faxinalzinho
+	11787	Fazenda Vilanova
+	11798	Feliz
+	11831	Flores da Cunha
+	11842	Floriano Peixoto
+	11849	Fontoura Xavier
+	11851	Formigueiro
+	11860	Forquetinha
+	11867	Fortaleza dos Valos
+	11889	Frederico Westphalen
+	11921	Garibaldi
+	11924	Garruchos
+	11929	Gaurama
+	11936	General Câmara
+	11940	Gentil
+	11943	Getúlio Vargas
+	11946	Giruá
+	11949	Glorinha
+	11993	Gramado
+	11995	Gramado dos Loureiros
+	11994	Gramado Xavier
+	12001	Gravataí
+	12010	Guabiju
+	12076	Guaíba
+	12031	Guaporé
+	12045	Guarani das Missões
+	12092	Harmonia
+	12097	Herval
+	12099	Herveiras
+	12106	Horizontina
+	12109	Hulha Negra
+	12111	Humaitá
+	12121	Ibarama
+	12132	Ibiaçá
+	12146	Ibiraiaras
+	12150	Ibirapuitã
+	12156	Ibirubá
+	12194	Igrejinha
+	12205	Ijuí
+	12216	Ilópolis
+	12223	Imbé
+	12225	Imigrante
+	12235	Independência
+	12246	Inhacorá
+	12299	Ipê
+	12279	Ipiranga do Sul
+	12315	Iraí
+	12324	Itaara
+	12345	Itacurubi
+	12436	Itapuca
+	12444	Itaqui
+	12453	Itati
+	12457	Itatiba do Sul
+	12504	Ivorá
+	12505	Ivoti
+	12514	Jaboticaba
+	12529	Jacuizinho
+	12532	Jacutinga
+	12549	Jaguarão
+	12541	Jaguari
+	12578	Jaquirana
+	12594	Jari
+	12716	Jóia
+	12719	Júlio de Castilhos
+	12735	Lagoa Bonita do Sul
+	12767	Lagoa dos Três Cantos
+	12747	Lagoa Vermelha
+	12770	Lagoão
+	12775	Lajeado
+	12779	Lajeado do Bugre
+	12810	Lavras do Sul
+	12823	Liberato Salzano
+	12836	Lindolfo Collor
+	12839	Linha Nova
+	13089	Maçambará
+	12898	Machadinho
+	12935	Mampituba
+	12955	Manoel Viana
+	12960	Maquiné
+	12983	Maratá
+	12984	Marau
+	12991	Marcelino Ramos
+	13008	Mariana Pimentel
+	13009	Mariano Moro
+	13029	Marques de Souza
+	13045	Mata
+	13064	Mato Castelhano
+	13066	Mato Leitão
+	13067	Mato Queimado
+	13087	Maximiliano de Almeida
+	13123	Minas do Leão
+	13137	Miraguaí
+	13185	Montauri
+	13193	Monte Alegre dos Campos
+	13199	Monte Belo do Sul
+	13218	Montenegro
+	13233	Mormaço
+	13238	Morrinhos do Sul
+	13243	Morro Redondo
+	13244	Morro Reuter
+	13256	Mostardas
+	13289	Muçum
+	13264	Muitos Capões
+	13265	Muliterno
+	13485	Não-Me-Toque
+	13323	Nicolau Vergueiro
+	13333	Nonoai
+	13347	Nova Alvorada
+	13352	Nova Araçá
+	13356	Nova Bassano
+	13358	Nova Boa Vista
+	13361	Nova Bréscia
+	13366	Nova Candelária
+	13377	Nova Esperança do Sul
+	13387	Nova Hartz
+	13423	Nova Pádua
+	13416	Nova Palma
+	13418	Nova Petrópolis
+	13421	Nova Prata
+	13424	Nova Ramada
+	13428	Nova Roma do Sul
+	13434	Nova Santa Rita
+	13454	Novo Barreiro
+	13456	Novo Cabrais
+	13459	Novo Hamburgo
+	13469	Novo Machado
+	13480	Novo Tiradentes
+	13482	Novo Xingu
+	13530	Osório
+	13568	Paim Filho
+	13585	Palmares do Sul
+	13592	Palmeira das Missões
+	13607	Palmitinho
+	13612	Panambi
+	13618	Pantano Grande
+	13657	Paraí
+	13663	Paraíso do Sul
+	13668	Pareci Novo
+	13683	Parobé
+	13686	Passa Sete
+	13699	Passo do Sobrado
+	13696	Passo Fundo
+	13732	Paulo Bento
+	13739	Paverama
+	13762	Pedras Altas
+	13780	Pedro Osório
+	13790	Pejuçara
+	13791	Pelotas
+	13828	Picada Café
+	13859	Pinhal
+	13861	Pinhal da Serra
+	13860	Pinhal Grande
+	13867	Pinheirinho do Vale
+	13869	Pinheiro Machado
+	13871	Pinheiros
+	13876	Pinto Bandeira
+	13903	Pirapó
+	13907	Piratini
+	13940	Planalto
+	14050	Poço das Antas
+	13979	Pontão
+	13971	Ponte Preta
+	14029	Portão
+	13994	Porto Alegre
+	14009	Porto Lucena
+	14010	Porto Mauá
+	14020	Porto Vera Cruz
+	14023	Porto Xavier
+	14040	Pouso Novo
+	14090	Presidente Lucena
+	14109	Progresso
+	14112	Protásio Alves
+	14117	Putinga
+	14126	Quaraí
+	14133	Quatro Irmãos
+	14147	Quevedos
+	14152	Quinze de Novembro
+	14182	Redentora
+	14192	Relvado
+	14206	Restinga Sêca
+	14319	Rio dos Índios
+	14276	Rio Grande
+	14288	Rio Pardo
+	14321	Riozinho
+	14325	Roca Sales
+	14329	Rodeio Bonito
+	14334	Rolador
+	14335	Rolante
+	14341	Ronda Alta
+	14342	Rondinha
+	14347	Roque Gonzales
+	14355	Rosário do Sul
+	14373	Sagrada Família
+	14376	Saldanha Marinho
+	14402	Salto do Jacuí
+	14405	Salvador das Missões
+	14406	Salvador do Sul
+	14410	Sananduva
+	14416	Sant'Ana do Livramento
+	14429	Santa Bárbara do Sul
+	14435	Santa Cecília do Sul
+	14437	Santa Clara do Sul
+	14456	Santa Cruz do Sul
+	14501	Santa Margarida do Sul
+	14502	Santa Maria
+	14512	Santa Maria do Herval
+	14540	Santa Rosa
+	14553	Santa Tereza
+	14566	Santa Vitória do Palmar
+	14570	Santana da Boa Vista
+	14585	Santana do Livramento
+	14600	Santiago
+	14652	Santo Ângelo
+	14613	Santo Antônio da Patrulha
+	14615	Santo Antônio das Missões
+	14634	Santo Antônio do Palma
+	14637	Santo Antônio do Planalto
+	14644	Santo Augusto
+	14645	Santo Cristo
+	14648	Santo Expedito do Sul
+	14848	São Borja
+	14874	São Domingos do Sul
+	14883	São Francisco de Assis
+	14887	São Francisco de Paula
+	14908	São Gabriel
+	14928	São Jerônimo
+	15016	São João da Urtiga
+	15041	São João do Polêsine
+	14934	São Jorge
+	14950	São José das Missões
+	14972	São José do Herval
+	14973	São José do Hortêncio
+	14974	São José do Inhacorá
+	14978	São José do Norte
+	14979	São José do Ouro
+	14988	São José do Sul
+	14991	São José dos Ausentes
+	15051	São Leopoldo
+	15057	São Lourenço do Sul
+	15060	São Luiz Gonzaga
+	15071	São Marcos
+	15072	São Martinho
+	15074	São Martinho da Serra
+	15083	São Miguel das Missões
+	15099	São Nicolau
+	15102	São Paulo das Missões
+	15110	São Pedro da Serra
+	15113	São Pedro das Missões
+	15115	São Pedro do Butiá
+	15121	São Pedro do Sul
+	15145	São Sebastião do Caí
+	15155	São Sepé
+	15163	São Valentim
+	15164	São Valentim do Sul
+	15166	São Valério do Sul
+	15167	São Vendelino
+	15174	São Vicente do Sul
+	14658	Sapiranga
+	14660	Sapucaia
+	14663	Sapucaia do Sul
+	14667	Sarandi
+	14686	Seberi
+	14687	Sede Nova
+	14688	Segredo
+	14689	Selbach
+	14707	Senador Salgado Filho
+	14714	Sentinela do Sul
+	14716	Serafina Corrêa
+	15175	Sério
+	14760	Sertão
+	14761	Sertão Santana
+	14767	Sete de Setembro
+	14770	Severiano de Almeida
+	14777	Silveira Martins
+	14790	Sinimbu
+	14796	Sobradinho
+	14803	Soledade
+	15186	Tabaí
+	15227	Tapejara
+	15229	Tapera
+	15232	Tapes
+	15240	Taquara
+	15245	Taquari
+	15251	Taquaruçu do Sul
+	15263	Tavares
+	15276	Tenente Portela
+	15298	Terra de Areia
+	15300	Teutônia
+	15320	Tio Hugo
+	15322	Tiradentes do Sul
+	15339	Toropi
+	15341	Torres
+	15351	Tramandaí
+	15352	Travesseiro
+	15369	Três Arroios
+	15372	Três Cachoeiras
+	15374	Três Coroas
+	15384	Três de Maio
+	15375	Três Forquilhas
+	15379	Três Palmeiras
+	15380	Três Passos
+	15361	Trindade do Sul
+	15364	Triunfo
+	15388	Tucunduva
+	15393	Tunas
+	15400	Tupanci do Sul
+	15401	Tupanciretã
+	15402	Tupandi
+	15403	Tuparendi
+	15416	Turuçu
+	15437	Ubiretama
+	15458	União da Serra
+	15455	Unistalda
+	15479	Uruguaiana
+	15490	Vacaria
+	15496	Vale do Sol
+	15491	Vale Real
+	15492	Vale Verde
+	15505	Vanini
+	15530	Venâncio Aires
+	15534	Vera Cruz
+	15538	Veranópolis
+	15549	Vespasiano Corrêa
+	15550	Viadutos
+	15551	Viamão
+	15555	Vicente Dutra
+	15558	Victor Graeff
+	15568	Vila Flores
+	15569	Vila Lângaro
+	15570	Vila Maria
+	15572	Vila Nova do Sul
+	15589	Vista Alegre
+	15591	Vista Alegre do Prata
+	15592	Vista Gaúcha
+	15600	Vitória das Missões
+	15631	Westfália
+	15635	Xangri-lá
+RO	Rondônia
+	10151	Alta Floresta d'Oeste
+	10164	Alto Alegre dos Parecis
+	10176	Alto Paraíso
+	10196	Alvorada d'Oeste
+	10396	Ariquemes
+	10834	Buritis
+	10851	Cabixi
+	10859	Cacaulândia
+	10885	Cacoal
+	11000	Campo Novo de Rondônia
+	11035	Candeias do Jamari
+	11186	Castanheiras
+	11244	Cerejeiras
+	11282	Chupinguaia
+	11331	Colorado do Oeste
+	11441	Corumbiara
+	11448	Costa Marques
+	11511	Cujubim
+	11735	Espigão d'Oeste
+	11766	Extrema
+	11984	Governador Jorge Teixeira
+	12019	Guajará Mirim
+	12439	Itapuã do Oeste
+	12596	Jaru
+	12629	Ji Paraná
+	12899	Machadinho d'Oeste
+	13128	Ministro Andreazza
+	13146	Mirante da Serra
+	13207	Monte Negro
+	13360	Nova Brasilândia d'Oeste
+	13401	Nova Mamoré
+	13442	Nova União
+	13464	Novo Horizonte do Oeste
+	13543	Ouro Preto do Oeste
+	13669	Parecis
+	13845	Pimenta Bueno
+	13847	Pimenteiras do Oeste
+	14019	Porto Velho
+	14124	Pôsto Fiscal Rolim de Moura
+	14091	Presidente Médici
+	14102	Primavera de Rondônia
+	14271	Rio Crespo
+	14336	Rolim de Moura
+	14493	Santa Luzia d'Oeste
+	14876	São Felipe d'Oeste
+	14893	São Francisco do Guaporé
+	15091	São Miguel do Guaporé
+	14718	Seringueiras
+	15269	Teixeirópolis
+	15302	Theobroma
+	15482	Urupá
+	15494	Vale do Anari
+	15495	Vale do Paraíso
+	15579	Vilhena
+RR	Roraima
+	157014	Alto Alegre
+	142968	Amajari
+	142969	Boa Vista
+	142970	Bonfim
+	142971	Cantá
+	142972	Caracaraí
+	142973	Caroebe
+	142974	Iracema
+	142975	Mucajaí
+	142976	Normandia
+	142977	Pacaraima
+	142978	Rorainópolis
+	142979	São João da Baliza
+	142980	São Luís
+	142981	Uiramutã
+SC	Santa Catarina
+	10062	Abdon Batista
+	10064	Abelardo Luz
+	10093	Agrolândia
+	10094	Agronômica
+	15656	Água Doce
+	15672	Águas de Chapecó
+	15667	Águas Frias
+	15669	Águas Mornas
+	10134	Alfredo Wagner
+	10166	Alto Bela Vista
+	10241	Anchieta
+	10251	Angelina
+	10264	Anita Garibaldi
+	10265	Anitápolis
+	10274	Antônio Carlos
+	10296	Apiúna
+	10307	Arabutã
+	10346	Araquari
+	10348	Araranguá
+	10400	Armação
+	10399	Armazém
+	10411	Arroio Trinta
+	10420	Arvoredo
+	10423	Ascurra
+	10437	Atalanta
+	10451	Aurora
+	10484	Balneário Arroio do Silva
+	10485	Balneário Barra do Sul
+	10486	Balneário Camboriú
+	10487	Balneário Gaivota
+	10489	Balneário Piçarras
+	10490	Balneário Rincão
+	10499	Bandeirante
+	10517	Barra Bonita
+	10521	Barra Velha
+	10601	Bela Vista do Toldo
+	10605	Belmonte
+	10624	Benedito Novo
+	10648	Biguaçu
+	10656	Blumenau
+	10682	Bocaina do Sul
+	10695	Bom Jardim da Serra
+	10702	Bom Jesus
+	10713	Bom Jesus do Oeste
+	10723	Bom Retiro
+	10730	Bombinhas
+	10761	Botuverá
+	10780	Braço do Norte
+	10781	Braço do Trombudo
+	10811	Brunópolis
+	10812	Brusque
+	11221	Caçador
+	10902	Caibi
+	10930	Calmon
+	10947	Camboriú
+	10977	Campo Alegre
+	10983	Campo Belo do Sul
+	10986	Campo Erê
+	11013	Campos Novos
+	11041	Canelinha
+	11050	Canoinhas
+	11095	Capão Alto
+	11076	Capinzal
+	11089	Capivari de Baixo
+	11128	Carianos
+	11170	Carvoeira
+	11197	Catanduvas
+	11217	Caxambu do Sul
+	11234	Celso Ramos
+	11255	Cerro Negro
+	11267	Chapadão do Lageado
+	11269	Chapecó
+	11305	Cocal
+	11308	Cocal do Sul
+	11367	Concórdia
+	11402	Cordilheira Alta
+	11420	Coronel Freitas
+	11425	Coronel Martins
+	11432	Corrego Grande
+	11433	Correia Pinto
+	11444	Corupá
+	11450	Costeira do Pirajubae
+	11465	Criciúma
+	11517	Cunha Porã
+	11518	Cunhataí
+	11525	Curitibanos
+	11577	Descanso
+	11595	Dionísio Cerqueira
+	11639	Dona Emma
+	11657	Doutor Pedrinho
+	11706	Entre Rios
+	11718	Ermo
+	11722	Erval Velho
+	11783	Faxinal dos Guedes
+	11826	Flor do Sertão
+	11843	Florianópolis
+	11856	Formosa do Sul
+	11862	Forquilhinha
+	11873	Fraiburgo
+	11890	Freguesia do Ribeirao da Ilha
+	11897	Frei Rogério
+	11914	Galvão
+	11922	Garopaba
+	11925	Garuva
+	11927	Gaspar
+	11979	Governador Celso Ramos
+	12009	Grão Pará
+	12000	Gravatal
+	12012	Guabiruba
+	12038	Guaraciaba
+	12042	Guaramirim
+	12069	Guarujá do Sul
+	12072	Guatambú
+	12098	Herval d'Oeste
+	12128	Ibiam
+	12135	Ibicaré
+	12148	Ibirama
+	12506	Içara
+	12213	Ilhota
+	12218	Imaruí
+	12220	Imbituba
+	12222	Imbuia
+	12232	Indaial
+	12258	Iomerê
+	12274	Ipira
+	12287	Iporã do Oeste
+	12289	Ipuaçu
+	12296	Ipumirim
+	12302	Iraceminha
+	12307	Irani
+	12313	Irati
+	12319	Irineópolis
+	12495	Itá
+	12343	Itacorubi
+	12365	Itaiópolis
+	12366	Itajaí
+	12408	Itapema
+	12422	Itapiranga
+	12435	Itapoá
+	12491	Ituporanga
+	12512	Jaborá
+	12526	Jacinto Machado
+	12548	Jaguaruna
+	12581	Jaraguá do Sul
+	12593	Jardinópolis
+	12641	Joaçaba
+	12645	Joinville
+	12650	José Boiteux
+	12691	Jupiá
+	12721	Lacerdópolis
+	12727	Lages
+	12732	Lagoa
+	12771	Laguna
+	12777	Lajeado Grande
+	12803	Laurentino
+	12804	Lauro Muller
+	12814	Lebon Régis
+	12819	Leoberto Leal
+	12838	Lindóia do Sul
+	12851	Lontras
+	12865	Luiz Alves
+	12874	Luzerna
+	12902	Macieira
+	12910	Mafra
+	12920	Major Gercino
+	12923	Major Vieira
+	12967	Maracajá
+	12986	Maravilha
+	13002	Marema
+	13044	Massaranduba
+	13070	Matos Costa
+	13095	Meleiro
+	13155	Mirim Doce
+	13161	Modelo
+	13174	Mondaí
+	13200	Monte Carlo
+	13203	Monte Castelo
+	13245	Morro da Cruz
+	13246	Morro da Fumaça
+	13242	Morro Grande
+	13306	Navegantes
+	13373	Nova Erechim
+	13394	Nova Itaberaba
+	13440	Nova Trento
+	13444	Nova Veneza
+	13462	Novo Horizonte
+	13521	Orleans
+	13531	Otacílio Costa
+	13537	Ouro
+	13546	Ouro Verde
+	13567	Paial
+	13570	Painel
+	13580	Palhoça
+	13582	Palma Sola
+	13590	Palmeira
+	13608	Palmitos
+	13617	Pantanal
+	13619	Pantano do Sul
+	13621	Papanduva
+	13660	Paraíso
+	13698	Passo de Torres
+	13701	Passos Maia
+	13735	Paulo Lopes
+	13763	Pedras Grandes
+	13796	Penha
+	13810	Peritiba
+	202854	Pescaria Brava
+	13820	Petrolândia
+	13864	Pinhalzinho
+	13870	Pinheiro Preto
+	13909	Piratuba
+	13941	Planalto Alegre
+	13953	Pomerode
+	13965	Ponte Alta
+	13967	Ponte Alta do Norte
+	13972	Ponte Serrada
+	14000	Porto Belo
+	14018	Porto União
+	14041	Pouso Redondo
+	14064	Praia Grande
+	14077	Presidente Castello Branco
+	14083	Presidente Getúlio
+	14093	Presidente Nereu
+	14106	Princesa
+	14149	Quilombo
+	14173	Rancho Queimado
+	14202	Residencia Moacir PU5BHV
+	14246	Ribeirão da Ilha
+	14304	Rio das Antas
+	14311	Rio do Campo
+	14313	Rio do Oeste
+	14316	Rio do Sul
+	14318	Rio dos Cedros
+	14275	Rio Fortuna
+	14282	Rio Negrinho
+	14296	Rio Rufino
+	14298	Rio Tavares
+	14322	Riqueza
+	14328	Rodeio
+	14339	Romelândia
+	14371	Saco dos Limoes
+	14380	Salete
+	14394	Saltinho
+	14397	Salto Veloso
+	14414	Sangão
+	14432	Santa Cecília
+	14473	Santa Helena
+	14520	Santa Monica
+	14544	Santa Rosa de Lima
+	14548	Santa Rosa do Sul
+	14559	Santa Terezinha
+	14563	Santa Terezinha do Progresso
+	14601	Santiago do Sul
+	14604	Santo Amaro da Imperatriz
+	14840	São Bento do Sul
+	14844	São Bernardino
+	14847	São Bonifácio
+	14856	São Carlos
+	14859	São Cristóvão do Sul
+	14864	São Domingos
+	14898	São Francisco do Sul
+	15001	São João Batista
+	15029	São João do Itaperiú
+	15034	São João do Oeste
+	15045	São João do Sul
+	14930	São Joaquim
+	14938	São José
+	14966	São José do Cedro
+	14967	São José do Cerrito
+	15055	São Lourenço do Oeste
+	15058	São Ludgero
+	15073	São Martinho
+	15081	São Miguel da Boa Vista
+	15093	São Miguel do Oeste
+	15114	São Pedro de Alcântara
+	14677	Saudades
+	14679	Schroeder
+	14681	Seara
+	14722	Serra Alta
+	14772	Siderópolis
+	14808	Sombrio
+	14821	Sul Brasil
+	15205	Taió
+	15216	Tangará
+	15228	Tapera
+	15308	Tigrinhos
+	15309	Tijucas
+	15315	Timbé do Sul
+	15316	Timbó
+	15317	Timbó Grande
+	15370	Três Barras
+	15355	Treviso
+	15357	Treze de Maio
+	15356	Treze Tílias
+	15359	Trindade
+	15368	Trombudo Central
+	15385	Tubarão
+	15397	Tunápolis
+	15419	Turvo
+	15461	União do Oeste
+	15473	Urubici
+	15481	Urupema
+	15484	Urussanga
+	15516	Vargeão
+	15507	Vargem
+	15511	Vargem Bonita
+	15560	Vidal Ramos
+	15561	Videira
+	15594	Vitor Meireles
+	15632	Witmarsum
+	15636	Xanxerê
+	15638	Xavantina
+	15639	Xaxim
+	15646	Zortéa
+SP	São Paulo
+	10080	Adamantina
+	10082	Adolfo
+	10096	Aguaí
+	15671	Águas da Prata
+	15673	Águas de Lindóia
+	15674	Águas de Santa Bárbara
+	15675	Águas de São Pedro
+	10098	Agudos
+	10114	Alambari
+	10132	Alfredo Marcondes
+	10152	Altair
+	10159	Altinópolis
+	10160	Alto Alegre
+	10189	Alumínio
+	15677	Álvares Florence
+	15678	Álvares Machado
+	15679	Álvaro de Carvalho
+	10192	Alvinlândia
+	10213	Americana
+	10225	Américo Brasiliense
+	10226	Américo de Campos
+	10218	Amparo
+	10232	Analândia
+	10246	Andradina
+	10249	Angatuba
+	10261	Anhembi
+	10262	Anhumas
+	10285	Aparecida
+	10286	Aparecida d'Oeste
+	10294	Apiaí
+	10367	Araçariguama
+	10368	Araçatuba
+	10371	Araçoiaba da Serra
+	10333	Aramina
+	10334	Arandu
+	10336	Arapeí
+	10349	Araraquara
+	10350	Araras
+	10377	Arco-Íris
+	10382	Arealva
+	10388	Areias
+	10389	Areiópolis
+	10397	Ariranha
+	10417	Artur Nogueira
+	10419	Arujá
+	10424	Aspásia
+	10427	Assis
+	10439	Atibaia
+	10448	Auriflama
+	10457	Avaí
+	10455	Avanhandava
+	10456	Avaré
+	10471	Bady Bassitt
+	10481	Balbinos
+	10840	Bálsamo
+	10495	Bananal
+	10571	Barão de Antonina
+	10509	Barbosa
+	10514	Bariri
+	10516	Barra Bonita
+	10532	Barra do Chapéu
+	10545	Barra do Turvo
+	10557	Barretos
+	10558	Barrinha
+	10569	Barueri
+	10578	Bastos
+	10583	Batatais
+	10586	Bauru
+	10590	Bebedouro
+	10630	Bento de Abreu
+	10635	Bernardino de Campos
+	10638	Bertioga
+	10649	Bilac
+	10651	Birigui
+	10652	Biritiba Mirim
+	10661	Boa Esperança do Sul
+	10680	Bocaina
+	10688	Bofete
+	10689	Boituva
+	10717	Bom Jesus dos Perdões
+	10728	Bom Sucesso de Itararé
+	10755	Borá
+	10748	Boracéia
+	10750	Borborema
+	10753	Borebi
+	10758	Botucatu
+	10766	Bragança Paulista
+	10782	Braúna
+	10789	Brejo Alegre
+	10806	Brodósqui
+	10805	Brodowski
+	10807	Brotas
+	10821	Buri
+	10822	Buritama
+	10836	Buritizal
+	10858	Cabrália Paulista
+	10856	Cabreúva
+	11222	Caçapava
+	10866	Cachoeira Paulista
+	10886	Caconde
+	10895	Cafelândia
+	10898	Caiabu
+	10904	Caieiras
+	10906	Caiuá
+	10911	Cajamar
+	10914	Cajati
+	10918	Cajobi
+	10922	Cajuru
+	10967	Campina do Monte Alegre
+	10970	Campinas
+	10994	Campo Limpo Paulista
+	11018	Campos do Jordão
+	11014	Campos Novos Paulista
+	11023	Cananéia
+	11027	Canas
+	11547	Cândido Mota
+	11548	Cândido Rodrigues
+	11048	Canitar
+	11094	Capão Bonito
+	11069	Capela do Alto
+	11088	Capivari
+	11103	Caraguatatuba
+	11109	Carapicuíba
+	11122	Cardoso
+	11171	Casa Branca
+	11544	Cássia dos Coqueiros
+	11190	Castilho
+	11195	Catanduva
+	11202	Catiguá
+	11229	Cedral
+	11246	Cerqueira César
+	11247	Cerquilho
+	11256	Cesário Lange
+	11270	Charqueada
+	11274	Chavantes
+	11299	Clementina
+	11321	Colina
+	11334	Colômbia
+	11365	Conchal
+	11366	Conchas
+	11401	Cordeirópolis
+	11412	Coroados
+	11424	Coronel Macedo
+	11438	Corumbataí
+	11447	Cosmópolis
+	11446	Cosmorama
+	11452	Cotia
+	11462	Cravinhos
+	11468	Cristais Paulista
+	11503	Cruzália
+	11494	Cruzeiro
+	11506	Cubatão
+	11516	Cunha
+	11576	Descalvado
+	11583	Diadema
+	11597	Dirce Reis
+	11603	Divinolândia
+	11612	Dobrada
+	11613	Dois Córregos
+	11621	Dolcinópolis
+	11652	Dourado
+	11662	Dracena
+	11663	Duartina
+	11667	Dumont
+	11672	Echaporã
+	11678	Eldorado
+	11682	Elias Fausto
+	11684	Elisiário
+	11688	Embaúba
+	11689	Embu das Artes
+	11690	Embu-Guaçu
+	11693	Emilianópolis
+	11700	Engenheiro Coelho
+	11741	Espírito Santo do Pinhal
+	11742	Espírito Santo do Turvo
+	11746	Estiva Gerbi
+	11751	Estrela d'Oeste
+	11754	Estrela do Norte
+	11760	Euclides da Cunha Paulista
+	11779	Fartura
+	11806	Fernando Prestes
+	11809	Fernandópolis
+	11810	Fernão
+	11811	Ferraz de Vasconcelos
+	11827	Flora Rica
+	11829	Floreal
+	11847	Flórida Paulista
+	11845	Florínea
+	11874	Franca
+	11883	Francisco Morato
+	11887	Franco da Rocha
+	11910	Gabriel Monteiro
+	12091	Gália
+	11926	Garça
+	11928	Gastão Vidigal
+	11931	Gavião Peixoto
+	11938	General Salgado
+	11942	Getulina
+	11948	Glicério
+	12016	Guaiçara
+	12014	Guaimbê
+	12077	Guaíra
+	12027	Guapiaçu
+	12026	Guapiara
+	12071	Guará
+	12060	Guaraçaí
+	12035	Guaraci
+	12044	Guarani d'Oeste
+	12048	Guarantã
+	12054	Guararapes
+	12055	Guararema
+	12058	Guaratinguetá
+	12064	Guareí
+	12065	Guariba
+	12068	Guarujá
+	12070	Guarulhos
+	12073	Guatapará
+	12090	Guzolândia
+	12096	Herculândia
+	12103	Holambra
+	12107	Hortolândia
+	12113	Iacanga
+	12115	Iacri
+	12117	Iaras
+	12125	Ibaté
+	12157	Ibirá
+	12152	Ibirarema
+	12159	Ibitinga
+	12165	Ibiúna
+	12173	Icém
+	12176	Iepê
+	12191	Igaraçu do Tietê
+	12180	Igarapava
+	12190	Igaratá
+	12196	Iguape
+	12206	Ilha Comprida
+	12209	Ilha Solteira
+	12212	Ilhabela
+	12233	Indaiatuba
+	12236	Indiana
+	12239	Indiaporã
+	12257	Inúbia Paulista
+	12267	Ipauçu
+	12266	Ipaussu
+	12269	Iperó
+	12270	Ipeúna
+	12273	Ipiguá
+	12284	Iporanga
+	12298	Ipuã
+	12303	Iracemápolis
+	12309	Irapuã
+	12308	Irapuru
+	12331	Itaberá
+	12466	Itaí
+	12367	Itajobi
+	12368	Itaju
+	12392	Itanhaém
+	12396	Itaoca
+	12405	Itapecerica da Serra
+	12414	Itapetininga
+	12416	Itapeva
+	12417	Itapevi
+	12420	Itapira
+	12424	Itapirapuã Paulista
+	12496	Itápolis
+	12429	Itaporanga
+	12440	Itapuí
+	12437	Itapura
+	12442	Itaquaquecetuba
+	12449	Itararé
+	12451	Itariri
+	12456	Itatiba
+	12459	Itatinga
+	12476	Itirapina
+	12477	Itirapuã
+	12480	Itobi
+	12482	Itu
+	12489	Itupeva
+	12494	Ituverava
+	12511	Jaborandi
+	12515	Jaboticabal
+	12521	Jacareí
+	12523	Jaci
+	12531	Jacupiranga
+	12546	Jaguariúna
+	12552	Jales
+	12553	Jambeiro
+	12560	Jandira
+	12587	Jardim Paulista
+	12592	Jardinópolis
+	12595	Jarinu
+	12609	Jaú
+	12622	Jeriquara
+	12635	Joanópolis
+	12667	João Ramalho
+	12651	José Bonifácio
+	12718	Júlio Mesquita
+	12681	Jumirim
+	12684	Jundiaí
+	12689	Junqueirópolis
+	12693	Juquiá
+	12692	Juquitiba
+	12768	Lagoinha
+	12797	Laranjal Paulista
+	12812	Lavínia
+	12811	Lavrinhas
+	12815	Leme
+	12818	Lençóis Paulista
+	12829	Limeira
+	12837	Lindóia
+	12841	Lins
+	12852	Lorena
+	12854	Lourdes
+	12855	Louveira
+	12862	Lucélia
+	12859	Lucianópolis
+	12878	Luís Antônio
+	12867	Luiziânia
+	12871	Lupércio
+	12872	Lutécia
+	12889	Macatuba
+	12891	Macaubal
+	12895	Macedônia
+	12913	Magda
+	12917	Mairinque
+	12918	Mairiporã
+	12944	Manduri
+	12965	Marabá Paulista
+	12971	Maracaí
+	12980	Marapoama
+	13024	Mariápolis
+	13039	Marília
+	13019	Marinópolis
+	13035	Martinópolis
+	13077	Matão
+	13083	Mauá
+	13099	Mendonça
+	13102	Meridiano
+	13108	Mesópolis
+	13113	Miguelópolis
+	13127	Mineiros do Tietê
+	13129	Mira Estrela
+	13131	Miracatu
+	13141	Mirandópolis
+	13147	Mirante do Paranapanema
+	13149	Mirassol
+	13151	Mirassolândia
+	13160	Mococa
+	13167	Mogi das Cruzes
+	13165	Mogi Guaçu
+	13166	Mogi Mirim
+	13173	Mombuca
+	13226	Monções
+	13175	Mongaguá
+	13192	Monte Alegre do Sul
+	13194	Monte Alto
+	13195	Monte Aprazível
+	13197	Monte Azul Paulista
+	13202	Monte Castelo
+	13206	Monte Mor
+	13216	Monteiro Lobato
+	13239	Morro Agudo
+	13253	Morungaba
+	13257	Motuca
+	13284	Murutinga do Sul
+	13295	Nantes
+	13298	Narandiba
+	13303	Natividade da Serra
+	13312	Nazaré Paulista
+	13319	Neves Paulista
+	13322	Nhandeara
+	13329	Nipoã
+	13345	Nova Aliança
+	13362	Nova Campina
+	13364	Nova Canaã Paulista
+	13368	Nova Castilho
+	13378	Nova Europa
+	13384	Nova Granada
+	13386	Nova Guataporanga
+	13391	Nova Independência
+	13400	Nova Luzitânia
+	13408	Nova Odessa
+	13449	Novais
+	13460	Novo Horizonte
+	13484	Nuporanga
+	13489	Ocauçu
+	15684	Óleo
+	13511	Olímpia
+	13513	Onda Verde
+	13516	Oriente
+	13517	Orindiúva
+	13522	Orlândia
+	13527	Osasco
+	13528	Oscar Bressane
+	13529	Osvaldo Cruz
+	13534	Ourinhos
+	13545	Ouro Verde
+	13550	Ouroeste
+	13554	Pacaembu
+	13576	Palestina
+	13584	Palmares Paulista
+	13591	Palmeira d'Oeste
+	13605	Palmital
+	13616	Panorama
+	13628	Paraguaçu Paulista
+	13630	Paraibuna
+	13659	Paraíso
+	13639	Paranapanema
+	13641	Paranapuã
+	13651	Parapuã
+	13667	Pardinho
+	13675	Pariquera Açu
+	13677	Parisi
+	13710	Patrocínio Paulista
+	13723	Paulicéia
+	13738	Paulínia
+	13727	Paulista Flórida
+	13730	Paulistânia
+	13737	Paulo de Faria
+	13744	Pederneiras
+	13747	Pedra Bela
+	13761	Pedranópolis
+	13766	Pedregulho
+	13767	Pedreira
+	13770	Pedrinhas Paulista
+	13784	Pedro de Toledo
+	13798	Penápolis
+	13805	Pereira Barreto
+	13806	Pereiras
+	13814	Peruíbe
+	13823	Piacatu
+	13831	Piedade
+	13839	Pilar do Sul
+	13848	Pindamonhangaba
+	13854	Pindorama
+	13863	Pinhalzinho
+	13880	Piquerobi
+	13882	Piquete
+	13883	Piracaia
+	13886	Piracicaba
+	13888	Piraju
+	13890	Pirajuí
+	13893	Pirangi
+	13901	Pirapora do Bom Jesus
+	13902	Pirapozinho
+	13906	Pirassununga
+	13908	Piratininga
+	13923	Pitangueiras
+	13939	Planalto
+	13944	Platina
+	14044	Poá
+	13950	Poloni
+	13954	Pompéia
+	13956	Pongaí
+	13960	Pontal
+	13964	Pontalinda
+	13973	Pontes Gestal
+	13980	Populina
+	13982	Porangaba
+	14004	Porto Feliz
+	14005	Porto Ferreira
+	14033	Potim
+	14035	Potirendaba
+	14057	Pracinha
+	14062	Pradópolis
+	14063	Praia Grande
+	14073	Pratânia
+	14074	Presidente Alves
+	14075	Presidente Bernardes
+	14081	Presidente Epitácio
+	14095	Presidente Prudente
+	14099	Presidente Venceslau
+	14110	Promissão
+	14125	Quadra
+	14135	Quatá
+	14142	Queiroz
+	14143	Queluz
+	14151	Quintana
+	14168	Rafard
+	14170	Rancharia
+	14185	Redenção da Serra
+	14189	Regente Feijó
+	14190	Reginópolis
+	14191	Registro
+	14205	Restinga
+	14231	Ribeira
+	14237	Ribeirão Bonito
+	14238	Ribeirão Branco
+	14241	Ribeirão Corrente
+	14250	Ribeirão do Sul
+	14251	Ribeirão dos Índios
+	14242	Ribeirão Grande
+	14243	Ribeirão Pires
+	14244	Ribeirão Preto
+	14254	Rifaina
+	14255	Rincão
+	14256	Rinópolis
+	14269	Rio Claro
+	14307	Rio das Pedras
+	14277	Rio Grande da Serra
+	14320	Riolândia
+	14324	Riversul
+	14348	Rosana
+	14349	Roseira
+	14361	Rubiácea
+	14360	Rubinéia
+	14367	Sabino
+	14374	Sagres
+	14377	Sales
+	14378	Sales Oliveira
+	14379	Salesópolis
+	14391	Salmourão
+	14393	Saltinho
+	14395	Salto
+	14399	Salto de Pirapora
+	14396	Salto Grande
+	14413	Sandovalina
+	14417	Santa Adélia
+	14418	Santa Albertina
+	14424	Santa Bárbara d'Oeste
+	14420	Santa Branca
+	14436	Santa Clara d'Oeste
+	14443	Santa Cruz da Conceição
+	14444	Santa Cruz da Esperança
+	14446	Santa Cruz das Palmeiras
+	14455	Santa Cruz do Rio Pardo
+	14460	Santa Ernestina
+	14468	Santa Fé do Sul
+	14469	Santa Gertrudes
+	14480	Santa Isabel
+	14498	Santa Lúcia
+	14506	Santa Maria da Serra
+	14519	Santa Mercedes
+	14526	Santa Rita d'Oeste
+	14536	Santa Rita do Passa Quatro
+	14545	Santa Rosa de Viterbo
+	14550	Santa Salete
+	14571	Santana da Ponte Pensa
+	14575	Santana de Parnaíba
+	14607	Santo Anastácio
+	14609	Santo André
+	14611	Santo Antônio da Alegria
+	14619	Santo Antônio de Posse
+	14622	Santo Antônio do Aracanguá
+	14630	Santo Antônio do Jardim
+	14636	Santo Antônio do Pinhal
+	14647	Santo Expedito
+	14655	Santópolis do Aguapeí
+	14653	Santos
+	14839	São Bento do Sapucaí
+	14846	São Bernardo do Campo
+	14853	São Caetano do Sul
+	14855	São Carlos
+	14881	São Francisco
+	15007	São João da Boa Vista
+	15018	São João das Duas Pontes
+	15020	São João de Iracema
+	15039	São João do Pau d'Alho
+	14931	São Joaquim da Barra
+	14940	São José da Bela Vista
+	14960	São José do Barreiro
+	14984	São José do Rio Pardo
+	14985	São José do Rio Preto
+	14993	São José dos Campos
+	15054	São Lourenço da Serra
+	15062	São Luiz do Paraitinga
+	15070	São Manuel
+	15079	São Miguel Arcanjo
+	15101	São Paulo
+	15106	São Pedro
+	15122	São Pedro do Turvo
+	15131	São Roque
+	15135	São Sebastião
+	15140	São Sebastião da Grama
+	15156	São Simão
+	15168	São Vicente
+	14669	Sarapuí
+	14671	Sarutaiá
+	14682	Sebastianópolis do Sul
+	14723	Serra Azul
+	14729	Serra Negra
+	14743	Serrana
+	14762	Sertãozinho
+	14764	Sete Barras
+	14771	Severínia
+	14778	Silveiras
+	14800	Socorro
+	14811	Sorocaba
+	14820	Sud Mennucci
+	14823	Sumaré
+	14829	Suzanápolis
+	14828	Suzano
+	15183	Tabapuã
+	15185	Tabatinga
+	15190	Taboão da Serra
+	15195	Taciba
+	15199	Taguaí
+	15200	Taiaçu
+	15206	Taiúva
+	15210	Tambaú
+	15214	Tanabi
+	15238	Tapiraí
+	15236	Tapiratiba
+	15241	Taquaral
+	15246	Taquaritinga
+	15248	Taquarituba
+	15249	Taquarivaí
+	15252	Tarabai
+	15257	Tarumã
+	15259	Tatuí
+	15260	Taubaté
+	15270	Tejupá
+	15279	Teodoro Sampaio
+	15296	Terra Roxa
+	15307	Tietê
+	15314	Timburi
+	15340	Torre de Pedra
+	15342	Torrinha
+	15344	Trabiju
+	15354	Tremembé
+	15376	Três Fronteiras
+	15391	Tuiuti
+	15408	Tupã
+	15405	Tupi Paulista
+	15412	Turiúba
+	15414	Turmalina
+	15428	Ubarana
+	15429	Ubatuba
+	15435	Ubirajara
+	15439	Uchoa
+	15457	União Paulista
+	15488	Urânia
+	15468	Uru
+	15483	Urupês
+	15498	Valentim Gentil
+	15502	Valinhos
+	15503	Valparaíso
+	15506	Vargem
+	15515	Vargem Grande do Sul
+	15513	Vargem Grande Paulista
+	15620	Várzea Paulista
+	15535	Vera Cruz
+	15580	Vinhedo
+	15581	Viradouro
+	15590	Vista Alegre do Alto
+	15598	Vitória Brasil
+	15611	Votorantim
+	15612	Votuporanga
+	15645	Zacarias
+SE	Sergipe
+	10221	Amparo de São Francisco
+	10304	Aquidabã
+	10308	Aracaju
+	10364	Arauá
+	10385	Areia Branca
+	10546	Barra dos Coqueiros
+	10746	Boquim
+	10790	Brejo Grande
+	11005	Campo do Brito
+	11044	Canhoba
+	11047	Canindé de São Francisco
+	11065	Capela
+	11132	Carira
+	11152	Carmópolis
+	11232	Cedro de São João
+	11478	Cristinápolis
+	11515	Cumbe
+	11599	Divina Pastora
+	11757	Estância
+	11791	Feira Nova
+	11896	Frei Paulo
+	11920	Gararu
+	11937	General Maynard
+	11991	Gracho Cardoso
+	12210	Ilha das Flores
+	12241	Indiaroba
+	12326	Itabaiana
+	12327	Itabaianinha
+	12332	Itabi
+	12431	Itaporanga d'Ajuda
+	12567	Japaratuba
+	12572	Japoatã
+	12726	Lagarto
+	12799	Laranjeiras
+	12885	Macambira
+	12927	Malhada dos Bois
+	12928	Malhador
+	13036	Maruim
+	13169	Moita Bonita
+	13190	Monte Alegre de Sergipe
+	13279	Muribeca
+	13320	Neópolis
+	13336	Nossa Senhora Aparecida
+	13337	Nossa Senhora da Glória
+	13338	Nossa Senhora das Dores
+	13340	Nossa Senhora de Lourdes
+	13343	Nossa Senhora do Socorro
+	13558	Pacatuba
+	13755	Pedra Mole
+	13769	Pedrinhas
+	13874	Pinhão
+	13891	Pirambu
+	14048	Poço Redondo
+	14049	Poço Verde
+	14024	Porto da Folha
+	14111	Propriá
+	14224	Riachão do Dantas
+	14218	Riachuelo
+	14253	Ribeirópolis
+	14353	Rosário do Catete
+	14383	Salgado
+	14494	Santa Luzia do Itanhy
+	14543	Santa Rosa de Lima
+	14594	Santana do São Francisco
+	14605	Santo Amaro das Brotas
+	14858	São Cristóvão
+	14865	São Domingos
+	14880	São Francisco
+	15085	São Miguel do Aleixo
+	14786	Simão Dias
+	14794	Siriri
+	15272	Telha
+	15324	Tobias Barreto
+	15331	Tomar do Geru
+	15446	Umbaúba
+TO	Tocantins
+	10067	Abreulândia
+	10101	Aguiarnópolis
+	10138	Aliança do Tocantins
+	10140	Almas
+	10194	Alvorada
+	10235	Ananás
+	10255	Angico
+	10289	Aparecida do Rio Negro
+	10317	Aragominas
+	10318	Araguacema
+	10326	Araguaçu
+	10327	Araguaína
+	10322	Araguanã
+	10325	Araguatins
+	10338	Arapoema
+	10409	Arraias
+	10442	Augustinópolis
+	10453	Aurora do Tocantins
+	10462	Axixá do Tocantins
+	10466	Babaçulândia
+	10502	Bandeirantes do Tocantins
+	10539	Barra do Ouro
+	10565	Barrolândia
+	10636	Bernardo Sayão
+	10715	Bom Jesus do Tocantins
+	10773	Brasilândia do Tocantins
+	10787	Brejinho de Nazaré
+	10827	Buriti do Tocantins
+	10878	Cachoeirinha
+	11012	Campos Lindos
+	11133	Cariri do Tocantins
+	11150	Carmolândia
+	11165	Carrasco Bonito
+	11178	Caseara
+	11235	Centenário
+	11261	Chapada da Natividade
+	11262	Chapada de Areia
+	11325	Colinas do Tocantins
+	11326	Colméia
+	11339	Combinado
+	11363	Conceição do Tocantins
+	11455	Couto de Magalhães
+	11472	Cristalândia
+	11484	Crixás do Tocantins
+	11562	Darcinópolis
+	11590	Dianópolis
+	11608	Divinópolis do Tocantins
+	11617	Dois Irmãos do Tocantins
+	11666	Dueré
+	11728	Esperantina
+	11906	Fátima
+	11818	Figueirópolis
+	11820	Filadélfia
+	11859	Formoso do Araguaia
+	11865	Fortaleza do Tabocão
+	11961	Goianorte
+	11966	Goiatins
+	12061	Guaraí
+	12088	Gurupi
+	12294	Ipueiras
+	12338	Itacajá
+	12354	Itaguatins
+	12425	Itapiratins
+	12434	Itaporã do Tocantins
+	12610	Jaú do Tocantins
+	12670	Juarina
+	12750	Lagoa da Confusão
+	12764	Lagoa do Tocantins
+	12776	Lajeado
+	12807	Lavandeira
+	12845	Lizarda
+	12876	Luzinópolis
+	13010	Marianópolis do Tocantins
+	13051	Mateiros
+	13081	Maurilândia do Tocantins
+	13133	Miracema do Tocantins
+	13144	Miranorte
+	13214	Monte do Carmo
+	13210	Monte Santo do Tocantins
+	13282	Muricilândia
+	13302	Natividade
+	13310	Nazaré
+	13409	Nova Olinda
+	13429	Nova Rosalândia
+	13450	Novo Acordo
+	13452	Novo Alegre
+	13467	Novo Jardim
+	13508	Oliveira de Fátima
+	13587	Palmas
+	13596	Palmeirante
+	13599	Palmeiras do Tocantins
+	13602	Palmeirópolis
+	13664	Paraíso do Tocantins
+	13649	Paranã
+	13716	Pau d'Arco
+	13772	Pedro Afonso
+	13787	Peixe
+	13801	Pequizeiro
+	13855	Pindorama do Tocantins
+	13905	Piraquê
+	13926	Pium
+	13966	Ponte Alta do Bom Jesus
+	13968	Ponte Alta do Tocantins
+	13997	Porto Alegre do Tocantins
+	14012	Porto Nacional
+	14065	Praia Norte
+	14088	Presidente Kennedy
+	14115	Pugmil
+	14181	Recursolândia
+	14208	Riachinho
+	14303	Rio da Conceição
+	14317	Rio dos Bois
+	14297	Rio Sono
+	14409	Sampaio
+	14412	Sandolândia
+	14467	Santa Fé do Araguaia
+	14517	Santa Maria do Tocantins
+	14538	Santa Rita do Tocantins
+	14549	Santa Rosa do Tocantins
+	14556	Santa Tereza do Tocantins
+	14564	Santa Terezinha do Tocantins
+	14841	São Bento do Tocantins
+	14905	São Félix do Tocantins
+	15096	São Miguel do Tocantins
+	15134	São Salvador do Tocantins
+	15152	São Sebastião do Tocantins
+	15165	São Valério da Natividade
+	14776	Silvanópolis
+	15178	Sítio Novo do Tocantins
+	14817	Sucupira
+	15198	Taguatinga
+	15203	Taipas do Tocantins
+	15207	Talismã
+	15327	Tocantínia
+	15326	Tocantinópolis
+	15406	Tupirama
+	15407	Tupiratins
+	15627	Wanderlândia
+	15633	Xambioá

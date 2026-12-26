@@ -1,0 +1,44 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+A	Ahal
+	106882	Änew
+	106883	Arçabil
+	106886	Bäherden
+	106896	Kaka
+	165592	Sarahs
+	106905	Tejen
+S	Ashgabat
+	106880	Abadan
+	106884	Ashgabat
+B	Balkan
+	106887	Balkanabat
+	106889	Bereket
+	106895	Gumdag
+	106901	Gyzylarbat
+	165597	Jebel
+	106898	Magtymguly
+	106907	Türkmenbaşy
+D	Daşoguz
+	106881	Akdepe
+	106909	Andalyp
+	106890	Boldumsaz
+	106891	Daşoguz
+	106904	Görogly
+	165594	Gubadag
+	106897	Köneürgenç
+L	Lebap
+	106892	Farap
+	106893	Gazojak
+	165593	Halaç
+	106885	Kerki
+	106894	Magdanly
+	106900	Saýat
+	106903	Seydi
+	106906	Türkmenabat
+M	Mary
+	106888	Bayramaly
+	165596	Çaşgyn
+	106899	Mary
+	165598	Sakarçäge
+	106902	Serhetabat
+	165595	Türkmengala
+	106908	Yolöten

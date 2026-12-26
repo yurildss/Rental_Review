@@ -1,0 +1,46 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+HCW	Central and Western
+	153484	Admiralty
+	153483	Central
+HEA	Eastern
+NIS	Islands
+	153508	Tai O
+KKC	Kowloon City
+	153500	Kowloon Tong
+NKT	Kwai Tsing
+KKT	Kwun Tong
+	153505	Kwun Tong
+	153504	Lam Tin
+NNO	North
+	153497	Sheung Shui
+NSK	Sai Kung
+	153493	Sai Kung
+	153498	Tseung Kwan O
+NST	Sha Tin
+	153494	Ma On Shan
+	153489	Sha Tin
+	153499	Sha Tin Wai
+KSS	Sham Shui Po
+	153501	Cheung Sha Wan
+	153502	Lai Chi Kok
+HSO	Southern
+	153506	Aberdeen
+	153496	Stanley
+	153507	Stanley Peninsula
+NTP	Tai Po
+	153509	Tai Mei Tuk
+	153495	Tai Po
+NTW	Tsuen Wan
+	153490	Tsuen Wan
+NTM	Tuen Mun
+	153491	Tuen Mun
+HWC	Wan Chai
+	153486	Causeway Bay
+	153485	Wan Chai
+KWT	Wong Tai Sin
+	153503	Wong Tai Sin
+KYT	Yau Tsim Mong
+	153488	Mong Kok
+	153487	Tsim Sha Tsui
+NYL	Yuen Long
+	153492	Yuen Long

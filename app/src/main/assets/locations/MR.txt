@@ -1,0 +1,56 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+07	Adrar
+	67746	Atar
+	150074	Azougui
+	67748	Chingueṭṭi
+	150075	Ksar el Khali
+03	Assaba
+	67747	Barkéwol
+	67750	Kiffa
+05	Brakna
+	67757	’Elb el Jmel
+	67745	Aleg
+	150071	Bofal
+	150072	Sori Malé
+08	Dakhlet Nouadhibou
+	150076	Cansado
+	150077	Iouik
+	67751	Nouadhibou
+04	Gorgol
+	67749	Kaédi
+10	Guidimaka
+	67754	Sélibaby
+01	Hodh Ech Chargui
+	150066	Diade
+	150067	Kataouane
+	67752	Néma
+	150068	Timbedra
+02	Hodh El Gharbi
+	67743	Aioun
+	150070	Togba
+12	Inchiri
+	67744	Akjoujt
+14	Nouakchott-Nord
+	150085	Dar-Naim
+	150086	Teyarett
+	150087	Toujouonine
+13	Nouakchott-Ouest
+	150082	Ksar
+	150083	Sebkha
+	150084	Tevragh-Zeina
+15	Nouakchott-Sud
+	150088	Arafat
+	150089	Riyad
+09	Tagant
+	153945	Moudjeria
+	153946	Tichit
+	153947	Tijigja
+11	Tiris Zemmour
+	150078	Ain Ben Tili
+	150079	Chegga
+	150080	Fderîck
+	67756	Zouérat
+06	Trarza
+	150073	Legat
+	67753	Rosso
+	67755	Tékane

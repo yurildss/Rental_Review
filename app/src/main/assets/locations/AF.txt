@@ -1,0 +1,171 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BDS	Badakhshan
+	52	Ashkāsham
+	68	Fayzabad
+	164348	Ghurayd Gharamē
+	78	Jurm
+	84	Khandūd
+	164353	Kuran wa Munjan
+	164356	Māymay
+	164360	Nūsay
+	115	Rāghistān
+	131	Wākhān
+	164368	Zaybāk
+BDG	Badghis
+	165918	Bala Murghab
+	72	Ghormach
+	164349	Jawand
+	164362	Qādis
+	108	Qala i Naw
+BGL	Baghlan
+	54	Baghlān
+	164343	Banū
+	164345	Bāzār-e Tālah
+	164347	Dōshī
+	140	Ḩukūmatī Dahanah-ye Ghōrī
+	164351	Khinjān
+	101	Nahrīn
+	105	Pul-e Khumrī
+BAL	Balkh
+	164369	Āq Kupruk
+	55	Balkh
+	164346	Chimtāl
+	65	Dowlatābād
+	85	Khulm
+	91	Lab-Sar
+	97	Mazār-e Sharīf
+	112	Qarchī Gak
+BAM	Bamyan
+	57	Bāmyān
+	164344	Bulōlah
+	104	Panjāb
+DAY	Daykundi
+	102	Nīlī
+FRA	Farah
+	66	Farah
+FYB	Faryab
+	50	Andkhoy
+	96	Maymana
+GHA	Ghazni
+	164371	‘Alāqahdārī Gēlān
+	71	Ghazni
+	164357	Mīray
+	164361	Qarah Bāgh
+	164363	Rāmak
+GHO	Ghōr
+	67	Fayrōz Kōh
+	164354	La‘l
+	121	Shahrak
+HEL	Helmand
+	141	‘Alāqahdārī Dīshū
+	70	Gereshk
+	164339	Khān Neshīn
+	93	Lashkar Gāh
+	95	Markaz-e Ḩukūmat-e Darwēshān
+	164358	Mūsá Qal‘ah
+	118	Sangīn
+HER	Herat
+	164341	Adraskan
+	60	Chahār Burj
+	73	Ghōriyān
+	74	Herāt
+	80	Kafir Qala
+	82	Karukh
+	88	Kuhsān
+	90	Kushk
+	164370	Ōbêh
+	111	Qarah Bāgh
+	123	Shīnḏanḏ
+	129	Tīr Pul
+	135	Zindah Jān
+JOW	Jowzjan
+	136	Aqcha
+	63	Darzāb
+	164352	Khwājah Dū Kōh
+	164355	Mingajik
+	113	Qarqīn
+	122	Shibirghān
+KAB	Kabul
+	164338	Istālif
+	79	Kabul
+	99	Mīr Bachah Kōṯ
+	103	Paghmān
+KAN	Kandahar
+	81	Kandahār
+	164366	Spīn Bōldak
+KAP	Kapisa
+	164342	Alah Sāy
+	124	Sidqābād
+KHO	Khost
+	87	Khōst
+	164364	Shaykh Amīr Kêlay
+	164365	Spērah
+KNR	Kunar
+	51	Asadabad
+	138	Āsmār
+	164359	Nūrgal
+KDZ	Kunduz Province
+	64	Dasht-e Archī
+	75	Imām Şāḩib
+	83	Khanabad
+	89	Kunduz
+	114	Qarāwul
+LAG	Laghman
+	98	Mehtar Lām
+LOG	Logar
+	164340	Barakī
+	56	Baraki Barak
+	139	Ḩukūmatī Azrah
+	106	Pul-e ‘Alam
+NAN	Nangarhar
+	77	Jalālābād
+	164350	Kaz̲h̲ah
+	58	Muhmand Dara
+NIM	Nimruz
+	86	Khāsh
+	100	Mīrābād
+	116	Rūdbār
+	132	Zaranj
+NUR	Nuristan
+	107	Pārūn
+PIA	Paktia
+	69	Gardez
+PKA	Paktika
+	120	Saṟōbī
+	164367	Yaḩyá Khēl
+	134	Zaṟah Sharan
+	133	Zarghūn Shahr
+PAN	Panjshir
+	59	Bāzārak
+PAR	Parwan
+	164337	Bagrām
+	61	Charikar
+	76	Jabal os Saraj
+SAM	Samangan
+	53	Aībak
+SAR	Sar-e Pol
+	62	Chīras
+	92	Larkird
+	110	Qal‘ah-ye Shahr
+	117	Sang-e Chārak
+	119	Sar-e Pul
+	125	Tagāw-Bāy
+	128	Tukzār
+TAK	Takhar
+	137	Ārt Khwājah
+	126	Taloqan
+URU	Urozgan
+	127	Tarinkot
+	130	Uruzgān
+WAR	Wardak
+	157060	Chaki Wardak
+	157064	Day Mirdad
+	157065	Hisa-i-Awali Bihsud
+	157067	Jaghatu
+	157061	Jalrez
+	157059	Maidan Shahr
+	157066	Markaz-i-Bihsud
+	157062	Nerkh
+	157063	Sayed Abad
+ZAB	Zabul
+	109	Qalāt

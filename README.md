@@ -1,12 +1,12 @@
 # 🏡 RentalReview
 
-**RentalReview** é um aplicativo Android nativo desenvolvido em **Kotlin** com **Jetpack Compose**, que permite aos usuários registrarem e consultarem **avaliações de casas e apartamentos para aluguel**, baseando-se em **localização geográfica** (país, região, cidade) através da API **GeoDB**.
+**RentalReview** é um aplicativo Android nativo desenvolvido em **Kotlin** com **Jetpack Compose**, que permite aos usuários registrarem e consultarem **avaliações de casas e apartamentos para aluguel**, baseando-se em **localização geográfica** (país, região, cidade) usando dados incluídos no próprio app.
 
 ---
 
 ## ✨ Funcionalidades
 
-- 📍 Seleção de **país, região e cidade** usando dados da [Country State City API](https://countrystatecity.in/)
+- 📍 Seleção de **país, região e cidade** funcionando offline
 - 📝 Cadastro de **avaliações de imóveis alugados**, incluindo nota e comentário
 - 💬 Visualização de avaliações no estilo **feed**
 - 💭 Possibilidade de **comentar avaliações** de outros usuários
@@ -19,11 +19,8 @@
 
 - Kotlin
 - Jetpack Compose
-- Retrofit2
-- OkHttp
 - Hilt (injeção de dependência)
 - Coroutines + StateFlow
-- API GeoDB (para localização)
 - Material Design 3
 - Firestore
 
@@ -35,6 +32,10 @@
 <img width="162" height="360" alt="Screenshot_20250903_091503" src="https://github.com/user-attachments/assets/638db863-a026-4fbe-a8b6-fb296d610207" />
 <img width="162" height="360" alt="Screenshot_20250903_091512" src="https://github.com/user-attachments/assets/fb92802e-41ab-4baf-9863-1cb8042cb3f0" />
 <img width="162" height="360" alt="Screenshot_20250903_091519" src="https://github.com/user-attachments/assets/502079d8-22f9-4b80-bd5f-01428c734d3f" />
+
+## Dados de localização
+
+Contém informações do [Countries States Cities Database](https://github.com/dr5hn/countries-states-cities-database), disponibilizadas aqui sob a [Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/1-0/). Os arquivos em `app/src/main/assets/locations` são um banco de dados derivado, sob a mesma licença; veja [NOTICE.txt](app/src/main/assets/locations/NOTICE.txt).
 
 ## Pré-requisitos
 

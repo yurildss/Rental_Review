@@ -1,0 +1,19 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Christ Church
+	8452	Oistins
+02	Saint Andrew
+	8450	Greenland
+03	Saint George
+04	Saint James
+	8451	Holetown
+05	Saint John
+06	Saint Joseph
+	8447	Bathsheba
+07	Saint Lucy
+08	Saint Michael
+	8448	Bridgetown
+09	Saint Peter
+	8453	Speightstown
+10	Saint Philip
+	8449	Crane
+11	Saint Thomas

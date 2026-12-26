@@ -4,7 +4,7 @@ import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.State
 
-// The API has no states for some countries and no cities for hundreds of states. Every form
+// The data has no states for some countries and no cities for hundreds of states. Every form
 // requires both, so the larger place is offered as the only option instead of an empty list.
 
 /** States of [country], or the country itself when it has none. */

@@ -1,0 +1,100 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+DK	Dakar
+	165548	Bargny
+	104704	Dakar
+	104705	Dakar Department
+	165549	Diamniadio
+	104716	Guédiawaye Department
+	104737	Mermoz Boabab
+	104744	N’diareme limamoulaye
+	104748	Pikine
+	104749	Pikine Department
+	165546	Rufisque
+	104756	Rufisque Department
+	165550	Sébikhotane
+DB	Diourbel Region
+	165554	Bambey
+	165547	Diourbel
+	104734	Mbacké
+	104735	Mbaké
+	104769	Tiébo
+	104770	Touba
+FK	Fatick
+	104708	Diofior
+	165553	Fatick
+	104710	Fatick Department
+	104711	Foundiougne
+	104747	Passy
+	104751	Pourham
+	104759	Sokone
+KA	Kaffrine
+	104719	Kaffrine
+	104726	Koungheul
+KL	Kaolack
+	104712	Gandiaye
+	104715	Guinguinéo
+	165555	Kahone
+	104721	Kaolack
+	104741	Ndofane
+	104743	Nioro du Rip
+KE	Kédougou
+	104709	Département de Salémata
+	104727	Kédougou
+	104728	Kédougou Department
+	104758	Saraya
+KD	Kolda
+	104724	Kolda
+	104725	Kolda Department
+	104731	Marsassoum
+	104771	Vélingara
+LG	Louga
+	104706	Dara
+	104717	Guéoul
+	165556	Kébémer
+	104729	Linguere Department
+	104730	Louga
+	104739	Ndibène Dahra
+MT	Matam
+	104707	Diawara
+	104720	Kanel
+	104732	Matam
+	104733	Matam Department
+	104745	Ouro Sogui
+	104753	Ranérou
+	104761	Sémé
+	104772	Waoundé
+SL	Saint-Louis
+	104713	Goléré
+	104740	Ndioum
+	104750	Polel Diaoubé
+	104754	Richard-Toll
+	104755	Rosso
+	104757	Saint-Louis
+SE	Sédhiou
+	104714	Goudomp Department
+	104760	Sédhiou
+TC	Tambacounda Region
+	165557	Koumpentoum
+	104762	Tambacounda
+	104763	Tambacounda Department
+TH	Thiès Region
+	104718	Joal-Fadiout
+	104722	Kayar
+	104723	Khombole
+	165552	Mboro
+	104736	Mbour
+	104738	Mékhé
+	104742	Nguékhokh
+	104752	Pout
+	165551	Sali
+	104766	Thiadiaye
+	104764	Thiès
+	104765	Thiès Nones
+	104768	Tivaouane
+	104773	Warang
+ZG	Ziguinchor
+	104702	Adéane
+	104703	Bignona
+	104746	Oussouye
+	104767	Tionk Essil
+	104774	Ziguinchor

@@ -1,0 +1,62 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BKO	Bamako
+	67587	Bamako
+7	Gao
+	67584	Ansongo
+	67592	Cercle de Bourem
+	67601	Gao
+	67602	Gao Cercle
+	67605	Inékar
+1	Kayes
+	67586	Bafoulabé
+	67608	Kayes
+	67611	Kita
+	67612	Kokofata
+	67623	Sagalo
+	165195	Yélimané
+8	Kidal
+	67583	Abeïbara
+	67595	Cercle d’Abeïbara
+	67609	Kidal
+2	Koulikoro
+	67588	Banamba
+	165193	Fana
+	67606	Kangaba
+	67607	Kati
+	67613	Kolokani
+	67615	Koulikoro
+9	Ménaka
+5	Mopti
+	67589	Bandiagara
+	67598	Djenné
+	67599	Douentza
+	67600	Douentza Cercle
+	165194	Koro
+	67620	Mopti
+	67629	Ténenkou
+4	Ségou
+	67590	Baroueli
+	67594	Cercle de San
+	67618	Ké-Macina
+	67610	Kinmparana
+	67619	Markala
+	67624	San
+	67627	Ségou
+	67626	Sokolo
+3	Sikasso
+	67591	Bougouni
+	67614	Kolondiéba
+	67616	Koutiala
+	67617	Koutiala Cercle
+	67622	Ntossoni
+	67625	Sikasso
+	67630	Yorosso
+10	Taoudénit
+6	Tombouctou
+	67585	Araouane
+	67593	Cercle de Goundam
+	67596	Dire
+	67603	Goundam
+	67604	Gourma-Rharous Cercle
+	67621	Niafunké
+	67628	Timbuktu

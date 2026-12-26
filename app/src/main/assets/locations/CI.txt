@@ -1,0 +1,118 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AB	Abidjan
+	18860	Abidjan
+	18861	Abobo
+	18870	Anyama
+	18876	Bingerville
+BS	Bas-Sassandra
+	18901	Gbôklé
+	18924	Nawa
+	18928	San-Pédro
+	18929	Sassandra
+	164556	Soubré
+	18933	Tabou
+	164561	Yabayo
+CM	Comoé
+	18859	Abengourou
+	18862	Aboisso
+	18863	Adiaké
+	18867	Agnibilékrou
+	164563	Ahigbé Koffikro
+	18872	Ayamé
+	18880	Bonoua
+	18903	Grand-Bassam
+	18913	Indénié-Djuablin
+	18931	Sud-Comoé
+DN	Denguélé
+	18898	Folon
+	18915	Kabadougou
+	18925	Odienné
+GD	Gôh-Djiboua
+	18896	Divo
+	18899	Gagnoa
+	18909	Gôh
+	18906	Guibéroua
+	18917	Lakota
+	18918	Lôh-Djiboua
+	18926	Oumé
+LC	Lacs
+	18871	Arrah
+	18886	Bélier
+	18877	Bocanda
+	18879	Bongouanou
+	18894	Daoukro
+	18895	Dimbokro
+	18912	Iffou
+	18922	Moronou
+	18923	N'Zi
+	18939	Toumodi
+LG	Lagunes
+	18864	Adzopé
+	18865	Affery
+	18866	Agboville
+	18868	Agnéby-Tiassa
+	18869	Akoupé
+	18891	Dabou
+	18904	Grand-Lahou
+	18905	Grands-Ponts
+	164558	Ndouci
+	18935	Tiassalé
+MG	Montagnes
+	18874	Bangolo
+	18875	Biankouma
+	18889	Cavally
+	18893	Danané
+	18897	Duekoué
+	18908	Guémon
+	18907	Guiglo
+	18919	Man
+	18936	Tonkpi
+	18938	Toulépleu Gueré
+SM	Sassandra-Marahoué
+	164557	Bonon
+	18882	Bouaflé
+	18892	Daloa
+	18911	Haut-Sassandra
+	18914	Issia
+	18921	Marahoué
+	18940	Vavoua
+	164559	Zaliohouan
+	18943	Zuénoula
+SV	Savanes
+	160024	Bagoué
+	160018	Boundiali
+	160017	Ferkéssédougou
+	164560	Kaouara
+	160022	Kong
+	160016	Korhogo
+	160019	Ouangolodougou
+	160023	Poro
+	160020	Sinématiali
+	160025	Tchologo
+	160021	Tengrela
+VB	Vallée du Bandama
+	18887	Béoumi
+	18881	Botro
+	18883	Bouaké
+	18890	Dabakala
+	18900	Gbêkê
+	18910	Hambol
+	18916	Katiola
+	164562	Niakaramandougou
+	18927	Sakassou
+WR	Woroba
+	18873	Bafing
+	18888	Béré
+	18920	Mankono
+	18932	Séguéla
+	18937	Touba
+	18941	Worodougou
+YM	Yamoussoukro
+	18942	Yamoussoukro
+ZZ	Zanzan
+	18878	Bondoukou
+	18884	Bouna
+	18885	Bounkani
+	18902	Gontougo
+	18930	Sinfra
+	18934	Tanda

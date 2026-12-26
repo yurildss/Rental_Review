@@ -1,0 +1,94 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+GZ	Al Jazirah
+	102921	Al Hasaheisa
+	102922	Al Hilāliyya
+	102924	Al Kiremit al ‘Arakiyyīn
+	102926	Al Manāqil
+	102927	Al Masallamiyya
+	102980	Wad Medani
+	102981	Wad Rāwah
+GD	Al Qadarif
+	102931	Al Ḩawātah
+	102929	Al Qadarif
+	102942	Doka
+NB	Blue Nile
+	102919	Ad-Damazin
+	102934	Er Roseires
+	102961	Kurmuk
+DC	Central Darfur
+	102984	Zalingei
+DE	East Darfur
+	102946	El Daein
+KA	Kassala
+	102936	Aroma
+	102956	Kassala
+	165527	New Halfa
+	102983	Wagar
+KH	Khartoum
+	102957	Khartoum
+	102967	Omdurman
+DN	North Darfur
+	102947	El Fasher
+	102962	Kutum
+	102978	Umm Kaddadah
+KN	North Kordofan
+	102933	Ar Rahad
+	102940	Bārah
+	102949	El Obeid
+	102979	Umm Ruwaba
+NO	Northern
+	102916	Ad Dabbah
+	102935	Argo
+	102943	Dongola
+	102955	Karmah an Nuzul
+	102960	Kuraymah
+	102965	Merowe
+	165530	Wadi Halfa
+RS	Red Sea
+	102950	Gebeit
+	102968	Port Sudan
+	165528	Sinkat
+	102970	Suakin
+	102976	Tokār
+NR	River Nile
+	102944	Ad-Damir
+	102938	Atbara
+	102939	Berber
+	102945	El Bauga
+	102948	El Matama
+	102971	Shendi
+SI	Sennar
+	102917	Ad Dindar
+	102937	As Sūkī
+	102953	Jalqani
+	102958	Kināna
+	102963	Maiurno
+	102972	Singa
+	102973	Sinnar
+DS	South Darfur
+	102952	Gereida
+	102966	Nyala
+KS	South Kordofan
+	102914	Abu Jibeha
+	102920	Al Fūlah
+	102941	Dilling
+	102954	Kadugli
+	102974	Talodi
+DW	West Darfur
+	102951	Geneina
+GK	West Kordofan
+	102915	Abū Zabad
+	102925	Al Lagowa
+	102928	Al Mijlad
+	102932	An Nuhūd
+	165529	Babanūsah
+NW	White Nile
+	102918	Ad Douiem
+	102923	Al Kawa
+	102930	Al Qiţena
+	102959	Kosti
+	102964	Marabba
+	102969	Rabak
+	102975	Tandaltī
+	102977	Um Jar Al Gharbiyya
+	102982	Wad az Zāki

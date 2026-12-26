@@ -1,0 +1,167 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AF	Ahafo
+	149070	Asunafo North
+	149071	Asunafo South
+	149072	Asutifi North
+	149073	Asutifi South
+	164763	Duayaw-Nkwanta
+	164760	Goaso
+	149069	Tano North
+	149068	Tano South
+AH	Ashanti
+	52151	Agogo
+	52164	Bekwai
+	164755	Effiduase
+	52172	Ejura
+	52185	Konongo
+	52188	Kumasi
+	52189	Mampong
+	164764	Mamponteng
+	52196	Obuase
+	52206	Tafo
+	164761	Tepa
+BO	Bono
+	164758	Atronie
+	149086	Banda
+	164740	Berekum
+	149087	Berekum East
+	149088	Berekum West
+	149089	Dormaa Central
+	149090	Dormaa East
+	149091	Dormaa West
+	149092	Jaman North
+	149093	Jaman South
+	164738	Japekrom
+	164754	Nsoatre
+	149094	Sunyani
+	149095	Sunyani West
+	149096	Tain
+	149097	Wenchi
+BE	Bono East
+	149076	Atebubu-Amantin
+	164742	Kintampo
+	149077	Kintampo North
+	149078	Kintampo South
+	164748	Nkoranza
+	149079	Nkoranza North
+	149080	Nkoranza South
+	149082	Pru East
+	149081	Pru West
+	149083	Sene East
+	149084	Sene West
+	149074	Techiman
+	149075	Techiman North
+	164756	Yegyi
+CP	Central
+	52157	Apam
+	164741	Buduburam
+	52168	Cape Coast
+	52171	Dunkwa
+	52173	Elmina
+	52174	Foso
+	52179	Kasoa
+	164747	Mankesim
+	52192	Mumford
+	52199	Saltpond
+	52205	Swedru
+	52215	Winneba
+EP	Eastern
+	52148	Aburi
+	52152	Akim Oda
+	52153	Akim Swedru
+	52154	Akropong
+	52155	Akwatia
+	52158	Asamankese
+	52163	Begoro
+	164757	Kade
+	52182	Kibi
+	52184	Koforidua
+	52191	Mpraeso
+	164745	Nkawkaw
+	52194	Nsawam
+	52203	Suhum
+AA	Greater Accra
+	52149	Accra
+	164743	Adenta
+	164737	Ashaiman
+	52159	Atsiaman
+	164751	Awoshi
+	52169	Dome
+	52175	Gbawe
+	164744	Lashibi
+	52190	Medina Estates
+	52195	Nungua
+	164750	Sakumona
+	164746	Taifa
+	52211	Tema
+	52212	Teshi Old Town
+NE	North East
+	149098	Bunkpurugu-Nyakpanduri
+	149099	Chereponi
+	149100	East Mamprusi
+	149101	Mamprugu-Moagduri
+	164762	Nalerigu
+	149102	West Mamprusi
+	149103	Yunyoo-Nasuan
+NP	Northern
+	164749	Bimbila
+	52186	Kpandae
+	52200	Savelugu
+	52208	Tamale
+	52216	Yendi
+OT	Oti
+	149104	Biakoye
+	149105	Jasikan
+	149106	Kadjebi
+	52181	Kete Krachi
+	149107	Krachi East
+	149108	Krachi Nchumuru
+	149109	Krachi West
+	149110	Nkwanta North
+	149111	Nkwanta South
+SV	Savannah
+	149112	Bole
+	149113	Central Gonja
+	149115	East Gonja
+	149116	North East Gonja
+	149114	North Gonja
+	52198	Salaga
+	149117	Sawla-Tuna-Kalba
+	149118	West Gonja
+UE	Upper East
+	52161	Bawku
+	52167	Bolgatanga
+	52193	Navrongo
+UW	Upper West
+	164739	Jirapa
+	52213	Wa
+TV	Volta
+	52150	Aflao
+	164752	Akatsi
+	52156	Anloga
+	164753	Dzodze
+	52176	Ho
+	52177	Hohoe
+	52180	Keta
+	52187	Kpandu
+WP	Western
+	52147	Aboso
+	52160	Axim
+	164759	Elubo
+	52197	Prestea
+	52201	Sekondi-Takoradi
+	52202	Shama Junction
+	52207	Takoradi
+	52209	Tarkwa
+	164765	Wassa-Akropong
+WN	Western North
+	149119	Aowin
+	149120	Bia East
+	149121	Bia West
+	52166	Bibiani
+	149122	Bibiani-Anhwiaso-Bekwai
+	149123	Bodi
+	149124	Juaboso
+	149125	Sefwi-Akontombra
+	149126	Sefwi-Wiawso
+	149127	Suaman

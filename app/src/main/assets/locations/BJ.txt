@@ -1,0 +1,52 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AL	Alibori
+	9782	Banikoara
+	9800	Kandi
+	9803	Malanville
+AK	Atakora
+	164507	Boukoumbé
+	9797	Guilmaro
+	9804	Natitingou
+	164506	Péhonko
+	9813	Tanguieta
+AQ	Atlantique
+	9780	Abomey-Calavi
+	9781	Allada
+	164508	Ganvié
+	9799	Hévié
+	9798	Hinvi
+	9806	Ouidah
+BO	Borgou
+	9784	Bembèrèkè
+	9786	Bétérou
+	9805	Nikki
+	9807	Parakou
+	9815	Tchaourou
+CO	Collines
+	9790	Comé
+	9793	Dassa-Zoumé
+	9811	Savalou
+	9812	Savé
+DO	Donga
+	9783	Bassila
+	9789	Commune of Djougou
+	9795	Djougou
+KO	Kouffo
+	9794	Djakotomey
+	9796	Dogbo
+LI	Littoral
+	9791	Cotonou
+MO	Mono
+	9788	Commune of Athieme
+	9802	Lokossa
+OU	Ouémé
+	9809	Porto-Novo
+PL	Plateau
+	9801	Kétou
+	9808	Pobé
+	9810	Sakété
+ZO	Zou
+	9779	Abomey
+	9785	Bohicon
+	9787	Commune of Agbangnizoun
+	9792	Cové

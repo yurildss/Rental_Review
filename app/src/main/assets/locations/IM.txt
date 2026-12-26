@@ -1,0 +1,23 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Ayre
+	154082	Andreas
+	154083	Bride
+	154084	Lezayre
+02	Garff
+	154085	Lonan
+	154086	Maughold
+	154087	Onchan
+03	Glenfaba
+	154088	German
+04	Michael
+	154089	Ballaugh
+	154090	Jurby
+	154091	Michael
+05	Middle
+	154092	Braddan
+	154093	Marown
+	154094	Santon
+06	Rushen
+	154095	Arbory
+	154097	Malew
+	154096	Rushen

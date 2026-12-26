@@ -37,7 +37,13 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withLink
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -112,8 +118,32 @@ fun ProfileMenu(
             MenuCard(Modifier.padding(top = 12.dp)) {
                 MenuItem("Log out", Icons.AutoMirrored.Filled.ExitToApp, onLogOut)
             }
+            LocationDataCredit(Modifier.padding(top = 24.dp))
         }
     }
+}
+
+/** Notice required by the license of the files in `assets/locations`. */
+@Composable
+private fun LocationDataCredit(modifier: Modifier = Modifier) {
+    val linkStyle = TextLinkStyles(SpanStyle(textDecoration = TextDecoration.Underline))
+    Text(
+        buildAnnotatedString {
+            append("Contains information from ")
+            withLink(LinkAnnotation.Url("https://github.com/dr5hn/countries-states-cities-database", linkStyle)) {
+                append("Countries States Cities Database")
+            }
+            append(", which is made available here under the ")
+            withLink(LinkAnnotation.Url("https://opendatacommons.org/licenses/odbl/1-0/", linkStyle)) {
+                append("Open Database License (ODbL)")
+            }
+            append(".")
+        },
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        textAlign = TextAlign.Center,
+        modifier = modifier
+    )
 }
 
 @Composable

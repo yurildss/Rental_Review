@@ -1,0 +1,29 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BA	Bafatá
+	53807	Bafatá
+	53815	Contuboel Sector
+BM	Biombo
+	53820	Quinhámel
+BS	Bissau
+	160041	Bissau
+BL	Bolama
+	53809	Bolama
+	53811	Bubaque
+CA	Cacheu
+	53812	Cacheu
+	53813	Canchungo
+GA	Gabú
+	53817	Gabú
+L	Leste
+N	Norte
+OI	Oio
+	53808	Bissorã
+	53816	Farim
+	53818	Mansôa
+QU	Quinara
+	53810	Buba
+	164777	Fulacunda
+S	Sul
+TO	Tombali
+	53814	Catió
+	53819	Quebo

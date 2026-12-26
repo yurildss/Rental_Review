@@ -1,0 +1,53 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+B	Barlavento Islands
+BV	Boa Vista
+	22003	Sal Rei
+BR	Brava
+	21995	Nova Sintra
+MA	Maio
+	22010	Vila do Maio
+MO	Mosteiros
+	21992	Igreja
+PA	Paul
+	21997	Pombas
+PN	Porto Novo
+	21999	Porto Novo
+PR	Praia
+	22000	Praia
+RB	Ribeira Brava
+	22001	Ribeira Brava
+RG	Ribeira Grande
+	21998	Ponta do Sol
+	22002	Ribeira Grande
+RS	Ribeira Grande de Santiago
+	21989	Cidade Velha
+SL	Sal
+	21991	Espargos
+	22005	Santa Maria
+CA	Santa Catarina
+	21987	Assomada
+CF	Santa Catarina do Fogo
+	21990	Cova Figueira
+CR	Santa Cruz
+	21996	Pedra Badejo
+	22004	Santa Cruz
+SD	São Domingos
+	22006	São Domingos
+SF	São Filipe
+	22007	São Filipe
+SO	São Lourenço dos Órgãos
+	21993	João Teves
+SM	São Miguel
+	21988	Calheta de São Miguel
+SS	São Salvador do Mundo
+	160036	Achada Leitão
+	160038	Leitão Grande
+	160035	Picos
+	160037	Picos Acima
+SV	São Vicente
+	21994	Mindelo
+S	Sotavento Islands
+TA	Tarrafal
+	22008	Tarrafal
+TS	Tarrafal de São Nicolau
+	22009	Tarrafal de São Nicolau

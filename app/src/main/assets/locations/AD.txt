@@ -1,0 +1,18 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+07	Andorra la Vella
+	1	Andorra la Vella
+02	Canillo
+	3	Canillo
+	4	El Tarter
+03	Encamp
+	5	Encamp
+	7	Pas de la Casa
+08	Escaldes-Engordany
+	10	les Escaldes
+04	La Massana
+	2	Arinsal
+	9	la Massana
+05	Ordino
+	6	Ordino
+06	Sant Julià de Lòria
+	8	Sant Julià de Lòria

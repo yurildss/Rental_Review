@@ -1,0 +1,75 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BG	Bahr el Gazel
+	105152	Moussoro
+BA	Batha
+	105120	Ati
+	105154	Oum Hadjer
+BO	Borkou
+	105133	Faya-Largeau
+CB	Chari-Baguirmi
+	153256	Baguirmi Department
+	153257	Bousso
+	153259	Dababa
+	153260	Gaoui
+	153261	Linia
+	153262	Mandjafa
+	153263	Massenya
+EE	Ennedi-Est
+EO	Ennedi-Ouest
+	105132	Fada
+GR	Guéra
+	105124	Bitkine
+	105149	Melfi
+	105150	Mongo
+HL	Hadjer-Lamis
+	105125	Bokoro
+	105146	Massaguet
+	105147	Massakory
+KA	Kanem
+	105145	Mao
+LC	Lac
+	105126	Bol
+LO	Logone Occidental
+	105122	Beïnamar
+	105121	Benoy
+	105143	Lac Wey
+	105151	Moundou
+LR	Logone Oriental
+	105129	Bébédja
+	105128	Béboto
+	105131	Doba
+MA	Mandoul
+	105134	Goundi
+	105141	Koumra
+	105153	Moïssala
+ME	Mayo-Kebbi Est
+	105127	Bongor
+	165581	Fianga
+	105135	Gounou Gaya
+	105138	Guelendeng
+MO	Mayo-Kebbi Ouest
+	105148	Mboursou Léré
+	105155	Pala
+MC	Moyen-Chari
+	105142	Kyabé
+	105156	Sarh
+ND	N'Djamena
+	153264	N'Djamena
+OD	Ouaddaï
+	105116	Abéché
+	105117	Adré
+	105137	Goz Béïda
+SA	Salamat
+	105118	Am Timan
+SI	Sila
+	105136	Goz Beïda
+TA	Tandjilé
+	105130	Béré
+	105140	Kelo
+	105144	Laï
+TI	Tibesti
+	105119	Aozou
+	165582	Bardaï
+WF	Wadi Fira
+	105123	Biltine
+	105139	Iriba

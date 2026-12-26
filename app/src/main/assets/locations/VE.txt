@@ -1,0 +1,285 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+Z	Amazonas
+	165819	La Esmeralda
+	130106	Maroa
+	130110	Municipio Autónomo Alto Orinoco
+	130131	Puerto Ayacucho
+	130142	San Carlos de Río Negro
+	130146	San Fernando de Atabapo
+	130149	San Juan de Manapiare
+B	Anzoátegui
+	130041	Anaco
+	130042	Aragua de Barcelona
+	130044	Barcelona
+	130054	Cantaura
+	165774	Clarines
+	130078	El Tigre
+	165817	Guanta
+	130113	Municipio José Gregorio Monagas
+	130127	Onoto
+	130133	Puerto La Cruz
+	130134	Puerto Píritu
+	130148	San José de Guanipa
+	165792	San Mateo
+	165790	Valle de Guanape
+C	Apure
+	165743	Achaguas
+	165731	Biruaca
+	165802	Bruzual
+	165761	Elorza
+	165735	Guasdualito
+	153351	San Fernando de Apure
+	165836	San Juan de Payara
+D	Aragua
+	165800	Barbacoas
+	130052	Cagua
+	165803	Camatagua
+	165813	El Consejo
+	130077	El Limón
+	130093	La Victoria
+	130096	Las Tejerías
+	130104	Maracay
+	165825	Ocumare de la Costa
+	130128	Palo Negro
+	130151	San Mateo
+	165839	San Sebastián
+	165841	Santa Cruz
+	130153	Santa Rita
+	130162	Turmero
+	130169	Villa de Cura
+E	Barinas
+	130040	Alto Barinas
+	165799	Arismendi
+	130045	Barinas
+	130046	Barinitas
+	165768	Barrancas
+	165739	Ciudad Bolivia
+	130111	Municipio Barinas
+	165747	Sabaneta
+	165742	Santa Bárbara
+	165732	Socopó
+F	Bolívar
+	165733	Caicara del Orinoco
+	130067	Ciudad Bolívar
+	130068	Ciudad Guayana
+	165740	Ciudad Piar
+	165788	El Dorado
+	165760	Guasipati
+	165823	Maripa
+	130119	Municipio Padre Pedro Chien
+	130152	Santa Elena de Uairén
+	165749	Tumeremo
+	130164	Upata
+G	Carabobo
+	165755	Bejuma
+	130081	Guacara
+	130085	Güigüe
+	130098	Los Guayos
+	130105	Mariara
+	165756	Miranda
+	130108	Morón
+	165824	Naguanagua
+	130132	Puerto Cabello
+	165833	San Diego
+	130147	San Joaquín
+	130156	Tacarigua
+	130158	Tocuyito
+	130165	Valencia
+H	Cojedes
+	165807	Cojedes
+	165793	El Baúl
+	165785	El Pao
+	130141	San Carlos
+	165748	Tinaco
+	130157	Tinaquillo
+Y	Delta Amacuro
+	165809	Curiapo
+	165827	Pedernales
+	130161	Tucupita
+A	Distrito Capital
+	149261	Caracas
+I	Falcón
+	130065	Chichiriviche
+	130071	Coro
+	165754	La Vela de Coro
+	130116	Municipio Los Taques
+	130118	Municipio Miranda
+	165828	Pedregal
+	165784	Pueblo Nuevo
+	130135	Punta Cardón
+	130136	Punto Fijo
+	165837	San Juan de los Cayos
+	130160	Tucacas
+	165849	Urumaco
+W	Federal Dependencies
+J	Guárico
+	130039	Altagracia de Orituco
+	130053	Calabozo
+	165786	Chaguaramas
+	165816	El Socorro
+	165826	Ortiz
+	130150	San Juan de los Morros
+	165845	Santa María de Ipire
+	130167	Valle de La Pascua
+	130171	Zaraza
+X	La Guaira
+	130055	Caraballeda
+	130060	Catia La Mar
+	130092	La Guaira
+	130102	Maiquetía
+K	Lara
+	130047	Barquisimeto
+	130051	Cabudare
+	130057	Carora
+	130079	El Tocuyo
+	130099	Los Rastrojos
+	130137	Quíbor
+	165847	Sarare
+L	Mérida
+	165778	Bailadores
+	165804	Canaguá
+	130074	Ejido
+	130080	El Vigía
+	165787	La Azulita
+	165759	Lagunillas
+	130124	Mérida
+	165794	Mucuchíes
+	130109	Mucumpiz
+	130115	Municipio Libertador
+	165780	Nueva Bolivia
+	165775	Santa Cruz de Mora
+	165842	Santa Elena de Arenales
+	165846	Santo Domingo
+	165772	Tabay
+	165779	Timotes
+M	Miranda
+	130048	Baruta
+	130058	Carrizal
+	130061	Caucaguita
+	130062	Caucagüito
+	130063	Chacao
+	130064	Charallave
+	130073	Cúa
+	165810	Cúpira
+	130075	El Cafetal
+	130076	El Hatillo
+	130083	Guarenas
+	130084	Guatire
+	165746	Higuerote
+	130089	La Dolorita
+	130097	Los Dos Caminos
+	130100	Los Teques
+	165758	Mamporal
+	130126	Ocumare del Tuy
+	130129	Petare
+	130139	San Antonio de Los Altos
+	165834	San Francisco de Yare
+	165773	San José de Barlovento
+	165844	Santa Lucía
+	130155	Santa Teresa del Tuy
+N	Monagas
+	165798	Aragua
+	165781	Barrancas
+	165771	Caicara
+	165806	Caripe
+	130056	Caripito
+	130107	Maturín
+	130117	Municipio Maturín
+	130122	Municipio Uracoa
+	165736	Punta de Mata
+	165840	Santa Bárbara
+O	Nueva Esparta
+	165801	Boca de Río
+	130087	Juan Griego
+	130088	La Asunción
+	165753	La Guardia
+	165820	La Plaza Paraguachi
+	165734	Pampatar
+	130130	Porlamar
+	165757	Punta de Piedras
+	165730	San Juan Bautista
+	165796	San Pedro de Coche
+	165783	Santa Ana
+P	Portuguesa
+	130038	Acarigua
+	130043	Araure
+	165815	El Playón
+	130082	Guanare
+	130168	Villa Bruzual
+R	Sucre
+	165770	Araya
+	165745	Cariaco
+	130059	Carúpano
+	165776	Casanay
+	130072	Cumaná
+	165763	Cumanacoa
+	165814	El Pilar
+	130086	Güiria
+	165818	Irapa
+	165822	Marigüitar
+	130123	Municipio Valdez
+	165831	Río Caribe
+	165832	San Antonio del Golfo
+	165835	San José de Aerocuar
+	165848	Tunapuy
+	165791	Yaguaraparo
+S	Táchira
+	165805	Capacho Viejo
+	130070	Colón
+	165765	Coloncito
+	165808	Cordero
+	165811	Delicias
+	165812	El Cobre
+	130090	La Fría
+	130091	La Grita
+	165777	Michelena
+	130114	Municipio José María Vargas
+	165741	Palmira
+	165829	Pregonero
+	165830	Queniquea
+	130138	Rubio
+	130140	San Antonio del Táchira
+	130144	San Cristóbal
+	165838	San Rafael del Piñal
+	165797	San Simón
+	165751	Santa Ana
+	130163	Táriba
+	165737	Ureña
+T	Trujillo
+	130049	Boconó
+	165782	El Dividive
+	165821	La Quebrada
+	165764	Motatán
+	130120	Municipio Pampanito
+	130121	Municipio San Rafael de Carvajal
+	165752	Sabana de Mendoza
+	165843	Santa Isabel
+	130159	Trujillo
+	130166	Valera
+U	Yaracuy
+	165750	Aroa
+	130066	Chivacoa
+	165767	Guama
+	130112	Municipio Independencia
+	130125	Nirgua
+	165769	Sabana de Parra
+	130145	San Felipe
+	130170	Yaritagua
+	165789	Yumare
+V	Zulia
+	165795	Bobures
+	130050	Cabimas
+	165766	Casigua El Cubo
+	130069	Ciudad Ojeda
+	165729	Concepción
+	165762	Encontrados
+	165727	La Concepción
+	130094	La Villa del Rosario
+	130095	Lagunillas
+	165728	Los Puertos de Altagracia
+	130101	Machiques
+	130103	Maracaibo
+	165744	Pueblo Nuevo El Chivo
+	130143	San Carlos del Zulia
+	165738	San Rafael
+	130154	Santa Rita

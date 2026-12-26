@@ -1,0 +1,42 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+ARI	Arima
+	108968	Arima
+CHA	Chaguanas
+	108970	Chaguanas
+	108990	Ward of Chaguanas
+CTT	Couva-Tabaquite-Talparo
+	108971	Couva
+	108988	Tabaquite
+DMN	Diego Martin
+	165617	Diego Martin
+	108978	Petit Valley
+	108991	Ward of Diego Martin
+PED	Penal-Debe
+	108972	Debe
+	108979	Peñal
+PTF	Point Fortin
+	108980	Point Fortin
+POS	Port of Spain
+	108976	Mucurapo
+	108981	Port of Spain
+PRT	Princes Town
+	108982	Princes Town
+MRC	Rio Claro-Mayaro
+	108983	Rio Claro
+SFO	San Fernando
+	108974	Marabella
+	108975	Mon Repos
+	108984	San Fernando
+SJL	San Juan-Laventille
+	108973	Laventille
+SGE	Sangre Grande
+	108985	Sangre Grande
+SIP	Siparia
+	108987	Siparia
+	108992	Ward of Siparia
+TOB	Tobago
+	108986	Scarborough
+TUP	Tunapuna-Piarco
+	108969	Arouca
+	108977	Paradise
+	108989	Tunapuna

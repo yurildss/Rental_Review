@@ -1,0 +1,199 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+01	Akmenė
+	66577	Akmenė
+	66642	Naujoji Akmene
+	66696	Venta
+03	Alytus
+	66592	Daugai
+	66678	Simnas
+02	Alytus
+	66581	Alytus
+	66630	Lazdijai
+	66694	Varėna
+AL	Alytus
+04	Anykščiai
+05	Birštonas
+06	Biržai
+	66587	Birzai
+	66692	Vabalninkas
+07	Druskininkai
+	66593	Druskininkai
+08	Elektrėnai
+	66597	Elektrėnai
+09	Ignalina
+	66594	Dūkštas
+10	Jonava
+	66606	Jonava
+11	Joniškis
+	66607	Joniškis
+	66721	Žagarė
+12	Jurbarkas
+	66609	Jurbarkas
+13	Kaišiadorys
+	66723	Žiežmariai
+14	Kalvarija
+	66612	Kalvarija
+KU	Kaunas
+16	Kaunas
+	66598	Ežerėlis
+	66601	Garliava
+	66614	Karmėlava
+	66624	Kulautuva
+	66664	Ramučiai
+	66701	Vilkija
+15	Kaunas
+	66576	Akademija (Kaunas)
+	66579	Aleksotas
+	66588	Birštonas
+	66591	Dainava (Kaunas)
+	66595	Eiguliai
+	66611	Kaišiadorys
+	66615	Kaunas
+	66636	Mastaiciai
+	66661	Prienai
+	66666	Raseiniai
+	66674	Sargėnai
+	66714	Šilainiai
+17	Kazlų Rūda
+	66617	Kazlų Rūda
+18	Kėdainiai
+	66629	Kėdainiai
+19	Kelmė
+KL	Klaipėda
+21	Klaipėda
+	66600	Gargždai
+	66644	Neringa
+	66645	Nida
+	66660	Priekulė
+	66670	Rusnė
+	66681	Skuodas
+	66718	Šventoji
+	66722	Žemaičių Naumiestis
+20	Klaipėdos miestas
+	66620	Klaipėda
+22	Kretinga
+	66622	Kretinga
+	66673	Salantai
+23	Kupiškis
+	66625	Kupiskis
+24	Lazdijai
+	66695	Veisiejai
+25	Marijampolė
+	66613	Kalvarija Municipality
+	66618	Kazlų Rūda Municipality
+	66623	Kudirkos Naumiestis
+	66634	Marijampolė
+	66635	Marijampolė Municipality
+	66672	Sakiai
+	66699	Vilkaviskis
+	66700	Vilkaviškis District Municipality
+MR	Marijampolė
+26	Mažeikiai
+	66637	Mazeikiai
+	66675	Seda
+	66697	Viekšniai
+27	Molėtai
+	66639	Moletai
+28	Neringa
+29	Pagėgiai
+30	Pakruojis
+	66633	Linkuva
+31	Palanga
+	66650	Palanga
+32	Panevėžio miestas
+	66651	Panevėžys
+33	Panevėžys
+	66646	Obeliai
+	66653	Panevėžys District Municipality
+	66654	Pasvalys
+	66665	Ramygala
+	66669	Rokiškis
+PN	Panevėžys
+34	Pasvalys
+35	Plungė
+	66657	Plateliai
+	66658	Plunge
+36	Prienai
+	66605	Jieznas
+37	Radviliškis
+	66662	Radviliskis
+	66710	Šeduva
+38	Raseiniai
+	66584	Ariogala
+39	Rietavas
+40	Rokiškis
+	66608	Juodupė
+41	Šakiai
+	66602	Gelgaudiškis
+42	Šalčininkai
+	66596	Eišiškės
+SA	Šiauliai
+43	Šiauliai
+	66619	Kelmė
+	66649	Pakruojis
+	66712	Šiauliai
+	66688	Tytuvėnėliai
+44	Šiauliai
+	66627	Kuršėnai
+45	Šilalė
+	66715	Šilalė
+46	Šilutė
+	66677	Silute
+47	Širvintos
+48	Skuodas
+49	Švenčionys
+	66647	Pabradė
+	66720	Švenčionėliai
+TA	Tauragė
+	66648	Pagėgiai
+50	Tauragė
+	66590	Būgai
+	66683	Taurage
+51	Telšiai
+	66668	Rietavas
+	66685	Telsiai
+	66693	Varniai
+TE	Telšiai
+52	Trakai
+	66585	Aukstadvaris
+	66671	Rūdiškės
+	66687	Trakai
+53	Ukmergė
+	66689	Ukmerge
+54	Utena
+	66691	Utena
+UT	Utena
+	66582	Anykščiai
+	66604	Ignalina
+55	Varėna
+56	Vilkaviškis
+	66628	Kybartai
+	66705	Virbalis
+58	Vilnius
+	66643	Nemenčinė
+	66680	Skaidiškės
+57	Vilnius
+	66586	Baltoji Vokė
+	66599	Fabijoniškės
+	66603	Grigiškės
+	66610	Justiniškės
+	66631	Lazdynai
+	66632	Lentvaris
+	66641	Naujamiestis
+	66655	Pašilaičiai
+	66656	Pilaitė
+	66667	Rasos
+	66709	Šalčininkai
+	66676	Senieji Trakai
+	66711	Šeškinė
+	66679	Sirvintos
+	66682	Svencionys
+	66698	Vievis
+	66702	Vilkpėdė
+	66703	Vilnius
+	66704	Vilnius District Municipality
+VL	Vilnius
+59	Visaginas
+	66706	Visaginas
+60	Zarasai
+	66707	Zarasai

@@ -1,0 +1,250 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+02	Azua
+	31024	Azua
+	31060	El Guayabal
+	31070	Estebanía
+	31111	Las Charcas
+	31142	Padre Las Casas
+	31144	Palmar de Ocoa
+	31153	Peralta
+	31160	Pueblo Viejo
+	31174	Sabana Yegua
+	31207	Tábara Arriba
+	31222	Villarpando
+	31225	Yayas de Viajama
+03	Baoruco
+	31061	El Palmar
+	31074	Galván
+	31109	La Uvilla
+	31122	Los Ríos
+	31138	Neiba
+	31203	Tamayo
+	31218	Villa Jaragua
+04	Barahona
+	31036	Cabral
+	31038	Cachón
+	31041	Canoa
+	31062	El Peñón
+	31066	Enriquillo
+	31073	Fundación
+	31090	Jaquimeyes
+	31104	La Ciénaga
+	31115	Las Salinas
+	31145	Paraíso
+	31154	Pescadería
+	31158	Polo
+	31194	Santa Cruz de Barahona
+	31210	Vicente Noble
+33	Cibao Nordeste
+34	Cibao Noroeste
+35	Cibao Norte
+36	Cibao Sur
+05	Dajabón
+	31053	Dajabón
+	31063	El Pino
+	31118	Loma de Cabrera
+	31146	Partido
+	31165	Restauración
+01	Distrito Nacional
+	31029	Bella Vista
+	31047	Ciudad Nueva
+	31051	Cristo Rey
+	31067	Ensanche Luperón
+	31101	La Agustina
+	31107	La Julia
+	31182	San Carlos
+	31197	Santo Domingo
+	31213	Villa Consuelo
+	31215	Villa Francisca
+06	Duarte
+	31019	Agua Santa del Yuna
+	31022	Arenoso
+	31043	Castillo
+	31086	Hostos
+	31112	Las Guáranas
+	31156	Pimentel
+	31185	San Francisco de Macorís
+	31219	Villa Riva
+08	El Seibo
+	31131	Miches
+	31151	Pedro Sánchez
+	31195	Santa Cruz de El Seibo
+37	El Valle
+07	Elías Piña
+38	Enriquillo
+09	Espaillat
+	31044	Cayetano Germosén
+	31075	Gaspar Hernández
+	31089	Jamao al Norte
+	31095	Joba Arriba
+	31097	Juan López Abajo
+	31132	Moca
+	31193	San Víctor Arriba
+	31209	Veragua Arriba
+30	Hato Mayor
+	31065	El Valle
+	31080	Guayabo Dulce
+	31084	Hato Mayor del Rey
+	31175	Sabana de la Mar
+19	Hermanas Mirabal
+	31178	Salcedo
+	31179	Salsipuedes
+	31205	Tenares
+	31220	Villa Tapia
+39	Higuamo
+10	Independencia
+	31052	Cristóbal
+	31055	Duvergé
+	31079	Guayabal
+	31094	Jimaní
+	31105	La Descubierta
+	31130	Mella
+	31159	Postrer Río
+11	La Altagracia
+	31032	Boca de Yuma
+	31085	Higüey
+	31140	Otra Banda
+	31162	Punta Cana
+	31180	Salvaleón de Higüey
+	31192	San Rafael del Yuma
+12	La Romana
+	31081	Guaymate
+	31108	La Romana
+13	La Vega
+	31048	Concepción de La Vega
+	31049	Constanza
+	31091	Jarabacoa
+	31093	Jima Abajo
+	31166	Rincón
+	31169	Río Verde Arriba
+	31206	Tireo Arriba
+14	María Trinidad Sánchez
+	31023	Arroyo Salado
+	31037	Cabrera
+	31059	El Factor
+	31106	La Entrada
+	31137	Nagua
+	31168	Río San Juan
+28	Monseñor Nouel
+	31034	Bonao
+	31096	Juan Adrián
+	31124	Maimón
+	31155	Piedra Blanca
+	31176	Sabana del Puerto
+15	Monte Cristi
+	31040	Cana Chapetón
+	31042	Castañuelas
+	31082	Guayubín
+	31083	Hatillo Palma
+	31114	Las Matas de Santa Cruz
+	31134	Monte Cristi
+	31152	Pepillo Salcedo
+	31184	San Fernando de Monte Cristi
+	31214	Villa Elisa
+	31221	Villa Vásquez
+29	Monte Plata
+	31028	Bayaguana
+	31054	Don Juan
+	31068	Esperalvillo
+	31076	Gonzalo
+	31119	Los Botados
+	31126	Majagual
+	31136	Monte Plata
+	31171	Sabana Grande de Boyá
+	31224	Yamasá
+40	Ozama
+16	Pedernales
+	31099	Juancho
+	31141	Oviedo
+	31148	Pedernales
+17	Peravia
+	31027	Baní
+	31128	Matanzas
+	31139	Nizao
+	31147	Paya
+	31157	Pizarrete
+	31170	Sabana Buey
+18	Puerto Plata
+	31020	Altamira
+	31035	Cabarete
+	31071	Estero Hondo
+	31077	Guananico
+	31087	Imbert
+	31120	Los Hidalgos
+	31123	Luperón
+	31135	Monte Llano
+	31161	Puerto Plata
+	31167	Río Grande
+	31201	Sosúa
+	31217	Villa Isabela
+20	Samaná
+	31116	Las Terrenas
+	31181	Samaná
+	31202	Sánchez
+21	San Cristóbal
+	31026	Bajos de Haina
+	31039	Cambita Garabitos
+	31056	El Cacao
+	31057	El Carril
+	31172	Sabana Grande de Palenque
+	31183	San Cristóbal
+	31186	San Gregorio de Nigua
+	31211	Villa Altagracia
+	31223	Yaguate
+31	San José de Ocoa
+	31189	San José de Ocoa
+22	San Juan
+	31033	Bohechío
+	31045	Cercado Abajo
+	31058	El Cercado
+	31098	Juan de Herrera
+	31113	Las Matas de Farfán
+	31129	Matayaya
+	31149	Pedro Corto
+	31190	San Juan de la Maguana
+	31208	Vallejuelo
+23	San Pedro de Macorís
+	31064	El Puerto
+	31121	Los Llanos
+	31163	Quisqueya
+	31164	Ramón Santana
+	31191	San Pedro de Macorís
+24	Sánchez Ramírez
+	31046	Cevicos
+	31050	Cotuí
+	31072	Fantino
+25	Santiago
+	31025	Baitoa
+	31030	Bisonó
+	31100	Juncalito Abajo
+	31102	La Canela
+	31117	Licey al Medio
+	31143	Palmar Arriba
+	31150	Pedro García
+	31173	Sabana Iglesia
+	31188	San José de Las Matas
+	31196	Santiago de los Caballeros
+	31200	Santo Tomás de Jánico
+	31204	Tamboril
+	31212	Villa Bisonó
+	31216	Villa González
+26	Santiago Rodríguez
+	31133	Monción
+	31177	Sabaneta
+	31187	San Ignacio de Sabaneta
+32	Santo Domingo
+	31031	Boca Chica
+	31198	Santo Domingo Este
+	31199	Santo Domingo Oeste
+41	Valdesia
+27	Valverde
+	31021	Amina
+	31069	Esperanza
+	31078	Guatapanal
+	31088	Jaibón
+	31092	Jicomé
+	31103	La Caya
+	31110	Laguna Salada
+	31125	Maizal
+	31127	Mao
+42	Yuma

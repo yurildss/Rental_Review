@@ -1,0 +1,32 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+AH	Al Ahmadi
+	65572	Al Aḩmadī
+	65574	Al Faḩāḩīl
+	65575	Al Finţās
+	65578	Al Mahbūlah
+	65579	Al Manqaf
+	65580	Al Wafrah
+	65582	Ar Riqqah
+KU	Al Asimah
+	65571	Ad Dasmah
+	65584	Ar Rābiyah
+	65586	Ash Shāmīyah
+	65587	Az Zawr
+	65590	Kuwait City
+FA	Al Farwaniyah
+	65573	Al Farwānīyah
+	65589	Janūb as Surrah
+JA	Al Jahra
+	65577	Al Jahrā’
+HA	Hawalli
+	65583	Ar Rumaythīyah
+	65585	As Sālimīyah
+	65588	Bayān
+	65593	Ḩawallī
+	65591	Salwá
+MU	Mubarak Al-Kabeer
+	65569	Abu Al Hasaniya
+	65570	Abu Fatira
+	65576	Al Funayţīs
+	65581	Al-Masayel
+	65592	Şabāḩ as Sālim

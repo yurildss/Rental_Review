@@ -1,0 +1,159 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+001	Adjuntas
+	153549	Adjuntas
+003	Aguada
+	153550	Aguada
+005	Aguadilla
+	153551	Aguadilla
+007	Aguas Buenas
+	153552	Aguas Buenas
+009	Aibonito
+	153553	Aibonito
+011	Añasco
+	153554	Añasco
+AR	Arecibo
+	153555	Arecibo
+015	Arroyo
+	153556	Arroyo
+017	Barceloneta
+	153557	Barceloneta
+019	Barranquitas
+	153558	Barranquitas
+BY	Bayamon
+	153559	Bayamón
+023	Cabo Rojo
+	143005	Boquerón Cabo Rojo
+	153560	Cabo Rojo
+CG	Caguas
+	153561	Caguas
+027	Camuy
+	153562	Camuy
+029	Canóvanas
+	153563	Canóvanas
+CL	Carolina
+	153564	Carolina
+033	Cataño
+	153565	Cataño
+035	Cayey
+	153566	Cayey
+037	Ceiba
+	153567	Ceiba
+039	Ciales
+	153568	Ciales
+041	Cidra
+	153569	Cidra
+043	Coamo
+	153570	Coamo
+045	Comerío
+	153571	Comerío
+047	Corozal
+	153572	Corozal
+049	Culebra
+	153573	Culebra
+051	Dorado
+	153574	Dorado
+053	Fajardo
+	153575	Fajardo
+054	Florida
+	153576	Florida
+055	Guánica
+	153577	Guánica
+057	Guayama
+	153578	Guayama
+059	Guayanilla
+	153579	Guayanilla
+GN	Guaynabo
+	153580	Guaynabo
+063	Gurabo
+	153581	Gurabo
+065	Hatillo
+	153582	Hatillo
+067	Hormigueros
+	153583	Hormigueros
+069	Humacao
+	153584	Humacao
+071	Isabela
+	153585	Isabela
+073	Jayuya
+	153586	Jayuya
+075	Juana Díaz
+	153587	Juana Díaz
+077	Juncos
+	153588	Juncos
+079	Lajas
+	153589	Lajas
+081	Lares
+	153590	Lares
+083	Las Marías
+	153591	Las Marías
+085	Las Piedras
+	153592	Las Piedras
+087	Loíza
+	153593	Loíza
+089	Luquillo
+	153594	Luquillo
+091	Manatí
+	153595	Manatí
+093	Maricao
+	153596	Maricao
+095	Maunabo
+	153597	Maunabo
+MG	Mayagüez
+	153598	Mayagüez
+099	Moca
+	153599	Moca
+101	Morovis
+	153600	Morovis
+103	Naguabo
+	153601	Naguabo
+105	Naranjito
+	153602	Naranjito
+107	Orocovis
+	153603	Orocovis
+109	Patillas
+	153604	Patillas
+111	Peñuelas
+	153605	Peñuelas
+PO	Ponce
+	153606	Ponce
+115	Quebradillas
+	153607	Quebradillas
+117	Rincón
+	153608	Rincón
+119	Río Grande
+	153609	Río Grande
+121	Sabana Grande
+	153610	Sabana Grande
+123	Salinas
+	153611	Salinas
+125	San Germán
+	153612	San Germán
+SJ	San Juan
+	143190	Río Piedras
+	153613	San Juan
+129	San Lorenzo
+	153614	San Lorenzo
+131	San Sebastián
+	153615	San Sebastián
+133	Santa Isabel
+	153616	Santa Isabel
+135	Toa Alta
+	153617	Toa Alta
+TB	Toa Baja
+	153618	Toa Baja
+TA	Trujillo Alto
+	153619	Trujillo Alto
+141	Utuado
+	153620	Utuado
+143	Vega Alta
+	153621	Vega Alta
+145	Vega Baja
+	153622	Vega Baja
+147	Vieques
+	153623	Vieques
+149	Villalba
+	153624	Villalba
+151	Yabucoa
+	153625	Yabucoa
+153	Yauco
+	153626	Yauco

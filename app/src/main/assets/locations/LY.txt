@@ -1,0 +1,80 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BU	Al Butnan
+	160044	Bardia
+	160045	Jaghbub
+	160043	Tobruk
+WA	Al Wahat
+	66993	Ajdabiya
+	66997	Al Burayqah
+	67006	Awjilah
+	67007	Az Zuwaytīnah
+	67017	Gialo
+	67020	Marādah
+BA	Benghazi
+	67010	Benghazi
+	67026	Qaryat Sulūq
+DR	Derna
+	67003	Al Qubbah
+	67012	Darnah
+GT	Ghat
+	67015	Ghat
+JA	Jabal al Akhdar
+	66996	Al Bayḑā’
+	165183	Shahhat
+JG	Jabal al Gharbi
+	67014	Gharyan
+	67016	Giado
+	67022	Mizdah
+	67036	Yafran
+	67039	Zintan
+JI	Jafara
+	67004	Al ‘Azīzīyah
+	165181	Janzūr
+JU	Jufra
+	67018	Hūn
+	67035	Waddān
+KF	Kufra
+	66999	Al Jawf
+	67005	At Tāj
+MJ	Marj
+	66994	Al Abyār
+	67001	Al Marj
+	67033	Tūkrah
+MI	Misrata
+	67009	Bani Walid
+	67023	Mişrātah
+	67040	Zliten
+MB	Murqub
+	67000	Al Khums
+	67021	Masallātah
+	67031	Tarhuna
+MQ	Murzuq
+	67002	Al Qaţrūn
+	67024	Murzuk
+NL	Nalut
+	67013	Ghadames
+	67025	Nālūt
+NQ	Nuqat al Khams
+	66995	Al Ajaylat
+	67037	Zalţan
+	67041	Zuwārah
+SB	Sabha
+	66998	Al Jadīd
+	67028	Sabhā
+SR	Sirte
+	67027	Qasr Abu Hadi
+	67029	Sirte
+TB	Tripoli
+	165182	Qaşr al Qarabūllī
+	67030	Tagiura
+	67032	Tripoli
+WD	Wadi al Hayaa
+	67034	Ubari
+WS	Wadi al Shatii
+	67011	Brak
+	67019	Idrī
+ZA	Zawiya
+	67008	Az Zāwīyah
+	67042	Şabrātah
+	67043	Şurmān
+	67038	Zawiya

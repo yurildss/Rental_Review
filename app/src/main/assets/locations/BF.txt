@@ -1,0 +1,164 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BAL	Balé
+BAM	Bam
+	164497	Bourzanga
+	164501	Kouka
+BAN	Banwa
+BAZ	Bazèga
+01	Boucle du Mouhoun
+	9159	Barani
+	9164	Boromo
+	9172	Dédougou
+	9192	Nouna
+	9203	Province de la Kossi
+	9208	Province des Balé
+	9209	Province des Banwa
+	9221	Province du Mouhoun
+	9223	Province du Nayala
+	9230	Province du Sourou
+	9239	Solenzo
+	9244	Toma
+	9245	Tougan
+BGR	Bougouriba
+BLG	Boulgou
+	164496	Bittou
+	164500	Zabré
+BLK	Boulkiemde
+	164502	Kindi
+02	Cascades
+	9158	Banfora
+	9200	Province de la Comoé
+	9204	Province de la Léraba
+	9241	Sindou
+03	Centre
+	9181	Kadiogo
+	9193	Ouagadougou
+04	Centre-Est
+	9174	Garango
+	9187	Koupéla
+	9188	Kouritenga
+	9195	Ouargaye
+	9211	Province du Boulgou
+	9217	Province du Koulpélogo
+	9242	Tenkodogo
+05	Centre-Nord
+	9165	Boulsa
+	9182	Kaya
+	9185	Kongoussi
+	9210	Province du Bam
+	9222	Province du Namentenga
+	9228	Province du Sanmatenga
+06	Centre-Ouest
+	9178	Goulouré
+	9183	Kokologo
+	9186	Koudougou
+	9189	Léo
+	9198	Pitmoaga
+	9205	Province de la Sissili
+	9212	Province du Boulkiemdé
+	9227	Province du Sanguié
+	9235	Province du Ziro
+	9238	Réo
+	9240	Sapouy
+07	Centre-Sud
+	9161	Bazega
+	9184	Kombissiri
+	9190	Manga
+	9191	Nahouri
+	9237	Pô
+	9249	Zoundweogo
+COM	Comoé
+	164495	Niangoloko
+08	Est
+	9163	Bogandé
+	9168	Diapaga
+	9173	Fada N'gourma
+	9175	Gayéri
+	9176	Gnagna
+	9197	Pama
+	9201	Province de la Komandjoari
+	9202	Province de la Kompienga
+	9206	Province de la Tapoa
+	9214	Province du Gourma
+GAN	Ganzourgou
+	164498	Mogtédo
+GNA	Gnagna
+	164504	Mani
+GOU	Gourma
+09	Hauts-Bassins
+	9162	Bobo-Dioulasso
+	9180	Houndé
+	9215	Province du Houet
+	9219	Province du Kénédougou
+	9232	Province du Tuy
+HOU	Houet
+IOB	Ioba
+KAD	Kadiogo
+KEN	Kénédougou
+	164494	Orodara
+KMD	Komondjari
+KMP	Kompienga
+KOS	Kossi
+KOP	Koulpélogo
+KOT	Kouritenga
+KOW	Kourwéogo
+LER	Léraba
+LOR	Loroum
+MOU	Mouhoun
+NAO	Nahouri
+NAM	Namentenga
+NAY	Nayala
+10	Nord
+	9179	Gourcy
+	9194	Ouahigouya
+	9220	Province du Loroum
+	9225	Province du Passoré
+	9234	Province du Yatenga
+	9236	Province du Zondoma
+	9243	Titao
+	9246	Yako
+NOU	Noumbiel
+OUB	Oubritenga
+OUD	Oudalan
+PAS	Passoré
+11	Plateau-Central
+	9166	Boussé
+	9196	Oubritenga
+	9213	Province du Ganzourgou
+	9218	Province du Kourwéogo
+	9247	Ziniaré
+	9248	Zorgo
+PON	Poni
+	164493	Gaoua
+12	Sahel
+	9170	Djibo
+	9171	Dori
+	9177	Gorom-Gorom
+	9207	Province de l’Oudalan
+	9231	Province du Séno
+	9229	Province du Soum
+	9233	Province du Yagha
+SNG	Sanguié
+SMT	Sanmatenga
+	164499	Pissila
+SEN	Séno
+SIS	Sissili
+SOM	Soum
+SOR	Sourou
+13	Sud-Ouest
+	9160	Batié
+	9167	Dano
+	9169	Diébougou
+	9199	Province de la Bougouriba
+	9216	Province du Ioba
+	9224	Province du Noumbièl
+	9226	Province du Poni
+TAP	Tapoa
+TUI	Tuy
+YAG	Yagha
+	164505	Sebba
+YAT	Yatenga
+ZIR	Ziro
+ZON	Zondoma
+ZOU	Zoundwéogo
+	164503	Gomboussougou

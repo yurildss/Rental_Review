@@ -1,0 +1,85 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+DU	Dushanbe
+	160121	Dushanbe
+GB	Gorno-Badakhshan
+	106776	Ishqoshim
+	106781	Khorugh
+	106790	Murghob
+	106796	Nohiyai Shughnon
+	165587	Qalaikhumb
+	165591	Roshtqal’a
+	165586	Rŭshon
+KT	Khatlon
+	106760	Abdurahmoni Jomí
+	165588	Baljuvon
+	106785	Balkh
+	106810	Bokhtar
+	106763	Boshchorbogh
+	106765	Bŭstonqal’a
+	106767	Chubek
+	106768	Danghara
+	106770	Dŭstí
+	106771	Farkhor
+	106773	Gharavŭtí
+	106778	Jilikŭl
+	165589	Khovaling
+	106784	Kirov
+	106788	Kŭlob
+	106789	Moskovskiy
+	106791	Mŭ’minobod
+	106793	Nohiyai Kolkhozobod
+	106795	Nohiyai Panj
+	106797	Nohiyai Vakhsh
+	106798	Norak
+	165590	Obikiik
+	106803	Orzu
+	106806	Panj
+	106814	Shahritus
+	106817	Sovet
+	106820	Tartiki
+	106824	Vakhsh
+	106828	Vose’
+	106829	Yovon
+RA	Nohiyahoi Tobei Jumhurí
+	106769	Darband
+	106774	Hisor
+	106779	Karakenja
+	106780	Khodzha-Maston
+	106800	Novobod
+	106801	Obigarm
+	106811	Rasht
+	106812	Roghun
+	106813	Shahrinav
+	106819	Tagob
+	106821	Tursunzoda
+	106822	Vahdat
+	106823	Vahdat District
+	106825	Varzob
+	106826	Varzob District
+SU	Sughd
+	106761	Adrasmon
+	106762	Ayní
+	106764	Bŭston
+	106766	Buston
+	165585	Dalyoni Bolo
+	106772	Ghafurov
+	165584	Guliston
+	106775	Isfara
+	106777	Istaravshan
+	106818	Istiqlol
+	106782	Khujand
+	106783	Kim
+	106786	Konibodom
+	106787	Konsoy
+	106792	Neftobod
+	106794	Nohiyai Konibodom
+	106799	Nov
+	106802	Oltintopkan
+	106804	Pakhtakoron
+	106805	Palos
+	106807	Panjakent
+	106808	Proletar
+	106809	Quruqsoy
+	106815	Shaydon
+	106816	Shŭrob
+	106827	Vorukh

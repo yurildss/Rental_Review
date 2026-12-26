@@ -1,0 +1,36 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+BB	Bubanza
+	9762	Bubanza
+BM	Bujumbura Mairie
+	9763	Bujumbura
+BL	Bujumbura Rural
+BR	Bururi
+	9764	Bururi
+CA	Cankuzo
+	9765	Cankuzo
+CI	Cibitoke
+	9766	Cibitoke
+GI	Gitega
+	9767	Gitega
+KR	Karuzi
+	9768	Karuzi
+KY	Kayanza
+	9769	Kayanza
+KI	Kirundo
+	9770	Kirundo
+MA	Makamba
+	9771	Makamba
+MU	Muramvya
+	9772	Muramvya
+MY	Muyinga
+	9773	Muyinga
+MW	Mwaro
+	9774	Mwaro
+NG	Ngozi
+	9775	Ngozi
+RM	Rumonge
+	9776	Rumonge
+RT	Rutana
+	9777	Rutana
+RY	Ruyigi
+	9778	Ruyigi

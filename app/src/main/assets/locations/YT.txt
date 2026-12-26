@@ -1,0 +1,75 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+14	Acoua
+	160325	Acoua
+	160324	Mtsangadoua
+16	Bandraboua
+	160330	Bandraboua
+	160329	Bouyouni
+	160333	Dzumogne
+	160332	Handréma
+	160331	Mtsangamboua
+05	Bandrélé
+	160302	Bandrele
+	160303	Hamouro
+	160300	Mtsamoudou
+	160301	Nyambadao
+07	Boueni
+	160305	Bouéni
+	160306	Mouanatrindri
+	160307	Mzouazia
+11	Chiconi
+	160318	Chiconi
+	160319	Sohoa
+08	Chirongui
+	160309	Chirongui
+	160311	Miréréni
+	160310	Mramadoudou
+	160312	Poroani
+	160308	Tsimkoura
+04	Dembeni
+	160299	Dembeni
+	160295	Hajangoua
+	160296	Iloni
+	160297	Ongojou
+	160298	Tsararano
+01	Dzaoudzi
+	160283	Dzaoudzi
+	160282	Labattoir
+06	Kani Keli
+	160304	Kani-Kéli
+17	Koungou
+	160337	Kangani
+	160335	Koungou
+	160338	Longoni
+	160334	Majikavo Koropa
+	160336	Trévani
+13	M'Tsangamouji
+	160323	Chembényoumba
+	160322	M'Tsangamouji
+03	Mamoudzou
+	160292	Combani
+	160290	Kaouéni
+	160289	Kavani
+	160291	Majikavo Lamir
+	160293	Mamoudzou
+	160288	Mtsapéré
+	160294	Passamainty
+	160287	Tsoundzou 1
+	160286	Tsoundzou 2
+	160285	Vahibé
+15	Mtsamboro
+	160327	Hamjago
+	160328	Mtsahara
+	160326	Mtsamboro
+10	Ouangani
+	160317	Barakani
+	160315	Kahani
+	160316	Ouangani
+02	Pamandzi
+	160284	Pamandzi
+09	Sada
+	160314	Mangajou
+	160313	Sada
+12	Tsingoni
+	160320	Miréréni
+	160321	Tsingoni

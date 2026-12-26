@@ -1,0 +1,137 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+1	Banteay Meanchey
+	64967	Mongkol Borei
+	64969	Paoy Paet
+	64981	Sisophon
+	65009	Srŏk Malai
+	65022	Srŏk Svay Chék
+2	Battambang
+	64940	Battambang
+	165926	Moung Ruessei
+	65028	Srŏk Âk Phnŭm
+	64988	Srŏk Banăn
+	64995	Srŏk Bâvĭl
+	65017	Srŏk Rotanak Mondol
+3	Kampong Cham
+	64941	Cheung Prey
+	64944	Kampong Cham
+	64990	Srŏk Bathéay
+4	Kampong Chhnang
+	64939	Baribour
+	64945	Kampong Chhnang
+	64974	Rolea B'ier
+	64997	Srŏk Chol Kiri
+	65019	Srŏk Sameakki Mean Chey
+5	Kampong Speu
+	64946	Kampong Speu
+	64962	Krŏng Chbar Mon
+	64989	Srŏk Basedth
+	65008	Srŏk Kông Pĭsei
+	65032	Srŏk Ŏdŏngk
+6	Kampong Thom
+	165142	Kampong Thom
+7	Kampot
+	64935	Angkor Chey
+	64938	Banteay Meas
+	64942	Chhouk
+	64943	Kampong Bay
+	64947	Kampong Tranch
+	64948	Kampot
+	64998	Srŏk Chŭm Kiri
+	65001	Srŏk Dângtóng
+	64986	Srok Tuek Chhou
+8	Kandal
+	64965	Krŏng Ta Khmau
+	65003	Srŏk Khsăch Kândal
+	65037	Ta Khmau
+23	Kep
+	64961	Krong Kep
+	65000	Srŏk Dâmnăk Châng’aeur
+9	Koh Kong
+	64957	Koh Kong
+	64982	Smach Mean Chey
+	64984	Srae Ambel
+	64991	Srŏk Batum Sakôr
+	65011	Srŏk Môndôl Seima
+10	Kratie
+	165143	Chhloung
+	64958	Kracheh
+	64960	Kratié
+	64983	Snuol
+11	Mondulkiri
+	64964	Krŏng Sênmônoŭrôm
+	64978	Sen Monorom
+	65002	Srŏk Kaev Seima
+	65014	Srŏk Pech Chreada
+22	Oddar Meanchey
+	64976	Samraong
+	64994	Srŏk Bântéay Âmpĭl
+	65023	Srŏk Sâmraông
+	65026	Srŏk Trâpeăng Prasat
+24	Pailin
+	64956	Khan Sala Krau
+	64968	Pailin
+12	Phnom Penh
+	64949	Khan 7 Makara
+	64950	Khan Châmkar Mon
+	64952	Khan Dângkaô
+	64951	Khan Duŏn Pénh
+	64953	Khan Méan Chey
+	64954	Khan Russey Keo
+	64955	Khan Saen Sokh
+	64970	Phnom Penh
+13	Preah Vihear
+	64977	Sangkom Thmei
+	64999	Srŏk Ch’êh Sên
+	64996	Srŏk Chhêb
+	65005	Srŏk Kulén
+	65018	Srŏk Rôviĕng
+	65025	Srŏk Tbêng Méanchey
+	65039	Tbeng Meanchey
+14	Prey Veng
+	64972	Prey Veng
+	65006	Srŏk Kâmpóng Léav
+	65010	Srŏk Mésang
+	65016	Srŏk Preăh Sdéch
+15	Pursat
+	64936	Bakan
+	64959	Krakor
+	64973	Pursat
+	64975	Sampov Meas
+	65007	Srŏk Kândiĕng
+	65027	Srŏk Véal Vêng
+16	Ratanakiri
+	64937	Banlung
+	64966	Lumphat
+	65029	Srŏk Ândong Méas
+	64993	Srŏk Bâ Kêv
+	64987	Srŏk Ban Lŭng
+	65004	Srŏk Koun Mom
+	65012	Srŏk Ou Chum
+	65013	Srŏk Ou Ya Dav
+	65024	Srŏk Ta Vêng
+17	Siem Reap
+	64979	Siem Reap
+	65031	Srŏk Ângkôr Thum
+	65015	Srŏk Prasat Bakong
+	65035	Svay Leu
+	65040	Varin
+18	Sihanoukville
+	64980	Sihanoukville
+	64985	Srok Stueng Hav
+19	Stung Treng
+	65020	Srŏk Srêsén
+	65033	Stueng Traeng
+	65034	Stung Treng
+20	Svay Rieng
+	165141	Bavet
+	65021	Srŏk Svay Chrŭm
+	65036	Svay Rieng
+21	Takeo
+	64963	Krŏng Doun Kaev
+	64971	Phumĭ Véal Srê
+	65030	Srŏk Ângkôr Borei
+	64992	Srŏk Borei Cholsar
+	65038	Takeo
+25	Tboung Khmum
+	160042	Suong

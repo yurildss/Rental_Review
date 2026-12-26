@@ -1,0 +1,23 @@
+# Adapted from Countries States Cities Database v6.2.0-export.1 (https://github.com/dr5hn/countries-states-cities-database), ODbL v1.0. See NOTICE.txt
+D	Berea
+	66574	Teyateyaneng
+B	Butha-Buthe
+	66564	Butha-Buthe
+C	Leribe
+	66565	Hlotse
+	66567	Maputsoe
+E	Mafeteng
+	66566	Mafeteng
+A	Maseru
+	66568	Maseru
+	66571	Nako
+F	Mohale's Hoek
+	66569	Mohale’s Hoek
+J	Mokhotlong
+	66570	Mokhotlong
+H	Qacha's Nek
+	66572	Qacha’s Nek
+G	Quthing
+	66573	Quthing
+K	Thaba-Tseka
+	66575	Thaba-Tseka
