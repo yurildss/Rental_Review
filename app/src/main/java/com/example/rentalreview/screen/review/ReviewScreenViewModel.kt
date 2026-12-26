@@ -49,7 +49,7 @@ class ReviewScreenViewModel @Inject constructor(
 
     private val _uploadState = MutableStateFlow(ImageUploadState())
 
-    private lateinit var imageUri: MutableList<String>
+    private var imageUri: MutableList<String> = mutableListOf()
     init {
         launchCatching {
             _uiState.value = _uiState.value.copy(userId = accountService.currentUserId)
@@ -129,7 +129,13 @@ class ReviewScreenViewModel @Inject constructor(
     }
 
     fun onCountryChanged(country: Country){
-        _uiState.value = _uiState.value.copy(selectedCountryItem = country)
+        _uiState.value = _uiState.value.copy(
+            selectedCountryItem = country,
+            selectedStateItem = State(),
+            selectedCityItem = City(),
+            listOfStates = emptyList(),
+            listOfCities = emptyList()
+        )
         getStates()
     }
 
@@ -146,7 +152,11 @@ class ReviewScreenViewModel @Inject constructor(
     }
 
     fun onStateSelected(state: State){
-        _uiState.value = _uiState.value.copy(selectedStateItem = state)
+        _uiState.value = _uiState.value.copy(
+            selectedStateItem = state,
+            selectedCityItem = City(),
+            listOfCities = emptyList()
+        )
         getCities()
     }
 
@@ -162,69 +172,72 @@ class ReviewScreenViewModel @Inject constructor(
     fun onSave(onSaved: () -> Unit = {}){
         launchCatching {
             _uiState.value = _uiState.value.copy(buttonClick = true)
-
-            if(_uiState.value.title.isEmpty()){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Title cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.type.isEmpty()){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
-                return@launchCatching
-            }
-
-            if(startDate.value == LocalDate.now()){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
-                return@launchCatching
-            }
-
-            if(endDate.value == LocalDate.of(2025, 12, 31)){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("End date cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.selectedCountryItem == Country("", "", "")){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Country cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.selectedStateItem == State("", "", "")){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("State cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.selectedCityItem == City(0, "")){
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("City cannot be empty"))
-                return@launchCatching
-            }
-
-            if(_uiState.value.imageGallery.isNotEmpty()){
-                runCatching {
-                    _uiState.value.imageGallery.map {
-                       uploadImageService.uploadImage(it)
-                    }
-                }.onSuccess { uploadUrls ->
-                   imageUri = uploadUrls.toMutableList()
-                }.onFailure {
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image upload failed"))
+            try {
+                if(_uiState.value.title.isEmpty()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Title cannot be empty"))
                     return@launchCatching
                 }
+
+                if(_uiState.value.type.isEmpty()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(startDate.value == LocalDate.now()){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(endDate.value == LocalDate.of(2025, 12, 31)){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("End date cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(_uiState.value.selectedCountryItem == Country("", "", "")){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Country cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(_uiState.value.selectedStateItem == State("", "", "")){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("State cannot be empty"))
+                    return@launchCatching
+                }
+
+                if(_uiState.value.selectedCityItem == City(0, "")){
+                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("City cannot be empty"))
+                    return@launchCatching
+                }
+
+                imageUri = mutableListOf()
+                if(_uiState.value.imageGallery.isNotEmpty()){
+                    runCatching {
+                        _uiState.value.imageGallery.map {
+                           uploadImageService.uploadImage(it)
+                        }
+                    }.onSuccess { uploadUrls ->
+                       imageUri = uploadUrls.toMutableList()
+                    }.onFailure {
+                        SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image upload failed"))
+                        return@launchCatching
+                    }
+                }
+
+                reviewRepository.saveReview(Review(
+                    title = _uiState.value.title,
+                    type = _uiState.value.type,
+                    startDate = _startDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
+                    endDate = _endDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
+                    rating = _uiState.value.rating,
+                    review = _uiState.value.review,
+                    address = _uiState.value.toAddress(),
+                    userId = uiState.value.userId,
+                    imageUri = imageUri
+                ))
+                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review published"))
+                onSaved()
+            } finally {
+                _uiState.value = _uiState.value.copy(buttonClick = false)
             }
-
-            reviewRepository.saveReview(Review(
-                title = _uiState.value.title,
-                type = _uiState.value.type,
-                startDate = _startDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
-                endDate = _endDate.value?.format(DateTimeFormatter.ISO_LOCAL_DATE) ?: "",
-                rating = _uiState.value.rating,
-                review = _uiState.value.review,
-                address = _uiState.value.toAddress(),
-                userId = uiState.value.userId,
-                imageUri = imageUri
-            ))
-            SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image uploaded successfully"))
-            onSaved()
-
         }
     }
 
@@ -272,7 +285,7 @@ data class ReviewScreenState(
     val listOfCountries: List<Country> = listOf(),
     val listOfStates: List<State> = listOf(),
     val listOfCities: List<City> = listOf(),
-    val imageGallery: List<Uri> = mutableListOf(Uri.EMPTY),
+    val imageGallery: List<Uri> = emptyList(),
     val buttonClick: Boolean = false
 )
 

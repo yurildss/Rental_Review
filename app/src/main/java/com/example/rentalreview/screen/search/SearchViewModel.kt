@@ -74,14 +74,24 @@ class SearchViewModel @Inject constructor(
      * Handles the selection of a country and triggers state loading.
      */
     fun onSelectCountryItem(item: Country){
-        _uiState.value = _uiState.value.copy(selectedCountryItem = item)
+        _uiState.value = _uiState.value.copy(
+            selectedCountryItem = item,
+            selectedStateItem = State(),
+            selectedCityItem = City(),
+            states = emptyList(),
+            cities = emptyList()
+        )
         getStates()
     }
     /**
      * Handles the selection of a state and triggers city loading.
      */
     fun onSelectStateItem(item: State){
-        _uiState.value = _uiState.value.copy(selectedStateItem = item)
+        _uiState.value = _uiState.value.copy(
+            selectedStateItem = item,
+            selectedCityItem = City(),
+            cities = emptyList()
+        )
         getCities()
     }
     /**
@@ -124,19 +134,29 @@ class SearchViewModel @Inject constructor(
      * Fetches reviews for the selected city and maps them to [ReviewUiState] for UI rendering.
      */
     fun onSearch(){
+        _uiState.update { it.copy(isLoading = true) }
         launchCatching {
-            val reviews = withContext(Dispatchers.IO) { reviewRepository.getReviewsByCity(_uiState.value.selectedCityItem.name) }
-
-            val uiStateList: MutableList<ReviewUiState?> = mutableListOf()
-            for (review in reviews){
-                uiStateList.add(review?.toReviewUiState())
+            try {
+                val reviews = withContext(Dispatchers.IO) { reviewRepository.getReviewsByCity(_uiState.value.selectedCityItem.name) }
+                _uiState.update { state ->
+                    state.copy(
+                        userId = accountService.currentUserId,
+                        reviews = reviews.map { it?.toReviewUiState() },
+                        successSearching = true
+                    )
+                }
+            } finally {
+                _uiState.update { it.copy(isLoading = false) }
             }
-
-            _uiState.value = _uiState.value.copy(reviews = uiStateList)
-            _uiState.value = _uiState.value.copy(successSearching = true)
         }
     }
 
+    /**
+     * Goes back from the results to the filters.
+     */
+    fun onNewSearch(){
+        _uiState.update { it.copy(successSearching = false) }
+    }
 
     /**
      * Adds the current user to the favorites list for a given review.
@@ -168,6 +188,23 @@ class SearchViewModel @Inject constructor(
         }
     }
 
+    /**
+     * Remove a review from favorites
+     */
+    fun removeFavorite(reviewId: String, index: Int) {
+        launchCatching {
+            val currentUserId = accountService.currentUserId
+            _uiState.update { state ->
+                state.copy(reviews = state.reviews.mapIndexed { i, review ->
+                    if (i == index) review?.copy(
+                        favoriteIds = review.favoriteIds.filterNot { it == currentUserId }.toMutableList()
+                    ) else review
+                }.toMutableList())
+            }
+            withContext(Dispatchers.IO) { reviewRepository.removeFavorite(reviewId, currentUserId) }
+        }
+    }
+
     /***
      * Convert to data class ReviewUiState
      */
@@ -184,6 +221,7 @@ class SearchViewModel @Inject constructor(
             likesIds = likesIds,
             comments = comments,
             timestamp = timestamp,
+            favoriteIds = favoriteIdsUsers,
             imageUrl = imageUri
         )
     }
@@ -220,5 +258,6 @@ data class SearchScreenUiState(
     val expandedStateOptions: Boolean = false,
     val selectedCityItem: City = City(0, ""),
     val expandedCityOptions: Boolean = false,
-    val successSearching: Boolean = false
+    val successSearching: Boolean = false,
+    val isLoading: Boolean = false
 )

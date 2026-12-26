@@ -38,19 +38,19 @@ class FeedScreenViewModel @Inject constructor(
     }
 
     fun getInitialReviews(){
+        _uiState.update { it.copy(isLoading = true) }
         launchCatching {
-
-            val reviews = withContext(Dispatchers.IO) { storageService.getReviews().toMutableList() }
-            val uiStateList: MutableList<ReviewUiState?> = mutableListOf()
-
-            for (review in reviews){
-                uiStateList.add(review?.toReviewUiState())
+            try {
+                val reviews = withContext(Dispatchers.IO) { storageService.getReviews() }
+                _uiState.update { state ->
+                    state.copy(
+                        userId = accountService.currentUserId,
+                        reviews = reviews.map { it?.toReviewUiState() }.toMutableList()
+                    )
+                }
+            } finally {
+                _uiState.update { it.copy(isLoading = false) }
             }
-
-            _uiState.value = _uiState.value.copy(
-                userId = accountService.currentUserId,
-                reviews = uiStateList
-            )
         }
     }
 
@@ -165,6 +165,23 @@ class FeedScreenViewModel @Inject constructor(
         }
     }
 
+    /**
+     * Remove a review from favorites
+     */
+    fun removeFavorite(reviewId: String, index: Int) {
+        launchCatching {
+            val currentUserId = accountService.currentUserId
+            _uiState.update { state ->
+                state.copy(reviews = state.reviews.mapIndexed { i, review ->
+                    if (i == index) review?.copy(
+                        favoriteIds = review.favoriteIds.filterNot { it == currentUserId }.toMutableList()
+                    ) else review
+                }.toMutableList())
+            }
+            withContext(Dispatchers.IO) { storageService.removeFavorite(reviewId, currentUserId) }
+        }
+    }
+
     fun unlikeReview(reviewId: String, index: Int) {
         launchCatching {
             val currentUserId = accountService.currentUserId
@@ -234,6 +251,7 @@ class FeedScreenViewModel @Inject constructor(
             likesIds = likesIds,
             comments = comments,
             timestamp = timestamp,
+            favoriteIds = favoriteIdsUsers,
             imageUrl = imageUri
         )
     }
@@ -267,16 +285,19 @@ data class FeedScreenUiState(
         NavItem(
             icon = Icons.Default.Search,
             description = "Search",
+            label = "Search",
             testTag = "searchScreen"
         ),
         NavItem(
             icon = Icons.Default.AddCircle,
             description = "AddCircle",
+            label = "New review",
             testTag = "addScreen"
         ),
         NavItem(
             icon = Icons.Default.AccountCircle,
             description = "AccountCircle",
+            label = "Profile",
             testTag = "accountScreen"
         )
     ),
@@ -289,7 +310,8 @@ data class FeedScreenUiState(
     val otherReviews: List<Review?> = emptyList(),
     val comment: String = "",
     val showComment: Boolean = false,
-    val showOtherUsersComments: Boolean = false
+    val showOtherUsersComments: Boolean = false,
+    val isLoading: Boolean = false
 )
 
 data class ReviewUiState(
@@ -319,5 +341,6 @@ data class UserUiState(
 data class NavItem(
     val icon: ImageVector,
     val description: String,
+    val label: String = description,
     val testTag: String = ""
 )

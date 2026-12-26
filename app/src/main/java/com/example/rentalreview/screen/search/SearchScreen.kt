@@ -1,26 +1,20 @@
 package com.example.rentalreview.screen.search
 
-import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.wrapContentHeight
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.Search
-import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExposedDropdownMenuBox
-import androidx.compose.material3.Icon
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -33,7 +27,12 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
 import com.example.rentalreview.model.State
-import com.example.rentalreview.screen.favorites.ReviewsList
+import com.example.rentalreview.ui.components.EmptyState
+import com.example.rentalreview.ui.components.PrimaryButton
+import com.example.rentalreview.ui.components.ReviewCard
+import com.example.rentalreview.ui.components.ReviewsGrid
+import com.example.rentalreview.ui.components.SelectField
+import com.example.rentalreview.ui.theme.RentalReviewTheme
 
 @Composable
 fun SearchScreen(
@@ -43,341 +42,154 @@ fun SearchScreen(
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     if (uiState.successSearching){
-        ReviewsList(
-            reviews = uiState.reviews,
-            onLike = viewModel::addFavorite,
-            onUnlike = viewModel::addFavorite,
-            userId = uiState.userId,
-            onLoadComments = {},
-            onSendComment = { _, _ -> },
-            comment = "",
-            onCommentChange = {},
-            onShowCommentChange = {},
-            showOtherUsersComments = false,
-            onRemoveFavorite = { _, _ -> },
+        BackHandler(onBack = viewModel::onNewSearch)
+        SearchResults(
+            uiState = uiState,
+            onNewSearch = viewModel::onNewSearch,
+            onFavorite = viewModel::addFavorite,
+            onRemoveFavorite = viewModel::removeFavorite,
             onReviewClick = onReviewClick
         )
     }else{
-        Column(
-            modifier = Modifier
-                .background(MaterialTheme.colorScheme.background)
-                .fillMaxSize().padding(10.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+        SearchFilters(
+            uiState = uiState,
+            onCountryExpanded = viewModel::updateExpandedOptions,
+            onStateExpanded = viewModel::updateExpandedStateOptions,
+            onCityExpanded = viewModel::updateExpandedCityOptions,
+            onCountrySelected = viewModel::onSelectCountryItem,
+            onStateSelected = viewModel::onSelectStateItem,
+            onCitySelected = viewModel::onSelectCityItem,
+            onSearch = viewModel::onSearch
         )
-        {
-            Row(
-                Modifier.fillMaxWidth().padding(20.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Icon(imageVector = Icons.Default.Search, contentDescription = "Search", tint = MaterialTheme.colorScheme.primary)
-                Text("Search some reviews", color = MaterialTheme.colorScheme.primary)
-            }
-            FilterCountryCard(
-                label = "Country",
-                list = uiState.countries,
-                selectedItem = uiState.selectedCountryItem,
-                selectedIndex = viewModel::onSelectedItemIndex,
-                expandedDropMenu = uiState.expandedCountryOptions,
-                updateExpandedOptions = viewModel::updateExpandedOptions,
-                onSelected = viewModel::onSelectCountryItem
-            )
-            FilterStateCard(
-                label = "State",
-                list = uiState.states,
-                selectedItem = uiState.selectedStateItem,
-                selectedIndex = viewModel::onSelectedItemIndex,
-                expandedDropMenu = uiState.expandedStateOptions,
-                updateExpandedOptions = viewModel::updateExpandedStateOptions,
-                onSelected = viewModel::onSelectStateItem
-            )
-
-            FilterCityCard(
-                label = "City",
-                list = uiState.cities,
-                selectedItem = uiState.selectedCityItem,
-                selectedIndex = viewModel::onSelectedItemIndex,
-                expandedDropMenu = uiState.expandedCityOptions,
-                updateExpandedOptions = viewModel::updateExpandedCityOptions,
-                onSelected = viewModel::onSelectCityItem
-            )
-
-            OutlinedButton(
-                onClick = viewModel::onSearch,
-                border = BorderStroke(2.dp, MaterialTheme.colorScheme.secondary),
-                modifier = Modifier
-                    .fillMaxWidth(0.75f)
-                    .testTag("searchButton")
-            ) {
-                Text(text = "Search", color = MaterialTheme.colorScheme.secondary)
-            }
-        }
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun FilterStateCard(
-    label: String,
-    updateExpandedOptions: () -> Unit,
-    expandedDropMenu: Boolean,
-    list: List<State>,
-    selectedItem: State,
-    selectedIndex: (index: Int) -> Unit,
-    onSelected: (item: State) -> Unit
-){
-
-    Column(
-        Modifier
-            .border(
-                width = 1.dp,
-                color = MaterialTheme.colorScheme.primary,
-                shape = MaterialTheme.shapes.medium
-            )
-            .wrapContentHeight()
-            .background(MaterialTheme.colorScheme.background)
-            .padding(10.dp)
-            .testTag("FilterCard"),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-
-
-        ExposedDropdownMenuBox(
-            expanded = expandedDropMenu,
-            onExpandedChange = { updateExpandedOptions() },
-            modifier = Modifier
-                .fillMaxWidth(0.85F)
-                .padding(top = 10.dp)
+fun SearchFilters(
+    uiState: SearchScreenUiState,
+    onCountryExpanded: () -> Unit = {},
+    onStateExpanded: () -> Unit = {},
+    onCityExpanded: () -> Unit = {},
+    onCountrySelected: (Country) -> Unit = {},
+    onStateSelected: (State) -> Unit = {},
+    onCitySelected: (City) -> Unit = {},
+    onSearch: () -> Unit = {}
+) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        Column(
+            Modifier
+                .verticalScroll(rememberScrollState())
+                .widthIn(max = 560.dp)
+                .padding(24.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            OutlinedTextField(
-                value = selectedItem.name,
-                onValueChange = {
-
-                },
-                readOnly = true,
-                modifier = Modifier
-                    .menuAnchor()
-                    .fillMaxWidth()
-                    .testTag(label),
-                label = {
-                    Text(
-                        "Select the $label of the property",
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                },
-                trailingIcon = {
-                    Icon(
-                        Icons
-                            .AutoMirrored
-                            .Filled
-                            .KeyboardArrowRight,
-                        contentDescription = ""
-                    )
-                }
+            Text("Find reviews", style = MaterialTheme.typography.headlineMedium)
+            Text(
+                "Choose a city to see what tenants say about renting there.",
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(bottom = 8.dp)
             )
-            ExposedDropdownMenu(
-                expanded = expandedDropMenu,
-                onDismissRequest = {
-                    updateExpandedOptions()
-                }
-            ){
-                list.forEach {
-                        item ->
-                    DropdownMenuItem(
-                        text = { Text(text = item.name, color = MaterialTheme.colorScheme.primary) },
-                        onClick = {
-                            selectedIndex(list.indexOf(item))
-                            onSelected(item)
-                            updateExpandedOptions()
-                        },
-                        modifier = Modifier.testTag(item.name)
-                    )
-                }
-            }
+            LocationFields(
+                countries = uiState.countries,
+                states = uiState.states,
+                cities = uiState.cities,
+                country = uiState.selectedCountryItem,
+                state = uiState.selectedStateItem,
+                city = uiState.selectedCityItem,
+                countryExpanded = uiState.expandedCountryOptions,
+                stateExpanded = uiState.expandedStateOptions,
+                cityExpanded = uiState.expandedCityOptions,
+                onCountryExpanded = onCountryExpanded,
+                onStateExpanded = onStateExpanded,
+                onCityExpanded = onCityExpanded,
+                onCountrySelected = onCountrySelected,
+                onStateSelected = onStateSelected,
+                onCitySelected = onCitySelected
+            )
+            PrimaryButton(
+                "Search",
+                onClick = onSearch,
+                enabled = uiState.selectedCityItem.name.isNotBlank(),
+                loading = uiState.isLoading,
+                modifier = Modifier.padding(top = 8.dp).testTag("searchButton")
+            )
         }
     }
 }
 
-
-@OptIn(ExperimentalMaterial3Api::class)
+/** Country, state and city, each one enabled when its options are loaded. */
 @Composable
-fun FilterCountryCard(
-    label: String,
-    updateExpandedOptions: () -> Unit,
-    expandedDropMenu: Boolean,
-    list: List<Country>,
-    selectedItem: Country,
-    selectedIndex: (index: Int) -> Unit,
-    onSelected: (item: Country) -> Unit
-){
-
-    Column(
-        Modifier
-            .border(
-                width = 1.dp,
-                color = MaterialTheme.colorScheme.primary,
-                shape = MaterialTheme.shapes.medium
-            )
-            .wrapContentHeight()
-            .background(MaterialTheme.colorScheme.background)
-            .padding(10.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-
-
-        ExposedDropdownMenuBox(
-            expanded = expandedDropMenu,
-            onExpandedChange = { updateExpandedOptions() },
-            modifier = Modifier
-                .fillMaxWidth(0.85F)
-                .padding(top = 10.dp)
-        ) {
-            OutlinedTextField(
-                value = selectedItem.name,
-                onValueChange = {
-
-                },
-                readOnly = true,
-                modifier = Modifier
-                    .menuAnchor()
-                    .fillMaxWidth()
-                    .testTag(label),
-                label = {
-                    Text(
-                        "Select the $label of the property",
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                },
-                trailingIcon = {
-                    Icon(
-                        Icons
-                            .AutoMirrored
-                            .Filled
-                            .KeyboardArrowRight,
-                        contentDescription = ""
-                    )
-                }
-            )
-            ExposedDropdownMenu(
-                expanded = expandedDropMenu,
-                onDismissRequest = {
-                    updateExpandedOptions()
-                }
-            ){
-                list.forEach {
-                    item ->
-                    DropdownMenuItem(
-                        text = { Text(text = item.name, color = MaterialTheme.colorScheme.primary) },
-                        onClick = {
-                            selectedIndex(list.indexOf(item))
-                            onSelected(item)
-                            updateExpandedOptions()
-                        },
-                        modifier = Modifier.testTag(item.name)
-                    )
-                }
-            }
-        }
+fun LocationFields(
+    countries: List<Country>,
+    states: List<State>,
+    cities: List<City>,
+    country: Country,
+    state: State,
+    city: City,
+    countryExpanded: Boolean,
+    stateExpanded: Boolean,
+    cityExpanded: Boolean,
+    onCountryExpanded: () -> Unit,
+    onStateExpanded: () -> Unit,
+    onCityExpanded: () -> Unit,
+    onCountrySelected: (Country) -> Unit,
+    onStateSelected: (State) -> Unit,
+    onCitySelected: (City) -> Unit
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        SelectField("Country", countries, country.name, { it.name }, countryExpanded, { onCountryExpanded() }, onCountrySelected)
+        SelectField("State", states, state.name, { it.name }, stateExpanded, { onStateExpanded() }, onStateSelected)
+        SelectField("City", cities, city.name, { it.name }, cityExpanded, { onCityExpanded() }, onCitySelected)
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun FilterCityCard(
-    label: String,
-    updateExpandedOptions: () -> Unit,
-    expandedDropMenu: Boolean,
-    list: List<City>,
-    selectedItem: City,
-    selectedIndex: (index: Int) -> Unit,
-    onSelected: (item: City) -> Unit
-){
-
-    Column(
-        Modifier
-            .border(
-                width = 1.dp,
-                color = MaterialTheme.colorScheme.primary,
-                shape = MaterialTheme.shapes.medium
-            )
-            .wrapContentHeight()
-            .background(MaterialTheme.colorScheme.background)
-            .padding(10.dp)
-            .testTag(label),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        ExposedDropdownMenuBox(
-            expanded = expandedDropMenu,
-            onExpandedChange = { updateExpandedOptions() },
-            modifier = Modifier
-                .fillMaxWidth(0.85F)
-                .padding(top = 10.dp)
-        ) {
-            OutlinedTextField(
-                value = selectedItem.name,
-                onValueChange = {},
-                readOnly = true,
-                modifier = Modifier
-                    .menuAnchor()
-                    .fillMaxWidth()
-                    .testTag(label),
-                label = {
-                    Text(
-                        "Select the $label of the property",
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                },
-                trailingIcon = {
-                    Icon(
-                        Icons
-                            .AutoMirrored
-                            .Filled
-                            .KeyboardArrowRight,
-                        contentDescription = ""
-                    )
-                }
-            )
-            ExposedDropdownMenu(
-                expanded = expandedDropMenu,
-                onDismissRequest = {
-                    updateExpandedOptions()
-                }
-            ){
-                list.forEach {
-                        item ->
-                    DropdownMenuItem(
-                        text = { Text(text = item.name, color = MaterialTheme.colorScheme.primary) },
-                        onClick = {
-                            selectedIndex(list.indexOf(item))
-                            onSelected(item)
-                            updateExpandedOptions()
-                        },
-                        modifier = Modifier.testTag(item.name)
-                    )
-                }
+fun SearchResults(
+    uiState: SearchScreenUiState,
+    onNewSearch: () -> Unit = {},
+    onFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
+    onRemoveFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
+    onReviewClick: (String) -> Unit = {}
+) {
+    if (uiState.reviews.isEmpty()) {
+        EmptyState(
+            title = "No reviews in ${uiState.selectedCityItem.name}",
+            description = "Nobody has reviewed a property there yet.",
+            actionLabel = "New search",
+            onAction = onNewSearch
+        )
+        return
+    }
+    ReviewsGrid(
+        reviews = uiState.reviews,
+        header = {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    uiState.selectedCityItem.name,
+                    style = MaterialTheme.typography.headlineMedium,
+                    modifier = Modifier.weight(1f)
+                )
+                TextButton(onClick = onNewSearch) { Text("New search") }
             }
         }
+    ) { index, review ->
+        ReviewCard(
+            review = review,
+            userId = uiState.userId,
+            onClick = { onReviewClick(review.id) },
+            onFavorite = {
+                if (uiState.userId in review.favoriteIds) onRemoveFavorite(review.id, index)
+                else onFavorite(review.id, index)
+            }
+        )
     }
 }
-
 
 @Preview
 @Composable
-fun FilterCardPreview(){
-
-    Column {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Icon(imageVector = Icons.Default.Search, contentDescription = "Search")
-            Text("Search some reviews")
-        }
-        FilterCountryCard(
-            label = "type",
-            list = listOf(),
-            selectedItem = Country("", "", ""),
-            selectedIndex = {},
-            expandedDropMenu = false,
-            updateExpandedOptions = {},
-            onSelected = {}
-        )
+private fun SearchFiltersPreview(){
+    RentalReviewTheme {
+        Surface { SearchFilters(SearchScreenUiState(countries = listOf(Country("Brazil", "BR", "BRA")))) }
     }
 }

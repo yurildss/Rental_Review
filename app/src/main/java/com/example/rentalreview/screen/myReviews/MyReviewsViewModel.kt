@@ -14,6 +14,9 @@ import com.example.rentalreview.service.AccountService
 import com.example.rentalreview.service.StorageService
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.asStateFlow
 import javax.inject.Inject
 
@@ -35,29 +38,25 @@ class MyReviewsViewModel @Inject constructor(
     val _uiState = MutableStateFlow(ReviewScreenUiState())
     val uiState = _uiState.asStateFlow()
 
-    init {
-        getMyReviews()
-    }
-
     /**
      * Get my reviews from storageService
      */
     fun getMyReviews(){
 
+        _uiState.update { it.copy(isLoading = true) }
         launchCatching {
-            val userId = accountService.currentUserId
-            val myReviews = storageService.findMyReviews(userId)
-            val uiStateList: MutableList<ReviewUiState?> = mutableListOf()
-
-            for (review in myReviews){
-                uiStateList.add(review?.toReviewUiState())
+            try {
+                val userId = accountService.currentUserId
+                val reviews = withContext(Dispatchers.IO) { storageService.findMyReviews(userId) }
+                _uiState.update { state ->
+                    state.copy(
+                        userId = userId,
+                        reviews = reviews.map { it?.toReviewUiState() }.toMutableList()
+                    )
+                }
+            } finally {
+                _uiState.update { it.copy(isLoading = false) }
             }
-
-            _uiState.value = _uiState.value.copy(
-                userId = userId,
-                reviews = uiStateList
-            )
-
         }
 
     }
@@ -98,5 +97,7 @@ data class ReviewScreenUiState(
     val reviews: MutableList<ReviewUiState?> = mutableListOf(),
     val otherReviews: List<Review?> = emptyList(),
     val showComment: Boolean = false,
-    val showOtherUsersComments: Boolean = false
+    val showOtherUsersComments: Boolean = false,
+    // The screen loads the list as soon as it opens
+    val isLoading: Boolean = true
 )

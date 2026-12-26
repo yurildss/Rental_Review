@@ -73,14 +73,19 @@ class SignUpScreenViewModel
         }
 
         launchCatching {
-            accountService.register(
-                email = uiState.value.email,
-                password =uiState.value.password,
-                name = uiState.value.name,
-            )
+            _uiState.value = _uiState.value.copy(isLoading = true)
+            try {
+                accountService.register(
+                    email = uiState.value.email,
+                    password = uiState.value.password,
+                    name = uiState.value.name,
+                )
 
-            SnackbarManager.showMessage(R.string.sign_up_success)
-            onSignUpSuccess()
+                SnackbarManager.showMessage(R.string.sign_up_success)
+                onSignUpSuccess()
+            } finally {
+                _uiState.value = _uiState.value.copy(isLoading = false)
+            }
         }
     }
     /**
@@ -121,4 +126,5 @@ data class SignUpUiState(
     val email: String = "",
     val password: String = "",
     val repeatPassword: String = "",
+    val isLoading: Boolean = false,
 )
