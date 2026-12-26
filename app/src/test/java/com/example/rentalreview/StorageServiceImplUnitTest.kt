@@ -1,0 +1,75 @@
+package com.example.rentalreview
+
+import com.example.rentalreview.model.Review
+import com.example.rentalreview.service.impl.StorageServiceImpl
+import com.google.android.gms.tasks.Tasks
+import com.google.firebase.Timestamp
+import com.google.firebase.firestore.CollectionReference
+import com.google.firebase.firestore.DocumentSnapshot
+import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.Query
+import com.google.firebase.firestore.QuerySnapshot
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Before
+import org.junit.Test
+import org.mockito.Mockito.mock
+import org.mockito.kotlin.any
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
+import java.util.Date
+
+/** Newest reviews come first in every list. */
+class StorageServiceImplUnitTest {
+
+    private val firestore = mock<FirebaseFirestore>()
+    private val reviews = mock<CollectionReference>()
+    private val query = mock<Query>()
+    private val service = StorageServiceImpl(firestore)
+
+    @Before
+    fun setup() {
+        val documents = listOf(document("old", 1), document("new", 3), document("middle", 2))
+        val snapshot = mock<QuerySnapshot>()
+        whenever(snapshot.documents).thenReturn(documents)
+
+        whenever(firestore.collection("reviews")).thenReturn(reviews)
+        whenever(reviews.orderBy(any<String>())).thenReturn(query)
+        whenever(reviews.orderBy(any<String>(), any())).thenReturn(query)
+        whenever(reviews.whereEqualTo(any<String>(), any())).thenReturn(query)
+        whenever(reviews.whereArrayContains(any<String>(), any())).thenReturn(query)
+        whenever(query.whereEqualTo(any<String>(), any())).thenReturn(query)
+        whenever(query.startAfter(any<Date>())).thenReturn(query)
+        whenever(query.limit(any())).thenReturn(query)
+        whenever(query.get()).thenReturn(Tasks.forResult(snapshot))
+    }
+
+    private fun document(id: String, seconds: Long): DocumentSnapshot {
+        val document = mock<DocumentSnapshot>()
+        whenever(document.id).thenReturn(id)
+        whenever(document.getTimestamp("timestamp")).thenReturn(Timestamp(seconds, 0))
+        return document
+    }
+
+    @Test
+    fun `feed asks for the newest reviews`() = runTest {
+        service.getReviews()
+        verify(reviews).orderBy("timestamp", Query.Direction.DESCENDING)
+    }
+
+    @Test
+    fun `next page continues from the last review in the same order`() = runTest {
+        val last = Date(1000)
+        service.getMoreReviews(Review(timestamp = last))
+        verify(reviews).orderBy("timestamp", Query.Direction.DESCENDING)
+        verify(query).startAfter(last)
+    }
+
+    @Test
+    fun `my reviews, favorites and search are sorted by newest`() = runTest {
+        val expected = listOf("new", "middle", "old")
+        assertEquals(expected, service.findMyReviews("user_1").map { it?.id })
+        assertEquals(expected, service.getFavoriteReviews("user_1").map { it?.id })
+        assertEquals(expected, service.getReviewsByCity("Campinas").map { it?.id })
+    }
+}
