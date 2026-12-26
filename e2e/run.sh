@@ -8,6 +8,9 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 export ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
+# avdmanager and the emulator do not always agree on the default
+export ANDROID_AVD_HOME="${ANDROID_AVD_HOME:-$HOME/.android/avd}"
+mkdir -p "$ANDROID_AVD_HOME"
 IMAGE="system-images;android-35;google_apis;x86_64"
 AVD=rental_e2e
 PORT=5584
@@ -15,12 +18,11 @@ export ANDROID_SERIAL="emulator-$PORT" # Gradle must not touch any other connect
 ADB="$ANDROID_HOME/platform-tools/adb"
 LOG="$(mktemp)"
 
-# adb keeps listing an emulator for a few seconds after it closes
-for _ in $(seq 20); do
-    "$ADB" devices | grep -q "^$ANDROID_SERIAL" || { free=1; break; }
-    sleep 1
-done
-[ "${free:-}" = 1 ] || { echo "$ANDROID_SERIAL is already running" >&2; exit 1; }
+# Not "adb devices", which keeps listing an emulator for a while after it closes
+if (exec 3<>"/dev/tcp/127.0.0.1/$PORT") 2>/dev/null; then
+    echo "$ANDROID_SERIAL is already running" >&2
+    exit 1
+fi
 if ! "$ANDROID_HOME/emulator/emulator" -list-avds | grep -qx "$AVD"; then
     echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd -n "$AVD" -k "$IMAGE" -d pixel_6
 fi
@@ -30,10 +32,16 @@ fi
     -no-snapshot -wipe-data -memory 2048 -gpu swiftshader -timezone America/Sao_Paulo >"$LOG" 2>&1 &
 EMULATOR_PID=$!
 stop_emulator() {
-    "$ADB" emu kill >/dev/null 2>&1 || kill "$EMULATOR_PID" 2>/dev/null || true
-    wait "$EMULATOR_PID" 2>/dev/null || true
+    trap - EXIT INT TERM
+    "$ADB" emu kill >/dev/null 2>&1 || true
+    for _ in $(seq 15); do
+        kill -0 "$EMULATOR_PID" 2>/dev/null || return 0
+        sleep 1
+    done
+    kill -9 "$EMULATOR_PID" 2>/dev/null || true
 }
 trap stop_emulator EXIT
+trap 'exit 130' INT TERM
 
 echo "Waiting for the Android emulator (log: $LOG)"
 for _ in $(seq 180); do
