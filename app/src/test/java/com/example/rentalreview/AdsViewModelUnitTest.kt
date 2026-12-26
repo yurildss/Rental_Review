@@ -1,7 +1,7 @@
 package com.example.rentalreview
 
-import com.example.rentalreview.model.FeedAd
-import com.example.rentalreview.screen.home.FeedAdsViewModel
+import com.example.rentalreview.model.InlineAd
+import com.example.rentalreview.screen.ads.AdsViewModel
 import com.example.rentalreview.service.AdsService
 import com.example.rentalreview.ui.components.adSlots
 import com.google.android.libraries.ads.mobile.sdk.nativead.NativeAd
@@ -24,10 +24,10 @@ import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
 @OptIn(ExperimentalCoroutinesApi::class)
-class FeedAdsViewModelUnitTest {
+class AdsViewModelUnitTest {
 
     private val adsService = mock<AdsService>()
-    private val viewModel = FeedAdsViewModel(adsService)
+    private val viewModel = AdsViewModel(adsService)
 
     @Before
     fun setup() = Dispatchers.setMain(StandardTestDispatcher())
@@ -36,24 +36,24 @@ class FeedAdsViewModelUnitTest {
     fun tearDown() = Dispatchers.resetMain()
 
     @Test
-    fun `an ad needs seven reviews before it and one after`() {
-        assertEquals(listOf(0, 0, 0, 1, 1, 2), listOf(0, 1, 7, 8, 14, 15).map(::adSlots))
+    fun `the first ad needs three reviews before it, the others six, and none ends the list`() {
+        assertEquals(listOf(0, 0, 0, 1, 1, 2, 2, 3), listOf(0, 1, 3, 4, 9, 10, 15, 16).map(::adSlots))
     }
 
     @Test
     fun `loads only the ads that fit`() = runTest {
         whenever(adsService.prepare(any())).thenReturn(true)
-        whenever(adsService.loadAd()).thenAnswer { FeedAd("Ad") }
+        whenever(adsService.loadAd()).thenAnswer { InlineAd("Ad") }
         viewModel.start(mock())
-        viewModel.onReviewsLoaded(6)
+        viewModel.onSlotsChanged(0)
         viewModel.awaitLaunched()
         verify(adsService, never()).loadAd()
 
-        viewModel.onReviewsLoaded(15)
+        viewModel.onSlotsChanged(2)
         viewModel.awaitLaunched()
         assertEquals(2, viewModel.ads.value.size)
 
-        viewModel.onReviewsLoaded(500)
+        viewModel.onSlotsChanged(80)
         viewModel.awaitLaunched()
         assertEquals(5, viewModel.ads.value.size)
     }
@@ -62,17 +62,17 @@ class FeedAdsViewModelUnitTest {
     fun `without consent no ad is requested`() = runTest {
         whenever(adsService.prepare(any())).thenReturn(false)
         viewModel.start(mock())
-        viewModel.onReviewsLoaded(50)
+        viewModel.onSlotsChanged(8)
         viewModel.awaitLaunched()
 
         verify(adsService, never()).loadAd()
     }
 
     @Test
-    fun `a failure is not retried until more reviews load`() = runTest {
+    fun `a failure is not retried until more slots appear`() = runTest {
         whenever(adsService.prepare(any())).thenReturn(true)
         viewModel.start(mock())
-        viewModel.onReviewsLoaded(50)
+        viewModel.onSlotsChanged(8)
         viewModel.awaitLaunched()
 
         verify(adsService, times(1)).loadAd()
@@ -85,11 +85,11 @@ class FeedAdsViewModelUnitTest {
         val new = mock<NativeAd>()
         whenever(adsService.prepare(any())).thenReturn(true)
         whenever(adsService.loadAd())
-            .thenReturn(FeedAd("Old", nativeAd = old, loadedAt = 0), FeedAd("New", nativeAd = new))
+            .thenReturn(InlineAd("Old", nativeAd = old, loadedAt = 0), InlineAd("New", nativeAd = new))
         viewModel.start(mock())
-        viewModel.onReviewsLoaded(8)
+        viewModel.onSlotsChanged(1)
         viewModel.awaitLaunched()
-        viewModel.onReviewsLoaded(9)
+        viewModel.onSlotsChanged(1)
         viewModel.awaitLaunched()
 
         verify(old).destroy()

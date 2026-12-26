@@ -29,12 +29,16 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
+import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.model.State
+import com.example.rentalreview.screen.ads.adsFor
+import com.example.rentalreview.screen.home.ReviewUiState
 import com.example.rentalreview.ui.components.EmptyState
 import com.example.rentalreview.ui.components.PrimaryButton
 import com.example.rentalreview.ui.components.ReviewCard
 import com.example.rentalreview.ui.components.ReviewsGrid
 import com.example.rentalreview.ui.components.SelectField
+import com.example.rentalreview.ui.components.adSlots
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
 @Composable
@@ -48,6 +52,7 @@ fun SearchScreen(
         BackHandler(onBack = viewModel::onNewSearch)
         SearchResults(
             uiState = uiState,
+            ads = adsFor(adSlots(uiState.filteredReviews.size), hiltViewModel(key = "searchAds")),
             onNewSearch = viewModel::onNewSearch,
             onFavorite = viewModel::addFavorite,
             onRemoveFavorite = viewModel::removeFavorite,
@@ -151,6 +156,7 @@ fun LocationFields(
 @Composable
 fun SearchResults(
     uiState: SearchScreenUiState,
+    ads: List<InlineAd> = emptyList(),
     onNewSearch: () -> Unit = {},
     onFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
     onRemoveFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
@@ -167,9 +173,9 @@ fun SearchResults(
         return
     }
     ReviewsGrid(
-        reviews = uiState.reviews.filter {
-            uiState.platformFilter == null || it?.platform == uiState.platformFilter
-        },
+        reviews = uiState.filteredReviews,
+        ads = ads,
+        modifier = Modifier.testTag("searchResults"),
         header = {
             Column {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
@@ -200,6 +206,9 @@ fun SearchResults(
         )
     }
 }
+
+private val SearchScreenUiState.filteredReviews: List<ReviewUiState?>
+    get() = reviews.filter { platformFilter == null || it?.platform == platformFilter }
 
 @Composable
 private fun PlatformFilters(selected: String?, onSelected: (String?) -> Unit) {

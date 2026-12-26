@@ -2,8 +2,8 @@ package com.example.rentalreview.model
 
 import com.google.android.libraries.ads.mobile.sdk.nativead.NativeAd
 
-/** An ad shown between reviews. [nativeAd] is what Google counts; only tests and previews lack it. */
-class FeedAd(
+/** An ad shown among the reviews, never over them. [nativeAd] is what Google counts; only tests and previews lack it. */
+class InlineAd(
     val headline: String,
     val body: String = "",
     val callToAction: String = "",
