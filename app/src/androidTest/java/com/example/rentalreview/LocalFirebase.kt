@@ -128,9 +128,18 @@ object LocalFirebase {
     /** Null when it does not exist. Dates come as [Instant]. */
     fun review(id: String): Map<String, Any?>? = read("reviews/$id")
 
-    fun reviewTitled(title: String): Map<String, Any?> {
-        val documents = request("GET", "$documents/reviews?pageSize=300")!!.getJSONArray("documents")
-        return (0 until documents.length()).map { fields(documents.getJSONObject(it)) }.single { it["title"] == title }
+    fun reviewTitled(title: String): Map<String, Any?> = all("reviews").single { it["title"] == title }
+
+    fun addReport(id: String, reporterId: String) = write("reports/$id", mapOf("reporterId" to reporterId))
+
+    fun reports() = all("reports")
+
+    @Suppress("UNCHECKED_CAST")
+    fun blockedBy(userId: String) = read("users/$userId")?.get("blocked") as Map<String, Any?>? ?: emptyMap()
+
+    private fun all(collection: String): List<Map<String, Any?>> {
+        val documents = request("GET", "$documents/$collection?pageSize=300")?.optJSONArray("documents") ?: JSONArray()
+        return (0 until documents.length()).map { fields(documents.getJSONObject(it)) }
     }
 
     // The app is subject to firestore.rules, but preparing and checking the data is not: "Bearer

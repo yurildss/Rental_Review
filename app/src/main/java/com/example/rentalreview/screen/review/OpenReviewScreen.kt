@@ -34,9 +34,15 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.example.rentalreview.model.airbnbListingUrl
 import com.example.rentalreview.model.InlineAd
+import com.example.rentalreview.model.airbnbListingUrl
 import com.example.rentalreview.screen.ads.adsFor
+import com.example.rentalreview.screen.moderation.ModerationActions
+import com.example.rentalreview.screen.moderation.ModerationDialogs
+import com.example.rentalreview.screen.moderation.ModerationMenu
+import com.example.rentalreview.screen.moderation.ModerationViewModel
+import com.example.rentalreview.screen.moderation.commentTarget
+import com.example.rentalreview.screen.moderation.reviewTarget
 import com.example.rentalreview.ui.components.AdCard
 import com.example.rentalreview.ui.components.AddressLine
 import com.example.rentalreview.ui.components.BackTopBar
@@ -55,12 +61,17 @@ import com.example.rentalreview.ui.theme.RentalReviewTheme
 @Composable
 fun OpenReviewScreen(
     onBackClick: () -> Unit,
-    viewModel: OpenReviewScreenViewModel = hiltViewModel()
+    viewModel: OpenReviewScreenViewModel = hiltViewModel(),
+    moderation: ModerationViewModel = hiltViewModel()
 ){
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
+    ModerationDialogs(moderation) { blocked ->
+        if (uiState.authorId in blocked) onBackClick() else viewModel.hideBlocked(blocked)
+    }
     OpenReviewContent(
         uiState = uiState,
+        moderation = moderation,
         ad = adsFor(if (uiState.id.isEmpty() || uiState.notFound) 0 else 1).firstOrNull(),
         onBackClick = onBackClick,
         onLike = viewModel::likeReview,
@@ -74,6 +85,7 @@ fun OpenReviewScreen(
 fun OpenReviewContent(
     uiState: ReviewUiState,
     ad: InlineAd? = null,
+    moderation: ModerationActions? = null,
     onBackClick: () -> Unit = {},
     onLike: () -> Unit = {},
     onFavorite: () -> Unit = {},
@@ -81,7 +93,13 @@ fun OpenReviewContent(
     onSendComment: () -> Unit = {}
 ) {
     Scaffold(
-        topBar = { BackTopBar("Review", onBackClick) },
+        topBar = {
+            BackTopBar("Review", onBackClick) {
+                if (uiState.id.isNotEmpty()) moderation?.let {
+                    ModerationMenu(reviewTarget(uiState.id, uiState.authorId, uiState.title), uiState.userId, it)
+                }
+            }
+        },
         bottomBar = {
             if (!uiState.notFound) Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
                 CommentInput(
@@ -123,10 +141,10 @@ fun OpenReviewContent(
                             .padding(bottom = 24.dp)
                             .clip(MaterialTheme.shapes.large)
                     )
-                    ReviewDetails(uiState, ad, onLike, onFavorite, Modifier.weight(1f), showImages = false)
+                    ReviewDetails(uiState, ad, moderation, onLike, onFavorite, Modifier.weight(1f), showImages = false)
                 }
             } else {
-                ReviewDetails(uiState, ad, onLike, onFavorite, Modifier.fillMaxSize(), showImages = true)
+                ReviewDetails(uiState, ad, moderation, onLike, onFavorite, Modifier.fillMaxSize(), showImages = true)
             }
         }
     }
@@ -136,6 +154,7 @@ fun OpenReviewContent(
 private fun ReviewDetails(
     uiState: ReviewUiState,
     ad: InlineAd?,
+    moderation: ModerationActions?,
     onLike: () -> Unit,
     onFavorite: () -> Unit,
     modifier: Modifier,
@@ -207,8 +226,10 @@ private fun ReviewDetails(
                 modifier = Modifier.padding(16.dp)
             )
         }
-        items(uiState.comments) {
-            CommentItem(it, uiState.userId, Modifier.padding(horizontal = 16.dp, vertical = 8.dp))
+        items(uiState.comments) { comment ->
+            CommentItem(comment, uiState.userId, Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                moderation?.let { ModerationMenu(commentTarget(uiState.id, comment), uiState.userId, it) }
+            }
         }
     }
 }

@@ -13,10 +13,26 @@ service cloud.firestore {
       return signedIn() && request.auth.uid == uid;
     }
 
-    // Has the email, so nobody else can read it
+    // Has the email and the blocked people, so nobody else can read it
     match /users/{uid} {
       allow read, delete: if isMe(uid);
       allow create, update: if isMe(uid) && request.resource.data.id == uid;
+    }
+
+    // Read in the Firebase console. The app only sends them, and deletes them with the account
+    match /reports/{report} {
+      function data() {
+        return request.resource.data;
+      }
+
+      allow read, delete: if isMe(resource.data.reporterId);
+      allow create: if isMe(data().reporterId)
+        && data().keys().hasOnly(['reporterId', 'reportedUserId', 'reviewId', 'comment', 'reason', 'timestamp'])
+        && data().timestamp == request.time
+        && data().reportedUserId is string && data().reportedUserId.size() <= 128
+        && data().reviewId is string && data().reviewId.size() <= 128
+        && data().comment is string && data().comment.size() <= 5000
+        && data().reason is string && data().reason.size() > 0 && data().reason.size() <= 100;
     }
 
     match /reviews/{review} {

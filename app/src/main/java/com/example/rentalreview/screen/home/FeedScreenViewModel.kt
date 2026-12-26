@@ -210,6 +210,14 @@ class FeedScreenViewModel @Inject constructor(
         }
     }
 
+    fun hideBlocked(blocked: Set<String>) {
+        val before = _uiState.value.reviews.size
+        _uiState.update { it.copy(reviews = it.reviews.without(blocked)) }
+        val left = _uiState.value.reviews.size
+        // Too short to scroll, which is what loads the next page
+        if (left < before && left < MIN_REVIEWS) getInitialReviews()
+    }
+
     fun onNavItemClicked(item: NavItem) {
         _uiState.update { it.copy(selectedItem = item) }
         when(item.description){
@@ -255,7 +263,8 @@ class FeedScreenViewModel @Inject constructor(
             comments = comments,
             timestamp = timestamp,
             favoriteIds = favoriteIdsUsers,
-            imageUrl = imageUri
+            imageUrl = imageUri,
+            authorId = userId
         )
     }
 
@@ -276,6 +285,9 @@ class FeedScreenViewModel @Inject constructor(
         )
     }
 
+    private companion object {
+        const val MIN_REVIEWS = 6
+    }
 }
 
 data class FeedScreenUiState(
@@ -334,7 +346,14 @@ data class ReviewUiState(
     val timestamp: Date? = null,
     val showComment: Boolean = false,
     val imageUrl: List<String> = mutableListOf(),
+    val authorId: String = ""
 )
+
+/** For lists loaded before someone was blocked. */
+fun List<ReviewUiState?>.without(blocked: Set<String>): MutableList<ReviewUiState?> =
+    filterNot { it != null && it.authorId in blocked }
+        .map { review -> review?.copy(comments = review.comments.filterNot { it.userId in blocked }.toMutableList()) }
+        .toMutableList()
 
 data class UserUiState(
     val id: String = "",

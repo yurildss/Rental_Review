@@ -22,6 +22,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
+import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
@@ -157,6 +158,25 @@ class FeedScreenViewModelUnitTest {
             state.reviews.map { it?.title }
         )
         assertEquals("user_1", state.userId)
+    }
+
+    @Test
+    fun `blocking someone hides their reviews and comments already loaded`() = runTest {
+        viewModel.awaitLaunched()
+        val other = Review(id = "other", userId = "bia", comments = mutableListOf(Comments("carla", "Hi")))
+        whenever(storageService.getReviews()).thenReturn(listOf(other))
+        viewModel.getInitialReviews()
+        viewModel.awaitLaunched()
+
+        viewModel.hideBlocked(setOf("carla"))
+        assertEquals(emptyList<Comments>(), viewModel.uiState.value.reviews.single()?.comments)
+
+        whenever(storageService.getReviews()).thenReturn(emptyList())
+        viewModel.hideBlocked(setOf("bia"))
+        assertEquals(0, viewModel.uiState.value.reviews.size)
+        // A list this short is loaded again
+        viewModel.awaitLaunched()
+        verify(storageService, times(3)).getReviews()
     }
 
     @Test

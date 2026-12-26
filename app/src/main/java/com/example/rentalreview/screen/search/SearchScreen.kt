@@ -33,6 +33,9 @@ import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.model.State
 import com.example.rentalreview.screen.ads.adsFor
 import com.example.rentalreview.screen.home.ReviewUiState
+import com.example.rentalreview.screen.moderation.ModerationActions
+import com.example.rentalreview.screen.moderation.ModerationDialogs
+import com.example.rentalreview.screen.moderation.ModerationViewModel
 import com.example.rentalreview.ui.components.EmptyState
 import com.example.rentalreview.ui.components.PrimaryButton
 import com.example.rentalreview.ui.components.ReviewCard
@@ -44,15 +47,19 @@ import com.example.rentalreview.ui.theme.RentalReviewTheme
 @Composable
 fun SearchScreen(
     onReviewClick: (String) -> Unit,
-    viewModel: SearchViewModel = hiltViewModel()
+    viewModel: SearchViewModel = hiltViewModel(),
+    // The feed, under the same route, has its own
+    moderation: ModerationViewModel = hiltViewModel(key = "searchModeration")
 ){
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     if (uiState.successSearching){
         BackHandler(onBack = viewModel::onNewSearch)
+        ModerationDialogs(moderation, viewModel::hideBlocked)
         SearchResults(
             uiState = uiState,
             ads = adsFor(adSlots(uiState.filteredReviews.size), hiltViewModel(key = "searchAds")),
+            moderation = moderation,
             onNewSearch = viewModel::onNewSearch,
             onFavorite = viewModel::addFavorite,
             onRemoveFavorite = viewModel::removeFavorite,
@@ -157,6 +164,7 @@ fun LocationFields(
 fun SearchResults(
     uiState: SearchScreenUiState,
     ads: List<InlineAd> = emptyList(),
+    moderation: ModerationActions? = null,
     onNewSearch: () -> Unit = {},
     onFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
     onRemoveFavorite: (id: String, index: Int) -> Unit = { _, _ -> },
@@ -199,6 +207,7 @@ fun SearchResults(
             review = review,
             userId = uiState.userId,
             onClick = { onReviewClick(review.id) },
+            moderation = moderation,
             onFavorite = {
                 if (uiState.userId in review.favoriteIds) onRemoveFavorite(review.id, index)
                 else onFavorite(review.id, index)

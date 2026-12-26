@@ -348,6 +348,8 @@ class EndToEndTest {
         val mine = LocalFirebase.addReview("Ana's review", ana)
         val other = LocalFirebase.addReview("Bia's review", "bia")
         LocalFirebase.interact(other, ana)
+        LocalFirebase.addReport("mine", ana)
+        LocalFirebase.addReport("other", "bia")
         launchApp()
         click(hasTestTag("accountScreen"))
         click(hasText("Settings"))
@@ -364,6 +366,7 @@ class EndToEndTest {
 
         assertNull(LocalFirebase.review(mine))
         assertFalse(LocalFirebase.profileExists(ana))
+        assertEquals(listOf("bia"), LocalFirebase.reports().map { it["reporterId"] })
         val kept = LocalFirebase.review(other)!!
         assertEquals("Bia's review", kept["title"])
         assertEquals(listOf("carla"), kept["likesIds"])
@@ -416,6 +419,69 @@ class EndToEndTest {
 
         click(hasText("Beach week"))
         scrollTo(hasText("View listing on Airbnb"))
+    }
+
+    @Test
+    fun reportAndBlockTheAuthorOfAReview() {
+        val bia = LocalFirebase.createUser("bia@example.com", "Bia")
+        // More than a page, so the feed has to look further to find something to show
+        for (i in 1..8) LocalFirebase.addReview("Bia's house $i", bia, minutesAgo = i)
+        LocalFirebase.addReview("Carla's house", "carla", minutesAgo = 20)
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        launchApp()
+
+        waitForCard("Bia's house 1")
+        click(hasContentDescription("Review options"))
+        click(hasText("Report review"), scroll = false)
+        click(hasText("False or misleading"))
+        click(hasText("Send report"), scroll = false)
+        waitUntilDialogCloses()
+        val report = LocalFirebase.reports().single()
+        assertEquals(listOf(ana, bia, "False or misleading"), listOf("reporterId", "reportedUserId", "reason").map(report::get))
+
+        click(hasContentDescription("Review options"))
+        click(hasText("Block author"), scroll = false)
+        click(hasText("Block"), scroll = false)
+        waitUntilDialogCloses()
+        waitForCard("Carla's house")
+        assertFalse(exists(hasText("Bia's house", substring = true)))
+        assertEquals(setOf(bia), LocalFirebase.blockedBy(ana).keys)
+
+        click(hasTestTag("accountScreen"))
+        click(hasText("Settings"))
+        click(hasText("Blocked people"))
+        click(hasText("Unblock"))
+        waitFor(hasText("You have not blocked anyone."))
+        click(hasText("Close"), scroll = false)
+        click(hasContentDescription("Back"))
+        click(hasTestTag("homeScreen"))
+        waitForCard("Bia's house 1")
+    }
+
+    @Test
+    fun blockWhoCommentedAndThenTheAuthorFromTheOpenReview() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        val review = LocalFirebase.addReview("Seaside house", "bia")
+        LocalFirebase.interact(review, ana)
+        launchApp()
+
+        click(hasTestTag("reviewCard") and hasText("Seaside house"))
+        scrollTo(hasText("Keep me"))
+        // Only on the comment that is not mine
+        click(hasContentDescription("Comment options"))
+        click(hasText("Block user"), scroll = false)
+        click(hasText("Block"), scroll = false)
+        waitUntilDialogCloses()
+        waitUntilGone(hasText("Keep me"))
+        scrollTo(hasText("Second"))
+        assertEquals("Only hidden", 3, (LocalFirebase.review(review)!!["comments"] as List<*>).size)
+
+        click(hasContentDescription("Review options"))
+        click(hasText("Block author"), scroll = false)
+        click(hasText("Block"), scroll = false)
+        waitUntilDialogCloses()
+        waitFor(hasText("No reviews yet"))
+        assertEquals(setOf("bia", "carla"), LocalFirebase.blockedBy(ana).keys)
     }
 
     // Steps
@@ -487,7 +553,9 @@ class EndToEndTest {
         val searchBox = hasSetTextAction() and hasText("Search")
         waitFor(hasTestTag(option) or searchBox)
         if (exists(searchBox)) compose.onNode(searchBox).performTextInput(option)
-        click(hasTestTag(option), scroll = false)
+        waitFor(hasTestTag(option))
+        // Not a touch: the keyboard may still be moving the list, and the touch would miss the option
+        compose.onNodeWithTag(option).performSemanticsAction(SemanticsActions.OnClick)
         waitUntilGone(hasTestTag(option))
     }
 
@@ -553,6 +621,9 @@ class EndToEndTest {
 
     private fun waitUntilGone(matcher: SemanticsMatcher) =
         waitUntil("${matcher.description} is gone") { !exists(matcher) }
+
+    /** Its confirm button is not enough: it turns into a progress indicator while sending. */
+    private fun waitUntilDialogCloses() = waitUntilGone(hasText("Cancel"))
 
     /** On failure, tells what was on the screen: there is no one watching these tests. */
     private fun waitUntil(description: String, condition: () -> Boolean) {
