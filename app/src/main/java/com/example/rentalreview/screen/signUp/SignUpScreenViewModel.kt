@@ -39,9 +39,10 @@ class SignUpScreenViewModel
      * 2. Validates the email format.
      * 3. Validates the password requirements.
      * 4. Checks that password and repeat password match.
-     * 5. Calls [AccountService.register] to create the account if all validations pass.
-     * 6. Displays appropriate success or error messages via [SnackbarManager].
-     * 7. Executes [onSignUpSuccess] callback if registration is successful.
+     * 5. Checks that the terms were accepted, which Google Play requires before publishing anything.
+     * 6. Calls [AccountService.register] to create the account if all validations pass.
+     * 7. Displays appropriate success or error messages via [SnackbarManager].
+     * 8. Executes [onSignUpSuccess] callback if registration is successful.
      *
      * @param onSignUpSuccess Callback invoked after a successful registration.
      */
@@ -69,6 +70,11 @@ class SignUpScreenViewModel
         if(uiState.value.password != uiState.value.repeatPassword){
 
             SnackbarManager.showMessage(R.string.password_match_error)
+            return
+        }
+
+        if (!uiState.value.acceptedTerms) {
+            SnackbarManager.showMessage(R.string.terms_error)
             return
         }
 
@@ -106,6 +112,9 @@ class SignUpScreenViewModel
     fun onPasswordChange(password: String) {
         _uiState.value = _uiState.value.copy(password = password)
     }
+    fun onAcceptTermsChange(accepted: Boolean) {
+        _uiState.value = _uiState.value.copy(acceptedTerms = accepted)
+    }
     /**
      * Updates the repeat password field in the UI state.
      */
@@ -126,5 +135,6 @@ data class SignUpUiState(
     val email: String = "",
     val password: String = "",
     val repeatPassword: String = "",
+    val acceptedTerms: Boolean = false,
     val isLoading: Boolean = false,
 )
