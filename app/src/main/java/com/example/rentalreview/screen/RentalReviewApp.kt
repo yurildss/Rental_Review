@@ -26,6 +26,7 @@ import com.example.rentalreview.screen.openScreen.OpenScree
 import com.example.rentalreview.screen.perfil.ProfileScreen
 import com.example.rentalreview.screen.review.OpenReviewScreen
 import com.example.rentalreview.screen.review.ReviewEntryScreen
+import com.example.rentalreview.screen.settings.SettingsScreen
 import com.example.rentalreview.screen.signUp.SignUpScreen
 import com.example.rentalreview.ui.components.AppSnackbarHost
 
@@ -88,6 +89,9 @@ fun RentalReviewApp(
                     onMyFavoritesClick = {
                         navController.navigate(Screens.FAVORITES_SCREEN.name)
                     },
+                    onSettingsClick = {
+                        navController.navigate(Screens.SETTINGS_SCREEN.name)
+                    },
                     onReviewClick = {
                         navController.navigate("${Screens.REVIEW_DETAIL_SCREEN.name}/$it")
                     },
@@ -105,7 +109,19 @@ fun RentalReviewApp(
                     onMyFavoritesClick = {
                         navController.navigate(Screens.FAVORITES_SCREEN.name)
                     },
+                    onSettingsClick = {
+                        navController.navigate(Screens.SETTINGS_SCREEN.name)
+                    },
                     navAfterLogOut = {
+                        navController.navigateAndClearBackStack(Screens.LOGIN_SCREEN.name)
+                    }
+                )
+            }
+
+            composable(route = Screens.SETTINGS_SCREEN.name){
+                SettingsScreen(
+                    onBackClick = { navController.popBackStack() },
+                    onAccountDeleted = {
                         navController.navigateAndClearBackStack(Screens.LOGIN_SCREEN.name)
                     }
                 )

@@ -4,10 +4,13 @@ import com.example.rentalreview.helper.toReview
 import com.example.rentalreview.model.Comments
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.service.StorageService
+import com.google.firebase.firestore.DocumentSnapshot
+import com.google.firebase.firestore.FieldPath
 import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Query
 import com.google.firebase.firestore.QuerySnapshot
+import com.google.firebase.firestore.Source
 import kotlinx.coroutines.tasks.await
 import java.util.Date
 import javax.inject.Inject
@@ -115,6 +118,36 @@ class StorageServiceImpl @Inject constructor(
         firestore.collection(REVIEWS).document(reviewId).delete().await()
     }
 
+    /**
+     * Reads every review: Firestore cannot search for the author inside the comments. Can be
+     * repeated if it fails halfway.
+     */
+    override suspend fun deleteUserData(userId: String) {
+        var page = firestore.collection(REVIEWS).orderBy(FieldPath.documentId()).limit(PAGE_TO_CLEAN)
+        while (true) {
+            // Never from the cache, which may not have everything
+            val documents = page.get(Source.SERVER).await().documents
+            documents.forEach { removeUser(it, userId) }
+            if (documents.size < PAGE_TO_CLEAN) return
+            page = page.startAfter(documents.last())
+        }
+    }
+
+    private suspend fun removeUser(review: DocumentSnapshot, userId: String) {
+        if (review.getString("userId") == userId) {
+            review.reference.delete().await()
+            return
+        }
+        for (field in listOf(LIKES_IDS, FAVORITES)) {
+            if (userId in (review.get(field) as? List<*>).orEmpty()) {
+                review.reference.update(field, FieldValue.arrayRemove(userId)).await()
+            }
+        }
+        (review.get(COMMENTS) as? List<*>).orEmpty()
+            .filter { (it as? Map<*, *>)?.get("userId") == userId }
+            .forEach { review.reference.update(COMMENTS, FieldValue.arrayRemove(it)).await() }
+    }
+
     override suspend fun getFavoriteReviews(userId: String): List<Review?> {
         val result = firestore
             .collection(REVIEWS)
@@ -142,6 +175,7 @@ class StorageServiceImpl @Inject constructor(
 
     companion object Collections{
         const val REVIEWS = "reviews"
+        const val PAGE_TO_CLEAN = 100L
         const val CREATE_AT = "timestamp"
         const val LIKES_IDS = "likesIds"
         const val COMMENTS = "comments"

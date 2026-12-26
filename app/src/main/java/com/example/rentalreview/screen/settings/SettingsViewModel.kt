@@ -1,0 +1,68 @@
+package com.example.rentalreview.screen.settings
+
+import com.example.rentalreview.R
+import com.example.rentalreview.common.SnackbarManager
+import com.example.rentalreview.screen.RentalReviewAppViewModel
+import com.example.rentalreview.service.AccountService
+import com.example.rentalreview.service.StorageService
+import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.withContext
+import javax.inject.Inject
+
+@HiltViewModel
+class SettingsViewModel @Inject constructor(
+    private val accountService: AccountService,
+    private val storageService: StorageService
+) : RentalReviewAppViewModel() {
+
+    private val _uiState = MutableStateFlow(SettingsUiState())
+    val uiState = _uiState.asStateFlow()
+
+    fun changePassword() {
+        launchCatching {
+            withContext(Dispatchers.IO) {
+                accountService.passwordResetEmail(accountService.currentUser.first().email)
+            }
+            SnackbarManager.showMessage(R.string.password_reset_sent)
+        }
+    }
+
+    fun openDeleteDialog() = _uiState.update { it.copy(confirmingDelete = true) }
+
+    fun closeDeleteDialog() {
+        if (!_uiState.value.isDeleting) _uiState.value = SettingsUiState()
+    }
+
+    fun onPasswordChange(password: String) = _uiState.update { it.copy(password = password) }
+
+    /** The login goes last: if anything fails before it, the user can try again. */
+    fun deleteAccount(onDeleted: () -> Unit) {
+        if (_uiState.value.isDeleting) return
+        _uiState.update { it.copy(isDeleting = true) }
+        launchCatching {
+            try {
+                withContext(Dispatchers.IO) {
+                    accountService.confirmPassword(_uiState.value.password)
+                    storageService.deleteUserData(accountService.currentUserId)
+                    accountService.deleteAccount()
+                }
+                _uiState.value = SettingsUiState()
+                SnackbarManager.showMessage(R.string.account_deleted)
+                onDeleted()
+            } finally {
+                _uiState.update { it.copy(isDeleting = false) }
+            }
+        }
+    }
+}
+
+data class SettingsUiState(
+    val confirmingDelete: Boolean = false,
+    val password: String = "",
+    val isDeleting: Boolean = false
+)

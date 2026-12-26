@@ -43,6 +43,7 @@ fun FeedScreen(
     onSave: () -> Unit,
     onMyReviewsClick: () -> Unit,
     onMyFavoritesClick: () -> Unit,
+    onSettingsClick: () -> Unit,
     onReviewClick: (String) -> Unit,
     navAfterLogOut: () -> Unit,
     viewModel: FeedScreenViewModel = hiltViewModel()
@@ -69,6 +70,7 @@ fun FeedScreen(
             3 -> ProfileScreen(
                 onMyReviewsClick = onMyReviewsClick,
                 onMyFavoritesClick = onMyFavoritesClick,
+                onSettingsClick = onSettingsClick,
                 navAfterLogOut = navAfterLogOut
             )
         }

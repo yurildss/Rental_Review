@@ -15,4 +15,8 @@ interface AccountService {
     suspend fun authenticate(email: String, password: String)
     suspend fun logOut()
     suspend fun passwordResetEmail(email: String)
+    /** Fails when [password] is wrong. Firebase asks for it before deleting an account. */
+    suspend fun confirmPassword(password: String)
+    /** Deletes the login and the profile. Reviews and interactions: [StorageService.deleteUserData]. */
+    suspend fun deleteAccount()
 }

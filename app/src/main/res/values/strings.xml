@@ -10,4 +10,6 @@
     <string name="password_error">Please insert a valid password.</string>
     <string name="password_match_error">Passwords do not match</string>
     <string name="sign_up_success">Success sign up!</string>
+    <string name="password_reset_sent">Check your email for the link to choose a new password</string>
+    <string name="account_deleted">Your account was deleted</string>
 </resources>

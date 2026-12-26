@@ -33,7 +33,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
@@ -55,6 +54,7 @@ fun ProfileScreen(
     viewModel: ProfileViewModel = hiltViewModel(),
     onMyReviewsClick: () -> Unit,
     onMyFavoritesClick: () -> Unit,
+    onSettingsClick: () -> Unit,
     navAfterLogOut: () -> Unit
 ){
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -64,7 +64,8 @@ fun ProfileScreen(
         email = uiState.email,
         onLogOut = { viewModel.signOut(navAfterLogOut) },
         onMyReviewsClick = onMyReviewsClick,
-        onFavorites = onMyFavoritesClick
+        onFavorites = onMyFavoritesClick,
+        onSettings = onSettingsClick
     )
 }
 
@@ -74,7 +75,8 @@ fun ProfileMenu(
     email: String,
     onLogOut: () -> Unit,
     onMyReviewsClick: () -> Unit,
-    onFavorites: () -> Unit
+    onFavorites: () -> Unit,
+    onSettings: () -> Unit
 ){
     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
         Column(
@@ -113,7 +115,7 @@ fun ProfileMenu(
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 MenuItem("Favorites", Icons.Default.Favorite, onFavorites)
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                MenuItem("Settings", Icons.Default.Settings, onClick = null, supportingText = "Coming soon")
+                MenuItem("Settings", Icons.Default.Settings, onSettings)
             }
             MenuCard(Modifier.padding(top = 12.dp)) {
                 MenuItem("Log out", Icons.AutoMirrored.Filled.ExitToApp, onLogOut)
@@ -147,7 +149,7 @@ private fun LocationDataCredit(modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun MenuCard(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+internal fun MenuCard(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Card(
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
@@ -157,10 +159,10 @@ private fun MenuCard(modifier: Modifier = Modifier, content: @Composable () -> U
 }
 
 @Composable
-private fun MenuItem(
+internal fun MenuItem(
     text: String,
     icon: ImageVector,
-    onClick: (() -> Unit)?,
+    onClick: () -> Unit,
     modifier: Modifier = Modifier,
     supportingText: String? = null
 ) {
@@ -168,13 +170,9 @@ private fun MenuItem(
         headlineContent = { Text(text) },
         supportingContent = supportingText?.let { { Text(it) } },
         leadingContent = { Icon(icon, contentDescription = null, tint = MaterialTheme.colorScheme.primary) },
-        trailingContent = {
-            if (onClick != null) Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
-        },
+        trailingContent = { Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null) },
         colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-        modifier = modifier
-            .alpha(if (onClick == null) 0.6f else 1f)
-            .clickable(enabled = onClick != null) { onClick?.invoke() }
+        modifier = modifier.clickable(onClick = onClick)
     )
 }
 
@@ -182,7 +180,7 @@ private fun MenuItem(
 @Preview
 fun PerfilScreenPreview(){
     RentalReviewTheme(darkTheme = false) {
-        Surface { ProfileMenu("Maria Silva", "maria@example.com", {}, {}, {}) }
+        Surface { ProfileMenu("Maria Silva", "maria@example.com", {}, {}, {}, {}) }
     }
 }
 
@@ -190,6 +188,6 @@ fun PerfilScreenPreview(){
 @Preview
 fun PerfilBlackScreenPreview(){
     RentalReviewTheme(darkTheme = true) {
-        Surface { ProfileMenu("Maria Silva", "maria@example.com", {}, {}, {}) }
+        Surface { ProfileMenu("Maria Silva", "maria@example.com", {}, {}, {}, {}) }
     }
 }
