@@ -17,17 +17,17 @@ Requires JDK 17+ (`JAVA_HOME` must be the JDK root, not `bin/java`) and an Andro
 ./gradlew installDebug             # install on a connected device/emulator
 ./gradlew lintDebug                # Android lint
 ./gradlew testDebugUnitTest        # unit tests
-./gradlew connectedDebugAndroidTest  # UI tests (device/emulator required)
+e2e/run.sh                         # end-to-end tests, no device or setup needed
 
 # single unit test class / method
 ./gradlew testDebugUnitTest --tests "com.example.rentalreview.FeedScreenViewModelUnitTest"
 ./gradlew testDebugUnitTest --tests "com.example.rentalreview.FeedScreenViewModelUnitTest.like a review"
 
-# single UI test
-./gradlew connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.example.rentalreview.RentalReviewUiTest#login
+# single end-to-end test
+e2e/run.sh EndToEndTest#deleteOnlyTheChosenReview
 ```
 
-UI tests run through `HiltTestRunner` but do not replace any service: they hit the real Firebase project, `register` and `review` create real data, and `login` depends on an existing account.
+**End-to-end tests** (`EndToEndTest`) drive the whole app against local Firebase emulators. `e2e/run.sh` starts them together with its own windowless Android emulator (`rental_e2e`), so it never touches a connected device; it needs Node 22+, Java 21+ and the API 35 `google_apis` image. `HiltTestRunner` points Firebase to the emulators before any test, so real data is unreachable. Only Cloudinary is replaced (`TestServiceModule`, which must bind the same services as `ServiceModule`). The local Firestore enforces neither security rules nor composite indexes.
 
 Unit test setup: call `Dispatchers.setMain(StandardTestDispatcher())` before creating the ViewModel. Service calls run on the real `Dispatchers.IO`, so inside `runTest` wait with `viewModel.awaitLaunched()` (`ViewModelTestUtils.kt`) before asserting. `android.net.Uri` is only a stub there: use `mock<Uri>()` or `mockStatic`.
 

@@ -1,7 +1,6 @@
 package com.example.rentalreview
 
 import android.net.Uri
-import android.os.Build
 import androidx.lifecycle.SavedStateHandle
 import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.City
@@ -40,7 +39,6 @@ import java.time.LocalDate
 import java.time.ZoneId
 import java.util.Date
 
-@androidx.test.filters.SdkSuppress(minSdkVersion = Build.VERSION_CODES.O)
 class EditReviewViewModelUnitTest {
 
     private lateinit var viewModel: EditReviewViewModel
