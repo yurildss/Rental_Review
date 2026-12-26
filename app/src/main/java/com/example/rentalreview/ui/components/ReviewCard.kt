@@ -19,7 +19,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.staggeredgrid.LazyVerticalStaggeredGrid
 import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridCells
 import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridItemSpan
-import androidx.compose.foundation.lazy.staggeredgrid.itemsIndexed
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.shape.CircleShape
@@ -65,6 +64,7 @@ import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Comments
 import com.example.rentalreview.model.Country
+import com.example.rentalreview.model.FeedAd
 import com.example.rentalreview.model.State
 import com.example.rentalreview.screen.home.ReviewUiState
 import com.example.rentalreview.ui.theme.RentalReviewTheme
@@ -72,15 +72,24 @@ import java.text.DateFormat
 import java.text.SimpleDateFormat
 import java.util.Locale
 
-/** One column on phones, more as the screen gets wider. */
+/**
+ * One column on phones, more as the screen gets wider. One of the [ads] goes after every
+ * [REVIEWS_PER_AD] reviews.
+ */
 @Composable
 fun ReviewsGrid(
     reviews: List<ReviewUiState?>,
     modifier: Modifier = Modifier,
     header: (@Composable () -> Unit)? = null,
     onLoadNextPage: () -> Unit = {},
+    ads: List<FeedAd> = emptyList(),
     card: @Composable (index: Int, review: ReviewUiState) -> Unit
 ) {
+    val adCount = minOf(ads.size, adSlots(reviews.size))
+    val block = REVIEWS_PER_AD + 1
+    fun adAt(position: Int) = (position / block).takeIf { position % block == REVIEWS_PER_AD && it < adCount }
+    fun reviewAt(position: Int) = position - minOf(adCount, (position + 1) / block)
+
     LazyVerticalStaggeredGrid(
         columns = StaggeredGridCells.Adaptive(minSize = 320.dp),
         modifier = modifier.fillMaxSize(),
@@ -89,8 +98,15 @@ fun ReviewsGrid(
         verticalItemSpacing = 16.dp
     ) {
         header?.let { item(span = StaggeredGridItemSpan.FullLine) { it() } }
-        itemsIndexed(reviews) { index, review ->
-            review?.let { card(index, it) }
+        items(
+            count = reviews.size + adCount,
+            // An ad arriving late must not move the reviews on the screen
+            key = { position -> adAt(position)?.let { "ad $it" } ?: "review ${reviewAt(position)}" },
+            contentType = { position -> if (adAt(position) != null) "ad" else "review" }
+        ) { position ->
+            adAt(position)?.let { AdCard(ads[it]); return@items }
+            val index = reviewAt(position)
+            reviews[index]?.let { card(index, it) }
             if (index == reviews.lastIndex - 1) {
                 LaunchedEffect(reviews.size) { onLoadNextPage() }
             }

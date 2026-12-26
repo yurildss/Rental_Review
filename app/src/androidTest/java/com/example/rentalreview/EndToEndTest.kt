@@ -27,7 +27,11 @@ import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.printToString
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
+import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.Espresso.pressBackUnconditionally
+import androidx.test.espresso.assertion.ViewAssertions.matches
+import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
+import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.espresso.intent.Intents
 import androidx.test.espresso.intent.Intents.intending
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
@@ -138,6 +142,31 @@ class EndToEndTest {
     }
 
     @Test
+    fun adsGoBetweenReviewsAndAreLabelled() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        for (i in 1..9) LocalFirebase.addReview("Review number $i", ana, minutesAgo = i)
+        launchApp()
+
+        waitFor(hasText("Review number 1"))
+        // Loaded with the second page
+        compose.waitUntil(TIMEOUT) {
+            runCatching {
+                compose.onNode(hasTestTag("homeScreen") and hasScrollToNode).performScrollToNode(hasTestTag("adCard"))
+            }.isSuccess
+        }
+        onView(withText("Ad")).check(matches(isDisplayed()))
+        val ad = compose.onNodeWithTag("adCard").fetchSemanticsNode().positionInRoot.y
+        assertTrue(!exists(hasText("Review number 7")) || top("Review number 7") < ad)
+        assertTrue(topOrBelow("Review number 8") > ad)
+
+        // The cards after the ad still act on their own review
+        compose.onNode(hasTestTag("homeScreen") and hasScrollToNode).performScrollToNode(hasText("Review number 9"))
+        click(hasText("Review number 9"))
+        waitFor(hasContentDescription("Rental period"))
+        assertTrue(exists(hasText("Review number 9")))
+    }
+
+    @Test
     fun publishWithPhotoThenFindInFeedAndSearch() {
         val ana = LocalFirebase.createUser("ana@example.com", "Ana")
         LocalFirebase.addReview("Older review", ana, minutesAgo = 60)
@@ -229,7 +258,7 @@ class EndToEndTest {
 
         click(hasContentDescription("Delete review"))
         click(hasText("Delete") and hasClickAction())
-        waitUntilGone(hasContentDescription("Delete review"))
+        waitUntilGone(hasText("Delete me"))
         assertNull(LocalFirebase.review(removed))
         assertTrue(LocalFirebase.review(kept) != null)
     }

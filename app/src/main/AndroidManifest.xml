@@ -16,6 +16,10 @@
         android:theme="@style/Theme.RentalReview"
         android:extractNativeLibs="true"
         tools:targetApi="31">
+        <!-- Read by the consent form; the ads get it from BuildConfig -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${adMobAppId}" />
         <activity
             android:name=".MainActivity"
             android:exported="true"

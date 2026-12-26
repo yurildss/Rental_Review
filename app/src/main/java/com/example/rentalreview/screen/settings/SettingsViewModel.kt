@@ -1,9 +1,11 @@
 package com.example.rentalreview.screen.settings
 
+import android.app.Activity
 import com.example.rentalreview.R
 import com.example.rentalreview.common.SnackbarManager
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.service.AccountService
+import com.example.rentalreview.service.AdsService
 import com.example.rentalreview.service.StorageService
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
@@ -17,11 +19,17 @@ import javax.inject.Inject
 @HiltViewModel
 class SettingsViewModel @Inject constructor(
     private val accountService: AccountService,
-    private val storageService: StorageService
+    private val storageService: StorageService,
+    private val adsService: AdsService
 ) : RentalReviewAppViewModel() {
 
     private val _uiState = MutableStateFlow(SettingsUiState())
     val uiState = _uiState.asStateFlow()
+
+    val showAdPrivacy: Boolean
+        get() = adsService.privacyOptionsRequired
+
+    fun openAdPrivacy(activity: Activity) = adsService.showPrivacyOptions(activity)
 
     fun changePassword() {
         launchCatching {
