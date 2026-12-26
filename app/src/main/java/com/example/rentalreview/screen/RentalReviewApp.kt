@@ -8,6 +8,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.navigation.NavController
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
 import androidx.navigation.compose.rememberNavController
@@ -29,12 +31,15 @@ import com.example.rentalreview.ui.components.AppSnackbarHost
 
 
 @Composable
-fun RentalReviewApp(navController: NavHostController = rememberNavController()) {
+fun RentalReviewApp(
+    navController: NavHostController = rememberNavController(),
+    viewModel: StartViewModel = hiltViewModel()
+) {
 
     Box(Modifier.fillMaxSize()) {
         NavHost(
             navController = navController,
-            startDestination = Screens.OPEN_SCREEN.name
+            startDestination = viewModel.startDestination.name
         ){
             composable(route = Screens.OPEN_SCREEN.name){
                 OpenScree(
@@ -47,7 +52,7 @@ fun RentalReviewApp(navController: NavHostController = rememberNavController()) 
             composable(route = Screens.LOGIN_SCREEN.name){
                 LoginScreen(
                     onLoginSuccess = {
-                        navController.navigate(Screens.FEED_SCREEN.name)
+                        navController.navigateAndClearBackStack(Screens.FEED_SCREEN.name)
                     },
                     onSignUpClick = {
                         navController.navigate(Screens.SIGN_UP_SCREEN.name)
@@ -58,10 +63,12 @@ fun RentalReviewApp(navController: NavHostController = rememberNavController()) 
             composable(route = Screens.SIGN_UP_SCREEN.name){
                 SignUpScreen(
                     onSignUpSuccess = {
-                        navController.navigate(Screens.LOGIN_SCREEN.name)
+                        // Sign up is only opened from login
+                        navController.popBackStack(Screens.LOGIN_SCREEN.name, inclusive = false)
                     },
                     onLoginClick = {
-                        navController.navigate(Screens.LOGIN_SCREEN.name)
+                        // Sign up is only opened from login
+                        navController.popBackStack(Screens.LOGIN_SCREEN.name, inclusive = false)
                     }
                 )
             }
@@ -85,11 +92,7 @@ fun RentalReviewApp(navController: NavHostController = rememberNavController()) 
                         navController.navigate("${Screens.REVIEW_DETAIL_SCREEN.name}/$it")
                     },
                     navAfterLogOut = {
-                        navController.navigate(Screens.LOGIN_SCREEN.name){
-                            popUpTo(0){
-                                inclusive = true
-                            }
-                        }
+                        navController.navigateAndClearBackStack(Screens.LOGIN_SCREEN.name)
                     }
                 )
             }
@@ -103,11 +106,7 @@ fun RentalReviewApp(navController: NavHostController = rememberNavController()) 
                         navController.navigate(Screens.FAVORITES_SCREEN.name)
                     },
                     navAfterLogOut = {
-                        navController.navigate(Screens.LOGIN_SCREEN.name){
-                            popUpTo(0){
-                                inclusive = true
-                            }
-                        }
+                        navController.navigateAndClearBackStack(Screens.LOGIN_SCREEN.name)
                     }
                 )
             }
@@ -166,5 +165,15 @@ fun RentalReviewApp(navController: NavHostController = rememberNavController()) 
                 .safeDrawingPadding()
                 .padding(bottom = 80.dp)
         )
+    }
+}
+
+/**
+ * For login and logout: [route] becomes the only screen, so Back leaves the app. Pops the whole
+ * graph because the bottom of the stack may be the welcome screen, login or the feed.
+ */
+internal fun NavController.navigateAndClearBackStack(route: String) {
+    navigate(route) {
+        popUpTo(graph.id) { inclusive = true }
     }
 }
