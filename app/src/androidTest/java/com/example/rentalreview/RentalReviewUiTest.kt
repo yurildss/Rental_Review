@@ -12,11 +12,13 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
 import androidx.test.platform.app.InstrumentationRegistry
+import com.google.firebase.auth.FirebaseAuth
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
+import org.junit.rules.ExternalResource
 import java.io.File
 import kotlin.collections.isNotEmpty
 import kotlin.random.Random
@@ -27,7 +29,14 @@ class RentalReviewUiTest {
     @get:Rule(order = 0)
     val hiltRule = HiltAndroidRule(this)
 
+    // A session left by a previous test would skip the welcome screen. This is a rule because the
+    // activity starts before @Before runs.
     @get:Rule(order = 1)
+    val signedOutRule = object : ExternalResource() {
+        override fun before() = FirebaseAuth.getInstance().signOut()
+    }
+
+    @get:Rule(order = 2)
     val composeTestRule = createAndroidComposeRule<MainActivity>()
 
     @Before
