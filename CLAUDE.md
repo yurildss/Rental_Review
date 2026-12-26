@@ -69,6 +69,8 @@ There are two different `ReviewUiState` classes: `screen/home` (shared by all li
 
 Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core library desugaring, so it needs no `@RequiresApi`.
 
+**Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. Not published yet. `app-ads.txt` only works at the root of a domain. When the app collects, shares or deletes data differently, change these pages in both languages.
+
 ## Known issues
 
 Found by reading the code; remove entries as they are fixed.
