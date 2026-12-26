@@ -1,0 +1,373 @@
+package com.example.rentalreview
+
+import android.app.Activity
+import android.app.Instrumentation.ActivityResult
+import android.content.Intent
+import android.net.Uri
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isEnabled
+import androidx.compose.ui.test.isNotEnabled
+import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTextInput
+import androidx.lifecycle.Lifecycle
+import androidx.test.core.app.ActivityScenario
+import androidx.test.espresso.Espresso.pressBackUnconditionally
+import androidx.test.espresso.intent.Intents
+import androidx.test.espresso.intent.Intents.intending
+import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
+import com.example.rentalreview.common.SnackbarManager
+import com.google.firebase.firestore.DocumentSnapshot
+import dagger.hilt.android.testing.HiltAndroidRule
+import dagger.hilt.android.testing.HiltAndroidTest
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.util.Locale
+
+/**
+ * Uses the whole app as a person would, against a local Firebase. Run with `e2e/run.sh`.
+ *
+ * Each test starts with no data, prepares what it needs and then calls [launchApp].
+ */
+@HiltAndroidTest
+class EndToEndTest {
+
+    @get:Rule(order = 0)
+    val hiltRule = HiltAndroidRule(this)
+
+    @get:Rule(order = 1)
+    val compose = createEmptyComposeRule()
+
+    private var app: ActivityScenario<MainActivity>? = null
+
+    @Before
+    fun setUp() {
+        LocalFirebase.reset()
+        SnackbarManager.clearSnackbarMessage()
+    }
+
+    @After
+    fun tearDown() {
+        app?.close()
+    }
+
+    @Test
+    fun signUpLogInAndLogOut() {
+        launchApp()
+        click(hasTestTag("getStartedButton"))
+        click(hasTestTag("signUpButton"))
+        waitFor(hasTestTag("signUpScreen"))
+        type("nameTextField", "Ana")
+        type("emailTextField", "ana@example.com")
+        type("passwordTextField", LocalFirebase.PASSWORD)
+        type("repeatPasswordTextField", LocalFirebase.PASSWORD)
+        click(hasTestTag("signUpButton"))
+
+        waitFor(hasTestTag("loginScreen"))
+        logIn("ana@example.com")
+        waitFor(hasText("No reviews yet"))
+
+        click(hasTestTag("accountScreen"))
+        waitFor(hasText("Ana"))
+        click(hasText("Log out"))
+        waitFor(hasTestTag("loginScreen"))
+        assertBackLeavesTheApp()
+    }
+
+    @Test
+    fun wrongPasswordStaysOnLogin() {
+        LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.signOut()
+        launchApp()
+        click(hasTestTag("getStartedButton"))
+        logIn("ana@example.com", password = "wrong123yY")
+
+        waitFor(hasTestTag("loginButton") and isEnabled())
+        waitFor(hasTestTag("loginScreen"))
+        assertFalse(exists(hasTestTag("accountScreen")))
+    }
+
+    @Test
+    fun sessionIsKeptAndBackFromFeedLeavesTheApp() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.addReview("Seaside house", ana)
+        launchApp()
+
+        waitFor(hasText("Seaside house"))
+        assertBackLeavesTheApp()
+    }
+
+    @Test
+    fun feedShowsNewestFirstAndLoadsOlderPages() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        // More than two pages of six
+        for (i in 1..14) LocalFirebase.addReview("Review number $i", ana, minutesAgo = i)
+        launchApp()
+
+        waitFor(hasText("Review number 1"))
+        assertFalse(exists(hasText("Review number 14")))
+        for (i in 1..14) {
+            compose.waitUntil(TIMEOUT) {
+                runCatching {
+                    compose.onNode(hasTestTag("homeScreen") and hasScrollToNode).performScrollToNode(hasText("Review number $i"))
+                }.isSuccess
+            }
+        }
+    }
+
+    @Test
+    fun publishWithPhotoThenFindInFeedAndSearch() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.addReview("Older review", ana, minutesAgo = 60)
+        launchApp()
+        waitFor(hasText("Older review"))
+
+        click(hasTestTag("addScreen"))
+        val dates = fillReview("Flat with a view", "Brazil", "São Paulo", "Campinas", photo = "file:///photos/view.jpg")
+        click(hasTestTag("saveReview"))
+
+        waitFor(hasText("Flat with a view"))
+        assertTrue("Newest must come first", top("Flat with a view") < topOrBelow("Older review"))
+        val saved = LocalFirebase.reviewTitled("Flat with a view")
+        assertEquals(ana, saved.getString("userId"))
+        assertEquals(5L, saved.getLong("rating"))
+        assertEquals("Apartment", saved.getString("type"))
+        assertEquals("Campinas", saved.getString("address.city.name"))
+        assertEquals("BR", saved.getString("address.countryCode"))
+        assertEquals(dates.first.toString(), saved.getString("startDate"))
+        assertEquals(dates.second.toString(), saved.getString("endDate"))
+        assertEquals(listOf("https://photos.invalid/view.jpg"), saved.get("imageUri"))
+
+        click(hasTestTag("searchScreen"))
+        pick("Country", "Brazil")
+        pick("State", "São Paulo")
+        pick("City", "Campinas")
+        click(hasTestTag("searchButton"))
+        waitFor(hasText("Flat with a view"))
+    }
+
+    @Test
+    fun publishAndSearchWhereThereAreNoCities() {
+        LocalFirebase.createUser("ana@example.com", "Ana")
+        launchApp()
+        click(hasTestTag("addScreen"))
+        fillReview("Island cabin", "Aland Islands", "Eckerö", "Eckerö")
+        click(hasTestTag("saveReview"))
+        waitFor(hasText("Island cabin"))
+
+        click(hasTestTag("searchScreen"))
+        pick("Country", "Aland Islands")
+        pick("State", "Eckerö")
+        pick("City", "Eckerö")
+        click(hasTestTag("searchButton"))
+        waitFor(hasText("Island cabin"))
+    }
+
+    @Test
+    fun editLocationKeepsLikesAndComments() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        val id = LocalFirebase.addReview("My old place", ana, likes = listOf("bia"), comments = listOf("Nice!"))
+        launchApp()
+        openMyReviews()
+        click(hasContentDescription("Edit review"))
+
+        waitFor(hasText("Campinas"))
+        pick("Country", "Portugal")
+        // Save stays blocked until the new state and city are chosen
+        waitFor(hasTestTag("saveReview") and isNotEnabled())
+        pick("State", "Lisbon")
+        pick("City", "Sintra")
+        click(hasTestTag("saveReview") and isEnabled())
+        waitFor(hasText("My reviews"))
+        waitFor(hasText("Sintra", substring = true))
+
+        val saved = LocalFirebase.review(id)
+        assertEquals("Portugal", saved.getString("address.country.name"))
+        assertEquals("Sintra", saved.getString("address.city.name"))
+        assertEquals("My old place", saved.getString("title"))
+        assertEquals("2024-01-10", saved.getString("startDate"))
+        assertEquals(listOf("bia"), saved.get("likesIds"))
+        assertEquals(1, (saved.get("comments") as List<*>).size)
+        assertEquals(ana, saved.getString("userId"))
+    }
+
+    @Test
+    fun deleteOnlyTheChosenReview() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        val removed = LocalFirebase.addReview("Delete me", ana)
+        val kept = LocalFirebase.addReview("Someone else's", "bia", minutesAgo = 5)
+        launchApp()
+        openMyReviews()
+        waitFor(hasText("Delete me"))
+        assertFalse("Only my reviews are listed", exists(hasText("Someone else's")))
+
+        click(hasContentDescription("Delete review"))
+        click(hasText("Cancel"))
+        assertTrue(LocalFirebase.review(removed).exists())
+
+        click(hasContentDescription("Delete review"))
+        click(hasText("Delete") and hasClickAction())
+        waitUntilGone(hasContentDescription("Delete review"))
+        assertFalse(LocalFirebase.review(removed).exists())
+        assertTrue(LocalFirebase.review(kept).exists())
+    }
+
+    @Test
+    fun likeCommentAndFavorite() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        val id = LocalFirebase.addReview("Bia's house", "bia")
+        launchApp()
+        waitFor(hasText("Bia's house"))
+
+        click(hasContentDescription("Like"))
+        waitFor(hasContentDescription("Unlike"))
+        click(hasText("Save"))
+        waitFor(hasText("Saved"))
+        click(hasContentDescription("Comments"))
+        waitFor(hasSetTextAction())
+        compose.onNode(hasSetTextAction()).performScrollTo().performTextInput("Is it noisy?")
+        click(hasContentDescription("Send comment"))
+        waitForData { LocalFirebase.review(id).comments().contains("Is it noisy?") }
+        waitForData { LocalFirebase.review(id).get("likesIds") == listOf(ana) }
+        waitForData { LocalFirebase.review(id).get("favoriteIdsUsers") == listOf(ana) }
+
+        click(hasTestTag("accountScreen"))
+        click(hasText("Favorites"))
+        waitFor(hasText("Bia's house"))
+        click(hasText("Saved"))
+        waitForData { LocalFirebase.review(id).get("favoriteIdsUsers") == emptyList<String>() }
+
+        click(hasText("Bia's house"))
+        waitFor(hasText("Is it noisy?"))
+    }
+
+    // Steps
+
+    private fun launchApp() {
+        app = ActivityScenario.launch(MainActivity::class.java)
+    }
+
+    private fun logIn(email: String, password: String = LocalFirebase.PASSWORD) {
+        waitFor(hasTestTag("loginScreen"))
+        type("emailTextField", email)
+        type("passwordTextField", password)
+        click(hasTestTag("loginButton"))
+    }
+
+    private fun openMyReviews() {
+        click(hasTestTag("accountScreen"))
+        click(hasTestTag("myReviewsTag"))
+        waitFor(hasTestTag("reviewCard"))
+    }
+
+    /** Fills the form and returns the period chosen in the calendar. */
+    private fun fillReview(
+        title: String, country: String, state: String, city: String, photo: String? = null
+    ): Pair<LocalDate, LocalDate> {
+        click(hasContentDescription("Rate 5 out of 5"))
+        type("titleEntry", title)
+        type("reviewEntry", "Written by the test")
+        photo?.let(::choosePhoto)
+        pick("propertyType", "Apartment")
+        pick("Country", country)
+        pick("State", state)
+        pick("City", city)
+        type("streetEntry", "Rua B")
+        type("numberEntry", "20")
+
+        click(hasTestTag("dateRangeSelector"))
+        // The form takes today as "not chosen"
+        val today = LocalDate.now()
+        val (start, end) = listOf(8, 10, 12).map(today::withDayOfMonth).filter { it != today }
+        for (day in listOf(start, end)) {
+            val text = day.format(DateTimeFormatter.ofPattern("MMMM d, yyyy", Locale.US))
+            click(hasText(text, substring = true) and hasClickAction(), scroll = false)
+        }
+        click(hasText("OK"), scroll = false)
+        waitUntilGone(hasText("OK"))
+        return start to end
+    }
+
+    /** Answers in place of the system photo picker, which is another app. */
+    private fun choosePhoto(uri: String) {
+        Intents.init()
+        try {
+            val result = Intent().setData(Uri.parse(uri))
+            intending(hasAction("android.provider.action.PICK_IMAGES"))
+                .respondWith(ActivityResult(Activity.RESULT_OK, result))
+            click(hasText("photos", substring = true, ignoreCase = true) and hasClickAction())
+            waitFor(hasContentDescription("Photo 1"))
+        } finally {
+            Intents.release()
+        }
+    }
+
+    /** Opens a list and chooses an option, filtering first when the list has a search box. */
+    private fun pick(field: String, option: String) {
+        click(hasTestTag(field) and isEnabled())
+        val searchBox = hasSetTextAction() and hasText("Search")
+        waitFor(hasTestTag(option) or searchBox)
+        if (exists(searchBox)) compose.onNode(searchBox).performTextInput(option)
+        click(hasTestTag(option), scroll = false)
+        waitUntilGone(hasTestTag(option))
+    }
+
+    private fun assertBackLeavesTheApp() {
+        pressBackUnconditionally()
+        compose.waitUntil(TIMEOUT) { app!!.state != Lifecycle.State.RESUMED }
+    }
+
+    private fun type(tag: String, text: String) {
+        waitFor(hasTestTag(tag))
+        compose.onNodeWithTag(tag).performScrollTo().performTextInput(text)
+    }
+
+    private fun click(matcher: SemanticsMatcher, scroll: Boolean = true) {
+        waitFor(matcher)
+        val node = compose.onAllNodes(matcher).onFirst()
+        // Not everything is inside a scrollable
+        if (scroll) runCatching { node.performScrollTo() }
+        node.performClick()
+    }
+
+    private fun exists(matcher: SemanticsMatcher) =
+        compose.onAllNodes(matcher).fetchSemanticsNodes(atLeastOneRootRequired = false).isNotEmpty()
+
+    private fun waitFor(matcher: SemanticsMatcher) =
+        compose.waitUntil("${matcher.description} is shown", TIMEOUT) { exists(matcher) }
+
+    private fun waitUntilGone(matcher: SemanticsMatcher) =
+        compose.waitUntil("${matcher.description} is gone", TIMEOUT) { !exists(matcher) }
+
+    private fun waitForData(condition: () -> Boolean) = compose.waitUntil(TIMEOUT, condition)
+
+    private fun top(text: String) = compose.onAllNodes(hasText(text)).onFirst().fetchSemanticsNode().positionInRoot.y
+
+    /** A card further down the list may not be composed yet. */
+    private fun topOrBelow(text: String) = if (exists(hasText(text))) top(text) else Float.MAX_VALUE
+
+    private fun DocumentSnapshot.comments() =
+        (get("comments") as List<*>).map { (it as Map<*, *>)["comment"] }
+
+    private companion object {
+        const val TIMEOUT = 20_000L
+        val hasScrollToNode = SemanticsMatcher.keyIsDefined(SemanticsActions.ScrollToIndex)
+    }
+}
