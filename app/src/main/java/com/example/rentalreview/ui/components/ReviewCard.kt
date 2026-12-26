@@ -52,6 +52,7 @@ import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -361,6 +362,7 @@ fun CommentInput(
     onSend: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val focusManager = LocalFocusManager.current
     Row(
         modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -374,7 +376,15 @@ fun CommentInput(
             shape = MaterialTheme.shapes.large,
             modifier = Modifier.weight(1f)
         )
-        FilledIconButton(onClick = onSend, enabled = comment.isNotBlank(), modifier = Modifier.size(48.dp)) {
+        FilledIconButton(
+            onClick = {
+                // Closes the keyboard, which could otherwise stay open on the next screen
+                focusManager.clearFocus()
+                onSend()
+            },
+            enabled = comment.isNotBlank(),
+            modifier = Modifier.size(48.dp)
+        ) {
             Icon(Icons.AutoMirrored.Filled.Send, contentDescription = "Send comment")
         }
     }
