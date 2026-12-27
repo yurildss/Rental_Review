@@ -53,6 +53,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -355,8 +356,13 @@ fun DateRangeSelector(
     val chosen = startDate != null && endDate != null &&
             !(startDate == LocalDate.now() && endDate == LocalDate.of(2025, 12, 31))
 
+    val focusManager = LocalFocusManager.current
     OutlinedButton(
-        onClick = onOpenDialog,
+        onClick = {
+            // Or the keyboard would come back after the calendar, over the publish button
+            focusManager.clearFocus()
+            onOpenDialog()
+        },
         shape = MaterialTheme.shapes.medium,
         modifier = Modifier
             .fillMaxWidth()
