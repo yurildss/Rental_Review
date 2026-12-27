@@ -29,6 +29,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -62,13 +63,18 @@ fun <T> SelectField(
     testTag: String = label
 ) {
     val enabled = options.isNotEmpty()
+    val focusManager = LocalFocusManager.current
 
     Box(
         modifier
             .fillMaxWidth()
             .testTag(testTag)
             .clip(MaterialTheme.shapes.medium)
-            .clickable(enabled = enabled, role = Role.DropdownList) { onExpandedChange(true) }
+            .clickable(enabled = enabled, role = Role.DropdownList) {
+                // Or the keyboard of the last text field would come back when the list closes
+                focusManager.clearFocus()
+                onExpandedChange(true)
+            }
     ) {
         // Disabled so that the Box receives the click; colors follow the real state
         OutlinedTextField(

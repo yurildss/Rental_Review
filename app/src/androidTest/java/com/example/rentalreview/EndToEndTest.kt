@@ -669,7 +669,16 @@ class EndToEndTest {
             type("numberEntry", "20")
         }
 
-        return chooseDates()
+        return chooseDates().also { assertFalse("The keyboard does not come back", isKeyboardOpen()) }
+    }
+
+    private fun isKeyboardOpen(): Boolean {
+        Thread.sleep(500) // It would take a moment to open
+        var open = false
+        app!!.onActivity {
+            open = ViewCompat.getRootWindowInsets(it.window.decorView)!!.isVisible(WindowInsetsCompat.Type.ime())
+        }
+        return open
     }
 
     private fun chooseDates(): Pair<LocalDate, LocalDate> {
@@ -704,12 +713,14 @@ class EndToEndTest {
 
     /** Opens a list and chooses an option, filtering first when the list has a search box. */
     private fun pick(field: String, option: String, search: String = option) {
-        click(hasTestTag(field) and isEnabled())
+        // Not touches: the keyboard may still be moving the form or the list, and they would miss
+        val enabledField = hasTestTag(field) and isEnabled()
+        waitFor(enabledField)
+        compose.onNode(enabledField).performSemanticsAction(SemanticsActions.OnClick)
         val searchBox = hasSetTextAction() and hasText(text(R.string.search))
         waitFor(hasTestTag(option) or searchBox)
         if (exists(searchBox)) compose.onNode(searchBox).performTextInput(search)
         waitFor(hasTestTag(option))
-        // Not a touch: the keyboard may still be moving the list, and the touch would miss the option
         compose.onNodeWithTag(option).performSemanticsAction(SemanticsActions.OnClick)
         waitUntilGone(hasTestTag(option))
     }
