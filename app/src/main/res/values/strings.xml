@@ -116,7 +116,7 @@
     <string name="nobody_blocked">You have not blocked anyone.</string>
     <string name="unblock">Unblock</string>
     <string name="delete_account_title">Delete your account?</string>
-    <string name="delete_account_explanation">This cannot be undone. Your account, reviews, comments, likes and favorites will be deleted. Photos leave the app, but their files may stay on our image server. Enter your password to confirm.</string>
+    <string name="delete_account_explanation">This cannot be undone. Your account, reviews, comments, likes and favorites will be deleted. Your photos will be erased from our image server within a few days. Enter your password to confirm.</string>
     <string name="password">Password</string>
     <string name="find_reviews">Find reviews</string>
     <string name="find_reviews_hint">Choose a city to see what tenants say about renting there.</string>

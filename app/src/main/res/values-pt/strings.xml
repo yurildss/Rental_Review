@@ -115,7 +115,7 @@
     <string name="nobody_blocked">Você não bloqueou ninguém.</string>
     <string name="unblock">Desbloquear</string>
     <string name="delete_account_title">Excluir sua conta?</string>
-    <string name="delete_account_explanation">Isso não pode ser desfeito. Sua conta, avaliações, comentários, curtidas e favoritos serão excluídos. As fotos saem do app, mas os arquivos podem continuar no nosso servidor de imagens. Digite sua senha para confirmar.</string>
+    <string name="delete_account_explanation">Isso não pode ser desfeito. Sua conta, avaliações, comentários, curtidas e favoritos serão excluídos. Suas fotos serão apagadas do nosso servidor de imagens em alguns dias. Digite sua senha para confirmar.</string>
     <string name="password">Senha</string>
     <string name="find_reviews">Buscar avaliações</string>
     <string name="find_reviews_hint">Escolha uma cidade para ver o que dizem de quem alugou lá.</string>

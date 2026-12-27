@@ -43,6 +43,18 @@ export function unusedPhotos(photos, used, now = Date.now()) {
     .map(photo => photo.public_id)
 }
 
+/** How many photos each folder has, without the names, to understand what is left alone. */
+export function summary(photos, used, now = Date.now()) {
+  const groups = Map.groupBy(photos, photo => SAMPLES.test(photo.public_id) ? null : folderOf(photo))
+  return [...groups].map(([folder, all], i) => {
+    const name = folder === null ? "Cloudinary's samples" : folder === '' ? 'Outside folders' : `Folder ${i + 1}`
+    const inReviews = all.filter(photo => used.has(photo.public_id)).length
+    const recent = all.filter(photo => now - Date.parse(photo.created_at) <= DAY).length
+    const months = all.map(photo => photo.created_at.slice(0, 7)).sort()
+    return `- ${name}: ${all.length}, in reviews ${inReviews}, from the last day ${recent}, sent from ${months[0]} to ${months.at(-1)}`
+  })
+}
+
 async function request(url, options) {
   const response = await fetch(url, options)
   // Without the body, which could have something private
@@ -143,6 +155,7 @@ export async function main(env = process.env, log = console.log) {
   const unused = unusedPhotos(photos, used)
 
   log(`Photos in Cloudinary: ${photos.length}. In reviews: ${used.size}. Unused for over a day: ${unused.length}`)
+  for (const line of summary(photos, used)) log(line)
   if (unused.length > max) throw new Error(`More than the limit of ${max}, so nothing was deleted`)
   if (!willDelete) return log('Only counting: nothing was deleted')
   log(`Deleted: ${await storage.delete(unused)}`)

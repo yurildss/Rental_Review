@@ -77,10 +77,10 @@ Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core l
 
 **Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. GitHub Pages publishes it from `master` at https://yurildss.github.io/Rental_Review/, and the app links to it through `common/Website.kt`. `app-ads.txt` only works at the root of a domain. When the app collects, shares or deletes data differently, change these pages in both languages.
 
-**Photo cleanup** (`scripts/clean_photos.mjs`, tested with `node --test 'scripts/*.test.mjs'`) runs daily on GitHub (`.github/workflows/photos.yml`) and deletes from Cloudinary the photos that no review uses. It needs three repository secrets (`CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and `FIREBASE_SERVICE_ACCOUNT`, whose only role is Cloud Datastore Viewer) and only counts until the repository variable `DELETE_PHOTOS` is `true`. A new place that stores photo addresses must be added to it, or its photos will be deleted.
+**Photo cleanup** (`scripts/clean_photos.mjs`, tested with `node --test 'scripts/*.test.mjs'`) runs daily on GitHub (`.github/workflows/photos.yml`) and deletes from Cloudinary the photos that no review uses. It needs three repository secrets (`CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and `FIREBASE_SERVICE_ACCOUNT`, whose only role is Cloud Datastore Viewer) and only counts unless the repository variable `DELETE_PHOTOS` is `true`, as it is now. The app and the website tell people that their photos are erased in a few days, so it must keep running: GitHub turns it off after 60 days without activity in the repository. A new place that stores photo addresses must be added to it, or its photos will be deleted.
 
 ## Known issues
 
 Found by reading the code; remove entries as they are fixed.
 
-- `UploadImageImpl.deleteImage` is a placeholder that returns `true` without deleting anything, so the image rollback in edit has no effect. The daily photo cleanup removes these, once it is allowed to delete.
+- `UploadImageImpl.deleteImage` is a placeholder that returns `true` without deleting anything, so the image rollback in edit has no effect. The daily photo cleanup removes these.

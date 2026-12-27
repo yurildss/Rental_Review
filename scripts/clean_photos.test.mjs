@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { generateKeyPairSync } from 'node:crypto'
 import { afterEach, test } from 'node:test'
-import { main, photoId, unusedPhotos } from './clean_photos.mjs'
+import { main, photoId, summary, unusedPhotos } from './clean_photos.mjs'
 
 const OLD = '2020-01-01T00:00:00Z'
 const photo = (id, created_at = OLD, extra = {}) => ({ public_id: id, created_at, ...extra })
@@ -24,6 +24,15 @@ test('takes only old photos that no review uses', () => {
 test('leaves the folders without photos of reviews alone', () => {
   const photos = [photo('reviews/used'), photo('reviews/unused'), photo('logos/a'), photo('b', OLD, { asset_folder: 'site' })]
   assert.deepEqual(unusedPhotos(photos, new Set(['reviews/used'])), ['reviews/unused'])
+})
+
+test('counts by folder without naming it', () => {
+  const photos = [photo('private/used'), photo('private/b'), photo('c'), photo('cld-sample')]
+  assert.deepEqual(summary(photos, new Set(['private/used'])), [
+    '- Folder 1: 2, in reviews 1, from the last day 0, sent from 2020-01 to 2020-01',
+    '- Outside folders: 1, in reviews 0, from the last day 0, sent from 2020-01 to 2020-01',
+    "- Cloudinary's samples: 1, in reviews 0, from the last day 0, sent from 2020-01 to 2020-01"
+  ])
 })
 
 test('stops when the photos of the reviews are not found', () => {
