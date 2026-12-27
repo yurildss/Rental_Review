@@ -1,0 +1,37 @@
+name: Clean photos
+
+# Only from master: these are the only runs that can use the secrets
+on:
+  schedule:
+    - cron: "23 7 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: Do nothing when more photos than this are unused
+        default: "100"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: photos
+
+jobs:
+  clean:
+    name: Delete the photos that no review uses
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/clean_photos.mjs
+        env:
+          CLOUDINARY_CLOUD: dgfwjjbx8
+          CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
+          CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          # A variable of the repository. While it is not "true", the photos are only counted
+          DELETE_PHOTOS: ${{ vars.DELETE_PHOTOS }}
+          MAX_DELETIONS: ${{ inputs.max }}
