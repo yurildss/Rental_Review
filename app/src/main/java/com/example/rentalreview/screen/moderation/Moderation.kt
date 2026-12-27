@@ -29,9 +29,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.model.Comments
 
 /** Someone's review or, when there is a [comment], that comment on it. */
@@ -43,24 +45,27 @@ data class ModerationTarget(
 )
 
 /** Reviews do not have the name of their author. */
+@Composable
 fun reviewTarget(reviewId: String, authorId: String, title: String) =
-    ModerationTarget(reviewId, authorId, "Author of \u201c$title\u201d")
+    ModerationTarget(reviewId, authorId, stringResource(R.string.review_author, title))
 
+@Composable
 fun commentTarget(reviewId: String, comment: Comments) =
-    ModerationTarget(reviewId, comment.userId, comment.userName.ifBlank { "User" }, comment.comment)
+    ModerationTarget(reviewId, comment.userId, comment.userName.ifBlank { stringResource(R.string.unnamed_user) }, comment.comment)
 
 interface ModerationActions {
     fun askReport(target: ModerationTarget)
     fun askBlock(target: ModerationTarget)
 }
 
+/** What the report saves, always in English, and how it is shown. */
 private val REASONS = listOf(
-    "False or misleading",
-    "Offensive, hateful or threatening",
-    "Sexual or illegal content",
-    "Shows personal information",
-    "Spam or advertising",
-    "Something else"
+    "False or misleading" to R.string.reason_false,
+    "Offensive, hateful or threatening" to R.string.reason_offensive,
+    "Sexual or illegal content" to R.string.reason_illegal,
+    "Shows personal information" to R.string.reason_personal,
+    "Spam or advertising" to R.string.reason_spam,
+    "Something else" to R.string.reason_other
 )
 
 /**
@@ -89,17 +94,17 @@ fun ModerationMenu(target: ModerationTarget, currentUserId: String, actions: Mod
         IconButton(onClick = { expanded = true }) {
             Icon(
                 Icons.Default.MoreVert,
-                contentDescription = if (isComment) "Comment options" else "Review options"
+                contentDescription = if (isComment) stringResource(R.string.comment_options) else stringResource(R.string.review_options)
             )
         }
         DropdownMenu(expanded, onDismissRequest = { expanded = false }) {
             DropdownMenuItem(
-                text = { Text(if (isComment) "Report comment" else "Report review") },
+                text = { Text(if (isComment) stringResource(R.string.report_comment) else stringResource(R.string.report_review)) },
                 onClick = { expanded = false; actions.askReport(target) }
             )
             // Old reviews may not say who wrote them
             if (target.authorId.isNotEmpty()) DropdownMenuItem(
-                text = { Text(if (isComment) "Block user" else "Block author") },
+                text = { Text(if (isComment) stringResource(R.string.block_user) else stringResource(R.string.block_author)) },
                 onClick = { expanded = false; actions.askBlock(target) }
             )
         }
@@ -116,11 +121,11 @@ private fun ReportDialog(
 ) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(if (target.comment == null) "Report this review" else "Report this comment") },
+        title = { Text(if (target.comment == null) stringResource(R.string.report_review_title) else stringResource(R.string.report_comment_title)) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
-                Text("What is wrong with it? The author will not know who reported it.")
-                REASONS.forEach { reason ->
+                Text(stringResource(R.string.report_question))
+                REASONS.forEach { (reason, label) ->
                     Row(
                         Modifier
                             .fillMaxWidth()
@@ -129,13 +134,13 @@ private fun ReportDialog(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         RadioButton(uiState.reason == reason, onClick = null)
-                        Text(reason, Modifier.padding(start = 12.dp))
+                        Text(stringResource(label), Modifier.padding(start = 12.dp))
                     }
                 }
             }
         },
-        confirmButton = { ConfirmButton("Send report", uiState.reason.isNotEmpty(), uiState.isSending, onConfirm) },
-        dismissButton = { TextButton(onDismiss, enabled = !uiState.isSending) { Text("Cancel") } }
+        confirmButton = { ConfirmButton(stringResource(R.string.send_report), uiState.reason.isNotEmpty(), uiState.isSending, onConfirm) },
+        dismissButton = { TextButton(onDismiss, enabled = !uiState.isSending) { Text(stringResource(R.string.cancel)) } }
     )
 }
 
@@ -143,15 +148,12 @@ private fun ReportDialog(
 private fun BlockDialog(target: ModerationTarget, isSending: Boolean, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(if (target.comment == null) "Block the author?" else "Block ${target.authorName}?") },
+        title = { Text(if (target.comment == null) stringResource(R.string.block_author_title) else stringResource(R.string.block_user_title, target.authorName)) },
         text = {
-            Text(
-                "You will no longer see their reviews and comments. They will not be told. " +
-                        "You can unblock them in Settings."
-            )
+            Text(stringResource(R.string.block_explanation))
         },
-        confirmButton = { ConfirmButton("Block", true, isSending, onConfirm) },
-        dismissButton = { TextButton(onDismiss, enabled = !isSending) { Text("Cancel") } }
+        confirmButton = { ConfirmButton(stringResource(R.string.block), true, isSending, onConfirm) },
+        dismissButton = { TextButton(onDismiss, enabled = !isSending) { Text(stringResource(R.string.cancel)) } }
     )
 }
 

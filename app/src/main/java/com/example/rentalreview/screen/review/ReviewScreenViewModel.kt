@@ -1,8 +1,8 @@
 package com.example.rentalreview.screen.review
 
 import android.net.Uri
+import com.example.rentalreview.R
 import com.example.rentalreview.common.SnackbarManager
-import com.example.rentalreview.common.SnackbarMessage
 import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.City
@@ -184,42 +184,42 @@ class ReviewScreenViewModel @Inject constructor(
             _uiState.value = _uiState.value.copy(buttonClick = true)
             try {
                 if(_uiState.value.title.isEmpty()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Title cannot be empty"))
+                    SnackbarManager.showMessage(R.string.title_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.type.isEmpty()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
+                    SnackbarManager.showMessage(R.string.type_required)
                     return@launchCatching
                 }
 
                 if(!_uiState.value.isListingValid()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Enter the link of an Airbnb listing or leave it empty"))
+                    SnackbarManager.showMessage(R.string.listing_invalid)
                     return@launchCatching
                 }
 
                 if(startDate.value == LocalDate.now()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
+                    SnackbarManager.showMessage(R.string.start_date_required)
                     return@launchCatching
                 }
 
                 if(endDate.value == LocalDate.of(2025, 12, 31)){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("End date cannot be empty"))
+                    SnackbarManager.showMessage(R.string.end_date_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.selectedCountryItem == Country("", "", "")){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Country cannot be empty"))
+                    SnackbarManager.showMessage(R.string.country_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.selectedStateItem == State("", "", "")){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("State cannot be empty"))
+                    SnackbarManager.showMessage(R.string.state_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.selectedCityItem == City(0, "")){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("City cannot be empty"))
+                    SnackbarManager.showMessage(R.string.city_required)
                     return@launchCatching
                 }
 
@@ -232,7 +232,7 @@ class ReviewScreenViewModel @Inject constructor(
                     }.onSuccess { uploadUrls ->
                        imageUri = uploadUrls.toMutableList()
                     }.onFailure {
-                        SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image upload failed"))
+                        SnackbarManager.showMessage(R.string.image_upload_failed)
                         return@launchCatching
                     }
                 }
@@ -250,7 +250,7 @@ class ReviewScreenViewModel @Inject constructor(
                     userId = uiState.value.userId,
                     imageUri = imageUri
                 ))
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review published"))
+                SnackbarManager.showMessage(R.string.review_published)
                 onSaved()
             } finally {
                 _uiState.value = _uiState.value.copy(buttonClick = false)

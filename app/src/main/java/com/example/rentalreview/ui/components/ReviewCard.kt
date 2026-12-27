@@ -54,6 +54,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -198,7 +199,7 @@ fun ReviewCard(
             ActionButton(
                 painterResource(R.drawable.ic_comment),
                 text = review.comments.size.toString(),
-                description = "Comments",
+                description = stringResource(R.string.comments),
                 onClick = onToggleComments
             )
             Spacer(Modifier.weight(1f))
@@ -216,7 +217,7 @@ fun ReviewCard(
                     }
                 }
                 if (review.comments.size > PREVIEW_COMMENTS) {
-                    TextButton(onClick = onClick) { Text("View all ${review.comments.size} comments") }
+                    TextButton(onClick = onClick) { Text(stringResource(R.string.view_all_comments, review.comments.size)) }
                 }
                 CommentInput(comment, onCommentChange, onSendComment)
             }
@@ -232,7 +233,7 @@ fun ReviewImages(urls: List<String>, modifier: Modifier = Modifier) {
         if (urls.isEmpty()) {
             Image(
                 painterResource(R.drawable.chatgpt_image_12_de_mai__de_2025__21_11_19),
-                contentDescription = "No photos",
+                contentDescription = stringResource(R.string.no_photos),
                 modifier = Modifier
                     .fillMaxSize()
                     .padding(16.dp)
@@ -245,7 +246,7 @@ fun ReviewImages(urls: List<String>, modifier: Modifier = Modifier) {
                         .data(urls[page])
                         .crossfade(true)
                         .build(),
-                    contentDescription = "Property photo ${page + 1} of ${urls.size}",
+                    contentDescription = stringResource(R.string.property_photo, page + 1, urls.size),
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize()
                 )
@@ -270,7 +271,7 @@ fun ReviewImages(urls: List<String>, modifier: Modifier = Modifier) {
 @Composable
 fun TypeTags(platform: String, type: String) {
     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        listOf(platform, type).filter { it.isNotBlank() }.forEach { TypeTag(it) }
+        listOf(platform, propertyTypeLabel(type)).filter { it.isNotBlank() }.forEach { TypeTag(it) }
     }
 }
 
@@ -308,7 +309,7 @@ fun AddressLine(address: Address, modifier: Modifier = Modifier, maxLines: Int =
 }
 
 fun Address.toDisplayText(): String =
-    listOf(street, number, city.name, state.name, country.name)
+    listOf(street, number, country.localize(city.name), country.localize(state.name), country.localize(country.name))
         .filter { it.isNotBlank() }
         .distinct() // places without cities or states repeat the larger place's name
         .joinToString(", ")
@@ -328,7 +329,7 @@ fun LikeButton(likesIds: List<String>, userId: String, onClick: (() -> Unit)?) {
     ActionButton(
         rememberVectorPainter(if (liked) Icons.Filled.ThumbUp else Icons.Outlined.ThumbUp),
         text = likesIds.size.toString(),
-        description = if (liked) "Unlike" else "Like",
+        description = if (liked) stringResource(R.string.unlike) else stringResource(R.string.like),
         onClick = onClick,
         selected = liked
     )
@@ -338,7 +339,7 @@ fun LikeButton(likesIds: List<String>, userId: String, onClick: (() -> Unit)?) {
 fun FavoriteButton(favorite: Boolean, onClick: () -> Unit) {
     ActionButton(
         rememberVectorPainter(if (favorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder),
-        text = if (favorite) "Saved" else "Save",
+        text = if (favorite) stringResource(R.string.saved) else stringResource(R.string.save),
         description = null,
         onClick = onClick,
         selected = favorite,
@@ -388,7 +389,7 @@ fun CommentItem(
         )
         Column(Modifier.weight(1f)) {
             Text(
-                if (comment.userId == currentUserId) "You" else comment.userName.ifBlank { "User" },
+                if (comment.userId == currentUserId) stringResource(R.string.you) else comment.userName.ifBlank { stringResource(R.string.unnamed_user) },
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
                 style = MaterialTheme.typography.labelLarge
@@ -415,7 +416,7 @@ fun CommentInput(
         OutlinedTextField(
             value = comment,
             onValueChange = onCommentChange,
-            placeholder = { Text("Write a comment…") },
+            placeholder = { Text(stringResource(R.string.write_comment)) },
             maxLines = 4,
             shape = MaterialTheme.shapes.large,
             modifier = Modifier.weight(1f)
@@ -429,7 +430,7 @@ fun CommentInput(
             enabled = comment.isNotBlank(),
             modifier = Modifier.size(48.dp)
         ) {
-            Icon(Icons.AutoMirrored.Filled.Send, contentDescription = "Send comment")
+            Icon(Icons.AutoMirrored.Filled.Send, contentDescription = stringResource(R.string.send_comment))
         }
     }
 }

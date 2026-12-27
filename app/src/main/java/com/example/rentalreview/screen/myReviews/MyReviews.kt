@@ -26,6 +26,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
@@ -33,6 +34,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.ui.components.BackTopBar
 import com.example.rentalreview.ui.components.EmptyState
 import com.example.rentalreview.ui.components.LoadingState
@@ -76,13 +78,13 @@ fun MyReviewsContent(
         )
     }
 
-    Scaffold(topBar = { BackTopBar("My reviews", onBackClick) }) { innerPadding ->
+    Scaffold(topBar = { BackTopBar(stringResource(R.string.my_reviews), onBackClick) }) { innerPadding ->
         val modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
         when {
             uiState.reviews.isEmpty() && uiState.isLoading -> LoadingState(modifier)
             uiState.reviews.isEmpty() -> EmptyState(
-                title = "You have no reviews yet",
-                description = "Share your experience from the New review tab.",
+                title = stringResource(R.string.no_own_reviews),
+                description = stringResource(R.string.no_own_reviews_hint),
                 modifier = modifier
             )
             else -> ReviewsGrid(uiState.reviews, modifier) { _, review ->
@@ -109,11 +111,12 @@ fun MyReviewsContent(
 @Composable
 private fun ReviewMenu(isDeleting: Boolean, onEdit: () -> Unit, onDelete: () -> Unit) {
     if (isDeleting) {
+        val description = stringResource(R.string.deleting_review)
         Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
             CircularProgressIndicator(
                 Modifier
                     .size(24.dp)
-                    .semantics { contentDescription = "Deleting review" },
+                    .semantics { contentDescription = description },
                 strokeWidth = 2.dp
             )
         }
@@ -121,12 +124,12 @@ private fun ReviewMenu(isDeleting: Boolean, onEdit: () -> Unit, onDelete: () -> 
     }
     Row {
         IconButton(onClick = onEdit) {
-            Icon(Icons.Default.Edit, contentDescription = "Edit review")
+            Icon(Icons.Default.Edit, contentDescription = stringResource(R.string.edit_review))
         }
         IconButton(onClick = onDelete) {
             Icon(
                 Icons.Default.Delete,
-                contentDescription = "Delete review",
+                contentDescription = stringResource(R.string.delete_review),
                 tint = MaterialTheme.colorScheme.error
             )
         }
@@ -137,10 +140,10 @@ private fun ReviewMenu(isDeleting: Boolean, onEdit: () -> Unit, onDelete: () -> 
 private fun DeleteReviewDialog(title: String, onConfirm: () -> Unit, onDismiss: () -> Unit) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Delete review?") },
+        title = { Text(stringResource(R.string.delete_review_title)) },
         text = {
             Text(
-                "This cannot be undone. The review and its comments will be deleted: \"$title\"",
+                stringResource(R.string.delete_review_explanation, title),
                 maxLines = 8,
                 overflow = TextOverflow.Ellipsis
             )
@@ -149,9 +152,9 @@ private fun DeleteReviewDialog(title: String, onConfirm: () -> Unit, onDismiss: 
             TextButton(
                 onClick = onConfirm,
                 colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)
-            ) { Text("Delete") }
+            ) { Text(stringResource(R.string.delete)) }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } }
     )
 }
 

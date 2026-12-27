@@ -86,6 +86,7 @@ class AccountServiceImpl
     }
 
     override suspend fun passwordResetEmail(email: String) {
+        auth.useAppLanguage() // Of the email
         auth.sendPasswordResetEmail(email).await()
     }
 

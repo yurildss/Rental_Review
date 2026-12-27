@@ -67,6 +67,10 @@ android {
             )
         }
     }
+    // Lets people choose the language of the app in the Android 13+ settings
+    androidResources {
+        generateLocaleConfig = true
+    }
     compileOptions {
         // java.time on Android 7 (API 24 and 25)
         isCoreLibraryDesugaringEnabled = true

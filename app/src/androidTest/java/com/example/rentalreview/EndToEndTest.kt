@@ -2,9 +2,11 @@ package com.example.rentalreview
 
 import android.app.Activity
 import android.app.Instrumentation.ActivityResult
+import android.app.LocaleManager
 import android.content.Intent
 import android.graphics.Bitmap
 import android.net.Uri
+import android.os.LocaleList
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ComposeTimeoutException
 import androidx.compose.ui.test.SemanticsMatcher
@@ -82,6 +84,7 @@ class EndToEndTest {
     @After
     fun tearDown() {
         app?.close()
+        useLanguage("en-US")
     }
 
     @Test
@@ -117,6 +120,7 @@ class EndToEndTest {
         launchApp()
         click(hasTestTag("getStartedButton"))
         logIn("ana@example.com", password = "wrong123yY")
+        waitFor(hasText(text(R.string.credentials_error)))
 
         waitFor(hasTestTag("loginButton") and isEnabled())
         waitFor(hasTestTag("loginScreen"))
@@ -494,12 +498,49 @@ class EndToEndTest {
         assertEquals(setOf("bia", "carla"), LocalFirebase.blockedBy(ana).keys)
     }
 
+    @Test
+    fun portuguese() {
+        useLanguage("pt-BR")
+        LocalFirebase.createUser("ana@example.com", "Ana")
+        LocalFirebase.addReview("Perto do metrô", "bia", minutesAgo = 5, fields = mapOf("type" to "House"))
+
+        launchApp()
+        waitForCard("Perto do metrô")
+        waitFor(hasText("Avaliações recentes"))
+        waitFor(hasTestTag("reviewCard") and hasText("Casa") and hasText("Rua A, 10, Campinas, São Paulo, Brasil"))
+
+        // Shown in Portuguese, but saved as in English, or people would not find each other's reviews
+        click(hasTestTag("addScreen"))
+        click(hasContentDescription("Dar nota 5 de 5"))
+        type("titleEntry", "Casa boa")
+        pick("propertyType", "Apartamento")
+        pick("Country", "Brasil")
+        pick("State", "São Paulo", search = "sao paulo")
+        pick("City", "Campinas")
+        chooseDates()
+        click(hasTestTag("saveReview"))
+        waitForCard("Casa boa")
+        val saved = LocalFirebase.reviewTitled("Casa boa")
+        assertEquals("Apartment", saved["type"])
+        assertEquals("Brazil", saved.address("country.name"))
+    }
+
     /** Not a test: takes the pictures of the store page. See `store/README.md`. */
     @Test
     fun storeScreenshots() {
         val arguments = InstrumentationRegistry.getArguments()
         assumeTrue(arguments.getString("class").orEmpty().endsWith("#storeScreenshots"))
         val folder = File(arguments.getString("additionalTestOutputDir")!!)
+        for (portuguese in listOf(false, true)) {
+            LocalFirebase.reset()
+            useLanguage(if (portuguese) "pt-BR" else "en-US")
+            takePictures(folder, portuguese)
+            app?.close()
+        }
+    }
+
+    private fun takePictures(folder: File, portuguese: Boolean) {
+        fun tr(english: String, other: String) = if (portuguese) other else english
         fun picture(name: String) {
             compose.waitForIdle()
             Thread.sleep(2000) // Photos fading in and the list settling
@@ -510,7 +551,7 @@ class EndToEndTest {
                     .getInsets(WindowInsetsCompat.Type.statusBars()).top
             }
             val bitmap = Bitmap.createBitmap(screen, 0, statusBar, screen.width, screen.height - statusBar)
-            File(folder, "$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+            File(folder, "${tr("en-US", "pt-BR")}-$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
         }
         fun photo(name: String): String {
             val context = InstrumentationRegistry.getInstrumentation()
@@ -522,59 +563,59 @@ class EndToEndTest {
 
         val ana = LocalFirebase.createUser("ana@example.com", "Ana")
         LocalFirebase.addReview(
-            "Bright apartment near the park", "marina", minutesAgo = 5, likes = listOf(ana, "leo", "rafa", "bia"),
+            tr("Bright apartment near the park", "Apartamento claro perto do parque"), "marina", minutesAgo = 5, likes = listOf(ana, "leo", "rafa", "bia"),
             fields = mapOf(
-                "review" to "Quiet building and quick repairs. The metro is a ten minute walk. Water pressure is weak on the top floors.",
+                "review" to tr("Quiet building and quick repairs. The metro is a ten minute walk. Water pressure is weak on the top floors.", "Prédio silencioso e consertos rápidos. O metrô fica a dez minutos a pé. A água é fraca nos andares altos."),
                 "type" to "Apartment", "imageUri" to listOf(photo("city.webp"), photo("room.webp")),
                 "favoriteIdsUsers" to listOf(ana),
                 "comments" to listOf(
-                    comment("Leo", "Is it noisy at night?"),
-                    comment("Marina", "Not at all, the street is calm after eight."),
-                    comment("Rafa", "Thanks, this helped me decide!")
+                    comment("Leo", tr("Is it noisy at night?", "Tem muito barulho à noite?")),
+                    comment("Marina", tr("Not at all, the street is calm after eight.", "Nada, a rua fica calma depois das oito.")),
+                    comment("Rafa", tr("Thanks, this helped me decide!", "Valeu, isso me ajudou a decidir!"))
                 )
             )
         )
         LocalFirebase.addReview(
-            "Beach house for the holidays", "leo", minutesAgo = 60, likes = listOf("bia", "rafa"),
+            tr("Beach house for the holidays", "Casa de praia para as férias"), "leo", minutesAgo = 60, likes = listOf("bia", "rafa"),
             fields = mapOf(
-                "review" to "Steps from the sand and a great kitchen. Bring insect repellent.", "rating" to 5,
+                "review" to tr("Steps from the sand and a great kitchen. Bring insect repellent.", "A poucos passos da areia e com ótima cozinha. Leve repelente."), "rating" to 5,
                 "platform" to "Airbnb", "imageUri" to listOf(photo("beach.webp")),
                 // As the app saves these stays, without the street
                 "address" to mapOf(
                     "city" to mapOf("id" to 1, "name" to "Campinas"), "state" to mapOf("name" to "São Paulo"),
-                    "country" to mapOf("name" to "Brazil")
+                    "country" to mapOf("name" to "Brazil", "iso2" to "BR")
                 )
             )
         )
         LocalFirebase.addReview(
-            "Cozy place, small kitchen", "bia", minutesAgo = 120, likes = listOf("leo"),
+            tr("Cozy place, small kitchen", "Lugar aconchegante, cozinha pequena"), "bia", minutesAgo = 120, likes = listOf("leo"),
             fields = mapOf(
-                "review" to "The living room is lovely and the landlord answers fast.", "type" to "Apartment",
+                "review" to tr("The living room is lovely and the landlord answers fast.", "A sala é uma graça e respondem rápido a qualquer pedido."), "type" to "Apartment",
                 "imageUri" to listOf(photo("room.webp"))
             )
         )
         FakeAdsService.enabled = false
         try {
             launchApp()
-            waitForCard("Bright apartment near the park")
+            waitForCard(tr("Bright apartment near the park", "Apartamento claro perto do parque"))
             picture("feed")
-            click(hasTestTag("reviewCard") and hasText("Bright apartment near the park"))
-            scrollTo(hasText("Thanks, this helped me decide!"))
+            click(hasTestTag("reviewCard") and hasText(tr("Bright apartment near the park", "Apartamento claro perto do parque")))
+            scrollTo(hasText(tr("Thanks, this helped me decide!", "Valeu, isso me ajudou a decidir!")))
             picture("review")
-            click(hasContentDescription("Back"))
+            click(hasContentDescription(text(R.string.back)))
             click(hasTestTag("searchScreen"))
-            pick("Country", "Brazil")
+            pick("Country", tr("Brazil", "Brasil"))
             pick("State", "São Paulo")
             pick("City", "Campinas")
             picture("search")
             click(hasTestTag("searchButton"))
-            click(hasText("Airbnb stays"))
-            waitFor(hasText("Beach house for the holidays"))
+            click(hasText(text(R.string.filter_airbnb)) and !hasTestTag("reviewCard"))
+            waitFor(hasText(tr("Beach house for the holidays", "Casa de praia para as férias")))
             picture("results")
             click(hasTestTag("addScreen"))
-            click(hasContentDescription("Rate 4 out of 5"))
-            type("titleEntry", "Sunny flat with a view")
-            type("reviewEntry", "Great light all day and friendly neighbors.")
+            click(hasContentDescription(text(R.string.rate_out_of, 4)))
+            type("titleEntry", tr("Sunny flat with a view", "Apartamento ensolarado com vista"))
+            type("reviewEntry", tr("Great light all day and friendly neighbors.", "Muita luz o dia todo e ótima vizinhança."))
             Espresso.closeSoftKeyboard()
             picture("write")
         } finally {
@@ -583,6 +624,16 @@ class EndToEndTest {
     }
 
     // Steps
+
+    /** As if chosen in the Android settings. */
+    private fun useLanguage(tag: String) {
+        val context = InstrumentationRegistry.getInstrumentation().targetContext
+        context.getSystemService(LocaleManager::class.java).applicationLocales = LocaleList.forLanguageTags(tag)
+        waitForData { Locale.getDefault().toLanguageTag() == tag }
+    }
+
+    private fun text(id: Int, vararg values: Any) =
+        InstrumentationRegistry.getInstrumentation().targetContext.applicationContext.getString(id, *values)
 
     private fun launchApp() {
         app = ActivityScenario.launch(MainActivity::class.java)
@@ -618,12 +669,18 @@ class EndToEndTest {
             type("numberEntry", "20")
         }
 
+        return chooseDates()
+    }
+
+    private fun chooseDates(): Pair<LocalDate, LocalDate> {
         click(hasTestTag("dateRangeSelector"))
         // The form takes today as "not chosen"
         val today = LocalDate.now()
         val (start, end) = listOf(8, 10, 12).map(today::withDayOfMonth).filter { it != today }
+        val portuguese = Locale.getDefault().language == "pt"
+        val calendarDay = DateTimeFormatter.ofPattern(if (portuguese) "d 'de' MMMM 'de' yyyy" else "MMMM d, yyyy")
         for (day in listOf(start, end)) {
-            val text = day.format(DateTimeFormatter.ofPattern("MMMM d, yyyy", Locale.US))
+            val text = day.format(calendarDay)
             click(hasText(text, substring = true) and hasClickAction(), scroll = false)
         }
         click(hasText("OK"), scroll = false)
@@ -646,11 +703,11 @@ class EndToEndTest {
     }
 
     /** Opens a list and chooses an option, filtering first when the list has a search box. */
-    private fun pick(field: String, option: String) {
+    private fun pick(field: String, option: String, search: String = option) {
         click(hasTestTag(field) and isEnabled())
-        val searchBox = hasSetTextAction() and hasText("Search")
+        val searchBox = hasSetTextAction() and hasText(text(R.string.search))
         waitFor(hasTestTag(option) or searchBox)
-        if (exists(searchBox)) compose.onNode(searchBox).performTextInput(option)
+        if (exists(searchBox)) compose.onNode(searchBox).performTextInput(search)
         waitFor(hasTestTag(option))
         // Not a touch: the keyboard may still be moving the list, and the touch would miss the option
         compose.onNodeWithTag(option).performSemanticsAction(SemanticsActions.OnClick)
@@ -659,7 +716,7 @@ class EndToEndTest {
 
     /** Finds something in the open review, which only has what fits on the screen. */
     private fun scrollTo(matcher: SemanticsMatcher) {
-        waitFor(hasContentDescription("Rental period") or matcher)
+        waitFor(hasContentDescription(text(R.string.rental_period)) or matcher)
         // The first is the page; the photos also scroll
         compose.onAllNodes(hasScrollToNode).onFirst().performScrollToNode(matcher)
     }

@@ -54,6 +54,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
@@ -61,6 +62,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil.compose.AsyncImage
+import com.example.rentalreview.R
 import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
@@ -68,6 +70,7 @@ import com.example.rentalreview.model.State
 import com.example.rentalreview.screen.search.LocationFields
 import com.example.rentalreview.ui.components.PrimaryButton
 import com.example.rentalreview.ui.components.SelectField
+import com.example.rentalreview.ui.components.propertyTypeLabel
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 import com.example.rentalreview.ui.theme.star
 import java.time.Instant
@@ -75,6 +78,7 @@ import java.time.LocalDate
 import java.time.ZoneId
 import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
 
 @Composable
 fun ReviewEntryScreen(
@@ -86,8 +90,8 @@ fun ReviewEntryScreen(
     val endDate by viewModel.endDate.collectAsStateWithLifecycle()
 
     ReviewEntryForm(
-        heading = "Rate your stay",
-        saveLabel = "Publish review",
+        heading = stringResource(R.string.rate_your_stay),
+        saveLabel = stringResource(R.string.publish_review),
         uiState = uiState,
         onSaved = { viewModel.onSave(onSaved) },
         startDate = startDate,
@@ -161,12 +165,12 @@ fun ReviewEntryForm(
         ) {
             heading?.let { Text(it, style = MaterialTheme.typography.headlineMedium) }
 
-            FormSection("Your review") {
+            FormSection(stringResource(R.string.your_review)) {
                 RatingInput(uiState.rating, onRatingChanged)
                 OutlinedTextField(
                     value = uiState.title,
                     onValueChange = onTitleChanged,
-                    label = { Text("Title") },
+                    label = { Text(stringResource(R.string.title_label)) },
                     singleLine = true,
                     shape = MaterialTheme.shapes.medium,
                     keyboardOptions = sentences,
@@ -175,7 +179,7 @@ fun ReviewEntryForm(
                 OutlinedTextField(
                     value = uiState.review,
                     onValueChange = updateReview,
-                    label = { Text(if (uiState.isAirbnb) "How was your stay?" else "What was it like to live there?") },
+                    label = { Text(if (uiState.isAirbnb) stringResource(R.string.airbnb_review_label) else stringResource(R.string.rental_review_label)) },
                     minLines = 4,
                     shape = MaterialTheme.shapes.medium,
                     keyboardOptions = sentences,
@@ -183,7 +187,7 @@ fun ReviewEntryForm(
                 )
             }
 
-            FormSection("Photos") {
+            FormSection(stringResource(R.string.photos)) {
                 PropertyImageSelect(
                     imageGallery = uiState.imageGallery,
                     onImageSelected = onImageSelect,
@@ -193,13 +197,14 @@ fun ReviewEntryForm(
                 )
             }
 
-            FormSection("Property") {
+            FormSection(stringResource(R.string.property)) {
                 PlatformSelector(uiState.platform, onPlatformChanged)
+                val types = uiState.options.filter { it.isNotBlank() }.associateWith { propertyTypeLabel(it) }
                 SelectField(
-                    label = "Property type",
-                    options = uiState.options.filter { it.isNotBlank() },
-                    selectedText = uiState.type,
-                    optionText = { it },
+                    label = stringResource(R.string.property_type),
+                    options = types.keys.toList(),
+                    selectedText = propertyTypeLabel(uiState.type),
+                    optionText = types::getValue,
                     expanded = uiState.expandedOptions,
                     onExpandedChange = updateExpandedOptions,
                     onSelected = typeRental,
@@ -227,7 +232,7 @@ fun ReviewEntryForm(
                     OutlinedTextField(
                         value = uiState.street,
                         onValueChange = onStreetChanged,
-                        label = { Text("Street") },
+                        label = { Text(stringResource(R.string.street)) },
                         singleLine = true,
                         shape = MaterialTheme.shapes.medium,
                         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words),
@@ -236,7 +241,7 @@ fun ReviewEntryForm(
                     OutlinedTextField(
                         value = uiState.number,
                         onValueChange = onNumberChanged,
-                        label = { Text("Number") },
+                        label = { Text(stringResource(R.string.number)) },
                         singleLine = true,
                         shape = MaterialTheme.shapes.medium,
                         modifier = Modifier.weight(1f).testTag("numberEntry")
@@ -244,7 +249,7 @@ fun ReviewEntryForm(
                 }
             }
 
-            FormSection("Rental period") {
+            FormSection(stringResource(R.string.rental_period)) {
                 DateRangeSelector(
                     openDialog = uiState.openDialog,
                     onOpenDialog = openDialog,
@@ -286,7 +291,7 @@ private fun FormSection(title: String, content: @Composable ColumnScope.() -> Un
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun PlatformSelector(platform: String, onPlatformChanged: (String) -> Unit) {
-    val options = listOf("" to "Regular rental", AIRBNB to "Airbnb stay")
+    val options = listOf("" to stringResource(R.string.regular_rental), AIRBNB to stringResource(R.string.airbnb_stay))
     SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
         options.forEachIndexed { index, (value, label) ->
             SegmentedButton(
@@ -304,11 +309,11 @@ private fun ListingField(uiState: ReviewScreenState, onListingUrlChanged: (Strin
     OutlinedTextField(
         value = uiState.listingUrl,
         onValueChange = onListingUrlChanged,
-        label = { Text("Listing link (optional)") },
+        label = { Text(stringResource(R.string.listing_link)) },
         supportingText = {
             Text(
-                if (valid) "The exact address is not shown, to protect the host. Habitold is not affiliated with Airbnb."
-                else "Paste the link of an Airbnb listing"
+                if (valid) stringResource(R.string.listing_explanation)
+                else stringResource(R.string.listing_hint)
             )
         },
         isError = !valid,
@@ -326,7 +331,7 @@ private fun RatingInput(rating: Int, onRatingChanged: (Int) -> Unit) {
             IconButton(onClick = { onRatingChanged(i) }, modifier = Modifier.testTag(i.toString())) {
                 Icon(
                     Icons.Default.Star,
-                    contentDescription = "Rate $i out of 5",
+                    contentDescription = stringResource(R.string.rate_out_of, i),
                     modifier = Modifier.size(36.dp),
                     tint = if (i <= rating) MaterialTheme.colorScheme.star
                     else MaterialTheme.colorScheme.outlineVariant
@@ -345,7 +350,7 @@ fun DateRangeSelector(
     endDate: LocalDate? = null,
     onDateRangeSelected: (Long?, Long?) -> Unit = { _, _ -> }
 ) {
-    val formatter = DateTimeFormatter.ofPattern("MMM dd, yyyy")
+    val formatter = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
     // The ViewModels use these defaults to mean "not chosen yet"
     val chosen = startDate != null && endDate != null &&
             !(startDate == LocalDate.now() && endDate == LocalDate.of(2025, 12, 31))
@@ -362,7 +367,7 @@ fun DateRangeSelector(
         Spacer(Modifier.width(8.dp))
         Text(
             if (chosen) "${startDate?.format(formatter)} – ${endDate?.format(formatter)}"
-            else "Select dates"
+            else stringResource(R.string.select_dates)
         )
     }
 
@@ -397,19 +402,19 @@ fun DateRangePickerModal(
                     onDismiss()
                 }
             ) {
-                Text("OK")
+                Text(stringResource(R.string.ok))
             }
         },
         dismissButton = {
             TextButton(onClick = onDismiss) {
-                Text("Cancel")
+                Text(stringResource(R.string.cancel))
             }
         }
     ) {
         DateRangePicker(
             state = state,
             title = {
-                Text("Rental period", modifier = Modifier.padding(start = 24.dp, top = 16.dp))
+                Text(stringResource(R.string.rental_period), modifier = Modifier.padding(start = 24.dp, top = 16.dp))
             },
             showModeToggle = false,
             modifier = Modifier.weight(1f)
@@ -436,7 +441,7 @@ fun PropertyImageSelect(
                 Box {
                     AsyncImage(
                         model = imageUri,
-                        contentDescription = "Photo ${index + 1}",
+                        contentDescription = stringResource(R.string.photo_number, index + 1),
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
                             .size(140.dp)
@@ -446,7 +451,7 @@ fun PropertyImageSelect(
                         onClick = { onRemoveImage(index) },
                         modifier = Modifier.align(Alignment.TopEnd)
                     ) {
-                        Icon(Icons.Default.Clear, contentDescription = "Remove photo ${index + 1}")
+                        Icon(Icons.Default.Clear, contentDescription = stringResource(R.string.remove_photo, index + 1))
                     }
                 }
             }
@@ -461,7 +466,7 @@ fun PropertyImageSelect(
     ) {
         Icon(Icons.Default.Add, contentDescription = null)
         Spacer(Modifier.width(8.dp))
-        Text(if (imageGallery.isEmpty()) "Add photos" else "Replace photos")
+        Text(if (imageGallery.isEmpty()) stringResource(R.string.add_photos) else stringResource(R.string.replace_photos))
     }
 }
 

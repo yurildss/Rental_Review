@@ -17,12 +17,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.ui.components.AuthLayout
 import com.example.rentalreview.ui.components.PasswordField
 import com.example.rentalreview.ui.components.PrimaryButton
@@ -66,22 +68,22 @@ fun LoginForm(
     onForgotPasswordClick: () -> Unit
 ){
     AuthLayout(
-        title = "Welcome back",
-        subtitle = "Log in to read and share rental reviews",
+        title = stringResource(R.string.welcome_back),
+        subtitle = stringResource(R.string.log_in_hint),
         modifier = Modifier.testTag("loginScreen")
     ) {
         EmailField(uiState.email, onEmailChange, Modifier.testTag("emailTextField"), ImeAction.Next)
         PasswordField(
             value = uiState.password,
             onValueChange = onPasswordChange,
-            label = "Password",
+            label = stringResource(R.string.password),
             modifier = Modifier.testTag("passwordTextField")
         )
         TextButton(onClick = onForgotPasswordClick, modifier = Modifier.testTag("forgotPasswordText")) {
-            Text("Forgot password?")
+            Text(stringResource(R.string.forgot_password))
         }
         PrimaryButton(
-            "Log in",
+            stringResource(R.string.log_in),
             onClick = onLoginClick,
             loading = uiState.isLoading,
             modifier = Modifier.testTag("loginButton")
@@ -91,7 +93,7 @@ fun LoginForm(
             shape = MaterialTheme.shapes.medium,
             modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("signUpButton")
         ) {
-            Text("Create account", style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(R.string.create_account), style = MaterialTheme.typography.titleMedium)
         }
     }
 }
@@ -104,17 +106,17 @@ fun ForgotPasswordForm(
     onBackToLogin: () -> Unit = {}
 ){
     AuthLayout(
-        title = "Reset password",
-        subtitle = "We will email you a link to choose a new one",
+        title = stringResource(R.string.reset_password),
+        subtitle = stringResource(R.string.reset_password_hint),
         modifier = Modifier.testTag("forgotPasswordScreen")
     ) {
         EmailField(uiState.emailPasswordReset, onEmailChange, Modifier.testTag("emailResetTextField"))
         PrimaryButton(
-            "Send reset link",
+            stringResource(R.string.send_reset_link),
             onClick = onForgotPasswordClick,
             modifier = Modifier.testTag("forgotPasswordButton")
         )
-        TextButton(onClick = onBackToLogin) { Text("Back to login") }
+        TextButton(onClick = onBackToLogin) { Text(stringResource(R.string.back_to_login)) }
     }
 }
 
@@ -128,7 +130,7 @@ private fun EmailField(
     OutlinedTextField(
         value = value,
         onValueChange = onValueChange,
-        label = { Text("Email") },
+        label = { Text(stringResource(R.string.email)) },
         leadingIcon = { Icon(Icons.Default.Email, contentDescription = null) },
         singleLine = true,
         shape = MaterialTheme.shapes.medium,
