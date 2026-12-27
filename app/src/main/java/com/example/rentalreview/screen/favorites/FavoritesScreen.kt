@@ -7,8 +7,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.screen.moderation.ModerationDialogs
 import com.example.rentalreview.screen.moderation.ModerationViewModel
 import com.example.rentalreview.ui.components.BackTopBar
@@ -30,13 +32,13 @@ fun FavoritesScreen(
     LaunchedEffect(Unit) { viewModel.getMyFavsReviews() }
 
     ModerationDialogs(moderation, viewModel::hideBlocked)
-    Scaffold(topBar = { BackTopBar("Favorites", onBackClick) }) { innerPadding ->
+    Scaffold(topBar = { BackTopBar(stringResource(R.string.favorites), onBackClick) }) { innerPadding ->
         val modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
         when {
             uiState.reviews.isEmpty() && uiState.isLoading -> LoadingState(modifier)
             uiState.reviews.isEmpty() -> EmptyState(
-                title = "No favorites yet",
-                description = "Tap Save on a review to find it here later.",
+                title = stringResource(R.string.no_favorites),
+                description = stringResource(R.string.no_favorites_hint),
                 modifier = modifier
             )
             else -> ReviewsGrid(uiState.reviews, modifier) { index, review ->

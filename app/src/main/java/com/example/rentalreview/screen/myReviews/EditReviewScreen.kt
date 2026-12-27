@@ -6,8 +6,10 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.screen.review.ReviewEntryForm
 import com.example.rentalreview.ui.components.BackTopBar
 import com.example.rentalreview.ui.components.EmptyState
@@ -23,19 +25,19 @@ fun ReviewEditEntryScreen(
     val endDate by viewModel.endDate.collectAsStateWithLifecycle()
     val notFound by viewModel.notFound.collectAsStateWithLifecycle()
 
-    Scaffold(topBar = { BackTopBar("Edit review", onBackClick) }) { innerPadding ->
+    Scaffold(topBar = { BackTopBar(stringResource(R.string.edit_review), onBackClick) }) { innerPadding ->
         val modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
         if (notFound) {
             EmptyState(
-                title = "Review not available",
-                description = "It has been deleted and can no longer be edited.",
+                title = stringResource(R.string.review_not_available),
+                description = stringResource(R.string.review_deleted_edit),
                 modifier = modifier
             )
             return@Scaffold
         }
         ReviewEntryForm(
             modifier = modifier,
-            saveLabel = "Save changes",
+            saveLabel = stringResource(R.string.save_changes),
             canSave = viewModel.isFormValid(startDate, endDate, uiState),
             uiState = uiState,
             onSaved = { viewModel.onSave(onSaved) },

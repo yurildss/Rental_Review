@@ -6,8 +6,8 @@ import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.AddCircle
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Search
+import com.example.rentalreview.R
 import com.example.rentalreview.common.SnackbarManager
-import com.example.rentalreview.common.SnackbarMessage
 import com.example.rentalreview.model.Review
 import com.example.rentalreview.screen.RentalReviewAppViewModel
 import com.example.rentalreview.screen.home.NavItem
@@ -79,14 +79,12 @@ class MyReviewsViewModel @Inject constructor(
                 _uiState.update { current ->
                     current.copy(reviews = current.reviews.filterNot { it?.id == reviewId }.toMutableList())
                 }
-                SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review deleted"))
+                SnackbarManager.showMessage(R.string.review_deleted)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
                 Log.e("MyReviewsViewModel", "Failed to delete review: ${e.message}")
-                SnackbarManager.showMessage(
-                    SnackbarMessage.StringSnackbar("Failed to delete review. Please try again.")
-                )
+                SnackbarManager.showMessage(R.string.review_delete_failed)
             } finally {
                 _uiState.update { it.copy(deletingIds = it.deletingIds - reviewId) }
             }

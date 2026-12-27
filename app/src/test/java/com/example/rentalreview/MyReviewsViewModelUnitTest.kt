@@ -58,7 +58,7 @@ class MyReviewsViewModelUnitTest {
 
     private fun shownIds() = viewModel.uiState.value.reviews.map { it?.id }
 
-    private fun message() = (SnackbarManager.snackbarMessages.value as? SnackbarMessage.StringSnackbar)?.message
+    private fun message() = (SnackbarManager.snackbarMessages.value as? SnackbarMessage.ResourceSnackbar)?.message
 
     @Test
     fun `deleting removes only that review`() = runTest {
@@ -70,7 +70,7 @@ class MyReviewsViewModelUnitTest {
         verify(storageService).deleteReview("b")
         assertEquals(listOf("a", "c"), shownIds())
         assertTrue(viewModel.uiState.value.deletingIds.isEmpty())
-        assertEquals("Review deleted", message())
+        assertEquals(R.string.review_deleted, message())
     }
 
     @Test
@@ -88,7 +88,7 @@ class MyReviewsViewModelUnitTest {
 
         assertEquals(listOf("a", "b"), shownIds())
         assertTrue(viewModel.uiState.value.deletingIds.isEmpty())
-        assertEquals("Failed to delete review. Please try again.", message())
+        assertEquals(R.string.review_delete_failed, message())
 
         viewModel.deleteReview("a")
         viewModel.awaitLaunched()

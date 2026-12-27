@@ -73,5 +73,5 @@ if __name__ == "__main__":
     screens = Path(sys.argv[1])
     for language, texts in TEXTS.items():
         for number, name in enumerate(("feed", "review", "search", "results", "write"), 1):
-            screenshot(screens / f"{name}.png", texts[name], HERE / language / f"{number}-{name}.png")
+            screenshot(screens / f"{language}-{name}.png", texts[name], HERE / language / f"{number}-{name}.png")
         banner(texts["banner"], HERE / language / "banner-1024x500.png")

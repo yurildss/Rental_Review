@@ -36,12 +36,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.ui.components.appendLink
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
@@ -107,14 +109,14 @@ fun ProfileMenu(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
             MenuCard(Modifier.padding(top = 24.dp)) {
-                MenuItem("My reviews", Icons.AutoMirrored.Filled.List, onMyReviewsClick, Modifier.testTag("myReviewsTag"))
+                MenuItem(stringResource(R.string.my_reviews), Icons.AutoMirrored.Filled.List, onMyReviewsClick, Modifier.testTag("myReviewsTag"))
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                MenuItem("Favorites", Icons.Default.Favorite, onFavorites)
+                MenuItem(stringResource(R.string.favorites), Icons.Default.Favorite, onFavorites)
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                MenuItem("Settings", Icons.Default.Settings, onSettings)
+                MenuItem(stringResource(R.string.settings), Icons.Default.Settings, onSettings)
             }
             MenuCard(Modifier.padding(top = 12.dp)) {
-                MenuItem("Log out", Icons.AutoMirrored.Filled.ExitToApp, onLogOut)
+                MenuItem(stringResource(R.string.log_out), Icons.AutoMirrored.Filled.ExitToApp, onLogOut)
             }
             LocationDataCredit(Modifier.padding(top = 24.dp))
         }
@@ -126,12 +128,12 @@ fun ProfileMenu(
 private fun LocationDataCredit(modifier: Modifier = Modifier) {
     Text(
         buildAnnotatedString {
-            append("Contains information from ")
+            append("${stringResource(R.string.data_credit_start)} ")
             appendLink(
                 "Countries States Cities Database",
                 "https://github.com/dr5hn/countries-states-cities-database"
             )
-            append(", which is made available here under the ")
+            append("${stringResource(R.string.data_credit_license)} ")
             appendLink("Open Database License (ODbL)", "https://opendatacommons.org/licenses/odbl/1-0/")
             append(".")
         },

@@ -3,8 +3,8 @@ package com.example.rentalreview.screen.myReviews
 import android.net.Uri
 import android.util.Log
 import androidx.lifecycle.SavedStateHandle
+import com.example.rentalreview.R
 import com.example.rentalreview.common.SnackbarManager
-import com.example.rentalreview.common.SnackbarMessage
 import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
@@ -271,42 +271,42 @@ class EditReviewViewModel
             _uiState.value = _uiState.value.copy(buttonClick = true)
             try {
                 if(_uiState.value.title.isEmpty()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Title cannot be empty"))
+                    SnackbarManager.showMessage(R.string.title_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.type.isEmpty()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Type cannot be empty"))
+                    SnackbarManager.showMessage(R.string.type_required)
                     return@launchCatching
                 }
 
                 if(!_uiState.value.isListingValid()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Enter the link of an Airbnb listing or leave it empty"))
+                    SnackbarManager.showMessage(R.string.listing_invalid)
                     return@launchCatching
                 }
 
                 if(startDate.value == LocalDate.now()){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Start date cannot be empty"))
+                    SnackbarManager.showMessage(R.string.start_date_required)
                     return@launchCatching
                 }
 
                 if(endDate.value == LocalDate.of(2025, 12, 31)){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("End date cannot be empty"))
+                    SnackbarManager.showMessage(R.string.end_date_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.selectedCountryItem == Country("", "", "")){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Country cannot be empty"))
+                    SnackbarManager.showMessage(R.string.country_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.selectedStateItem == State("", "", "")){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("State cannot be empty"))
+                    SnackbarManager.showMessage(R.string.state_required)
                     return@launchCatching
                 }
 
                 if(_uiState.value.selectedCityItem == City(0, "")){
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("City cannot be empty"))
+                    SnackbarManager.showMessage(R.string.city_required)
                     return@launchCatching
                 }
 
@@ -329,7 +329,7 @@ class EditReviewViewModel
                     }.onSuccess { uploadUrls ->
                         imageUri = uploadUrls.toMutableList()
                     }.onFailure {
-                        SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Image upload failed"))
+                        SnackbarManager.showMessage(R.string.image_upload_failed)
                         return@launchCatching
                     }
                 }
@@ -350,12 +350,12 @@ class EditReviewViewModel
                         imageUri = imageUri
                     ))
                 }.onSuccess {
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Review updated successfully"))
+                    SnackbarManager.showMessage(R.string.review_updated)
                     onSaved()
                 }.onFailure { error ->
                     // Firebase save failed - rollback all newly uploaded images
                     Log.e("EditReviewViewModel", "Failed to save review: ${error.message}")
-                    SnackbarManager.showMessage(SnackbarMessage.StringSnackbar("Failed to save review. Please try again."))
+                    SnackbarManager.showMessage(R.string.review_save_failed)
 
                     // Delete all newly uploaded images asynchronously
                     launchCatching {

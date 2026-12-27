@@ -1,11 +1,13 @@
 package com.example.rentalreview.screen.home
 
+import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.AddCircle
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.ui.graphics.vector.ImageVector
+import com.example.rentalreview.R
 import com.example.rentalreview.model.Address
 import com.example.rentalreview.model.Comments
 import com.example.rentalreview.model.Review
@@ -301,19 +303,19 @@ data class FeedScreenUiState(
         NavItem(
             icon = Icons.Default.Search,
             description = "Search",
-            label = "Search",
+            label = R.string.search,
             testTag = "searchScreen"
         ),
         NavItem(
             icon = Icons.Default.AddCircle,
             description = "AddCircle",
-            label = "New review",
+            label = R.string.nav_new_review,
             testTag = "addScreen"
         ),
         NavItem(
             icon = Icons.Default.AccountCircle,
             description = "AccountCircle",
-            label = "Profile",
+            label = R.string.nav_profile,
             testTag = "accountScreen"
         )
     ),
@@ -365,6 +367,6 @@ data class UserUiState(
 data class NavItem(
     val icon: ImageVector,
     val description: String,
-    val label: String = description,
+    @StringRes val label: Int = R.string.nav_home,
     val testTag: String = ""
 )

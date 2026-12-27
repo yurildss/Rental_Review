@@ -18,6 +18,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.buildAnnotatedString
@@ -27,6 +28,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.common.Website
 import com.example.rentalreview.ui.components.AuthLayout
 import com.example.rentalreview.ui.components.PasswordField
@@ -66,14 +68,14 @@ fun SignUpForm(
     onSignUpClick: () -> Unit = {},
 ) {
     AuthLayout(
-        title = "Create your account",
-        subtitle = "It takes less than a minute",
+        title = stringResource(R.string.create_account_title),
+        subtitle = stringResource(R.string.create_account_hint),
         modifier = Modifier.testTag("signUpScreen")
     ) {
         OutlinedTextField(
             value = signUpUiState.name,
             onValueChange = onNameChange,
-            label = { Text("Name") },
+            label = { Text(stringResource(R.string.name)) },
             leadingIcon = { Icon(Icons.Default.Person, contentDescription = null) },
             singleLine = true,
             shape = MaterialTheme.shapes.medium,
@@ -86,7 +88,7 @@ fun SignUpForm(
         OutlinedTextField(
             value = signUpUiState.email,
             onValueChange = onEmailChange,
-            label = { Text("Email") },
+            label = { Text(stringResource(R.string.email)) },
             leadingIcon = { Icon(Icons.Default.Email, contentDescription = null) },
             singleLine = true,
             shape = MaterialTheme.shapes.medium,
@@ -99,46 +101,47 @@ fun SignUpForm(
         PasswordField(
             value = signUpUiState.password,
             onValueChange = onPasswordChange,
-            label = "Password",
+            label = stringResource(R.string.password),
             imeAction = ImeAction.Next,
             modifier = Modifier.testTag("passwordTextField")
         )
         PasswordField(
             value = signUpUiState.repeatPassword,
             onValueChange = onRepeatPasswordChange,
-            label = "Repeat password",
+            label = stringResource(R.string.repeat_password),
             modifier = Modifier.testTag("repeatPasswordTextField")
         )
         Text(
-            "At least 6 characters, with upper and lower case letters and a number",
+            stringResource(R.string.password_rules),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.fillMaxWidth()
         )
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            val acceptTerms = stringResource(R.string.accept_terms)
             // The text does not toggle it: a tap there may be meant for a link
             Checkbox(
                 signUpUiState.acceptedTerms,
                 onAcceptTermsChange,
-                Modifier.testTag("acceptTerms").semantics { contentDescription = "Accept the terms" }
+                Modifier.testTag("acceptTerms").semantics { contentDescription = acceptTerms }
             )
             Text(
                 buildAnnotatedString {
-                    append("I am 18 or older and agree to the ")
-                    appendLink("Terms of use", Website.terms)
-                    append(" and the ")
-                    appendLink("Privacy policy", Website.privacy)
+                    append("${stringResource(R.string.agree_start)} ")
+                    appendLink(stringResource(R.string.terms_of_use), Website.terms)
+                    append(" ${stringResource(R.string.agree_and)} ")
+                    appendLink(stringResource(R.string.privacy_policy), Website.privacy)
                 },
                 style = MaterialTheme.typography.bodyMedium
             )
         }
         PrimaryButton(
-            "Sign up",
+            stringResource(R.string.sign_up),
             onClick = onSignUpClick,
             loading = signUpUiState.isLoading,
             modifier = Modifier.testTag("signUpButton")
         )
-        TextButton(onClick = onLoginClick) { Text("Already have an account? Log in") }
+        TextButton(onClick = onLoginClick) { Text(stringResource(R.string.have_account)) }
     }
 }
 

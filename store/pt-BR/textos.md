@@ -31,7 +31,7 @@ VOCÊ NO CONTROLE
 • Bloqueie quem você não quer ver
 • Exclua sua conta direto no aplicativo
 
-O aplicativo está em inglês, é gratuito e mostra anúncios. É preciso ter 18 anos ou mais e criar uma conta.
+O aplicativo é gratuito e mostra anúncios. É preciso ter 18 anos ou mais e criar uma conta.
 
 As avaliações são opiniões dos usuários. O Habitold não é imobiliária e não tem vínculo com o Airbnb.
 

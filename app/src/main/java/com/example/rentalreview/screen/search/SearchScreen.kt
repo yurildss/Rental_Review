@@ -19,13 +19,16 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.model.AIRBNB
 import com.example.rentalreview.model.City
 import com.example.rentalreview.model.Country
@@ -42,6 +45,8 @@ import com.example.rentalreview.ui.components.ReviewCard
 import com.example.rentalreview.ui.components.ReviewsGrid
 import com.example.rentalreview.ui.components.SelectField
 import com.example.rentalreview.ui.components.adSlots
+import com.example.rentalreview.ui.components.localize
+import com.example.rentalreview.ui.components.sortedForDisplay
 import com.example.rentalreview.ui.theme.RentalReviewTheme
 
 @Composable
@@ -99,9 +104,9 @@ fun SearchFilters(
                 .padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Text("Find reviews", style = MaterialTheme.typography.headlineMedium)
+            Text(stringResource(R.string.find_reviews), style = MaterialTheme.typography.headlineMedium)
             Text(
-                "Choose a city to see what tenants say about renting there.",
+                stringResource(R.string.find_reviews_hint),
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(bottom = 8.dp)
@@ -124,7 +129,7 @@ fun SearchFilters(
                 onCitySelected = onCitySelected
             )
             PrimaryButton(
-                "Search",
+                stringResource(R.string.search),
                 onClick = onSearch,
                 enabled = uiState.selectedCityItem.name.isNotBlank(),
                 loading = uiState.isLoading,
@@ -154,9 +159,19 @@ fun LocationFields(
     onCitySelected: (City) -> Unit
 ) {
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        SelectField("Country", countries, country.name, { it.name }, countryExpanded, { onCountryExpanded() }, onCountrySelected)
-        SelectField("State", states, state.name, { it.name }, stateExpanded, { onStateExpanded() }, onStateSelected)
-        SelectField("City", cities, city.name, { it.name }, cityExpanded, { onCityExpanded() }, onCitySelected)
+        SelectField(
+            stringResource(R.string.country), remember(countries) { countries.sortedForDisplay() },
+            country.localize(country.name), { it.localize(it.name) },
+            countryExpanded, { onCountryExpanded() }, onCountrySelected, testTag = "Country"
+        )
+        SelectField(
+            stringResource(R.string.state), states, country.localize(state.name), { country.localize(it.name) },
+            stateExpanded, { onStateExpanded() }, onStateSelected, testTag = "State"
+        )
+        SelectField(
+            stringResource(R.string.city), cities, country.localize(city.name), { country.localize(it.name) },
+            cityExpanded, { onCityExpanded() }, onCitySelected, testTag = "City"
+        )
     }
 }
 
@@ -171,11 +186,12 @@ fun SearchResults(
     onReviewClick: (String) -> Unit = {},
     onPlatformFilter: (String?) -> Unit = {}
 ) {
+    val cityName = uiState.selectedCountryItem.localize(uiState.selectedCityItem.name)
     if (uiState.reviews.isEmpty()) {
         EmptyState(
-            title = "No reviews in ${uiState.selectedCityItem.name}",
-            description = "Nobody has reviewed a property there yet.",
-            actionLabel = "New search",
+            title = stringResource(R.string.no_reviews_in, cityName),
+            description = stringResource(R.string.no_reviews_in_hint),
+            actionLabel = stringResource(R.string.new_search),
             onAction = onNewSearch
         )
         return
@@ -188,11 +204,11 @@ fun SearchResults(
             Column {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        uiState.selectedCityItem.name,
+                        cityName,
                         style = MaterialTheme.typography.headlineMedium,
                         modifier = Modifier.weight(1f)
                     )
-                    TextButton(onClick = onNewSearch) { Text("New search") }
+                    TextButton(onClick = onNewSearch) { Text(stringResource(R.string.new_search)) }
                 }
                 // Only when there is something to separate
                 if (uiState.reviews.mapNotNull { it?.platform }.distinct().size > 1) {
@@ -222,7 +238,7 @@ private val SearchScreenUiState.filteredReviews: List<ReviewUiState?>
 @Composable
 private fun PlatformFilters(selected: String?, onSelected: (String?) -> Unit) {
     Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        listOf(null to "All", "" to "Regular rentals", AIRBNB to "Airbnb stays").forEach { (platform, label) ->
+        listOf(null to stringResource(R.string.filter_all), "" to stringResource(R.string.filter_regular), AIRBNB to stringResource(R.string.filter_airbnb)).forEach { (platform, label) ->
             FilterChip(selected == platform, { onSelected(platform) }, { Text(label) })
         }
     }

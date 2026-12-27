@@ -47,6 +47,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.AnnotatedString
@@ -91,7 +92,7 @@ fun BackTopBar(title: String, onBackClick: () -> Unit, actions: @Composable RowS
         title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
         navigationIcon = {
             IconButton(onClick = onBackClick) {
-                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.back))
             }
         },
         actions = actions
@@ -100,7 +101,8 @@ fun BackTopBar(title: String, onBackClick: () -> Unit, actions: @Composable RowS
 
 @Composable
 fun RatingStars(rating: Int, modifier: Modifier = Modifier, size: Dp = 20.dp) {
-    Row(modifier.clearAndSetSemantics { contentDescription = "Rated $rating out of 5" }) {
+    val description = stringResource(R.string.rated_out_of, rating)
+    Row(modifier.clearAndSetSemantics { contentDescription = description }) {
         for (i in 1..5) {
             Icon(
                 Icons.Default.Star,
@@ -240,7 +242,7 @@ fun PasswordField(
         label = { Text(label) },
         leadingIcon = { Icon(Icons.Default.Lock, contentDescription = null) },
         trailingIcon = {
-            TextButton(onClick = { visible = !visible }) { Text(if (visible) "Hide" else "Show") }
+            TextButton(onClick = { visible = !visible }) { Text(if (visible) stringResource(R.string.hide) else stringResource(R.string.show)) }
         },
         singleLine = true,
         shape = MaterialTheme.shapes.medium,

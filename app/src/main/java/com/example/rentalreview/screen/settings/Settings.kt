@@ -32,10 +32,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.common.Website
 import com.example.rentalreview.screen.perfil.MenuCard
 import com.example.rentalreview.screen.perfil.MenuItem
@@ -84,7 +86,7 @@ fun SettingsContent(
         DeleteAccountDialog(uiState, onPasswordChange, onConfirmDelete, onCancelDelete)
     }
 
-    Scaffold(topBar = { BackTopBar("Settings", onBackClick) }) { innerPadding ->
+    Scaffold(topBar = { BackTopBar(stringResource(R.string.settings), onBackClick) }) { innerPadding ->
         Box(
             Modifier.padding(innerPadding).consumeWindowInsets(innerPadding).fillMaxSize(),
             contentAlignment = Alignment.TopCenter
@@ -97,29 +99,29 @@ fun SettingsContent(
             ) {
                 MenuCard {
                     MenuItem(
-                        "Change password",
+                        stringResource(R.string.change_password),
                         Icons.Default.Lock,
                         onChangePassword,
-                        supportingText = "We will email you a link"
+                        supportingText = stringResource(R.string.change_password_hint)
                     )
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                    MenuItem("Blocked people", Icons.Default.Person, onBlocked)
+                    MenuItem(stringResource(R.string.blocked_people), Icons.Default.Person, onBlocked)
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     onAdPrivacy?.let {
-                        MenuItem("Ad privacy choices", Icons.Default.Info, it)
+                        MenuItem(stringResource(R.string.ad_privacy), Icons.Default.Info, it)
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
                     val uriHandler = LocalUriHandler.current
                     // Without a browser, opening a page fails
-                    MenuItem("Terms of use", Icons.AutoMirrored.Filled.List, { runCatching { uriHandler.openUri(Website.terms) } })
+                    MenuItem(stringResource(R.string.terms_of_use), Icons.AutoMirrored.Filled.List, { runCatching { uriHandler.openUri(Website.terms) } })
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                    MenuItem("Privacy policy", Icons.Default.Info, { runCatching { uriHandler.openUri(Website.privacy) } })
+                    MenuItem(stringResource(R.string.privacy_policy), Icons.Default.Info, { runCatching { uriHandler.openUri(Website.privacy) } })
                     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     MenuItem(
-                        "Delete account",
+                        stringResource(R.string.delete_account),
                         Icons.Default.Delete,
                         onDeleteAccount,
-                        supportingText = "Removes your reviews, comments, likes and favorites"
+                        supportingText = stringResource(R.string.delete_account_hint)
                     )
                 }
             }
@@ -132,19 +134,19 @@ fun SettingsContent(
 private fun BlockedDialog(blocked: Map<String, String>, onUnblock: (String) -> Unit, onDismiss: () -> Unit) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Blocked people") },
+        title = { Text(stringResource(R.string.blocked_people)) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
-                if (blocked.isEmpty()) Text("You have not blocked anyone.")
+                if (blocked.isEmpty()) Text(stringResource(R.string.nobody_blocked))
                 blocked.forEach { (id, name) ->
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(name, Modifier.weight(1f))
-                        TextButton(onClick = { onUnblock(id) }) { Text("Unblock") }
+                        TextButton(onClick = { onUnblock(id) }) { Text(stringResource(R.string.unblock)) }
                     }
                 }
             }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { Text("Close") } }
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
     )
 }
 
@@ -157,21 +159,17 @@ private fun DeleteAccountDialog(
 ) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Delete your account?") },
+        title = { Text(stringResource(R.string.delete_account_title)) },
         text = {
             Column(
                 Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
-                Text(
-                    "This cannot be undone. Your account, reviews, comments, likes and favorites " +
-                            "will be deleted. Photos leave the app, but their files may stay on our image " +
-                            "server. Enter your password to confirm."
-                )
+                Text(stringResource(R.string.delete_account_explanation))
                 PasswordField(
                     value = uiState.password,
                     onValueChange = onPasswordChange,
-                    label = "Password",
+                    label = stringResource(R.string.password),
                     modifier = Modifier.testTag("deleteAccountPassword")
                 )
             }
@@ -185,11 +183,11 @@ private fun DeleteAccountDialog(
                     enabled = uiState.password.isNotEmpty(),
                     colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error),
                     modifier = Modifier.testTag("confirmDeleteAccount")
-                ) { Text("Delete account") }
+                ) { Text(stringResource(R.string.delete_account)) }
             }
         },
         dismissButton = {
-            TextButton(onClick = onDismiss, enabled = !uiState.isDeleting) { Text("Cancel") }
+            TextButton(onClick = onDismiss, enabled = !uiState.isDeleting) { Text(stringResource(R.string.cancel)) }
         }
     )
 }

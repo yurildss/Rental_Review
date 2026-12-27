@@ -30,10 +30,17 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
+import com.example.rentalreview.R
+import java.text.Normalizer
 
 private const val SEARCH_THRESHOLD = 10
+private val ACCENTS = Regex("\\p{Mn}+")
+
+/** So that "sao paulo" finds "São Paulo". */
+private fun String.withoutAccents() = Normalizer.normalize(this, Normalizer.Form.NFD).replace(ACCENTS, "")
 
 /**
  * Read-only field that opens a list in a bottom sheet. The list is lazy and has a search box when
@@ -91,7 +98,8 @@ fun <T> SelectField(
         ) {
             var query by remember { mutableStateOf("") }
             val filtered = remember(query, options) {
-                options.filter { optionText(it).contains(query.trim(), ignoreCase = true) }
+                val text = query.trim().withoutAccents()
+                options.filter { optionText(it).withoutAccents().contains(text, ignoreCase = true) }
             }
 
             Text(
@@ -103,7 +111,7 @@ fun <T> SelectField(
                 OutlinedTextField(
                     value = query,
                     onValueChange = { query = it },
-                    placeholder = { Text("Search") },
+                    placeholder = { Text(stringResource(R.string.search)) },
                     leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
                     singleLine = true,
                     shape = MaterialTheme.shapes.medium,
@@ -118,7 +126,7 @@ fun <T> SelectField(
                     ListItem(
                         headlineContent = { Text(text) },
                         trailingContent = {
-                            if (text == selectedText) Icon(Icons.Default.Check, contentDescription = "Selected")
+                            if (text == selectedText) Icon(Icons.Default.Check, contentDescription = stringResource(R.string.selected))
                         },
                         colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                         modifier = Modifier
@@ -133,7 +141,7 @@ fun <T> SelectField(
                 if (filtered.isEmpty()) {
                     item {
                         Text(
-                            "No results for \"$query\"",
+                            stringResource(R.string.no_results, query),
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.padding(24.dp)
                         )

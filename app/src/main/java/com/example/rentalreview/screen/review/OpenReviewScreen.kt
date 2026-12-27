@@ -30,10 +30,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.rentalreview.R
 import com.example.rentalreview.model.InlineAd
 import com.example.rentalreview.model.airbnbListingUrl
 import com.example.rentalreview.screen.ads.adsFor
@@ -94,7 +96,7 @@ fun OpenReviewContent(
 ) {
     Scaffold(
         topBar = {
-            BackTopBar("Review", onBackClick) {
+            BackTopBar(stringResource(R.string.review), onBackClick) {
                 if (uiState.id.isNotEmpty()) moderation?.let {
                     ModerationMenu(reviewTarget(uiState.id, uiState.authorId, uiState.title), uiState.userId, it)
                 }
@@ -117,8 +119,8 @@ fun OpenReviewContent(
         val modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
         if (uiState.notFound) {
             EmptyState(
-                title = "Review not available",
-                description = "It may have been deleted by its author.",
+                title = stringResource(R.string.review_not_available),
+                description = stringResource(R.string.review_deleted_view),
                 modifier = modifier
             )
             return@Scaffold
@@ -181,7 +183,7 @@ private fun ReviewDetails(
                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Icon(
                             Icons.Default.DateRange,
-                            contentDescription = "Rental period",
+                            contentDescription = stringResource(R.string.rental_period),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         Text(
@@ -196,7 +198,7 @@ private fun ReviewDetails(
                 airbnbListingUrl(uiState.listingUrl)?.let { url ->
                     val uriHandler = LocalUriHandler.current
                     OutlinedButton(onClick = { runCatching { uriHandler.openUri(url) } }) {
-                        Text("View listing on Airbnb")
+                        Text(stringResource(R.string.view_on_airbnb))
                     }
                 }
             }
@@ -214,14 +216,14 @@ private fun ReviewDetails(
         }
         item("commentsTitle") {
             Text(
-                "Comments (${uiState.comments.size})",
+                stringResource(R.string.comments_count, uiState.comments.size),
                 style = MaterialTheme.typography.titleLarge,
                 modifier = Modifier.padding(horizontal = 16.dp)
             )
         }
         if (uiState.comments.isEmpty()) item("noComments") {
             Text(
-                "No comments yet. Ask something about this place.",
+                stringResource(R.string.no_comments),
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(16.dp)
             )
