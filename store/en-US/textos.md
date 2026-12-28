@@ -35,4 +35,4 @@ The app is free and shows ads. You must be 18 or older and create an account.
 
 Reviews are the opinions of users. Habitold is not a real estate agency and is not affiliated with Airbnb.
 
-Questions and suggestions: habitold.app@gmail.com
+Questions and suggestions: habitold@zuhub.com.br
