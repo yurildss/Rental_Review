@@ -9,8 +9,8 @@ Os nomes dos campos podem variar um pouco. Se o app passar a coletar outros dado
 | Tipo | App, gratuito |
 | Categoria | Casa e decoração |
 | E-mail de contato | habitold.app@gmail.com |
-| Site | https://yurildss.github.io/Rental_Review/ |
-| Política de privacidade | https://yurildss.github.io/Rental_Review/privacy.html |
+| Site | https://habitold.zuhub.com.br/ |
+| Política de privacidade | https://habitold.zuhub.com.br/privacy.html |
 | Contém anúncios | Sim |
 | Público-alvo | Só 18 anos ou mais |
 | Acesso ao app | Todo o conteúdo exige login: informe uma conta de teste |
@@ -31,7 +31,7 @@ Os nomes dos campos podem variar um pouco. Se o app passar a coletar outros dado
 - Coleta ou compartilha dados: **sim**
 - Criptografados em trânsito: **sim**
 - Criação de conta: usuário e senha
-- Link para excluir a conta: https://yurildss.github.io/Rental_Review/delete-account.html
+- Link para excluir a conta: https://habitold.zuhub.com.br/delete-account.html
 
 | Dado | Coletado | Compartilhado | Obrigatório | Para quê |
 |---|---|---|---|---|
