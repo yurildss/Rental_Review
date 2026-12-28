@@ -35,4 +35,4 @@ O aplicativo é gratuito e mostra anúncios. É preciso ter 18 anos ou mais e cr
 
 As avaliações são opiniões dos usuários. O Habitold não é imobiliária e não tem vínculo com o Airbnb.
 
-Dúvidas e sugestões: habitold.app@gmail.com
+Dúvidas e sugestões: habitold@zuhub.com.br

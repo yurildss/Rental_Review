@@ -8,7 +8,7 @@ Os nomes dos campos podem variar um pouco. Se o app passar a coletar outros dado
 |---|---|
 | Tipo | App, gratuito |
 | Categoria | Casa e decoração |
-| E-mail de contato | habitold.app@gmail.com |
+| E-mail de contato | habitold@zuhub.com.br |
 | Site | https://habitold.zuhub.com.br/ |
 | Política de privacidade | https://habitold.zuhub.com.br/privacy.html |
 | Contém anúncios | Sim |
