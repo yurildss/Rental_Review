@@ -74,15 +74,17 @@ button.text:hover { text-decoration: underline }
 .top nav a.active { box-shadow: inset 0 -3px var(--accent) }
 .menu { position: relative }
 .menu summary { list-style: none; cursor: pointer; border-radius: 50% }
+.actionsRow .menu, .comments .menu { margin-left: auto }
 .menu summary::-webkit-details-marker { display: none }
 .menu > div {
-  position: absolute; right: 0; top: calc(100% + 10px); width: max-content; max-width: min(300px, 80vw); padding: 16px; display: flex;
+  position: absolute; right: 0; top: calc(100% + 10px); width: max-content; max-width: min(300px, 80vw); padding: 10px; display: flex; z-index: 5;
   flex-direction: column; background: var(--surface); border: 1px solid var(--outline-muted); border-radius: 14px;
   box-shadow: 0 12px 32px #0d2c5529; white-space: normal; overflow-wrap: anywhere;
 }
-.menu a { margin-top: 10px; padding: 12px 0; border-top: 1px solid var(--outline-muted); color: var(--text); font-weight: 550; text-decoration: none }
-.menu a:hover { text-decoration: underline }
-.menu button { margin: 0 -8px -8px; border-top: 1px solid var(--outline-muted); border-radius: 0; text-align: start }
+.menu a, .menu button { display: flex; align-items: center; min-height: 44px; padding: 0 8px; border-radius: 10px; color: var(--text); font-weight: 550; text-align: start; text-decoration: none }
+.menu a:hover, .menu button:hover { background: var(--surface-muted); text-decoration: none }
+.menu strong, .menu .hint { padding-inline: 8px }
+.menu .hint { padding-bottom: 8px }
 .avatar {
   display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; flex: none; font-size: 15px;
   font-weight: 700; background: var(--blue-container); color: var(--on-blue-container);
@@ -209,7 +211,7 @@ textarea { display: block; padding-block: 14px; line-height: 1.5; resize: vertic
 .action:hover { background: var(--surface-muted); color: var(--text) }
 .action[aria-pressed=true] { color: var(--blue) }
 .action .icon { width: 20px; height: 20px }
-.owner { display: flex; margin-left: auto }
+.atEnd { display: flex; margin-left: auto }
 .content .action { font-size: 16px }
 .content .actionsRow { margin-top: 8px }
 
@@ -281,6 +283,21 @@ footer .credit a { color: inherit }
 .question { width: min(440px, calc(100vw - 32px)); padding: 28px; border: 0; border-radius: 20px; background: var(--surface); color: var(--text) }
 .question::backdrop { background: #0b142099 }
 .question p { margin-top: 10px; color: var(--text-muted) }
+.question .field, .reasons { margin-top: 18px }
+.reasons legend { margin-bottom: 10px; font-weight: 450; color: var(--text-muted) }
+.reasons label { display: flex; align-items: center; gap: 12px; min-height: 46px; cursor: pointer }
+.reasons input { width: 20px; height: 20px; margin: 0; flex: none; accent-color: var(--blue) }
+.question .error { color: var(--error) }
+.dangerText, .dangerText:hover { color: var(--error) !important }
+.person { display: flex; align-items: center; gap: 16px; margin: 20px 0 32px }
+.person .avatar { width: 64px; height: 64px; font-size: 22px }
+.person p { display: flex; flex-direction: column }
+.person strong { font-size: 19px }
+.people { list-style: none; padding: 0 }
+.people li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 10px; border-bottom: 1px solid var(--outline-muted) }
+.people li:first-child { padding-top: 0 }
+.people .button { flex: none }
+.people + .loading, .form .loading { margin: 0; padding: 0; justify-content: flex-start }
 .question .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 24px }
 
 .search { flex: 1; display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: start }

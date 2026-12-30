@@ -2,6 +2,8 @@ import { useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { AddressLine, Icon, Photos, RatingStars, Tags } from './components'
 import type { Review } from './model'
+import type { ModerationTarget } from './moderation'
+import { ModerationMenu } from './ModerationMenu'
 import { OwnerActions } from './OwnerActions'
 import { toggle } from './reviews'
 import { t } from './texts'
@@ -10,6 +12,11 @@ interface ReviewProps {
   review: Review
   userId: string
 }
+
+/** Reviews do not have the name of their author. */
+export const reviewTarget = ({ id, userId, title }: Review): ModerationTarget => ({
+  reviewId: id, authorId: userId, authorName: t('review_author', title),
+})
 
 /** Summary of a review, shared by every list. */
 export function ReviewCard({ review, userId }: ReviewProps) {
@@ -41,7 +48,11 @@ export function ReviewCard({ review, userId }: ReviewProps) {
           {review.comments.length}
         </Link>
         <SaveButton review={review} userId={userId} />
-        {review.userId === userId && <OwnerActions review={review} />}
+        {review.userId === userId ? (
+          <OwnerActions review={review} />
+        ) : (
+          <ModerationMenu target={reviewTarget(review)} userId={userId} />
+        )}
       </div>
     </article>
   )

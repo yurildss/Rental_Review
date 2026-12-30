@@ -6,10 +6,12 @@ import { ForgotPasswordPage, LoginPage, SignUpPage } from './AuthPages'
 import { Avatar, EmptyState, Icon, Loading, usePageTitle } from './components'
 import { auth } from './firebase'
 import { FavoritesPage, FeedPage, MyReviewsPage } from './FeedPage'
+import { Menu } from './Menu'
 import { errorText, onMessage, showMessage } from './messages'
 import { EditReviewPage, NewReviewPage } from './ReviewFormPage'
 import { ReviewPage } from './ReviewPage'
 import { SearchPage } from './SearchPage'
+import { SettingsPage } from './SettingsPage'
 import { changeLanguage, language, sitePage, t } from './texts'
 import { WelcomePage } from './WelcomePage'
 
@@ -44,6 +46,8 @@ export function App() {
             <Route path="/search" element={user ? <SearchPage userId={user.uid} /> : <ToLogin />} />
             <Route path="/favorites" element={user ? <FavoritesPage key={key} userId={user.uid} /> : <ToLogin />} />
             <Route path="/my-reviews" element={user ? <MyReviewsPage key={key} userId={user.uid} /> : <ToLogin />} />
+            {/* Not to the login, which makes no sense after deleting the account */}
+            <Route path="/settings" element={user ? <SettingsPage user={user} /> : <Navigate to="/" replace />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         )}
@@ -67,20 +71,6 @@ function ForGuests({ user, children }: { user: User | null; children: ReactNode 
 }
 
 function Header({ user }: { user?: User | null }) {
-  const menu = useRef<HTMLDetailsElement>(null)
-  // The browser only closes it with its own button
-  useEffect(() => {
-    const close = (event: Event) => {
-      const outside = event instanceof KeyboardEvent ? event.key === 'Escape' : !menu.current?.contains(event.target as Node)
-      if (outside && menu.current) menu.current.open = false
-    }
-    document.addEventListener('click', close)
-    document.addEventListener('keydown', close)
-    return () => {
-      document.removeEventListener('click', close)
-      document.removeEventListener('keydown', close)
-    }
-  }, [])
   const name = user?.displayName || user?.email || ''
   return (
     <header className="top">
@@ -96,17 +86,15 @@ function Header({ user }: { user?: User | null }) {
               {t('nav_new_review')}
             </Link>
           </span>
-          <details className="menu" ref={menu}>
-            <summary aria-label={t('nav_profile')}><Avatar name={name} /></summary>
-            <div>
-              <strong>{name}</strong>
-              {user.displayName && <span className="hint">{user.email}</span>}
-              <Link to="/my-reviews" onClick={() => void (menu.current!.open = false)}>{t('my_reviews')}</Link>
-              <button className="text" onClick={() => logOut().catch((error) => showMessage(t(errorText(error))))}>
-                {t('log_out')}
-              </button>
-            </div>
-          </details>
+          <Menu label={t('nav_profile')} icon={<Avatar name={name} />}>
+            <strong>{name}</strong>
+            {user.displayName && <span className="hint">{user.email}</span>}
+            <Link to="/my-reviews">{t('my_reviews')}</Link>
+            <Link to="/settings">{t('settings')}</Link>
+            <button className="text" onClick={() => logOut().catch((error) => showMessage(t(errorText(error))))}>
+              {t('log_out')}
+            </button>
+          </Menu>
         </nav>
       )}
       {user === null && (

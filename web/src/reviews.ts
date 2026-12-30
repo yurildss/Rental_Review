@@ -1,23 +1,19 @@
 import {
-  addDoc, arrayRemove, arrayUnion, collection, deleteDoc, doc, getDoc, getDocs, limit, orderBy, query, serverTimestamp,
+  addDoc, arrayRemove, arrayUnion, collection, deleteDoc, doc, documentId, getDoc, getDocs, limit, orderBy, query, serverTimestamp,
   startAfter, updateDoc, where, type QueryConstraint, type QueryDocumentSnapshot,
 } from 'firebase/firestore/lite'
 import { auth, db } from './firebase'
 import type { ReviewContent } from './form'
 import { changeReview } from './lists'
 import { errorText, showMessage } from './messages'
+import { loadBlocked } from './moderation'
 import { toReview, without, withoutCommentsOf, type Comment, type Review } from './model'
 import { t } from './texts'
 
 const PAGE = 6
 const reviews = collection(db, 'reviews')
 
-async function loadBlocked(): Promise<Set<string>> {
-  const user = auth.currentUser
-  if (!user) return new Set()
-  const profile = await getDoc(doc(db, 'users', user.uid))
-  return new Set(Object.keys(profile.data()?.blocked ?? {}))
-}
+const blockedIds = async () => new Set(Object.keys(await loadBlocked()))
 
 export interface FeedPage {
   reviews: Review[]
@@ -27,7 +23,7 @@ export interface FeedPage {
 
 /** Newest first. Reads on when blocked people leave the page short, as the app does. */
 export async function loadFeed(after: QueryDocumentSnapshot | null): Promise<FeedPage> {
-  const blocked = await loadBlocked()
+  const blocked = await blockedIds()
   const page: Review[] = []
   for (;;) {
     const start = after ? [startAfter(after)] : []
@@ -40,13 +36,13 @@ export async function loadFeed(after: QueryDocumentSnapshot | null): Promise<Fee
 }
 
 export async function loadReview(id: string): Promise<Review | null> {
-  const [found, blocked] = await Promise.all([getDoc(doc(reviews, id)), loadBlocked()])
+  const [found, blocked] = await Promise.all([getDoc(doc(reviews, id)), blockedIds()])
   return found.exists() ? withoutCommentsOf(toReview(found.id, found.data()), blocked) : null
 }
 
 /** Every match, newest first. Sorting here avoids a composite index for each filter. */
 async function loadAll(filter: QueryConstraint): Promise<FeedPage> {
-  const [{ docs }, blocked] = await Promise.all([getDocs(query(reviews, filter)), loadBlocked()])
+  const [{ docs }, blocked] = await Promise.all([getDocs(query(reviews, filter)), blockedIds()])
   const found = without(docs.map((review) => toReview(review.id, review.data())), blocked)
   return { reviews: found.sort((a, b) => b.timestamp - a.timestamp), next: null }
 }
@@ -102,4 +98,36 @@ export async function sendComment(reviewId: string, text: string, userId: string
   const comment: Comment = { userId, comment: text, userName: auth.currentUser?.displayName ?? '' }
   await updateDoc(doc(reviews, reviewId), { comments: arrayUnion({ ...comment, timestamp: new Date() }) })
   changeReview(reviewId, (review) => ({ ...review, comments: [...review.comments, comment] }))
+}
+
+const PAGE_TO_CLEAN = 100
+
+/**
+ * Everything the user published or marked, and the reports they sent. Reads every review: Firestore
+ * cannot search for the author inside the comments. Can be repeated if it fails halfway.
+ */
+export async function deleteUserData(userId: string) {
+  const reports = await getDocs(query(collection(db, 'reports'), where('reporterId', '==', userId)))
+  for (const report of reports.docs) await deleteDoc(report.ref)
+  let after: QueryConstraint[] = []
+  for (;;) {
+    const { docs } = await getDocs(query(reviews, orderBy(documentId()), ...after, limit(PAGE_TO_CLEAN)))
+    for (const review of docs) await removeUser(review, userId)
+    if (docs.length < PAGE_TO_CLEAN) return
+    after = [startAfter(docs[docs.length - 1])]
+  }
+}
+
+async function removeUser(review: QueryDocumentSnapshot, userId: string) {
+  const data = review.data()
+  if (data.userId === userId) return deleteDoc(review.ref)
+  for (const field of ['likesIds', 'favoriteIdsUsers']) {
+    if (Array.isArray(data[field]) && data[field].includes(userId)) {
+      await updateDoc(review.ref, { [field]: arrayRemove(userId) })
+    }
+  }
+  // One at a time, as the security rules require
+  for (const comment of Array.isArray(data.comments) ? data.comments : []) {
+    if (comment?.userId === userId) await updateDoc(review.ref, { comments: arrayRemove(comment) })
+  }
 }

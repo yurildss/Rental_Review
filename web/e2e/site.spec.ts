@@ -206,7 +206,7 @@ test('fits a phone', async ({ page }) => {
   await logIn(page, 'longo@example.com')
   await expect(feedTitle(page)).toBeVisible()
   await fits()
-  for (const path of ['/review/long', '/new', '/search', '/favorites', '/my-reviews']) {
+  for (const path of ['/review/long', '/new', '/search', '/favorites', '/my-reviews', '/settings']) {
     await page.goto(path)
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     await fits()
@@ -443,4 +443,124 @@ test('reviews of other people cannot be edited or deleted', async ({ page }) => 
   await expect(page.getByRole('button', { name: /^Curtir/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /^Editar/ })).toHaveCount(0)
   await expect(page.getByRole('button', { name: /^Excluir/ })).toHaveCount(0)
+})
+
+async function allIn(collection: string) {
+  const answer = await fetch(`${DATABASE}/${collection}?pageSize=300`, { headers: { Authorization: 'Bearer owner' } })
+  return ((await answer.json()).documents ?? []) as { name: string; fields: Record<string, any> }[]
+}
+
+test('reports a review and a comment', async ({ page }) => {
+  await open(page, '/review/example1')
+  await page.getByLabel(/^Opções da avaliação/).click()
+  await page.getByRole('button', { name: 'Denunciar avaliação' }).click()
+  const send = page.getByRole('button', { name: 'Enviar denúncia' })
+  await expect(send).toBeDisabled()
+  await page.getByLabel('Spam ou propaganda').check()
+  await send.click()
+  await expect(page.getByText('Agradecemos o aviso.')).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  await expect(page.getByLabel(/^Opções do comentário/)).toHaveCount(1) // Not in her own comment
+  await page.getByLabel('Opções do comentário: Caio Lima').click()
+  await page.getByRole('button', { name: 'Denunciar comentário' }).click()
+  await page.getByLabel('Mostra dados pessoais').check()
+  await send.click()
+  await expect.poll(async () => (await allIn('reports')).length).toBe(2)
+  const reports = (await allIn('reports')).map(({ fields }) => fields)
+  const common = { reporterId: { stringValue: ids.ana }, reviewId: { stringValue: 'example1' }, timestamp: { timestampValue: expect.any(String) } }
+  expect(reports).toContainEqual({
+    ...common, reportedUserId: { stringValue: ids.bia }, comment: { stringValue: '' }, reason: { stringValue: 'Spam or advertising' },
+  })
+  expect(reports).toContainEqual({
+    ...common, reportedUserId: { stringValue: ids.caio }, comment: { stringValue: 'O condomínio aceita cachorro?' },
+    reason: { stringValue: 'Shows personal information' },
+  })
+})
+
+test('blocks from a comment, stops seeing the person and unblocks', async ({ page }) => {
+  await open(page, '/')
+  const caio = page.getByRole('link', { name: 'Casa de praia para fim de semana', exact: true })
+  await expect(caio).toBeVisible()
+  await page.getByRole('link', { name: 'Apartamento claro perto do parque', exact: true }).click()
+  await page.getByLabel('Opções do comentário: Caio Lima').click()
+  await page.getByRole('button', { name: 'Bloquear usuário' }).click()
+  await expect(page.getByRole('heading', { name: 'Bloquear Caio Lima?' })).toBeVisible()
+  await page.getByRole('button', { name: 'Bloquear', exact: true }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await page.getByRole('link', { name: 'Voltar' }).click()
+  await expect(page.locator('article').first()).toBeVisible()
+  await expect(caio).toHaveCount(0) // In the list that was already loaded
+  expect((await saved(`users/${ids.ana}`)).email.stringValue).toBe('ana@example.com')
+
+  await page.getByLabel('Perfil').click()
+  await page.getByRole('link', { name: 'Configurações' }).click()
+  await page.getByRole('button', { name: 'Desbloquear: Caio Lima' }).click()
+  await expect(page.getByText('Você não bloqueou ninguém.')).toBeVisible()
+  await page.goBack()
+  await expect(caio).toBeVisible()
+})
+
+test('blocks who wrote a review', async ({ page }) => {
+  await open(page, '/review/example2')
+  await page.getByLabel(/^Opções da avaliação/).click()
+  await page.getByRole('button', { name: 'Bloquear quem escreveu' }).click()
+  await page.getByRole('button', { name: 'Cancelar' }).click()
+  expect((await saved(`users/${ids.ana}`)).blocked).toBeUndefined()
+  await page.getByLabel(/^Opções da avaliação/).click()
+  await page.getByRole('button', { name: 'Bloquear quem escreveu' }).click()
+  await page.getByRole('button', { name: 'Bloquear', exact: true }).click()
+  await expect(feedTitle(page)).toBeVisible()
+  await expect(page.getByText('Apartamento claro perto do parque')).toBeVisible()
+  await expect(page.getByText('Casa de praia para fim de semana')).toHaveCount(0)
+})
+
+test('deletes the account and all that the person left, and nothing else', async ({ page }) => {
+  const mine = { userId: ids.ana, userName: 'Ana Souza', timestamp: new Date() }
+  const other = { userId: ids.bia, userName: 'Bia Rocha', comment: 'Fica', timestamp: new Date() }
+  await save('reviews/marked', review(ids.caio, 5, {
+    title: 'Com marcas', likesIds: [ids.bia, ids.ana], favoriteIdsUsers: [ids.ana],
+    comments: [{ ...mine, comment: 'Um' }, other, { ...mine, comment: 'Dois' }],
+  }))
+  await save('reports/hers', { reporterId: ids.ana, reason: 'x' })
+  await save('reports/about', { reporterId: ids.bia, reportedUserId: ids.ana, reason: 'x' })
+  // More than one page to clean
+  await Promise.all(Array.from({ length: 101 }, (_, index) => save(`reviews/a${index}`, review(ids.bia, 9000, { likesIds: [] }))))
+  const before = (await allIn('reviews')).length
+
+  await open(page, '/')
+  await page.goto('/settings')
+  await page.getByRole('button', { name: 'Excluir conta' }).click()
+  const dialog = page.getByRole('dialog')
+  const confirm = dialog.getByRole('button', { name: 'Excluir conta' })
+  await expect(confirm).toBeDisabled()
+  await dialog.getByLabel('Senha').fill('Errada123')
+  await confirm.click()
+  await expect(dialog.getByRole('alert')).toHaveText(/incorretos/)
+  expect(await saved('reviews/example3')).not.toBeNull()
+  await dialog.getByLabel('Senha').fill(PASSWORD)
+  await confirm.click()
+  await expect(page.getByText('Sua conta foi excluída')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Quem já morou conta como é' })).toBeVisible()
+
+  const reviews = await allIn('reviews')
+  expect(reviews).toHaveLength(before - 1) // Only example3 was hers
+  expect(JSON.stringify(reviews)).not.toContain(ids.ana)
+  const marked = await saved('reviews/marked')
+  expect(idsIn(marked.likesIds)).toEqual([ids.bia])
+  expect(marked.comments.arrayValue.values).toHaveLength(1)
+  expect(await saved(`users/${ids.ana}`)).toBeNull()
+  expect((await allIn('reports')).map(({ name }) => name.split('/').pop())).toEqual(['about'])
+  await page.goto('/login')
+  await logIn(page)
+  await expect(page.getByRole('alert')).toHaveText(/incorretos/)
+})
+
+test('asks for the email to change the password', async ({ page }) => {
+  await open(page, '/')
+  await page.goto('/settings')
+  await page.getByRole('button', { name: 'Enviar link' }).click()
+  await expect(page.getByText('Enviamos um link para o seu e-mail')).toBeVisible()
+  const answer = await fetch('http://127.0.0.1:9099/emulator/v1/projects/demo-rental-review/oobCodes')
+  expect((await answer.json()).oobCodes.at(-1)).toMatchObject({ email: 'ana@example.com', requestType: 'PASSWORD_RESET' })
 })

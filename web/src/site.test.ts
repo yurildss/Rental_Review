@@ -5,6 +5,7 @@ import { findOptions } from './Combobox'
 import { emptyForm, errorsOf, toContent, toForm } from './form'
 import { applyChange } from './lists'
 import { citiesOf, statesOf, toCountryPlaces, toRows } from './locations'
+import { REASONS } from './moderation'
 import { airbnbListingUrl, isValidPassword, toReview, without } from './model'
 import { sendToCloudinary } from './photos'
 import { siteTexts } from './siteTexts'
@@ -28,7 +29,7 @@ test('every text used in the site exists in both languages', () => {
   const english = { ...readTexts('values'), ...siteTexts.en }
   // The Android app does not repeat the name of the app in Portuguese
   const portuguese = { app_name: '', ...readTexts('values-pt'), ...siteTexts.pt }
-  for (const name of new Set([...used, ...named])) {
+  for (const name of new Set([...used, ...named, ...Object.values(REASONS)])) {
     expect(english, name).toHaveProperty(name)
     expect(portuguese, name).toHaveProperty(name)
   }
@@ -148,8 +149,8 @@ test('options are found without accents, best ones first', () => {
 
 test('a change reaches only its review, and a deleted one leaves', () => {
   const reviews = ['1', '2', '3'].map((id) => toReview(id, {}))
-  expect(applyChange(reviews, '2', () => null).map(({ id }) => id)).toEqual(['1', '3'])
-  expect(applyChange(reviews, '3', (review) => ({ ...review, title: 'New' })).map(({ title }) => title)).toEqual(['', '', 'New'])
+  expect(applyChange(reviews, (review) => (review.id === '2' ? null : review)).map(({ id }) => id)).toEqual(['1', '3'])
+  expect(applyChange(reviews, (review) => ({ ...review, title: review.id })).map(({ title }) => title)).toEqual(['1', '2', '3'])
 })
 
 test('photos go to Cloudinary, and a refused one is an error', async () => {
@@ -161,4 +162,10 @@ test('photos go to Cloudinary, and a refused one is an error', async () => {
   expect((request.body as FormData).get('upload_preset')).toBe('reviewsImages')
   send.mockResolvedValue(Response.json({ error: {} }, { status: 400 }))
   await expect(sendToCloudinary(new Blob(['x']))).rejects.toThrow('400')
+})
+
+test('the reasons of a report are the ones of the app', () => {
+  const kotlin = readFileSync('../app/src/main/java/com/example/rentalreview/screen/moderation/Moderation.kt', 'utf8')
+  const inApp = [...kotlin.matchAll(/"([^"]+)" to R\.string\.(reason_\w+)/g)].map(([, reason, text]) => [reason, text])
+  expect(Object.entries(REASONS)).toEqual(inApp)
 })

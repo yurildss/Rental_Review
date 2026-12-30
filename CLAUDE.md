@@ -61,7 +61,7 @@ The application id is `com.habitold.app`, which `app/google-services.json` must 
 
 **Reporting and blocking**, which Google Play requires, are in `screen/moderation`: a screen with other people's content places `ModerationDialogs` once and passes the `ModerationViewModel` down as `ModerationActions`. Blocked people are the `blocked` map (id to name) in the user's own profile. `StorageServiceImpl` leaves them out of everything it returns, and `hideBlocked` in each ViewModel hides what was already loaded. Reports go to the `reports` collection, which the app only writes: they are read in the Firebase console.
 
-**Deleting an account** (`SettingsViewModel`) confirms the password, then runs `StorageService.deleteUserData`, then deletes the login. New places that store a user id must be added to `deleteUserData`.
+**Deleting an account** (`SettingsViewModel`) confirms the password, then runs `StorageService.deleteUserData`, then deletes the login. New places that store a user id must be added to `deleteUserData`, here and in `web/src/reviews.ts`.
 
 There are two different `ReviewUiState` classes: `screen/home` (shared by all list screens) and `screen/review` (detail screen only). Check the import.
 
@@ -77,19 +77,19 @@ Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core l
 
 **Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. GitHub Pages publishes it from `master` at https://habitold.zuhub.com.br/, and the app links to it through `common/Website.kt`. The address comes from `docs/CNAME` and a CNAME record at Registro.br, where `zuhub.com.br`, the umbrella domain for all the owner's projects, is registered. AdMob finds `app-ads.txt` only while the developer website on Google Play is this address. When the app collects, shares or deletes data differently, change these pages in both languages.
 
-**Web version** (`web/`, React + TypeScript + Vite, not published yet) is the app for the browser, on the same Firebase accounts, documents and rules; so far it has everything but the profile, reporting, blocking and deleting the account. Run in `web/`, with Java 21+ in the PATH:
+**Web version** (`web/`, React + TypeScript + Vite, not published yet) is the app for the browser, on the same Firebase accounts, documents and rules, with every feature but the ads. Run in `web/`, with Java 21+ in the PATH:
 
 ```bash
 npm ci
 npm run demo       # the site at http://127.0.0.1:5173 with example data (demo/seed.mjs)
 npm test           # unit tests
-npm run e2e        # browser tests
+npm run e2e        # browser tests in Chromium; E2E_BROWSER=firefox or webkit (Safari) for the others
 ```
 
 - Texts come from the Android `strings.xml` (`androidTexts.ts`), so renaming one there can break the site; only what the app does not have goes in `src/siteTexts.ts`. The mapping, labels and validation in `src/model.ts` and `src/labels.ts` repeat Kotlin code: change both.
 - Without `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_PROJECT_ID` and `VITE_FIREBASE_APP_ID` it only talks to the local emulators.
 - Places come from `app/src/main/assets/locations` (`locationFiles.ts`). With the local emulators photos are not sent to Cloudinary: a small copy goes inside the review.
-- Lists are kept by browser history entry (`src/lists.ts`) to go back to the same place. Whatever changes a review must call `changeReview`, which updates every list and page showing it.
+- Lists are kept by browser history entry (`src/lists.ts`) to go back to the same place. Whatever changes or hides reviews must call `changeReview` or `changeReviews`, which update every list and page showing them.
 - A new field on `Review` also goes in `toReview` (`src/model.ts`), `toForm` and `toContent` (`src/form.ts`).
 - It uses Firestore Lite, which always reads from the server and has no listeners. The build copies `docs/`, so the pages Google Play links to stay at the same addresses.
 

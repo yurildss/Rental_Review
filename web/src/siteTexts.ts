@@ -51,6 +51,7 @@ export const siteTexts = {
     site_my_reviews_hint: 'What you wrote. Only you can edit or delete it.',
     site_favorites_hint: 'The reviews you saved to read later.',
     site_main_menu: 'Main menu',
+    site_blocked_hint: 'You do not see what they publish.',
   },
   pt: {
     site_headline: 'Quem já morou conta como é',
@@ -103,5 +104,6 @@ export const siteTexts = {
     site_my_reviews_hint: 'O que você escreveu. Só você pode editar ou excluir.',
     site_favorites_hint: 'As avaliações que você salvou para ler depois.',
     site_main_menu: 'Menu principal',
+    site_blocked_hint: 'Você não vê o que elas publicam.',
   },
 } satisfies Record<'en' | 'pt', Record<string, string>>

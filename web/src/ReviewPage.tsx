@@ -5,8 +5,9 @@ import { addressText, periodText } from './labels'
 import { onReviewChange } from './lists'
 import { errorText, showMessage } from './messages'
 import { airbnbListingUrl, type Comment, type Review } from './model'
+import { ModerationMenu } from './ModerationMenu'
 import { OwnerActions } from './OwnerActions'
-import { LikeButton, SaveButton } from './ReviewCard'
+import { LikeButton, reviewTarget, SaveButton } from './ReviewCard'
 import { loadReview, sendComment } from './reviews'
 import { t } from './texts'
 
@@ -31,8 +32,8 @@ export function ReviewPage({ userId }: { userId: string }) {
   }, [id])
   useEffect(load, [load])
   useEffect(
-    () => onReviewChange((changed, change) => changed === id && setReview((shown) => shown && change(shown))),
-    [id],
+    () => onReviewChange((change) => setReview((shown) => shown && change(shown))),
+    [],
   )
   const loaded = Boolean(review)
   useEffect(() => {
@@ -82,7 +83,11 @@ export function ReviewPage({ userId }: { userId: string }) {
           <div className="actionsRow">
             <LikeButton review={review} userId={userId} />
             <SaveButton review={review} userId={userId} />
-            {review.userId === userId && <OwnerActions review={review} onDeleted={() => navigate('/my-reviews', { replace: true })} />}
+            {review.userId === userId ? (
+              <OwnerActions review={review} onDeleted={() => navigate('/my-reviews', { replace: true })} />
+            ) : (
+              <ModerationMenu target={reviewTarget(review)} userId={userId} onBlocked={() => navigate('/', { replace: true })} />
+            )}
           </div>
         </div>
         <aside>
@@ -102,7 +107,7 @@ export function ReviewPage({ userId }: { userId: string }) {
           {review.comments.length ? (
             <ul className="comments">
               {review.comments.map((comment, index) => (
-                <CommentItem key={index} comment={comment} mine={comment.userId === userId} />
+                <CommentItem key={index} reviewId={review.id} comment={comment} userId={userId} />
               ))}
             </ul>
           ) : (
@@ -182,12 +187,22 @@ function CommentForm({ reviewId, userId }: { reviewId: string; userId: string })
   )
 }
 
-const CommentItem = ({ comment, mine }: { comment: Comment; mine: boolean }) => (
-  <li>
-    <Avatar name={comment.userName} />
-    <div>
-      <strong>{mine ? t('you') : comment.userName || t('unnamed_user')}</strong>
-      <p>{comment.comment}</p>
-    </div>
-  </li>
-)
+function CommentItem({ reviewId, comment, userId }: { reviewId: string; comment: Comment; userId: string }) {
+  const mine = comment.userId === userId
+  const name = comment.userName || t('unnamed_user')
+  return (
+    <li>
+      <Avatar name={comment.userName} />
+      <div>
+        <strong>{mine ? t('you') : name}</strong>
+        <p>{comment.comment}</p>
+      </div>
+      {!mine && (
+        <ModerationMenu
+          target={{ reviewId, authorId: comment.userId, authorName: name, comment: comment.comment }}
+          userId={userId}
+        />
+      )}
+    </li>
+  )
+}

@@ -146,7 +146,7 @@ const Field = ({ label, ...input }: FieldProps) => (
   </label>
 )
 
-function PasswordField({ label, describedBy, ...input }: FieldProps & { describedBy?: string }) {
+export function PasswordField({ label, describedBy, ...input }: FieldProps & { describedBy?: string }) {
   const [visible, setVisible] = useState(false)
   return (
     <div className="field">

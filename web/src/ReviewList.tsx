@@ -59,7 +59,7 @@ export function ReviewList({ userId, load: firstLoad, empty, toolbar, filter }: 
   }, [load, restored])
 
   useEffect(
-    () => onReviewChange((id, change) => setPage((page) => ({ ...page, reviews: applyChange(page.reviews, id, change) }))),
+    () => onReviewChange((change) => setPage((page) => ({ ...page, reviews: applyChange(page.reviews, change) }))),
     [],
   )
 
