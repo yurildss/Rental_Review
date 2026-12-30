@@ -89,6 +89,7 @@ export function FeedPage({ userId }: { userId: string }) {
   return (
     <div className="page">
       <h1>{t('latest_reviews')}</h1>
+      <p className="lead">{t('site_feed_hint')}</p>
       <div className="grid">
         {reviews.map((review) => (
           <ReviewCard key={review.id} review={review} userId={userId} />

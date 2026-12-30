@@ -4,6 +4,7 @@ import { logIn, register, sendPasswordEmail } from './account'
 import { usePageTitle } from './components'
 import { errorText, showMessage } from './messages'
 import { isValidEmail, isValidPassword } from './model'
+import { Street } from './Street'
 import { sitePage, t } from './texts'
 
 export function LoginPage() {
@@ -116,18 +117,23 @@ function AuthForm({ title, hint, action, onSubmit, links, children }: AuthFormPr
   }
 
   return (
-    // The messages of the browser would come in its own language
-    <form className="auth" onSubmit={submit} noValidate>
-      <img src="/house.webp" alt="" width="140" height="140" />
-      <h1>{t(title)}</h1>
-      <p className="hint">{t(hint)}</p>
-      {children}
-      <p className="error" role="alert">{error && t(error)}</p>
-      <button className="button" disabled={sending}>
-        {sending ? <span className="spinner" role="img" aria-label={t('site_loading')} /> : t(action)}
-      </button>
-      {links}
-    </form>
+    <div className="split">
+      {/* noValidate: the messages of the browser would come in its own language */}
+      <form className="auth" onSubmit={submit} noValidate>
+        <h1>{t(title)}</h1>
+        <p className="hint">{t(hint)}</p>
+        {children}
+        <p className="error" role="alert">{error && t(error)}</p>
+        <button className="button" disabled={sending}>
+          {sending ? <span className="spinner" role="img" aria-label={t('site_loading')} /> : t(action)}
+        </button>
+        {links}
+      </form>
+      <div className="scene">
+        <p>{t('site_headline')}</p>
+        <Street />
+      </div>
+    </div>
   )
 }
 

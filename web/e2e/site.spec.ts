@@ -13,7 +13,7 @@ const feedTitle = (page: Page) => page.getByRole('heading', { name: 'Avaliaçõe
 
 test('creates an account that the app also understands', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('link', { name: 'Criar conta' }).click()
+  await page.getByRole('link', { name: 'Criar conta grátis' }).click()
   const send = page.getByRole('button', { name: 'Criar conta' })
   const error = page.getByRole('alert')
   await send.click()
@@ -52,6 +52,7 @@ test('explains why the login failed, stays logged in and logs out', async ({ pag
   await expect(feedTitle(page)).toBeVisible()
   await page.reload()
   await expect(feedTitle(page)).toBeVisible()
+  await page.getByLabel('Perfil').click()
   await page.getByRole('button', { name: 'Sair' }).click()
   await expect(page.getByRole('heading', { name: 'Quem já morou conta como é' })).toBeVisible()
 })
@@ -102,9 +103,13 @@ test('opens a review from the feed, changes the photo and reads the comments', a
   }
   await card.click()
   await expect(page.getByRole('heading', { level: 1, name: 'Apartamento claro perto do parque' })).toBeVisible()
-  await expect(page.getByText('1/3')).toBeVisible()
-  await page.getByRole('button', { name: 'Próxima foto' }).click()
-  await expect(page.getByText('2/3')).toBeVisible()
+  await page.getByRole('button', { name: 'Abrir a foto 2' }).click()
+  const photos = page.getByRole('dialog')
+  await expect(photos.getByText('2/3')).toBeVisible()
+  await photos.getByRole('button', { name: 'Próxima foto' }).click()
+  await expect(photos.getByText('3/3')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(photos).toHaveCount(0)
   await expect(page.getByRole('listitem').first()).toHaveText(/Caio Lima.*cachorro/)
   await expect(page.getByRole('listitem').last()).toHaveText(/Você.*10 kg/)
   await page.goBack()
@@ -166,7 +171,7 @@ test('deleted reviews and wrong addresses have an explanation', async ({ page })
 test('changes the language and keeps the pages that Google Play needs', async ({ page, request }) => {
   await page.goto('/')
   await page.getByRole('button', { name: 'English' }).click()
-  await expect(page.getByRole('link', { name: 'Create account' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Create free account' })).toBeVisible()
   await page.reload()
   await page.getByRole('link', { name: 'Terms of use' }).click()
   await expect(page).toHaveURL(/\/en\/terms\.html$/)
@@ -174,6 +179,16 @@ test('changes the language and keeps the pages that Google Play needs', async ({
   for (const path of ['privacy.html', 'terms.html', 'delete-account.html', 'en/privacy.html', 'app-ads.txt']) {
     expect(await (await request.get(`/${path}`)).text()).not.toContain('id="root"')
   }
+})
+
+test('photos can be changed in a card without opening the review', async ({ page }) => {
+  await page.goto('/login')
+  await logIn(page)
+  const card = page.locator('article').first()
+  await card.hover()
+  await card.getByRole('button', { name: 'Próxima foto' }).click()
+  await expect(card.getByText('2/3')).toBeVisible()
+  await expect(feedTitle(page)).toBeVisible()
 })
 
 test('fits a phone', async ({ page }) => {

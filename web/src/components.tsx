@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { addressText, typeLabel } from './labels'
 import type { Address } from './model'
 import { t } from './texts'
@@ -19,6 +19,12 @@ const ICONS = {
   comment: 'M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm0 14H6l-2 2V4h16v12z',
   person: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z',
   back: 'M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z',
+  search:
+    'M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z',
+  edit: 'M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z',
+  home: 'M12 5.69l5 4.5V18h-2v-6H9v6H7v-7.81l5-4.5M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z',
+  photos: 'M22 16V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2zm-11-4 2.03 2.71L16 11l4 5H8l3-4zM2 6v14a2 2 0 0 0 2 2h14v-2H4V6H2z',
+  close: 'M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z',
   previous: 'M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z',
   next: 'M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z',
 }
@@ -43,11 +49,17 @@ interface EmptyStateProps {
 }
 export const EmptyState = ({ title, hint, children }: EmptyStateProps) => (
   <div className="empty">
-    <img src="/house.webp" alt="" width="180" height="180" />
+    <span className="badge"><Icon name="home" /></span>
     <h1>{title}</h1>
     <p>{hint}</p>
     {children}
   </div>
+)
+
+export const Avatar = ({ name }: { name: string }) => (
+  <span className="avatar" aria-hidden="true">
+    {name.trim() ? name.trim().split(/\s+/).slice(0, 2).map((word) => [...word][0].toUpperCase()).join('') : <Icon name="person" />}
+  </span>
 )
 
 export const RatingStars = ({ rating }: { rating: number }) => (
@@ -80,13 +92,17 @@ export function AddressLine({ address }: { address: Address }) {
 }
 
 /** Photos to swipe on a phone, or to change with the buttons and the keyboard. */
-export function Photos({ urls, onClick }: { urls: string[]; onClick?: () => void }) {
+export function Photos({ urls, onClick, first = 0 }: { urls: string[]; onClick?: () => void; first?: number }) {
   const strip = useRef<HTMLDivElement>(null)
-  const [current, setCurrent] = useState(0)
+  const [current, setCurrent] = useState(first)
+  useLayoutEffect(() => {
+    if (strip.current) strip.current.scrollLeft = first * strip.current.clientWidth
+  }, [first])
   if (!urls.length) {
     return (
       <div className="photos none">
-        <img src="/house.webp" alt={t('no_photos')} loading="lazy" />
+        <Icon name="home" />
+        {t('no_photos')}
       </div>
     )
   }

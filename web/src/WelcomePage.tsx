@@ -1,6 +1,13 @@
 import { Link } from 'react-router'
-import { usePageTitle } from './components'
+import { Icon, usePageTitle } from './components'
+import { Street } from './Street'
 import { t } from './texts'
+
+const FEATURES = [
+  ['site_read', 'search'],
+  ['site_share', 'edit'],
+  ['site_airbnb', 'home'],
+] as const
 
 export function WelcomePage() {
   usePageTitle()
@@ -9,18 +16,20 @@ export function WelcomePage() {
       <div className="hero">
         <div>
           <h1>{t('site_headline')}</h1>
-          <p>{t('description')}</p>
+          <p>{t('site_subtitle')}</p>
           <div className="actions">
-            <Link className="button accent" to="/signup">{t('create_account')}</Link>
-            <Link className="button onBlue" to="/login">{t('log_in')}</Link>
+            <Link className="button accent" to="/signup">{t('site_start')}</Link>
+            <Link className="button onBlue" to="/login">{t('site_have_account')}</Link>
           </div>
         </div>
-        <img src="/house.webp" alt="" width="720" height="720" />
+        <Street />
       </div>
       <div className="features">
-        {['site_read', 'site_share', 'site_airbnb'].map((name) => (
+        <h2>{t('site_how')}</h2>
+        {FEATURES.map(([name, icon]) => (
           <section key={name}>
-            <h2>{t(name)}</h2>
+            <span className="badge"><Icon name={icon} /></span>
+            <h3>{t(name)}</h3>
             <p>{t(`${name}_hint`)}</p>
           </section>
         ))}

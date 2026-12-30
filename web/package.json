@@ -10,6 +10,7 @@
     "emulators": "npx --yes firebase-tools@15.40.0 emulators:exec --config ../e2e/firebase.json --project demo-rental-review --only auth,firestore"
   },
   "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
     "firebase": "^13.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router'
-import { AddressLine, EmptyState, Icon, Loading, Photos, RatingStars, Tags, usePageTitle } from './components'
-import { periodText } from './labels'
+import { Avatar, EmptyState, Icon, Loading, Photos, RatingStars, Tags, usePageTitle } from './components'
+import { addressText, periodText } from './labels'
 import { errorText } from './messages'
 import { airbnbListingUrl, type Comment, type Review } from './model'
 import { Counts } from './ReviewCard'
@@ -45,6 +45,7 @@ export function ReviewPage({ userId }: { userId: string }) {
     )
   }
 
+  const address = addressText(review.address)
   const period = periodText(review.startDate, review.endDate)
   // Checked again: what is saved may not come from the app
   const listing = airbnbListingUrl(review.listingUrl)
@@ -63,25 +64,26 @@ export function ReviewPage({ userId }: { userId: string }) {
         {t('latest_reviews')}
       </Link>
       <article className="review">
-        <Photos urls={review.photos} />
-        <div>
+        <Gallery urls={review.photos} />
+        <div className="content">
+          <Tags platform={review.platform} type={review.type} />
           <h1>{review.title}</h1>
-          <div className="rating">
-            <RatingStars rating={review.rating} />
-            <Tags platform={review.platform} type={review.type} />
-          </div>
-          <AddressLine address={review.address} />
-          {period && (
-            <p className="line">
-              <Icon name="date" label={t('rental_period')} />
-              <span>{period}</span>
-            </p>
-          )}
           <p className="text">{review.review}</p>
+          <Counts review={review} userId={userId} />
+        </div>
+        <aside>
+          <h2>{t('site_about_stay')}</h2>
+          <dl>
+            <dt>{t('site_rating')}</dt>
+            <dd><RatingStars rating={review.rating} /></dd>
+            {address && <><dt>{t('site_address')}</dt><dd>{address}</dd></>}
+            {period && <><dt>{t('rental_period')}</dt><dd>{period}</dd></>}
+          </dl>
           {listing && (
             <a className="button outlined" href={listing} target="_blank" rel="noreferrer">{t('view_on_airbnb')}</a>
           )}
-          <Counts review={review} userId={userId} />
+        </aside>
+        <div className="content">
           <h2>{t('comments_count', review.comments.length)}</h2>
           {review.comments.length ? (
             <ul className="comments">
@@ -98,9 +100,47 @@ export function ReviewPage({ userId }: { userId: string }) {
   )
 }
 
+/** On wide screens up to three photos side by side; on a phone, one at a time. All of them open in full screen. */
+function Gallery({ urls }: { urls: string[] }) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  const [opened, setOpened] = useState<number>()
+  useEffect(() => {
+    if (opened !== undefined) dialog.current?.showModal()
+  }, [opened])
+  if (!urls.length) return null
+  return (
+    <>
+      <div className="onPhone">
+        <Photos urls={urls} onClick={() => setOpened(0)} />
+      </div>
+      <div className={`gallery with${Math.min(urls.length, 3)}`}>
+        {urls.slice(0, 3).map((url, index) => (
+          <button key={index} aria-label={t('site_open_photo', index + 1)} onClick={() => setOpened(index)}>
+            <img src={url} alt={t('property_photo', index + 1, urls.length)} />
+          </button>
+        ))}
+        {urls.length > 1 && (
+          <button className="all" onClick={() => setOpened(0)}>
+            <Icon name="photos" />
+            {t('site_all_photos', urls.length)}
+          </button>
+        )}
+      </div>
+      {opened !== undefined && (
+        <dialog ref={dialog} onClose={() => setOpened(undefined)} aria-label={t('photos')}>
+          <Photos urls={urls} first={opened} />
+          <button className="close" aria-label={t('close')} onClick={() => dialog.current?.close()}>
+            <Icon name="close" />
+          </button>
+        </dialog>
+      )}
+    </>
+  )
+}
+
 const CommentItem = ({ comment, mine }: { comment: Comment; mine: boolean }) => (
   <li>
-    <span className="avatar"><Icon name="person" /></span>
+    <Avatar name={comment.userName} />
     <div>
       <strong>{mine ? t('you') : comment.userName || t('unnamed_user')}</strong>
       <p>{comment.comment}</p>

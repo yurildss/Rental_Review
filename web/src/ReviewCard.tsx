@@ -13,8 +13,8 @@ export function ReviewCard({ review, userId }: { review: Review; userId: string 
       <Photos urls={review.photos} onClick={() => link.current?.click()} />
       <div className="body">
         <div className="rating">
-          <RatingStars rating={review.rating} />
           <Tags platform={review.platform} type={review.type} />
+          <RatingStars rating={review.rating} />
         </div>
         <h2>
           <Link ref={link} to={`/review/${review.id}`} state={{ fromList: true }}>{review.title}</Link>

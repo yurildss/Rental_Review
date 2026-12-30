@@ -1,9 +1,9 @@
 import { onAuthStateChanged, type User } from 'firebase/auth'
-import { useEffect, useState, type ReactNode } from 'react'
-import { Link, Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigationType } from 'react-router'
 import { logOut } from './account'
 import { ForgotPasswordPage, LoginPage, SignUpPage } from './AuthPages'
-import { EmptyState, Loading, usePageTitle } from './components'
+import { Avatar, EmptyState, Loading, usePageTitle } from './components'
 import { auth } from './firebase'
 import { FeedPage } from './FeedPage'
 import { errorText, onMessage, showMessage } from './messages'
@@ -57,39 +57,72 @@ function ForGuests({ user, children }: { user: User | null; children: ReactNode 
 }
 
 function Header({ user }: { user?: User | null }) {
+  const menu = useRef<HTMLDetailsElement>(null)
+  // The browser only closes it with its own button
+  useEffect(() => {
+    const close = (event: Event) => {
+      const outside = event instanceof KeyboardEvent ? event.key === 'Escape' : !menu.current?.contains(event.target as Node)
+      if (outside && menu.current) menu.current.open = false
+    }
+    document.addEventListener('click', close)
+    document.addEventListener('keydown', close)
+    return () => {
+      document.removeEventListener('click', close)
+      document.removeEventListener('keydown', close)
+    }
+  }, [])
+  const name = user?.displayName || user?.email || ''
   return (
     <header className="top">
-      <Link className="brand" to="/">
-        <img src="/icon.png" alt="" width="36" height="36" />
-        {t('app_name')}
-      </Link>
+      <Brand />
       {user && (
         <nav>
-          {user.displayName && <span className="userName">{user.displayName}</span>}
-          <button className="text" onClick={() => logOut().catch((error) => showMessage(t(errorText(error))))}>
-            {t('log_out')}
-          </button>
+          <NavLink to="/" end>{t('nav_home')}</NavLink>
+          <details className="menu" ref={menu}>
+            <summary aria-label={t('nav_profile')}><Avatar name={name} /></summary>
+            <div>
+              <strong>{name}</strong>
+              {user.displayName && <span className="hint">{user.email}</span>}
+              <button className="text" onClick={() => logOut().catch((error) => showMessage(t(errorText(error))))}>
+                {t('log_out')}
+              </button>
+            </div>
+          </details>
         </nav>
       )}
       {user === null && (
         <nav>
           <Link to="/login">{t('log_in')}</Link>
+          <Link className="button small" to="/signup">{t('create_account')}</Link>
         </nav>
       )}
     </header>
   )
 }
 
+const Brand = () => (
+  <Link className="brand" to="/">
+    <img src="/icon.png" alt="" width="36" height="36" />
+    {t('app_name')}
+  </Link>
+)
+
 function Footer() {
   const other = language === 'pt' ? 'en' : 'pt'
   return (
     <footer>
-      <a href={sitePage('privacy.html')}>{t('site_privacy')}</a>
-      <a href={sitePage('terms.html')}>{t('terms_of_use')}</a>
-      <a href={sitePage('delete-account.html')}>{t('delete_account')}</a>
-      <button className="text" lang={other} onClick={() => changeLanguage(other)}>
-        {other === 'pt' ? 'Português' : 'English'}
-      </button>
+      <div>
+        <Brand />
+        <p>{t('site_footer')}</p>
+      </div>
+      <nav>
+        <a href={sitePage('privacy.html')}>{t('site_privacy')}</a>
+        <a href={sitePage('terms.html')}>{t('terms_of_use')}</a>
+        <a href={sitePage('delete-account.html')}>{t('delete_account')}</a>
+        <button className="text" lang={other} onClick={() => changeLanguage(other)}>
+          {other === 'pt' ? 'Português' : 'English'}
+        </button>
+      </nav>
     </footer>
   )
 }
