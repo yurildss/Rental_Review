@@ -77,6 +77,19 @@ Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core l
 
 **Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. GitHub Pages publishes it from `master` at https://habitold.zuhub.com.br/, and the app links to it through `common/Website.kt`. The address comes from `docs/CNAME` and a CNAME record at Registro.br, where `zuhub.com.br`, the umbrella domain for all the owner's projects, is registered. AdMob finds `app-ads.txt` only while the developer website on Google Play is this address. When the app collects, shares or deletes data differently, change these pages in both languages.
 
+**Web version** (`web/`, React + TypeScript + Vite, not published yet) is the app for the browser, on the same Firebase accounts, documents and rules; so far it has login, sign up, feed and review. Run in `web/`, with Java 21+ in the PATH:
+
+```bash
+npm ci
+npm run demo       # the site at http://127.0.0.1:5173 with example data (demo/seed.mjs)
+npm test           # unit tests
+npm run e2e        # browser tests
+```
+
+- Texts come from the Android `strings.xml` (`androidTexts.ts`), so renaming one there can break the site; only what the app does not have goes in `src/siteTexts.ts`. The mapping, labels and validation in `src/model.ts` and `src/labels.ts` repeat Kotlin code: change both.
+- Without `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_PROJECT_ID` and `VITE_FIREBASE_APP_ID` it only talks to the local emulators.
+- It uses Firestore Lite, which always reads from the server and has no listeners. The build copies `docs/`, so the pages Google Play links to stay at the same addresses.
+
 **Photo cleanup** (`scripts/clean_photos.mjs`, tested with `node --test 'scripts/*.test.mjs'`) runs daily on GitHub (`.github/workflows/photos.yml`) and deletes from Cloudinary the photos that no review uses. It needs three repository secrets (`CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and `FIREBASE_SERVICE_ACCOUNT`, whose only role is Cloud Datastore Viewer) and only counts unless the repository variable `DELETE_PHOTOS` is `true`, as it is now. The app and the website tell people that their photos are erased in a few days, so it must keep running: GitHub turns it off after 60 days without activity in the repository. A new place that stores photo addresses must be added to it, or its photos will be deleted.
 
 ## Known issues
