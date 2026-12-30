@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { createAccount, PASSWORD, review, save, seed } from '../demo/seed.mjs'
+import { createAccount, PASSWORD, PLACES, review, save, seed } from '../demo/seed.mjs'
 
 let ids: { ana: string; bia: string; caio: string }
 test.beforeEach(async () => void (ids = await seed()))
@@ -96,7 +96,7 @@ test('opens a review from the feed, changes the photo and reads the comments', a
   const card = page.locator('article').first()
   const { height } = (await card.boundingBox())!
   // Anywhere in the card, not only on the title
-  for (const y of [60, height - 10]) {
+  for (const y of [60, height - 70]) {
     await card.click({ position: { x: 40, y } })
     await expect(page).toHaveURL(/example1$/)
     await page.goBack()
@@ -119,7 +119,7 @@ test('opens a review from the feed, changes the photo and reads the comments', a
 test('comes back from a review to the same place in the feed', async ({ page }) => {
   await page.goto('/login')
   await logIn(page)
-  const last = page.getByRole('link', { name: 'Imóvel de exemplo 11' })
+  const last = page.getByRole('link', { name: 'Imóvel de exemplo 11', exact: true })
   await expect(async () => {
     await page.mouse.wheel(0, 3000)
     await expect(last).toBeInViewport({ timeout: 500 })
@@ -127,7 +127,7 @@ test('comes back from a review to the same place in the feed', async ({ page }) 
   await last.click()
   await expect(page.getByRole('heading', { level: 1, name: 'Imóvel de exemplo 11' })).toBeVisible()
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(0)
-  await page.getByRole('link', { name: 'Avaliações recentes' }).click()
+  await page.getByRole('link', { name: 'Voltar' }).click()
   await expect(last).toBeInViewport()
 })
 
@@ -147,7 +147,7 @@ test('what people write is never run as part of the page', async ({ page }) => {
   await page.goto('/review/attack')
   await logIn(page)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(attack)
-  await expect(page.locator('article a')).toHaveCount(0)
+  await expect(page.locator('aside a')).toHaveCount(0)
 })
 
 test('tells when there is no connection and can try again', async ({ page }) => {
@@ -206,7 +206,241 @@ test('fits a phone', async ({ page }) => {
   await logIn(page, 'longo@example.com')
   await expect(feedTitle(page)).toBeVisible()
   await fits()
-  await page.goto('/review/long')
-  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await fits()
+  for (const path of ['/review/long', '/new', '/search', '/favorites', '/my-reviews']) {
+    await page.goto(path)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await fits()
+  }
+})
+
+const DATABASE = 'http://127.0.0.1:8080/v1/projects/demo-rental-review/databases/(default)/documents'
+async function saved(path: string) {
+  const answer = await fetch(`${DATABASE}/${path}`, { headers: { Authorization: 'Bearer owner' } })
+  return answer.ok ? (await answer.json()).fields : null
+}
+const idsIn = (field: { arrayValue: { values?: { stringValue: string }[] } }) =>
+  (field.arrayValue.values ?? []).map((value) => value.stringValue)
+
+async function choose(page: Page, label: string, typed: string, option: string) {
+  const field = page.getByRole('combobox', { name: label })
+  await expect(field).toBeEnabled()
+  await field.click()
+  await field.fill(typed)
+  await page.getByRole('option', { name: option, exact: true }).click()
+  await expect(field).toHaveValue(option)
+}
+
+async function open(page: Page, path: string) {
+  await page.goto(path === '/' ? '/login' : path)
+  await logIn(page)
+  await expect(page.getByLabel('Perfil')).toBeVisible()
+}
+
+test('likes and saves from the feed, and finds it in the favorites', async ({ page }) => {
+  await open(page, '/')
+  const card = page.locator('article').nth(1)
+  const like = card.getByRole('button', { name: /^Curtir/ })
+  await like.click()
+  await expect(like).toHaveText('2')
+  await expect(like).toHaveAttribute('aria-pressed', 'true')
+  await card.getByRole('button', { name: /^Salvar/ }).click()
+  await expect.poll(async () => idsIn((await saved('reviews/example2')).likesIds)).toEqual([ids.bia, ids.ana])
+  await expect.poll(async () => idsIn((await saved('reviews/example2')).favoriteIdsUsers)).toEqual([ids.ana])
+
+  await page.getByRole('link', { name: 'Favoritos' }).first().click()
+  await expect(page.locator('article h2')).toHaveText(['Casa de praia para fim de semana'])
+  await page.getByRole('button', { name: /^Curtir/ }).click()
+  await expect.poll(async () => idsIn((await saved('reviews/example2')).likesIds)).toEqual([ids.bia])
+})
+
+test('a like that could not be saved is undone', async ({ page }) => {
+  await open(page, '/')
+  const like = page.locator('article').first().getByRole('button', { name: /^Curtir/ })
+  await expect(like).toHaveText('2')
+  await page.route('**/documents:commit*', (route) => route.abort())
+  await like.click()
+  await expect(page.locator('.message p')).toBeVisible()
+  await expect(like).toHaveText('2')
+  await expect(like).toHaveAttribute('aria-pressed', 'true')
+})
+
+test('what is done in the review also changes the list left behind', async ({ page }) => {
+  await open(page, '/')
+  await page.getByRole('link', { name: 'Casa de praia para fim de semana', exact: true }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Casa de praia para fim de semana' })).toBeVisible()
+  await page.getByRole('button', { name: /^Curtir/ }).click()
+  await page.getByLabel('Escreva um comentário…').fill('Tem estacionamento?')
+  await page.getByRole('button', { name: 'Enviar comentário' }).click()
+  await expect(page.getByRole('listitem')).toHaveText(/Você.*Tem estacionamento\?/)
+  await expect(page.getByLabel('Escreva um comentário…')).toHaveValue('')
+  const [comment] = (await saved('reviews/example2')).comments.arrayValue.values
+  expect(comment.mapValue.fields).toEqual({
+    userId: { stringValue: ids.ana },
+    userName: { stringValue: 'Ana Souza' },
+    comment: { stringValue: 'Tem estacionamento?' },
+    timestamp: { timestampValue: expect.any(String) },
+  })
+  await page.getByRole('link', { name: 'Voltar' }).click()
+  const card = page.locator('article').nth(1)
+  await expect(card.getByRole('button', { name: /^Curtir/ })).toHaveText('2')
+  await expect(card.getByRole('link', { name: /^Comentários \(1\)/ })).toBeVisible()
+})
+
+test('searches a city, filters, and keeps the search when coming back', async ({ page }) => {
+  await open(page, '/search')
+  await expect(page.getByRole('button', { name: 'Buscar', exact: true })).toBeDisabled()
+  await choose(page, 'País', 'brasi', 'Brasil')
+  await choose(page, 'Estado', 'pernam', 'Pernambuco')
+  await choose(page, 'Cidade', 'recife', 'Recife')
+  await page.getByRole('button', { name: 'Buscar', exact: true }).click()
+  await expect(page.locator('article h2')).toHaveText(['Casa de praia para fim de semana'])
+
+  await save('reviews/regular', review(ids.bia, 5, { title: 'Aluguel no Recife', address: PLACES.recife }))
+  await page.getByRole('button', { name: 'Buscar', exact: true }).click()
+  await expect(page.locator('article h2')).toHaveText(['Aluguel no Recife', 'Casa de praia para fim de semana'])
+  await page.getByRole('button', { name: 'Airbnb', exact: true }).click()
+  await expect(page.locator('article h2')).toHaveText(['Casa de praia para fim de semana'])
+  await page.locator('article h2 a').click()
+  await page.getByRole('link', { name: 'Voltar' }).click()
+  await expect(page.locator('article h2')).toHaveText(['Casa de praia para fim de semana'])
+  await page.reload()
+  await expect(page.getByRole('combobox', { name: 'Cidade' })).toHaveValue('Recife')
+  await expect(page.locator('article h2')).toHaveText(['Casa de praia para fim de semana'])
+
+  await choose(page, 'Cidade', 'olinda', 'Olinda')
+  await page.keyboard.press('Tab')
+  await page.getByRole('button', { name: 'Buscar', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Nenhuma avaliação em Olinda' })).toBeVisible()
+})
+
+test('on a phone the search goes down to the results', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 700 })
+  await open(page, '/search')
+  await choose(page, 'País', 'brasil', 'Brasil')
+  await choose(page, 'Estado', 'são paulo', 'São Paulo')
+  await choose(page, 'Cidade', 'campinas', 'Campinas')
+  await page.getByRole('button', { name: 'Buscar', exact: true }).click()
+  await expect(page.locator('article').first()).toBeInViewport({ ratio: 0.5 })
+})
+
+test('chooses the city only with the keyboard', async ({ page }) => {
+  await open(page, '/search')
+  for (const [label, typed, option] of [['País', 'brasil', 'Brasil'], ['Estado', 'sao p', 'São Paulo'], ['Cidade', 'campinas', 'Campinas']]) {
+    const field = page.getByRole('combobox', { name: label })
+    await expect(field).toBeEnabled()
+    await field.focus()
+    await page.keyboard.type(typed)
+    await page.keyboard.press('Enter')
+    await expect(field).toHaveValue(option)
+  }
+  await page.keyboard.press('Tab')
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('heading', { name: 'Avaliações em Campinas' })).toBeVisible()
+  await expect(page.locator('article').first()).toBeVisible()
+})
+
+test('publishes a review with photos, as the app does', async ({ page }) => {
+  await open(page, '/new')
+  const publish = page.getByRole('button', { name: 'Publicar avaliação' })
+  await publish.click()
+  await expect(page.getByText('Dê um título à avaliação')).toBeVisible()
+  await expect(page.getByText('Escolha a cidade')).toBeVisible()
+
+  await page.getByLabel('Dar nota 4 de 5').check({ force: true })
+  await page.getByLabel('Título').fill('Estúdio perto da praia')
+  await page.getByLabel('Como foi morar lá?').fill('Claro e ventilado.')
+  await page.getByLabel('Adicionar fotos').setInputFiles(['../docs/icon.png', '../docs/house.webp'])
+  await expect(page.getByAltText('Foto 2')).toBeVisible()
+  await page.getByLabel('Adicionar fotos').setInputFiles({ name: 'texto.png', mimeType: 'image/png', buffer: Buffer.from('no') })
+  await expect(page.locator('.message p')).toHaveText(/texto\.png/)
+  await page.getByRole('button', { name: 'Remover foto 1' }).click()
+  await page.getByText('Estúdio', { exact: true }).click()
+  await choose(page, 'País', 'brasil', 'Brasil')
+  await choose(page, 'Estado', 'pernambuco', 'Pernambuco')
+  await choose(page, 'Cidade', 'recife', 'Recife')
+  await page.getByLabel('Rua').fill('Rua da Aurora')
+  await page.getByLabel('Número').fill('12')
+  await page.getByLabel('Início').fill('2024-03-01')
+  await page.getByLabel('Término').fill('2024-02-01')
+  await publish.click()
+  await expect(page.getByText('O término precisa ser depois do início')).toBeVisible()
+  await page.getByLabel('Término').fill('2025-02-01')
+  await publish.click()
+
+  await expect(page.getByRole('heading', { level: 1, name: 'Estúdio perto da praia' })).toBeVisible()
+  await expect(page.getByText('Rua da Aurora, 12, Recife, Pernambuco, Brasil')).toBeVisible()
+  const document = await saved(`reviews/${page.url().split('/').pop()}`)
+  expect(Object.keys(document).sort()).toEqual([
+    'address', 'comments', 'endDate', 'favoriteIdsUsers', 'imageUri', 'likesIds', 'listingUrl', 'platform', 'rating', 'review',
+    'startDate', 'timestamp', 'title', 'type', 'userId',
+  ])
+  expect(document).toMatchObject({
+    type: { stringValue: 'Studio' }, rating: { integerValue: '4' }, userId: { stringValue: ids.ana },
+    startDate: { stringValue: '2024-03-01' }, timestamp: { timestampValue: expect.any(String) },
+  })
+  expect(document.imageUri.arrayValue.values).toHaveLength(1)
+  const { city, state, country } = document.address.mapValue.fields
+  expect(Number(city.mapValue.fields.id.integerValue)).toBeGreaterThan(0)
+  expect(state.mapValue.fields).toEqual({
+    countryCode: { stringValue: 'BR' }, name: { stringValue: 'Pernambuco' }, iso2: { stringValue: 'PE' },
+  })
+  expect(country.mapValue.fields.iso3).toEqual({ stringValue: 'BRA' })
+  await page.goto('/')
+  await expect(page.locator('article h2').first()).toHaveText('Estúdio perto da praia')
+})
+
+test('what was being written is kept when leaving the page', async ({ page }) => {
+  await open(page, '/new')
+  await page.getByLabel('Título').fill('Ainda não terminei')
+  await page.getByRole('link', { name: 'Início' }).first().click()
+  await expect(page.locator('article').first()).toBeVisible()
+  await page.getByRole('link', { name: 'Avaliar' }).first().click()
+  await expect(page.getByLabel('Título')).toHaveValue('Ainda não terminei')
+  await page.getByRole('button', { name: 'Começar de novo' }).click()
+  await expect(page.getByLabel('Título')).toHaveValue('')
+})
+
+test('edits only what is in the form', async ({ page }) => {
+  await save('reviews/example3', review(ids.ana, 200, {
+    title: 'Quarto pequeno', type: 'Room', likesIds: [ids.bia], favoriteIdsUsers: [ids.caio], imageUri: ['https://example.com/a.jpg'],
+    address: { street: 'Rua do Sol', zip: '13000', ...PLACES.recife },
+  }))
+  const before = await saved('reviews/example3')
+  await open(page, '/my-reviews')
+  await expect(page.locator('article')).toHaveCount(1)
+  await page.getByRole('link', { name: /^Editar avaliação/ }).click()
+  await expect(page.getByRole('combobox', { name: 'Cidade' })).toHaveValue('Recife')
+  await page.getByLabel('Título').fill('Quarto reformado')
+  await page.getByText('Airbnb', { exact: true }).click()
+  await page.getByLabel(/^Link do anúncio/).fill('airbnb.com.br/rooms/55?check_in=1')
+  await page.getByRole('button', { name: 'Salvar alterações' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Quarto reformado' })).toBeVisible()
+  const after = await saved('reviews/example3')
+  for (const field of ['likesIds', 'favoriteIdsUsers', 'userId', 'timestamp', 'imageUri', 'startDate', 'type']) {
+    expect(after[field], field).toEqual(before[field])
+  }
+  expect(after.listingUrl.stringValue).toBe('https://www.airbnb.com/rooms/55')
+  expect(after.address.mapValue.fields).toEqual({ ...before.address.mapValue.fields, street: { stringValue: '' } })
+})
+
+test('deletes a review only after confirming', async ({ page }) => {
+  await open(page, '/my-reviews')
+  const remove = page.getByRole('button', { name: /^Excluir avaliação/ })
+  await remove.click()
+  await page.getByRole('button', { name: 'Cancelar' }).click()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  expect(await saved('reviews/example3')).not.toBeNull()
+  await remove.click()
+  await page.getByRole('button', { name: 'Excluir', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Você ainda não tem avaliações' })).toBeVisible()
+  expect(await saved('reviews/example3')).toBeNull()
+})
+
+test('reviews of other people cannot be edited or deleted', async ({ page }) => {
+  await open(page, '/review/example1/edit')
+  await expect(page.getByRole('heading', { name: 'Avaliação indisponível' })).toBeVisible()
+  await page.goto('/review/example1')
+  await expect(page.getByRole('button', { name: /^Curtir/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Editar/ })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /^Excluir/ })).toHaveCount(0)
 })

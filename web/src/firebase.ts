@@ -7,9 +7,9 @@ const { VITE_FIREBASE_API_KEY, VITE_FIREBASE_PROJECT_ID, VITE_FIREBASE_APP_ID } 
 
 // Without the settings of the real project, only the local emulators can be reached: Firebase
 // never lets a "demo-" project use real resources
-const real = Boolean(VITE_FIREBASE_API_KEY)
+export const isReal = Boolean(VITE_FIREBASE_API_KEY)
 const app = initializeApp(
-  real
+  isReal
     ? {
         apiKey: VITE_FIREBASE_API_KEY,
         projectId: VITE_FIREBASE_PROJECT_ID,
@@ -23,7 +23,7 @@ export const auth = getAuth(app)
 auth.languageCode = language // Of the emails
 export const db = getFirestore(app)
 
-if (!real) {
+if (!isReal) {
   connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true })
   connectFirestoreEmulator(db, '127.0.0.1', 8080)
 }

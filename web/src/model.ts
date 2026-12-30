@@ -1,16 +1,34 @@
 /** Same documents as the Android app: see `model/Review.kt` and `helper/ReviewMapper.kt`. */
-export interface Place {
+export interface Country {
   name: string
-  iso2?: string
+  iso2: string
+  iso3: string
+}
+
+export interface State {
+  countryCode: string
+  name: string
+  iso2: string
+}
+
+export interface City {
+  id: number
+  name: string
 }
 
 export interface Address {
   street: string
   number: string
-  city: Place
-  state: Place
-  country: Place
+  zip: string
+  city: City
+  state: State
+  country: Country
+  countryCode: string
 }
+
+/** `platform` of a stay booked there; empty means a regular rental. */
+export const AIRBNB = 'Airbnb'
+export const PROPERTY_TYPES = ['House', 'Apartment', 'Studio', 'Room', 'Commercial Space', 'Other']
 
 export interface Comment {
   userId: string
@@ -34,6 +52,8 @@ export interface Review {
   favoriteIdsUsers: string[]
   userId: string
   photos: string[]
+  /** In milliseconds. */
+  timestamp: number
 }
 
 type Data = Record<string, unknown>
@@ -42,13 +62,10 @@ const asData = (value: unknown): Data => (value && typeof value === 'object' ? (
 const asList = (value: unknown): unknown[] => (Array.isArray(value) ? value : [])
 const asTexts = (value: unknown) => asList(value).filter((item) => typeof item === 'string')
 
-function toPlace(value: unknown): Place {
-  const place = asData(value)
-  return { name: asText(place.name), iso2: asText(place.iso2) }
-}
-
 export function toReview(id: string, data: Data): Review {
   const address = asData(data.address)
+  const [city, state, country] = [address.city, address.state, address.country].map(asData)
+  const timestamp = data.timestamp as { toMillis?: () => number } | null | undefined
   // Old reviews have a single photo, as text
   const photos = typeof data.imageUri === 'string' ? [data.imageUri] : asTexts(data.imageUri)
   return {
@@ -64,9 +81,11 @@ export function toReview(id: string, data: Data): Review {
     address: {
       street: asText(address.street),
       number: asText(address.number),
-      city: toPlace(address.city),
-      state: toPlace(address.state),
-      country: toPlace(address.country),
+      zip: asText(address.zip),
+      city: { id: Number(city.id) || 0, name: asText(city.name) },
+      state: { countryCode: asText(state.countryCode), name: asText(state.name), iso2: asText(state.iso2) },
+      country: { name: asText(country.name), iso2: asText(country.iso2), iso3: asText(country.iso3) },
+      countryCode: asText(address.countryCode),
     },
     likesIds: asTexts(data.likesIds),
     comments: asList(data.comments).map((item) => {
@@ -77,6 +96,7 @@ export function toReview(id: string, data: Data): Review {
     userId: asText(data.userId),
     // The browser refuses http photos in an https page
     photos: photos.filter(Boolean).map((url) => url.replace(/^http:/, 'https:')),
+    timestamp: timestamp?.toMillis?.() ?? 0,
   }
 }
 

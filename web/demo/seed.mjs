@@ -50,7 +50,7 @@ const PHOTOS = [
   photo('#d9d2f0', '#e9eef6', '#4e5c6f', '#b24a1e'),
 ]
 
-const PLACES = {
+export const PLACES = {
   campinas: { city: { id: 1, name: 'Campinas' }, state: { name: 'São Paulo', iso2: 'SP', countryCode: 'BR' }, country: { name: 'Brazil', iso2: 'BR', iso3: 'BRA' } },
   recife: { city: { id: 2, name: 'Recife' }, state: { name: 'Pernambuco', iso2: 'PE', countryCode: 'BR' }, country: { name: 'Brazil', iso2: 'BR', iso3: 'BRA' } },
   lisbon: { city: { id: 3, name: 'Lisbon' }, state: { name: 'Lisbon', iso2: '11', countryCode: 'PT' }, country: { name: 'Portugal', iso2: 'PT', iso3: 'PRT' } },

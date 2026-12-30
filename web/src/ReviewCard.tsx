@@ -1,11 +1,18 @@
-import { useRef } from 'react'
+import { useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { AddressLine, Icon, Photos, RatingStars, Tags } from './components'
 import type { Review } from './model'
+import { OwnerActions } from './OwnerActions'
+import { toggle } from './reviews'
 import { t } from './texts'
 
+interface ReviewProps {
+  review: Review
+  userId: string
+}
+
 /** Summary of a review, shared by every list. */
-export function ReviewCard({ review, userId }: { review: Review; userId: string }) {
+export function ReviewCard({ review, userId }: ReviewProps) {
   const link = useRef<HTMLAnchorElement>(null)
   return (
     <article className="card">
@@ -22,20 +29,64 @@ export function ReviewCard({ review, userId }: { review: Review; userId: string 
         <AddressLine address={review.address} />
         <p className="summary">{review.review}</p>
       </div>
-      <Counts review={review} userId={userId} />
+      <div className="actionsRow">
+        <LikeButton review={review} userId={userId} />
+        <Link
+          className="action"
+          to={`/review/${review.id}#comments`}
+          state={{ fromList: true }}
+          aria-label={`${t('comments_count', review.comments.length)}: ${review.title}`}
+        >
+          <Icon name="comment" />
+          {review.comments.length}
+        </Link>
+        <SaveButton review={review} userId={userId} />
+        {review.userId === userId && <OwnerActions review={review} />}
+      </div>
     </article>
   )
 }
 
-export const Counts = ({ review, userId }: { review: Review; userId: string }) => (
-  <div className="counts">
-    <span className={review.likesIds.includes(userId) ? 'mine' : undefined}>
-      <Icon name="like" label={t('like')} />
-      {review.likesIds.length}
-    </span>
-    <span>
-      <Icon name="comment" label={t('comments')} />
-      {review.comments.length}
-    </span>
-  </div>
-)
+export function LikeButton(props: ReviewProps) {
+  const { likesIds } = props.review
+  return (
+    <ToggleButton {...props} field="likesIds" label={t('like')}>
+      <Icon name={likesIds.includes(props.userId) ? 'like' : 'likeOutline'} />
+      {likesIds.length}
+    </ToggleButton>
+  )
+}
+
+export function SaveButton(props: ReviewProps) {
+  const saved = props.review.favoriteIdsUsers.includes(props.userId)
+  return (
+    <ToggleButton {...props} field="favoriteIdsUsers" label={t('save')}>
+      <Icon name={saved ? 'heart' : 'heartOutline'} />
+      {t(saved ? 'saved' : 'save')}
+    </ToggleButton>
+  )
+}
+
+interface ToggleButtonProps extends ReviewProps {
+  field: 'likesIds' | 'favoriteIdsUsers'
+  label: string
+  children: ReactNode
+}
+function ToggleButton({ review, userId, field, label, children }: ToggleButtonProps) {
+  const [busy, setBusy] = useState(false)
+  return (
+    <button
+      className="action"
+      aria-label={`${label}: ${review.title}`}
+      aria-pressed={review[field].includes(userId)}
+      onClick={async () => {
+        if (busy) return // Two at once could be saved in the wrong order
+        setBusy(true)
+        await toggle(review, field, userId)
+        setBusy(false)
+      }}
+    >
+      {children}
+    </button>
+  )
+}

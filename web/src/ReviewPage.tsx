@@ -1,16 +1,18 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router'
 import { Avatar, EmptyState, Icon, Loading, Photos, RatingStars, Tags, usePageTitle } from './components'
 import { addressText, periodText } from './labels'
-import { errorText } from './messages'
+import { onReviewChange } from './lists'
+import { errorText, showMessage } from './messages'
 import { airbnbListingUrl, type Comment, type Review } from './model'
-import { Counts } from './ReviewCard'
-import { loadReview } from './reviews'
+import { OwnerActions } from './OwnerActions'
+import { LikeButton, SaveButton } from './ReviewCard'
+import { loadReview, sendComment } from './reviews'
 import { t } from './texts'
 
 export function ReviewPage({ userId }: { userId: string }) {
   const id = useParams().id!
-  const { state } = useLocation()
+  const { state, hash } = useLocation()
   const navigate = useNavigate()
   // undefined while loading, null when it does not exist
   const [review, setReview] = useState<Review | null>()
@@ -28,6 +30,14 @@ export function ReviewPage({ userId }: { userId: string }) {
     return () => void (current = false)
   }, [id])
   useEffect(load, [load])
+  useEffect(
+    () => onReviewChange((changed, change) => changed === id && setReview((shown) => shown && change(shown))),
+    [id],
+  )
+  const loaded = Boolean(review)
+  useEffect(() => {
+    if (loaded && hash === '#comments') document.getElementById('comments')?.scrollIntoView()
+  }, [loaded, hash])
 
   if (error) {
     return (
@@ -61,7 +71,7 @@ export function ReviewPage({ userId }: { userId: string }) {
         }}
       >
         <Icon name="back" />
-        {t('latest_reviews')}
+        {t(state?.fromList ? 'back' : 'latest_reviews')}
       </Link>
       <article className="review">
         <Gallery urls={review.photos} />
@@ -69,7 +79,11 @@ export function ReviewPage({ userId }: { userId: string }) {
           <Tags platform={review.platform} type={review.type} />
           <h1>{review.title}</h1>
           <p className="text">{review.review}</p>
-          <Counts review={review} userId={userId} />
+          <div className="actionsRow">
+            <LikeButton review={review} userId={userId} />
+            <SaveButton review={review} userId={userId} />
+            {review.userId === userId && <OwnerActions review={review} onDeleted={() => navigate('/my-reviews', { replace: true })} />}
+          </div>
         </div>
         <aside>
           <h2>{t('site_about_stay')}</h2>
@@ -83,7 +97,7 @@ export function ReviewPage({ userId }: { userId: string }) {
             <a className="button outlined" href={listing} target="_blank" rel="noreferrer">{t('view_on_airbnb')}</a>
           )}
         </aside>
-        <div className="content">
+        <div className="content" id="comments">
           <h2>{t('comments_count', review.comments.length)}</h2>
           {review.comments.length ? (
             <ul className="comments">
@@ -94,6 +108,7 @@ export function ReviewPage({ userId }: { userId: string }) {
           ) : (
             <p className="hint">{t('no_comments')}</p>
           )}
+          <CommentForm reviewId={review.id} userId={userId} />
         </div>
       </article>
     </div>
@@ -127,7 +142,7 @@ function Gallery({ urls }: { urls: string[] }) {
         )}
       </div>
       {opened !== undefined && (
-        <dialog ref={dialog} onClose={() => setOpened(undefined)} aria-label={t('photos')}>
+        <dialog ref={dialog} className="viewer" onClose={() => setOpened(undefined)} aria-label={t('photos')}>
           <Photos urls={urls} first={opened} />
           <button className="close" aria-label={t('close')} onClick={() => dialog.current?.close()}>
             <Icon name="close" />
@@ -135,6 +150,35 @@ function Gallery({ urls }: { urls: string[] }) {
         </dialog>
       )}
     </>
+  )
+}
+
+function CommentForm({ reviewId, userId }: { reviewId: string; userId: string }) {
+  const [text, setText] = useState('')
+  const [sending, setSending] = useState(false)
+  async function submit(event: FormEvent) {
+    event.preventDefault()
+    if (!text.trim() || sending) return
+    setSending(true)
+    try {
+      await sendComment(reviewId, text.trim(), userId)
+      setText('')
+    } catch (error) {
+      showMessage(t(errorText(error))) // The text stays, to try again
+    } finally {
+      setSending(false)
+    }
+  }
+  return (
+    <form className="commentForm" onSubmit={submit}>
+      <textarea
+        aria-label={t('write_comment')} placeholder={t('write_comment')} rows={2} maxLength={5000}
+        value={text} onChange={(event) => setText(event.target.value)}
+      />
+      <button className="button" aria-label={t('send_comment')} disabled={!text.trim() || sending}>
+        <Icon name="send" />
+      </button>
+    </form>
   )
 }
 
