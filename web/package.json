@@ -5,6 +5,7 @@
   "scripts": {
     "demo": "npm run emulators -- \"node demo/seed.mjs && vite\"",
     "build": "tsc && vite build",
+    "build:live": "tsc && vite build --mode live && cd dist && for page in 404 search login signup; do cp index.html $page.html; done",
     "test": "vitest run",
     "e2e": "npm run emulators -- \"playwright test\"",
     "emulators": "npx --yes firebase-tools@15.40.0 emulators:exec --config ../e2e/firebase.json --project demo-rental-review --only auth,firestore"

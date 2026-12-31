@@ -77,9 +77,9 @@ Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core l
 
 **Store page** (`store/`) has the texts, images and form answers for Google Play. `store/README.md` tells how to take the pictures again when the screens change.
 
-**Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. GitHub Pages publishes it from `master` at https://habitold.zuhub.com.br/, and the app links to it through `common/Website.kt`. The address comes from `docs/CNAME` and a CNAME record at Registro.br, where `zuhub.com.br`, the umbrella domain for all the owner's projects, is registered. AdMob finds `app-ads.txt` only while the developer website on Google Play is this address. When the app collects, shares or deletes data differently, change these pages in both languages.
+**Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. It is published together with the web version, whose home page is the root, and the app links to it through `common/Website.kt`. The address comes from the GitHub Pages settings of the repository and a CNAME record at Registro.br, where `zuhub.com.br`, the umbrella domain for all the owner's projects, is registered. AdMob finds `app-ads.txt` only while the developer website on Google Play is this address. When the app collects, shares or deletes data differently, change these pages in both languages.
 
-**Web version** (`web/`, React + TypeScript + Vite, not published yet) is the app for the browser, on the same Firebase accounts, documents and rules, with every feature but the ads. Run in `web/`, with Java 21+ in the PATH:
+**Web version** (`web/`, React + TypeScript + Vite) is the app for the browser, on the same Firebase accounts, documents and rules, with every feature but the ads. Every change to it or to `docs/` that reaches `master` is published at https://habitold.zuhub.com.br/ by `.github/workflows/website.yml`. Run in `web/`, with Java 21+ in the PATH:
 
 ```bash
 npm ci
@@ -89,7 +89,8 @@ npm run e2e        # browser tests in Chromium; E2E_BROWSER=firefox or webkit (S
 ```
 
 - Texts come from the Android `strings.xml` (`androidTexts.ts`), so renaming one there can break the site; only what the app does not have goes in `src/siteTexts.ts`. The mapping, labels and validation in `src/model.ts` and `src/labels.ts` repeat Kotlin code: change both.
-- Without `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_PROJECT_ID` and `VITE_FIREBASE_APP_ID` it only talks to the local emulators.
+- Only `npm run build:live` uses the real project (`web/.env.live`, public settings); everything else only talks to the local emulators.
+- GitHub Pages has no routes: `build:live` copies `index.html` to `404.html`, which opens the other addresses, and to the public pages in the script, so that they answer 200. A new public page goes in that list.
 - Places come from `app/src/main/assets/locations` (`locationFiles.ts`). With the local emulators photos are not sent to Cloudinary: a small copy goes inside the review.
 - Lists are kept by browser history entry (`src/lists.ts`) to go back to the same place. Whatever changes or hides reviews must call `changeReview` or `changeReviews`, which update every list and page showing them.
 - A new field on `Review` also goes in `toReview` (`src/model.ts`), `toForm` and `toContent` (`src/form.ts`).
