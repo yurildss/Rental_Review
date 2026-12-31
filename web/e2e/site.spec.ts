@@ -102,6 +102,57 @@ test('the author closes a review to visitors and opens it again', async ({ page 
   }
 })
 
+test('shares a review by its link, which has a preview', async ({ page, browser, request }) => {
+  // Instead of the clipboard, which each browser protects in its own way
+  await page.addInitScript(() => {
+    const copied: string[] = []
+    Object.assign(window, { copied })
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (text: string) => void copied.push(text) } })
+  })
+  const copied = () => page.evaluate(() => (window as unknown as { copied: string[] }).copied.at(-1)!)
+  const share = page.getByRole('button', { name: /^Compartilhar/ })
+  const message = page.getByRole('status').filter({ hasText: 'Link copiado.' })
+  await page.goto('/review/example1')
+  const title = await page.getByRole('heading', { level: 1 }).innerText()
+  await share.click()
+  await expect(message).toHaveText('Link copiado.')
+  const link = await copied()
+
+  const html = await (await request.get(link)).text()
+  expect(html).toContain('og:title" content="Quem morou conta')
+  expect(html).toContain('og:image" content="https://habitold.zuhub.com.br/share.jpg')
+  expect((await request.get('/share.jpg')).headers()['content-type']).toBe('image/jpeg')
+
+  const friend = await browser.newPage()
+  await friend.goto(link)
+  await expect(friend.getByRole('heading', { level: 1, name: title })).toBeVisible()
+  await friend.close()
+
+  // The author hears that this one is not for everybody
+  await page.goto('/login')
+  await logIn(page)
+  await expect(feedTitle(page)).toBeVisible()
+  await page.goto('/review/example2')
+  await share.click()
+  await expect(message).toHaveText('Link copiado. Só quem tem conta consegue abrir esta avaliação.')
+})
+
+test('on a phone, sharing opens the options of the phone', async ({ page }) => {
+  await page.addInitScript(() => {
+    const original = window.matchMedia.bind(window)
+    window.matchMedia = (query) => (query === '(pointer: coarse)' ? ({ matches: true } as MediaQueryList) : original(query))
+    Object.defineProperty(navigator, 'share', { value: async (data: object) => void Object.assign(window, { shared: data }) })
+  })
+  await page.goto('/review/example1')
+  const title = await page.getByRole('heading', { level: 1 }).innerText()
+  await page.getByRole('button', { name: /^Compartilhar/ }).click()
+  await expect.poll(() => page.evaluate(() => (window as unknown as { shared?: object }).shared)).toEqual({
+    title,
+    text: `${title}: veja como é morar lá, por quem já morou`,
+    url: 'http://127.0.0.1:4173/review?id=example1',
+  })
+})
+
 test('visitors find the example, the questions and the way to publish', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByText('Exemplo de avaliação')).toBeVisible()
