@@ -48,6 +48,7 @@ export function App() {
             <Route path="/login" element={<ForGuests user={user}><LoginPage /></ForGuests>} />
             <Route path="/signup" element={<ForGuests user={user}><SignUpPage /></ForGuests>} />
             <Route path="/reset-password" element={<ForGuests user={user}><ForgotPasswordPage /></ForGuests>} />
+            <Route path="/review" element={<SharedReview />} />
             <Route path="/review/:id" element={<ReviewPage userId={user?.uid} />} />
             <Route path="/review/:id/edit" element={user ? <EditReviewPage userId={user.uid} /> : <ToLogin />} />
             <Route path="/new" element={user ? <NewReviewPage userId={user.uid} /> : <ToLogin />} />
@@ -176,6 +177,12 @@ function Message() {
       {message && <p>{message.text}</p>}
     </div>
   )
+}
+
+/** The address of the share button. */
+function SharedReview() {
+  const id = new URLSearchParams(useLocation().search).get('id')
+  return id ? <Navigate to={`/review/${encodeURIComponent(id)}`} replace /> : <NotFoundPage />
 }
 
 function NotFoundPage() {

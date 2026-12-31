@@ -90,7 +90,7 @@ npm run e2e        # browser tests in Chromium; E2E_BROWSER=firefox or webkit (S
 
 - Texts come from the Android `strings.xml` (`androidTexts.ts`), so renaming one there can break the site; only what the app does not have goes in `src/siteTexts.ts`. The mapping, labels and validation in `src/model.ts` and `src/labels.ts` repeat Kotlin code: change both.
 - Only `npm run build:live` uses the real project (`web/.env.live`, public settings); everything else only talks to the local emulators.
-- GitHub Pages has no routes: `build:live` copies `index.html` to `404.html`, which opens the other addresses, and to the public pages in the script, so that they answer 200. A new public page goes in that list.
+- GitHub Pages has no routes and link previews do not run the site: `web/pages.ts` writes a file for each public address, so that it answers 200, and `404.html` for the others. A new public page goes in that list. The share button uses `/review?id=`, whose preview is the same for every review.
 - Places come from `app/src/main/assets/locations` (`locationFiles.ts`). With the local emulators photos are not sent to Cloudinary: a small copy goes inside the review.
 - Lists are kept by browser history entry (`src/lists.ts`) to go back to the same place. Whatever changes or hides reviews must call `changeReview` or `changeReviews`, which update every list and page showing them.
 - A new field on `Review` also goes in `toReview` (`src/model.ts`), `toForm` and `toContent` (`src/form.ts`).

@@ -276,7 +276,7 @@ textarea { display: block; padding-block: 14px; line-height: 1.5; resize: vertic
 .action .icon { width: 20px; height: 20px }
 .atEnd { display: flex; margin-left: auto }
 .content .action { font-size: 16px }
-.content .actionsRow { margin-top: 8px }
+.content .actionsRow { margin-top: 8px; flex-wrap: wrap }
 
 .back { display: inline-flex; align-items: center; gap: 6px; padding-block: 10px; margin-block: -12px 10px; color: var(--text); text-decoration: none; font-weight: 600 }
 .back:hover { text-decoration: underline }

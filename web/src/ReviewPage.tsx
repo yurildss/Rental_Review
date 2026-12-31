@@ -9,6 +9,7 @@ import { ModerationMenu } from './ModerationMenu'
 import { OwnerActions } from './OwnerActions'
 import { LikeButton, reviewTarget, SaveButton } from './ReviewCard'
 import { loadPublicReview, loadReview, sendComment } from './reviews'
+import { ShareButton } from './ShareButton'
 import { CONTACT, t } from './texts'
 
 export function ReviewPage({ userId }: { userId?: string }) {
@@ -82,17 +83,16 @@ export function ReviewPage({ userId }: { userId?: string }) {
           <Tags platform={review.platform} type={review.type} />
           <h1>{review.title}</h1>
           <p className="text">{review.review}</p>
-          {userId && (
-            <div className="actionsRow">
-              <LikeButton review={review} userId={userId} />
-              <SaveButton review={review} userId={userId} />
-              {review.userId === userId ? (
-                <OwnerActions review={review} onDeleted={() => navigate('/my-reviews', { replace: true })} />
-              ) : (
-                <ModerationMenu target={reviewTarget(review)} userId={userId} onBlocked={() => navigate('/', { replace: true })} />
-              )}
-            </div>
-          )}
+          <div className="actionsRow">
+            {userId && <LikeButton review={review} userId={userId} />}
+            {userId && <SaveButton review={review} userId={userId} />}
+            <ShareButton review={review} userId={userId} />
+            {userId && (review.userId === userId ? (
+              <OwnerActions review={review} onDeleted={() => navigate('/my-reviews', { replace: true })} />
+            ) : (
+              <ModerationMenu target={reviewTarget(review)} userId={userId} onBlocked={() => navigate('/', { replace: true })} />
+            ))}
+          </div>
         </div>
         <aside>
           <h2>{t('site_about_stay')}</h2>

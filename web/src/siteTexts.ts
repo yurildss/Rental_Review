@@ -105,6 +105,11 @@ export const siteTexts = {
     site_visitor_comments: 'Questions and comments',
     site_visitor_comments_hint: 'With a free account you read the comments, ask questions and save this review.',
     site_log_in_for_review: 'This review may be only for who has an account. Log in to see it',
+    site_share: 'Share',
+    site_share_text: '%1$s: see what living there was like, by who lived there',
+    site_link_copied: 'Link copied.',
+    site_link_not_copied: 'Copy this link: %1$s',
+    site_shared_closed: 'Only who has an account can open this review.',
   },
   pt: {
     site_headline: 'Quem já morou conta como é',
@@ -211,5 +216,10 @@ export const siteTexts = {
     site_visitor_comments: 'Perguntas e comentários',
     site_visitor_comments_hint: 'Com uma conta grátis você lê os comentários, faz perguntas e salva esta avaliação.',
     site_log_in_for_review: 'Esta avaliação pode ser só para quem tem conta. Entre para ver',
+    site_share: 'Compartilhar',
+    site_share_text: '%1$s: veja como é morar lá, por quem já morou',
+    site_link_copied: 'Link copiado.',
+    site_link_not_copied: 'Copie este link: %1$s',
+    site_shared_closed: 'Só quem tem conta consegue abrir esta avaliação.',
   },
 } satisfies Record<'en' | 'pt', Record<string, string>>
