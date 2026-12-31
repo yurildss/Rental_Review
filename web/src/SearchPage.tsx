@@ -12,6 +12,8 @@ import { t } from './texts'
 
 const REGULAR = 'regular'
 
+export const searchPath = (country: string, state: string, city: string) => `/search?${new URLSearchParams({ country, state, city })}`
+
 /** The search is in the address of the page, which can be shared. */
 export function SearchPage({ userId }: { userId: string }) {
   const [params, setParams] = useSearchParams()

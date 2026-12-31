@@ -44,6 +44,43 @@ test('creates an account that the app also understands', async ({ page }) => {
   })
 })
 
+test('visitors search for a city and see it after the login', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Ver avaliações' }).click()
+  await expect(page.getByRole('alert')).toHaveText('Escolha o país, o estado e a cidade.')
+  await expect(page.getByLabel('País')).toHaveValue('Brasil')
+  await page.getByLabel('Estado').fill('sao paulo')
+  await page.getByRole('option', { name: 'São Paulo' }).click()
+  await page.getByLabel('Cidade').fill('campinas')
+  await page.getByRole('option', { name: 'Campinas', exact: true }).click()
+  await page.getByRole('button', { name: 'Ver avaliações' }).click()
+  await expect(page.getByText('para ver as avaliações em Campinas')).toBeVisible()
+  await logIn(page)
+  await expect(page.getByRole('heading', { name: 'Avaliações em Campinas' })).toBeVisible()
+  await expect(page.locator('article').first()).toBeVisible()
+})
+
+test('visitors find the example, the questions and the way to publish', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByText('Exemplo de avaliação')).toBeVisible()
+  // The cities of the shortcuts must have the names of the location files
+  for (const city of await page.getByRole('navigation', { name: 'Comece por' }).getByRole('link').all()) {
+    const search = new URL((await city.getAttribute('href'))!, page.url()).searchParams
+    const places = (await (await page.request.get('/locations/BR.txt')).text()).split('\n')
+    const state = places.findIndex((line) => line.startsWith(`${search.get('state')}\t`))
+    const next = places.findIndex((line, index) => index > state && /^\w/.test(line))
+    expect(places.slice(state, next).map((line) => line.split('\t')[2])).toContain(search.get('city'))
+  }
+  await page.getByRole('link', { name: 'Avaliar um imóvel' }).click()
+  await expect(page.getByText('para publicar sua avaliação')).toBeVisible()
+  if (await page.getByRole('link', { name: 'Perguntas frequentes' }).isVisible()) {
+    await page.getByRole('link', { name: 'Perguntas frequentes' }).click()
+    await expect(page.getByRole('heading', { name: 'Perguntas frequentes' })).toBeInViewport()
+  }
+  await page.getByText('Preciso pagar alguma coisa?').click()
+  await expect(page.getByText('Ler e publicar avaliações é grátis.')).toBeVisible()
+})
+
 test('explains why the login failed, stays logged in and logs out', async ({ page }) => {
   await page.goto('/login')
   await logIn(page, 'ana@example.com', 'Errada123')
@@ -173,7 +210,7 @@ test('changes the language and keeps the pages that Google Play needs', async ({
   await page.getByRole('button', { name: 'English' }).click()
   await expect(page.getByRole('link', { name: 'Create free account' })).toBeVisible()
   await page.reload()
-  await page.getByRole('link', { name: 'Terms of use' }).click()
+  await page.getByRole('link', { name: 'Terms of use', exact: true }).click()
   await expect(page).toHaveURL(/\/en\/terms\.html$/)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Terms of use')
   for (const path of ['privacy.html', 'terms.html', 'delete-account.html', 'en/privacy.html', 'app-ads.txt']) {

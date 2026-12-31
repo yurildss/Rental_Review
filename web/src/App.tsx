@@ -99,6 +99,10 @@ function Header({ user }: { user?: User | null }) {
       )}
       {user === null && (
         <nav>
+          <span className="wideOnly">
+            <Link to="/#how">{t('site_how_it_works')}</Link>
+            <Link to="/#questions">{t('site_questions')}</Link>
+          </span>
           <Link to="/login">{t('log_in')}</Link>
           <Link className="button small" to="/signup">{t('create_account')}</Link>
         </nav>
@@ -142,6 +146,7 @@ function Footer() {
         <a href={sitePage('privacy.html')}>{t('site_privacy')}</a>
         <a href={sitePage('terms.html')}>{t('terms_of_use')}</a>
         <a href={sitePage('delete-account.html')}>{t('delete_account')}</a>
+        <a href="mailto:habitold@zuhub.com.br">{t('site_contact')}</a>
         <button className="text" lang={other} onClick={() => changeLanguage(other)}>
           {other === 'pt' ? 'Português' : 'English'}
         </button>

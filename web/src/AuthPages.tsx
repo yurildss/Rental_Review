@@ -7,12 +7,16 @@ import { isValidEmail, isValidPassword } from './model'
 import { Street } from './Street'
 import { sitePage, t } from './texts'
 
+/** City of the search that asked for the login. */
+const searchedCity = (from = '') => (from.startsWith('/search?') ? new URLSearchParams(from.split('?')[1]).get('city') : null)
+
 export function LoginPage() {
   const { state } = useLocation()
+  const city = searchedCity(state?.from)
   return (
     <AuthForm
       title="welcome_back"
-      hint="log_in_hint"
+      hint={city ? t('site_log_in_for_city', city) : t('log_in_hint')}
       action="log_in"
       onSubmit={async (values) => {
         const email = values.email.trim()
@@ -35,10 +39,11 @@ export function LoginPage() {
 
 export function SignUpPage() {
   const { state } = useLocation()
+  const city = searchedCity(state?.from)
   return (
     <AuthForm
       title="create_account_title"
-      hint="create_account_hint"
+      hint={city ? t('site_account_for_city', city) : t(state?.from === '/new' ? 'site_account_to_publish' : 'create_account_hint')}
       action="sign_up"
       onSubmit={async (values) => {
         const [name, email] = [values.name.trim(), values.email.trim()]
@@ -72,7 +77,7 @@ export function ForgotPasswordPage() {
   return (
     <AuthForm
       title="reset_password"
-      hint="reset_password_hint"
+      hint={t('reset_password_hint')}
       action="send_reset_link"
       onSubmit={async (values) => {
         const email = values.email.trim()
@@ -89,6 +94,7 @@ export function ForgotPasswordPage() {
 
 interface AuthFormProps {
   title: string
+  /** Already in the language of the visitor. */
   hint: string
   action: string
   /** Answers with the name of the error to show, if any. */
@@ -121,7 +127,7 @@ function AuthForm({ title, hint, action, onSubmit, links, children }: AuthFormPr
       {/* noValidate: the messages of the browser would come in its own language */}
       <form className="auth" onSubmit={submit} noValidate>
         <h1>{t(title)}</h1>
-        <p className="hint">{t(hint)}</p>
+        <p className="hint">{hint}</p>
         {children}
         <p className="error" role="alert">{error && t(error)}</p>
         <button className="button" disabled={sending}>
