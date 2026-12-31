@@ -204,6 +204,7 @@ class EndToEndTest {
         assertEquals(dates.first.toString(), saved["startDate"])
         assertEquals(dates.second.toString(), saved["endDate"])
         assertEquals(listOf("https://photos.invalid/view.jpg"), saved["imageUri"])
+        assertEquals(listOf(saved - LocalFirebase.PRIVATE_FIELDS), LocalFirebase.publicCopies())
 
         click(hasTestTag("searchScreen"))
         pick("Country", "Brazil")
@@ -256,6 +257,24 @@ class EndToEndTest {
         assertEquals(listOf("bia"), saved["likesIds"])
         assertEquals(1, (saved["comments"] as List<*>).size)
         assertEquals(ana, saved["userId"])
+        assertNull("Older reviews stay closed to visitors", LocalFirebase.publicCopy(id))
+    }
+
+    @Test
+    fun authorOpensAndClosesTheReviewToVisitors() {
+        val ana = LocalFirebase.createUser("ana@example.com", "Ana")
+        val id = LocalFirebase.addReview("My old place", ana, likes = listOf("bia"), comments = listOf("Nice!"))
+        launchApp()
+        openMyReviews()
+        for (open in listOf(true, false)) {
+            click(hasContentDescription("Edit review"))
+            waitFor(hasText("Campinas"))
+            click(hasTestTag("openToVisitors"))
+            click(hasTestTag("saveReview") and isEnabled())
+            waitFor(hasText("My reviews"))
+            val expected = if (open) LocalFirebase.review(id)!! - LocalFirebase.PRIVATE_FIELDS else null
+            waitForData { LocalFirebase.publicCopy(id) == expected }
+        }
     }
 
     @Test
@@ -359,8 +378,8 @@ class EndToEndTest {
     @Test
     fun deleteAccountRemovesOnlyMyData() {
         val ana = LocalFirebase.createUser("ana@example.com", "Ana")
-        val mine = LocalFirebase.addReview("Ana's review", ana)
-        val other = LocalFirebase.addReview("Bia's review", "bia")
+        val mine = LocalFirebase.addReview("Ana's review", ana, openToVisitors = true)
+        val other = LocalFirebase.addReview("Bia's review", "bia", openToVisitors = true)
         LocalFirebase.interact(other, ana)
         LocalFirebase.addReport("mine", ana)
         LocalFirebase.addReport("other", "bia")
@@ -379,6 +398,8 @@ class EndToEndTest {
         waitFor(hasTestTag("loginScreen"))
 
         assertNull(LocalFirebase.review(mine))
+        assertNull(LocalFirebase.publicCopy(mine))
+        assertTrue(LocalFirebase.publicCopy(other) != null)
         assertFalse(LocalFirebase.profileExists(ana))
         assertEquals(listOf("bia"), LocalFirebase.reports().map { it["reporterId"] })
         val kept = LocalFirebase.review(other)!!

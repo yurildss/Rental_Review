@@ -84,6 +84,9 @@
     <string name="street">Rua</string>
     <string name="number">Número</string>
     <string name="rental_period">Período da estadia</string>
+    <string name="who_can_read">Quem pode ler</string>
+    <string name="open_to_visitors">Mostrar também para quem não tem conta</string>
+    <string name="open_to_visitors_hint">Qualquer pessoa na internet poderá ler, com as fotos e o endereço exibidos. Seu nome e os comentários não aparecem para ela.</string>
     <string name="regular_rental">Aluguel comum</string>
     <string name="airbnb_stay">Airbnb</string>
     <string name="listing_link">Link do anúncio (opcional)</string>

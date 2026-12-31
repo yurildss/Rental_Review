@@ -20,6 +20,7 @@ import java.util.concurrent.TimeUnit
 class SecurityRulesTest {
 
     private val reviews = FirebaseFirestore.getInstance().collection("reviews")
+    private val publicReviews = FirebaseFirestore.getInstance().collection("publicReviews")
     private val users = FirebaseFirestore.getInstance().collection("users")
     private lateinit var ana: String
     private lateinit var bia: String
@@ -40,6 +41,38 @@ class SecurityRulesTest {
         denied("list reviews") { reviews.get() }
         denied("read a profile") { users.document(bia).get() }
         denied("like") { change("likesIds" to FieldValue.arrayUnion("someone")) }
+    }
+
+    @Test
+    fun visitorsOnlyReadTheCopies() {
+        val open = LocalFirebase.addReview("Open", bia, openToVisitors = true)
+        LocalFirebase.signOut()
+        allowed { publicReviews.document(open).get() }
+        allowed { publicReviews.limit(6).get() }
+        denied("read everything at once") { publicReviews.get() }
+        denied("read the original") { reviews.document(open).get() }
+        denied("change a copy") { publicReviews.document(open).update("title", "Hacked") }
+        denied("delete a copy") { publicReviews.document(open).delete() }
+    }
+
+    @Test
+    fun theCopyIsAlwaysEqualToTheReviewAndOnlyFromItsAuthor() {
+        val open = LocalFirebase.addReview("Open", bia, openToVisitors = true)
+        val closed = mapOf("title" to "Bia's review")
+        denied("open someone else's review") { publicReviews.document(biasReview).set(closed) }
+        denied("change someone else's copy") { publicReviews.document(open).update("title", "Hacked") }
+        denied("delete someone else's copy") { publicReviews.document(open).delete() }
+        denied("copy of nothing") { publicReviews.document("nothing").set(closed) }
+
+        LocalFirebase.signIn("bia@example.com")
+        denied("another text in the copy") { publicReviews.document(open).update("title", "Other") }
+        denied("show who wrote it") { publicReviews.document(open).update("userId", bia) }
+        denied("something that is not in the review") { publicReviews.document(open).update("extra", "x") }
+        denied("leave an old copy behind") { reviews.document(open).update("title", "Edited") }
+        denied("delete only the review") { reviews.document(open).delete() }
+        allowed { publicReviews.document(biasReview).set(closed) }
+        allowed { publicReviews.document(open).delete() }
+        allowed { reviews.document(open).delete() }
     }
 
     @Test

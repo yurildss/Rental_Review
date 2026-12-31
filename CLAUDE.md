@@ -51,17 +51,19 @@ The application id is `com.habitold.app`, which `app/google-services.json` must 
 
 **Data model:** each review is one document in the Firestore `reviews` collection, with likes (`likesIds`), favorites (`favoriteIdsUsers`) and comments embedded as arrays, changed with `arrayUnion`/`arrayRemove`. User profiles live in `users/{uid}`. Favorites are found by querying reviews, not stored on the user.
 
+**Visitors without an account** (website only) read `publicReviews/{id}`, a copy of the review without who wrote, liked, saved or commented, because the rules cannot hide part of a document. The author chooses it in the form: on in new reviews, off in the ones older than the option. Whatever saves or deletes a review must do the same to the copy in the same batch (`StorageServiceImpl`, `web/src/reviews.ts`): the rules refuse a copy that is different or left behind. A review removed by hand in the Firebase console needs its copy removed too.
+
 **Adding a field to `Review`** touches several hand-written mappings:
 - `helper/ReviewMapper.kt` (Firestore → `Review`; also accepts the legacy format where `imageUri` was a single string)
 - `toReviewUiState()`, duplicated in the feed, search, favorites and my reviews ViewModels
-- `StorageServiceImpl.updateReview`, which updates only an explicit list of form fields so that likes, comments, favorites, author and timestamp survive an edit
+- `Review.content()` in `StorageServiceImpl`, the explicit list of form fields saved in an edit and in the copy for visitors, so that likes, comments, favorites, author and timestamp survive an edit
 - the `Review(...)` construction in both `ReviewScreenViewModel.onSave` and `EditReviewViewModel.onSave`
 
 **Airbnb stays** are reviews with `platform = "Airbnb"` (empty for regular rentals and older reviews). Their street and number are never saved, because reviews are public, and `listingUrl` only holds what `airbnbListingUrl()` (`model/Airbnb.kt`) returns. Airbnb's guidelines allow naming it, but not using its logo or suggesting a partnership.
 
 **Reporting and blocking**, which Google Play requires, are in `screen/moderation`: a screen with other people's content places `ModerationDialogs` once and passes the `ModerationViewModel` down as `ModerationActions`. Blocked people are the `blocked` map (id to name) in the user's own profile. `StorageServiceImpl` leaves them out of everything it returns, and `hideBlocked` in each ViewModel hides what was already loaded. Reports go to the `reports` collection, which the app only writes: they are read in the Firebase console.
 
-**Deleting an account** (`SettingsViewModel`) confirms the password, then runs `StorageService.deleteUserData`, then deletes the login. New places that store a user id must be added to `deleteUserData`.
+**Deleting an account** (`SettingsViewModel`) confirms the password, then runs `StorageService.deleteUserData`, then deletes the login. New places that store a user id must be added to `deleteUserData`, here and in `web/src/reviews.ts`.
 
 There are two different `ReviewUiState` classes: `screen/home` (shared by all list screens) and `screen/review` (detail screen only). Check the import.
 
@@ -75,7 +77,24 @@ Date code uses `java.time`, which reaches Android 7 (`minSdk` 24) through core l
 
 **Store page** (`store/`) has the texts, images and form answers for Google Play. `store/README.md` tells how to take the pictures again when the screens change.
 
-**Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. GitHub Pages publishes it from `master` at https://habitold.zuhub.com.br/, and the app links to it through `common/Website.kt`. The address comes from `docs/CNAME` and a CNAME record at Registro.br, where `zuhub.com.br`, the umbrella domain for all the owner's projects, is registered. AdMob finds `app-ads.txt` only while the developer website on Google Play is this address. When the app collects, shares or deletes data differently, change these pages in both languages.
+**Website** (`docs/`, plain HTML, Portuguese at the root and English in `docs/en`) has the privacy policy, terms, account deletion page and `app-ads.txt` that Google Play and AdMob require. It is published together with the web version, whose home page is the root, and the app links to it through `common/Website.kt`. The address comes from the GitHub Pages settings of the repository and a CNAME record at Registro.br, where `zuhub.com.br`, the umbrella domain for all the owner's projects, is registered. AdMob finds `app-ads.txt` only while the developer website on Google Play is this address. When the app collects, shares or deletes data differently, change these pages in both languages.
+
+**Web version** (`web/`, React + TypeScript + Vite) is the app for the browser, on the same Firebase accounts, documents and rules, with every feature but the ads. Every change to it or to `docs/` that reaches `master` is published at https://habitold.zuhub.com.br/ by `.github/workflows/website.yml`. Run in `web/`, with Java 21+ in the PATH:
+
+```bash
+npm ci
+npm run demo       # the site at http://127.0.0.1:5173 with example data (demo/seed.mjs)
+npm test           # unit tests
+npm run e2e        # browser tests in Chromium; E2E_BROWSER=firefox or webkit (Safari) for the others
+```
+
+- Texts come from the Android `strings.xml` (`androidTexts.ts`), so renaming one there can break the site; only what the app does not have goes in `src/siteTexts.ts`. The mapping, labels and validation in `src/model.ts` and `src/labels.ts` repeat Kotlin code: change both.
+- Only `npm run build:live` uses the real project (`web/.env.live`, public settings); everything else only talks to the local emulators.
+- GitHub Pages has no routes: `build:live` copies `index.html` to `404.html`, which opens the other addresses, and to the public pages in the script, so that they answer 200. A new public page goes in that list.
+- Places come from `app/src/main/assets/locations` (`locationFiles.ts`). With the local emulators photos are not sent to Cloudinary: a small copy goes inside the review.
+- Lists are kept by browser history entry (`src/lists.ts`) to go back to the same place. Whatever changes or hides reviews must call `changeReview` or `changeReviews`, which update every list and page showing them.
+- A new field on `Review` also goes in `toReview` (`src/model.ts`), `toForm` and `toContent` (`src/form.ts`).
+- It uses Firestore Lite, which always reads from the server and has no listeners. The build copies `docs/`, so the pages Google Play links to stay at the same addresses.
 
 **Photo cleanup** (`scripts/clean_photos.mjs`, tested with `node --test 'scripts/*.test.mjs'`) runs daily on GitHub (`.github/workflows/photos.yml`) and deletes from Cloudinary the photos that no review uses. It needs three repository secrets (`CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and `FIREBASE_SERVICE_ACCOUNT`, whose only role is Cloud Datastore Viewer) and only counts unless the repository variable `DELETE_PHOTOS` is `true`, as it is now. The app and the website tell people that their photos are erased in a few days, so it must keep running: GitHub turns it off after 60 days without activity in the repository. A new place that stores photo addresses must be added to it, or its photos will be deleted.
 

@@ -210,6 +210,10 @@ class EditReviewViewModel
         getStates()
     }
 
+    fun onOpenToVisitorsChanged(open: Boolean){
+        _uiState.value = _uiState.value.copy(openToVisitors = open)
+    }
+
     fun onRatingChanged(rating: Int){
         _uiState.value = _uiState.value.copy(rating = rating)
     }
@@ -233,6 +237,7 @@ class EditReviewViewModel
                 _notFound.value = true
                 return@launchCatching
             }
+            val openToVisitors = withContext(Dispatchers.IO) { storageService.isOpenToVisitors(reviewId) }
 
             _uiState.value = _uiState.value.copy(
                 title = review.title,
@@ -247,7 +252,8 @@ class EditReviewViewModel
                 listingUrl = review.listingUrl,
                 rating = review.rating,
                 review = review.review,
-                userId = review.userId
+                userId = review.userId,
+                openToVisitors = openToVisitors
             )
             _startDate.value = runCatching{ LocalDate.parse(review.startDate) }.getOrNull()
             _endDate.value = runCatching{ LocalDate.parse(review.endDate) }.getOrNull()
@@ -347,7 +353,8 @@ class EditReviewViewModel
                         review = _uiState.value.review,
                         address = _uiState.value.toAddress(),
                         userId = uiState.value.userId,
-                        imageUri = imageUri
+                        imageUri = imageUri,
+                        openToVisitors = _uiState.value.openToVisitors
                     ))
                 }.onSuccess {
                     SnackbarManager.showMessage(R.string.review_updated)

@@ -1,0 +1,48 @@
+name: Website
+
+# Publishes web/ and docs/ at https://habitold.zuhub.com.br/
+on:
+  push:
+    branches: [master]
+    paths:
+      - web/**
+      - docs/**
+      - app/src/main/assets/locations/**
+      - app/src/main/res/values*/strings.xml
+      - .github/workflows/website.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: website
+
+jobs:
+  publish:
+    name: Publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build:live
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web/dist
+      - id: publish
+        uses: actions/deploy-pages@v5

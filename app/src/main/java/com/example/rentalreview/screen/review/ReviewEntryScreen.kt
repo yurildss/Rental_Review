@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -44,6 +45,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberDateRangePickerState
@@ -56,6 +58,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
@@ -115,7 +118,8 @@ fun ReviewEntryScreen(
         onCityExpandedOptions = viewModel::onCityExpandedOptions,
         onStateSelected = viewModel::onStateSelected,
         onCitySelected = viewModel::onCitySelected,
-        onImageSelect = viewModel::onImageSelect
+        onImageSelect = viewModel::onImageSelect,
+        onOpenToVisitorsChanged = viewModel::onOpenToVisitorsChanged
     )
 }
 
@@ -148,7 +152,8 @@ fun ReviewEntryForm(
     onTitleChanged: (String) -> Unit = {},
     onPlatformChanged: (String) -> Unit = {},
     onListingUrlChanged: (String) -> Unit = {},
-    onImageSelect: (List<Uri>) -> Unit = {}
+    onImageSelect: (List<Uri>) -> Unit = {},
+    onOpenToVisitorsChanged: (Boolean) -> Unit = {}
 ){
     val sentences = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences)
 
@@ -259,6 +264,27 @@ fun ReviewEntryForm(
                     endDate = endDate,
                     onDateRangeSelected = onDateRangeSelected
                 )
+            }
+
+            FormSection(stringResource(R.string.who_can_read)) {
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .toggleable(uiState.openToVisitors, role = Role.Switch, onValueChange = onOpenToVisitorsChanged)
+                        .testTag("openToVisitors"),
+                    horizontalArrangement = Arrangement.spacedBy(16.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(Modifier.weight(1f)) {
+                        Text(stringResource(R.string.open_to_visitors))
+                        Text(
+                            stringResource(R.string.open_to_visitors_hint),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Switch(uiState.openToVisitors, onCheckedChange = null)
+                }
             }
 
             PrimaryButton(
