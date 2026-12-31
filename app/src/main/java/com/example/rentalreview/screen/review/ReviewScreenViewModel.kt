@@ -248,7 +248,8 @@ class ReviewScreenViewModel @Inject constructor(
                     review = _uiState.value.review,
                     address = _uiState.value.toAddress(),
                     userId = uiState.value.userId,
-                    imageUri = imageUri
+                    imageUri = imageUri,
+                    openToVisitors = _uiState.value.openToVisitors
                 ))
                 SnackbarManager.showMessage(R.string.review_published)
                 onSaved()
@@ -256,6 +257,10 @@ class ReviewScreenViewModel @Inject constructor(
                 _uiState.value = _uiState.value.copy(buttonClick = false)
             }
         }
+    }
+
+    fun onOpenToVisitorsChanged(open: Boolean){
+        _uiState.value = _uiState.value.copy(openToVisitors = open)
     }
 
     fun onRatingChanged(rating: Int){
@@ -305,6 +310,7 @@ data class ReviewScreenState(
     val listOfStates: List<State> = listOf(),
     val listOfCities: List<City> = listOf(),
     val imageGallery: List<Uri> = emptyList(),
+    val openToVisitors: Boolean = true,
     val buttonClick: Boolean = false
 ) {
     /** Reviews are public: for these, the street and number of the host are not asked nor saved. */

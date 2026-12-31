@@ -1,6 +1,7 @@
 package com.example.rentalreview.model
 
 import com.google.firebase.firestore.DocumentId
+import com.google.firebase.firestore.Exclude
 import com.google.firebase.firestore.ServerTimestamp
 import java.util.Date
 
@@ -23,5 +24,7 @@ data class Review(
     val comments: MutableList<Comments> = mutableListOf(),
     val favoriteIdsUsers: MutableList<String> = mutableListOf(),
     val userId: String = "",
-    val imageUri: MutableList<String> = mutableListOf()
+    val imageUri: MutableList<String> = mutableListOf(),
+    /** Whether people without an account can read it on the website. Only used to save: see `StorageServiceImpl`. */
+    @get:Exclude val openToVisitors: Boolean = false
 )

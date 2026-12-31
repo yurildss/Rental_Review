@@ -8,7 +8,7 @@ import { LocationFields } from './LocationFields'
 import { errorText, showMessage } from './messages'
 import { AIRBNB, PROPERTY_TYPES, type Review } from './model'
 import { MAX_PHOTOS, shrinkPhoto, uploadPhoto } from './photos'
-import { loadReview, publishReview, updateReview } from './reviews'
+import { isOpenToVisitors, loadReview, publishReview, updateReview } from './reviews'
 import { t } from './texts'
 
 /** What was being written, to not lose it by leaving the page. */
@@ -41,8 +41,8 @@ export function NewReviewPage({ userId }: { userId: string }) {
         initial={kept ?? emptyForm}
         action={t('publish_review')}
         onChange={(form) => void (draft = { userId, form })}
-        onSave={async (content) => {
-          const id = await publishReview(content, userId)
+        onSave={async (content, openToVisitors) => {
+          const id = await publishReview(content, userId, openToVisitors)
           draft = undefined
           showMessage(t('review_published'))
           navigate(`/review/${id}`, { replace: true })
@@ -57,11 +57,16 @@ export function EditReviewPage({ userId }: { userId: string }) {
   const id = useParams().id!
   const navigate = useNavigate()
   const [review, setReview] = useState<Review | null>()
+  const [openToVisitors, setOpenToVisitors] = useState(false)
   const [error, setError] = useState('')
   useEffect(() => {
     let current = true
-    loadReview(id).then(
-      (found) => current && setReview(found?.userId === userId ? found : null),
+    Promise.all([loadReview(id), isOpenToVisitors(id)]).then(
+      ([found, open]) => {
+        if (!current) return
+        setOpenToVisitors(open)
+        setReview(found?.userId === userId ? found : null)
+      },
       (failure) => current && setError(errorText(failure)),
     )
     return () => void (current = false)
@@ -81,10 +86,10 @@ export function EditReviewPage({ userId }: { userId: string }) {
       <h1>{t('edit_review')}</h1>
       <p className="lead">{review.title}</p>
       <Form
-        initial={toForm(review)}
+        initial={toForm(review, openToVisitors)}
         action={t('save_changes')}
-        onSave={async (content) => {
-          await updateReview(id, content)
+        onSave={async (content, openToVisitors) => {
+          await updateReview(id, content, openToVisitors)
           showMessage(t('review_updated'))
           navigate(`/review/${id}`, { replace: true })
         }}
@@ -97,7 +102,7 @@ interface FormProps {
   initial: ReviewForm
   action: string
   onChange?: (form: ReviewForm) => void
-  onSave: (content: ReviewContent) => Promise<void>
+  onSave: (content: ReviewContent, openToVisitors: boolean) => Promise<void>
 }
 
 function Form({ initial, action, onChange, onSave }: FormProps) {
@@ -140,7 +145,7 @@ function Form({ initial, action, onChange, onSave }: FormProps) {
         showMessage(t('image_upload_failed'))
         return
       }
-      await onSave(toContent(form, photos))
+      await onSave(toContent(form, photos), form.openToVisitors)
     } catch {
       showMessage(t('review_save_failed'))
     } finally {
@@ -205,6 +210,15 @@ function Form({ initial, action, onChange, onSave }: FormProps) {
             value={form.endDate} onChange={(event) => change({ endDate: event.target.value })}
           />
         </div>
+      </Section>
+      <Section title={t('who_can_read')} hint={t('open_to_visitors_hint')}>
+        <label className="switch">
+          <input
+            type="checkbox" role="switch" checked={form.openToVisitors}
+            onChange={(event) => change({ openToVisitors: event.target.checked })}
+          />
+          {t('open_to_visitors')}
+        </label>
       </Section>
       <div className="submit">
         <button className="button" disabled={saving}>

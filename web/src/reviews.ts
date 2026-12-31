@@ -1,6 +1,6 @@
 import {
-  addDoc, arrayRemove, arrayUnion, collection, deleteDoc, doc, documentId, getDoc, getDocs, limit, orderBy, query, serverTimestamp,
-  startAfter, updateDoc, where, type QueryConstraint, type QueryDocumentSnapshot,
+  arrayRemove, arrayUnion, collection, deleteDoc, doc, documentId, getDoc, getDocs, limit, orderBy, query, serverTimestamp,
+  startAfter, updateDoc, where, writeBatch, type QueryConstraint, type QueryDocumentSnapshot,
 } from 'firebase/firestore/lite'
 import { auth, db } from './firebase'
 import type { ReviewContent } from './form'
@@ -12,6 +12,12 @@ import { t } from './texts'
 
 const PAGE = 6
 const reviews = collection(db, 'reviews')
+/**
+ * What visitors read: a copy, without who wrote, liked, saved or commented, of the reviews whose
+ * author allows it. The security rules require it to be equal to the review.
+ */
+const publicReviews = collection(db, 'publicReviews')
+const PUBLIC_MATCHES = 50 // The most that the rules allow
 
 const blockedIds = async () => new Set(Object.keys(await loadBlocked()))
 
@@ -51,29 +57,56 @@ export const loadCity = (city: string) => loadAll(where('address.city.name', '==
 export const loadFavorites = (userId: string) => loadAll(where('favoriteIdsUsers', 'array-contains', userId))
 export const loadWrittenBy = (userId: string) => loadAll(where('userId', '==', userId))
 
+const loadPublic = async (...filters: QueryConstraint[]): Promise<FeedPage> => {
+  const { docs } = await getDocs(query(publicReviews, ...filters))
+  return { reviews: docs.map((review) => toReview(review.id, review.data())).sort((a, b) => b.timestamp - a.timestamp), next: null }
+}
+export const loadPublicLatest = () => loadPublic(orderBy('timestamp', 'desc'), limit(PAGE))
+export const loadPublicCity = (city: string) => loadPublic(where('address.city.name', '==', city), limit(PUBLIC_MATCHES))
+export async function loadPublicReview(id: string): Promise<Review | null> {
+  const found = await getDoc(doc(publicReviews, id))
+  return found.exists() ? toReview(id, found.data()) : null
+}
+export const isOpenToVisitors = async (id: string) => (await getDoc(doc(publicReviews, id))).exists()
+
 const toDocument = ({ photos, ...content }: ReviewContent) => ({ ...content, imageUri: photos })
 
 /** Returns the id of the new review. */
-export async function publishReview(content: ReviewContent, userId: string): Promise<string> {
-  const { id } = await addDoc(reviews, {
-    ...toDocument(content),
-    userId,
-    timestamp: serverTimestamp(),
-    likesIds: [],
-    comments: [],
-    favoriteIdsUsers: [],
-  })
-  return id
+export async function publishReview(content: ReviewContent, userId: string, openToVisitors: boolean): Promise<string> {
+  const review = doc(reviews)
+  const shown = { ...toDocument(content), timestamp: serverTimestamp() }
+  const batch = writeBatch(db)
+  batch.set(review, { ...shown, userId, likesIds: [], comments: [], favoriteIdsUsers: [] })
+  if (openToVisitors) batch.set(doc(publicReviews, review.id), shown)
+  await batch.commit()
+  return review.id
 }
 
 /** Leaves likes, comments, favorites, author and date as they are. */
-export async function updateReview(id: string, content: ReviewContent) {
-  await updateDoc(doc(reviews, id), toDocument(content))
+export async function updateReview(id: string, content: ReviewContent, openToVisitors: boolean) {
+  const review = doc(reviews, id)
+  const copy = doc(publicReviews, id)
+  const batch = writeBatch(db)
+  batch.update(review, toDocument(content))
+  if (openToVisitors) {
+    const timestamp = (await getDoc(review)).get('timestamp')
+    batch.set(copy, { ...toDocument(content), ...(timestamp && { timestamp }) })
+  } else {
+    batch.delete(copy)
+  }
+  await batch.commit()
   changeReview(id, (review) => ({ ...review, ...content }))
 }
 
+function deleteWithCopy(id: string) {
+  const batch = writeBatch(db)
+  batch.delete(doc(reviews, id))
+  batch.delete(doc(publicReviews, id))
+  return batch.commit()
+}
+
 export async function deleteReview(id: string) {
-  await deleteDoc(doc(reviews, id))
+  await deleteWithCopy(id)
   changeReview(id, () => null)
 }
 
@@ -120,7 +153,7 @@ export async function deleteUserData(userId: string) {
 
 async function removeUser(review: QueryDocumentSnapshot, userId: string) {
   const data = review.data()
-  if (data.userId === userId) return deleteDoc(review.ref)
+  if (data.userId === userId) return deleteWithCopy(review.id)
   for (const field of ['likesIds', 'favoriteIdsUsers']) {
     if (Array.isArray(data[field]) && data[field].includes(userId)) {
       await updateDoc(review.ref, { [field]: arrayRemove(userId) })

@@ -6,19 +6,27 @@ import { ForgotPasswordPage, LoginPage, SignUpPage } from './AuthPages'
 import { Avatar, EmptyState, Icon, Loading, usePageTitle } from './components'
 import { auth } from './firebase'
 import { FavoritesPage, FeedPage, MyReviewsPage } from './FeedPage'
+import { forgetLists } from './lists'
 import { Menu } from './Menu'
 import { errorText, onMessage, showMessage } from './messages'
 import { EditReviewPage, NewReviewPage } from './ReviewFormPage'
 import { ReviewPage } from './ReviewPage'
 import { SearchPage } from './SearchPage'
 import { SettingsPage } from './SettingsPage'
-import { changeLanguage, language, sitePage, t } from './texts'
+import { changeLanguage, CONTACT, language, sitePage, t } from './texts'
 import { WelcomePage } from './WelcomePage'
 
 export function App() {
   // undefined until Firebase knows whether somebody is logged in
   const [user, setUser] = useState<User | null>()
-  useEffect(() => onAuthStateChanged(auth, setUser), [])
+  useEffect(
+    () =>
+      onAuthStateChanged(auth, (found) => {
+        forgetLists() // Visitors and each person see different reviews
+        setUser(found)
+      }),
+    [],
+  )
   const { pathname, key } = useLocation()
   const navigation = useNavigationType()
   const page = useRef(pathname)
@@ -40,10 +48,10 @@ export function App() {
             <Route path="/login" element={<ForGuests user={user}><LoginPage /></ForGuests>} />
             <Route path="/signup" element={<ForGuests user={user}><SignUpPage /></ForGuests>} />
             <Route path="/reset-password" element={<ForGuests user={user}><ForgotPasswordPage /></ForGuests>} />
-            <Route path="/review/:id" element={user ? <ReviewPage userId={user.uid} /> : <ToLogin />} />
+            <Route path="/review/:id" element={<ReviewPage userId={user?.uid} />} />
             <Route path="/review/:id/edit" element={user ? <EditReviewPage userId={user.uid} /> : <ToLogin />} />
             <Route path="/new" element={user ? <NewReviewPage userId={user.uid} /> : <ToLogin />} />
-            <Route path="/search" element={user ? <SearchPage userId={user.uid} /> : <ToLogin />} />
+            <Route path="/search" element={<SearchPage userId={user?.uid} />} />
             <Route path="/favorites" element={user ? <FavoritesPage key={key} userId={user.uid} /> : <ToLogin />} />
             <Route path="/my-reviews" element={user ? <MyReviewsPage key={key} userId={user.uid} /> : <ToLogin />} />
             {/* Not to the login, which makes no sense after deleting the account */}
@@ -100,6 +108,7 @@ function Header({ user }: { user?: User | null }) {
       {user === null && (
         <nav>
           <span className="wideOnly">
+            <Link to="/search">{t('search')}</Link>
             <Link to="/#how">{t('site_how_it_works')}</Link>
             <Link to="/#questions">{t('site_questions')}</Link>
           </span>
@@ -146,7 +155,7 @@ function Footer() {
         <a href={sitePage('privacy.html')}>{t('site_privacy')}</a>
         <a href={sitePage('terms.html')}>{t('terms_of_use')}</a>
         <a href={sitePage('delete-account.html')}>{t('delete_account')}</a>
-        <a href="mailto:habitold@zuhub.com.br">{t('site_contact')}</a>
+        <a href={`mailto:${CONTACT}`}>{t('site_contact')}</a>
         <button className="text" lang={other} onClick={() => changeLanguage(other)}>
           {other === 'pt' ? 'Português' : 'English'}
         </button>

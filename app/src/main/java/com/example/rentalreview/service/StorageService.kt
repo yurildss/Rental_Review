@@ -15,6 +15,8 @@ interface StorageService {
     suspend fun removeFavorite(reviewId: String, userId: String)
     suspend fun findMyReviews(userId: String): List<Review?>
     suspend fun getReviewById(reviewId: String): Review?
+    /** Whether people without an account can read it on the website. */
+    suspend fun isOpenToVisitors(reviewId: String): Boolean
     suspend fun updateReview(reviewId: String, review: Review)
     suspend fun deleteReview(reviewId: String)
     /** Deletes the user's reviews and reports, and removes their likes, favorites and comments from the others. */

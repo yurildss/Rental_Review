@@ -85,6 +85,9 @@
     <string name="street">Street</string>
     <string name="number">Number</string>
     <string name="rental_period">Rental period</string>
+    <string name="who_can_read">Who can read it</string>
+    <string name="open_to_visitors">Also show to people without an account</string>
+    <string name="open_to_visitors_hint">Anyone on the internet can read it, with the photos and the address shown. Your name and the comments do not appear to them.</string>
     <string name="regular_rental">Regular rental</string>
     <string name="airbnb_stay">Airbnb stay</string>
     <string name="listing_link">Listing link (optional)</string>

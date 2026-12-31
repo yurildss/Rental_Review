@@ -7,16 +7,12 @@ import { isValidEmail, isValidPassword } from './model'
 import { Street } from './Street'
 import { sitePage, t } from './texts'
 
-/** City of the search that asked for the login. */
-const searchedCity = (from = '') => (from.startsWith('/search?') ? new URLSearchParams(from.split('?')[1]).get('city') : null)
-
 export function LoginPage() {
   const { state } = useLocation()
-  const city = searchedCity(state?.from)
   return (
     <AuthForm
       title="welcome_back"
-      hint={city ? t('site_log_in_for_city', city) : t('log_in_hint')}
+      hint={t(state?.from?.startsWith('/review/') ? 'site_log_in_for_review' : 'log_in_hint')}
       action="log_in"
       onSubmit={async (values) => {
         const email = values.email.trim()
@@ -39,11 +35,10 @@ export function LoginPage() {
 
 export function SignUpPage() {
   const { state } = useLocation()
-  const city = searchedCity(state?.from)
   return (
     <AuthForm
       title="create_account_title"
-      hint={city ? t('site_account_for_city', city) : t(state?.from === '/new' ? 'site_account_to_publish' : 'create_account_hint')}
+      hint={t(state?.from === '/new' ? 'site_account_to_publish' : 'create_account_hint')}
       action="sign_up"
       onSubmit={async (values) => {
         const [name, email] = [values.name.trim(), values.email.trim()]

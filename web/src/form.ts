@@ -20,6 +20,8 @@ export interface ReviewForm extends Location {
   number: string
   zip: string
   photos: (string | Blob)[]
+  /** Whether people without an account can read it too. */
+  openToVisitors: boolean
 }
 
 /** The fields that the form changes, as they are saved. */
@@ -30,11 +32,11 @@ export type ReviewContent = Pick<
 
 export const emptyForm: ReviewForm = {
   title: '', rating: 0, review: '', type: '', platform: '', listingUrl: '', startDate: '', endDate: '',
-  street: '', number: '', zip: '', photos: [],
+  street: '', number: '', zip: '', photos: [], openToVisitors: true,
 }
 
-export const toForm = ({ address, ...review }: Review): ReviewForm => ({
-  ...emptyForm,
+export const toForm = ({ address, ...review }: Review, openToVisitors: boolean): ReviewForm => ({
+  openToVisitors,
   title: review.title,
   rating: review.rating,
   review: review.review,

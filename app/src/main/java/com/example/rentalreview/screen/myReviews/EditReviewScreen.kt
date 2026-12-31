@@ -61,7 +61,8 @@ fun ReviewEditEntryScreen(
             onCityExpandedOptions = viewModel::onCityExpandedOptions,
             onStateSelected = viewModel::onStateSelected,
             onCitySelected = viewModel::onCitySelected,
-            onImageSelect = viewModel::onImageSelect
+            onImageSelect = viewModel::onImageSelect,
+            onOpenToVisitorsChanged = viewModel::onOpenToVisitorsChanged
         )
     }
 }

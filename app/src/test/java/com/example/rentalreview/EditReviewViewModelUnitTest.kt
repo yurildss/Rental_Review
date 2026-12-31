@@ -94,6 +94,7 @@ class EditReviewViewModelUnitTest {
 
         runBlocking {
             whenever(storageService.getReviewById("review_1")).thenReturn(mockReview)
+            whenever(storageService.isOpenToVisitors("review_1")).thenReturn(false)
             whenever(accountService.currentUserId).thenReturn("user_1")
             whenever(geoApiService.getCountry()).thenReturn(listOf(brazil, portugal))
             whenever(geoApiService.getState(any())).thenReturn(emptyList())
@@ -574,5 +575,6 @@ class EditReviewViewModelUnitTest {
         assertEquals(lisbon, address.state)
         assertEquals(City(4, "Sintra"), address.city)
         assertEquals("Av. Paulista", address.street)
+        assertEquals("Only the author opens an older review", false, saved.firstValue.openToVisitors)
     }
 }

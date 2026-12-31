@@ -11,6 +11,7 @@ import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Query
 import com.google.firebase.firestore.QuerySnapshot
+import com.google.firebase.firestore.WriteBatch
 import java.util.Date
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.runTest
@@ -19,8 +20,8 @@ import org.junit.Before
 import org.junit.Test
 import org.mockito.Mockito.mock
 import org.mockito.kotlin.any
-import org.mockito.kotlin.never
 import org.mockito.kotlin.verify
+import org.mockito.kotlin.verifyNoMoreInteractions
 import org.mockito.kotlin.whenever
 
 class StorageServiceImplUnitTest {
@@ -93,17 +94,24 @@ class StorageServiceImplUnitTest {
     }
 
     @Test
-    fun `delete removes only the document of the review`() = runTest {
+    fun `delete removes only the review and its public copy`() = runTest {
         val target = mock<DocumentReference>()
-        val other = mock<DocumentReference>()
-        whenever(target.delete()).thenReturn(Tasks.forResult(null))
-        whenever(reviews.document(any())).thenReturn(other)
+        val copy = mock<DocumentReference>()
+        val copies = mock<CollectionReference>()
+        val batch = mock<WriteBatch>()
+        whenever(firestore.collection("publicReviews")).thenReturn(copies)
         whenever(reviews.document("review_1")).thenReturn(target)
+        whenever(copies.document("review_1")).thenReturn(copy)
+        whenever(firestore.runBatch(any())).thenAnswer {
+            it.getArgument<WriteBatch.Function>(0).apply(batch)
+            Tasks.forResult<Void>(null)
+        }
 
         service.deleteReview("review_1")
 
-        verify(target).delete()
-        verify(other, never()).delete()
+        verify(batch).delete(target)
+        verify(batch).delete(copy)
+        verifyNoMoreInteractions(batch)
     }
 
     @Test

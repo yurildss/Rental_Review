@@ -1,6 +1,7 @@
 import appTexts from 'virtual:texts'
 import { siteTexts } from './siteTexts'
 
+export const CONTACT = 'habitold@zuhub.com.br'
 export type Language = 'en' | 'pt'
 const CHOICE = 'language'
 

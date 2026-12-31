@@ -10,7 +10,8 @@ import type { FeedPage } from './reviews'
 import { t } from './texts'
 
 interface ReviewListProps {
-  userId: string
+  /** Nobody when it is a visitor. */
+  userId?: string
   /** Only the one of the first render is used: change the `key` to load something else. */
   load: (after: QueryDocumentSnapshot | null) => Promise<FeedPage>
   empty: ReactNode

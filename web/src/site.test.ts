@@ -115,7 +115,7 @@ test('the address of an Airbnb host is never saved', () => {
   expect(stay.listingUrl).toBe('https://www.airbnb.com/rooms/123')
   const rental = toContent({ ...filled, listingUrl }, ['https://photo'])
   expect(rental).toMatchObject({ title: 'Boa casa', listingUrl: '', photos: ['https://photo'], address: { street: 'Rua A' } })
-  expect(toContent(toForm(toReview('1', { ...rental, imageUri: rental.photos })), rental.photos)).toEqual(rental)
+  expect(toContent(toForm(toReview('1', { ...rental, imageUri: rental.photos }), true), rental.photos)).toEqual(rental)
 })
 
 test('places without states or cities offer the larger place', () => {

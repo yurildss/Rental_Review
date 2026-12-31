@@ -63,6 +63,12 @@ export const review = (userId, minutesAgo, data) => ({
   address: { street: '', number: '', zip: '', countryCode: 'BR', ...PLACES.campinas, ...data.address },
 })
 
+/** With the copy that visitors read. */
+export async function saveOpen(id, data) {
+  const { userId, likesIds, comments, favoriteIdsUsers, ...shown } = data
+  await Promise.all([save(`reviews/${id}`, data), save(`publicReviews/${id}`, shown)])
+}
+
 export async function seed() {
   await clear()
   const [ana, bia, caio] = [
@@ -94,7 +100,8 @@ export async function seed() {
         review: 'Texto de exemplo para testar a rolagem da página e o tamanho dos cartões.',
       })),
   ]
-  await Promise.all(reviews.map((data, index) => save(`reviews/example${index + 1}`, data)))
+  // The second one is only for who has an account
+  await Promise.all(reviews.map((data, index) => index === 1 ? save(`reviews/example${index + 1}`, data) : saveOpen(`example${index + 1}`, data)))
   return { ana, bia, caio }
 }
 

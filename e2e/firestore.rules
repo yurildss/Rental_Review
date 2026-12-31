@@ -35,7 +35,38 @@ service cloud.firestore {
         && data().reason is string && data().reason.size() > 0 && data().reason.size() <= 100;
     }
 
+    // What visitors without an account read: a copy of the reviews whose author allows it, without
+    // who wrote, liked, saved or commented. It is saved and deleted together with the review
+    match /publicReviews/{review} {
+      function original() {
+        return /databases/$(database)/documents/reviews/$(review);
+      }
+
+      allow get: if true;
+      allow list: if request.query.limit <= 50;
+      allow create, update: if existsAfter(original())
+        && isMe(getAfter(original()).data.userId)
+        && isCopyOf(request.resource.data, getAfter(original()).data);
+      allow delete: if exists(original()) && isMe(get(original()).data.userId);
+    }
+
+    function isCopyOf(copy, review) {
+      let changes = copy.diff(review);
+      return changes.addedKeys().size() == 0 && changes.changedKeys().size() == 0
+        && !copy.keys().hasAny(['userId', 'likesIds', 'favoriteIdsUsers', 'comments']);
+    }
+
     match /reviews/{review} {
+      function copy() {
+        return /databases/$(database)/documents/publicReviews/$(review);
+      }
+
+      // Visitors must not see an old version
+      function copyIsUpToDate() {
+        return !existsAfter(copy()) || isCopyOf(getAfter(copy()).data, request.resource.data);
+      }
+
+
       function before(field) {
         return resource.data.get(field, []);
       }
@@ -80,8 +111,8 @@ service cloud.firestore {
         && after('likesIds').size() == 0
         && after('favoriteIdsUsers').size() == 0
         && after('comments').size() == 0;
-      allow delete: if isMe(resource.data.userId);
-      allow update: if isMe(resource.data.userId) && validText()
+      allow delete: if isMe(resource.data.userId) && !existsAfter(copy());
+      allow update: if isMe(resource.data.userId) && validText() && copyIsUpToDate()
         && changesOnly(['title', 'type', 'platform', 'listingUrl', 'startDate', 'endDate',
                         'rating', 'review', 'address', 'imageUri']);
       allow update: if signedIn()

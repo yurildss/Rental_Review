@@ -54,10 +54,52 @@ test('visitors search for a city and see it after the login', async ({ page }) =
   await page.getByLabel('Cidade').fill('campinas')
   await page.getByRole('option', { name: 'Campinas', exact: true }).click()
   await page.getByRole('button', { name: 'Ver avaliações' }).click()
-  await expect(page.getByText('para ver as avaliações em Campinas')).toBeVisible()
-  await logIn(page)
   await expect(page.getByRole('heading', { name: 'Avaliações em Campinas' })).toBeVisible()
-  await expect(page.locator('article').first()).toBeVisible()
+  await expect(page.locator('article h2').first()).toHaveText('Apartamento claro perto do parque')
+  // Only for who has an account
+  await page.goto('/search?country=BR&state=PE&city=Recife')
+  await expect(page.getByRole('heading', { name: /^Nenhuma avaliação em Recife/ })).toBeVisible()
+  await page.locator('main').getByRole('link', { name: 'Entrar' }).click()
+  await logIn(page)
+  await expect(page.getByText('Casa de praia para fim de semana')).toBeVisible()
+})
+
+test('visitors read an open review, without the people in it', async ({ page }) => {
+  const answers: Promise<string>[] = []
+  page.on('response', (answer) => void (answer.url().includes(':8080') && answers.push(answer.text().catch(() => ''))))
+  await page.goto('/')
+  await expect(page.locator('article')).toHaveCount(6)
+  await expect(page.getByText('Casa de praia para fim de semana')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /^(Curtir|Salvar)/ })).toHaveCount(0)
+  await page.getByRole('link', { name: 'Apartamento claro perto do parque' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Apartamento claro perto do parque' })).toBeVisible()
+  await expect(page.getByText('Rua A, 10, Campinas, São Paulo, Brasil')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Denunciar avaliação' })).toHaveAttribute('href', /^mailto:.*example1$/)
+  await expect(page.getByText('cachorro')).toHaveCount(0)
+  const received = (await Promise.all(answers)).join()
+  expect(received).toContain('Apartamento claro')
+  for (const secret of [ids.ana, ids.bia, ids.caio, 'Caio Lima', 'cachorro']) expect(received).not.toContain(secret)
+
+  await page.locator('main').getByRole('link', { name: 'Entrar' }).click()
+  await logIn(page)
+  await expect(page.getByText('O condomínio aceita cachorro?')).toBeVisible()
+  await page.getByLabel('Perfil').click()
+  await page.getByRole('button', { name: 'Sair' }).click()
+  await expect(page.getByRole('heading', { name: 'Perguntas e comentários' })).toBeVisible()
+  await expect(page.getByText('O condomínio aceita cachorro?')).toHaveCount(0)
+})
+
+test('the author closes a review to visitors and opens it again', async ({ page }) => {
+  await open(page, '/my-reviews')
+  const visitors = page.getByRole('switch', { name: 'Mostrar também para quem não tem conta' })
+  for (const isOpen of [false, true]) {
+    await page.goto('/review/example3/edit')
+    await expect(visitors).toBeChecked({ checked: !isOpen })
+    await visitors.click()
+    await page.getByRole('button', { name: 'Salvar alterações' }).click()
+    await expect(page.getByRole('heading', { level: 1, name: 'Quarto pequeno, mas bem localizado' })).toBeVisible()
+    expect(await saved('publicReviews/example3')).toEqual(isOpen ? shownIn(await saved('reviews/example3')) : null)
+  }
 })
 
 test('visitors find the example, the questions and the way to publish', async ({ page }) => {
@@ -255,6 +297,8 @@ async function saved(path: string) {
   const answer = await fetch(`${DATABASE}/${path}`, { headers: { Authorization: 'Bearer owner' } })
   return answer.ok ? (await answer.json()).fields : null
 }
+/** What visitors can read of a review. */
+const shownIn = ({ userId, likesIds, comments, favoriteIdsUsers, ...shown }: Record<string, unknown>) => shown
 const idsIn = (field: { arrayValue: { values?: { stringValue: string }[] } }) =>
   (field.arrayValue.values ?? []).map((value) => value.stringValue)
 
@@ -268,9 +312,10 @@ async function choose(page: Page, label: string, typed: string, option: string) 
 }
 
 async function open(page: Page, path: string) {
-  await page.goto(path === '/' ? '/login' : path)
+  await page.goto('/login')
   await logIn(page)
   await expect(page.getByLabel('Perfil')).toBeVisible()
+  if (path !== '/') await page.goto(path)
 }
 
 test('likes and saves from the feed, and finds it in the favorites', async ({ page }) => {
@@ -422,6 +467,7 @@ test('publishes a review with photos, as the app does', async ({ page }) => {
     countryCode: { stringValue: 'BR' }, name: { stringValue: 'Pernambuco' }, iso2: { stringValue: 'PE' },
   })
   expect(country.mapValue.fields.iso3).toEqual({ stringValue: 'BRA' })
+  expect(await saved(`publicReviews/${page.url().split('/').pop()}`)).toEqual(shownIn(document))
   await page.goto('/')
   await expect(page.locator('article h2').first()).toHaveText('Estúdio perto da praia')
 })
@@ -471,6 +517,7 @@ test('deletes a review only after confirming', async ({ page }) => {
   await page.getByRole('button', { name: 'Excluir', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Você ainda não tem avaliações' })).toBeVisible()
   expect(await saved('reviews/example3')).toBeNull()
+  expect(await saved('publicReviews/example3')).toBeNull()
 })
 
 test('reviews of other people cannot be edited or deleted', async ({ page }) => {
@@ -583,6 +630,8 @@ test('deletes the account and all that the person left, and nothing else', async
   const reviews = await allIn('reviews')
   expect(reviews).toHaveLength(before - 1) // Only example3 was hers
   expect(JSON.stringify(reviews)).not.toContain(ids.ana)
+  expect(await saved('publicReviews/example3')).toBeNull()
+  expect(await saved('publicReviews/example1')).not.toBeNull()
   const marked = await saved('reviews/marked')
   expect(idsIn(marked.likesIds)).toEqual([ids.bia])
   expect(marked.comments.arrayValue.values).toHaveLength(1)

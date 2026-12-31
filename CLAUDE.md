@@ -51,10 +51,12 @@ The application id is `com.habitold.app`, which `app/google-services.json` must 
 
 **Data model:** each review is one document in the Firestore `reviews` collection, with likes (`likesIds`), favorites (`favoriteIdsUsers`) and comments embedded as arrays, changed with `arrayUnion`/`arrayRemove`. User profiles live in `users/{uid}`. Favorites are found by querying reviews, not stored on the user.
 
+**Visitors without an account** (website only) read `publicReviews/{id}`, a copy of the review without who wrote, liked, saved or commented, because the rules cannot hide part of a document. The author chooses it in the form: on in new reviews, off in the ones older than the option. Whatever saves or deletes a review must do the same to the copy in the same batch (`StorageServiceImpl`, `web/src/reviews.ts`): the rules refuse a copy that is different or left behind. A review removed by hand in the Firebase console needs its copy removed too.
+
 **Adding a field to `Review`** touches several hand-written mappings:
 - `helper/ReviewMapper.kt` (Firestore → `Review`; also accepts the legacy format where `imageUri` was a single string)
 - `toReviewUiState()`, duplicated in the feed, search, favorites and my reviews ViewModels
-- `StorageServiceImpl.updateReview`, which updates only an explicit list of form fields so that likes, comments, favorites, author and timestamp survive an edit
+- `Review.content()` in `StorageServiceImpl`, the explicit list of form fields saved in an edit and in the copy for visitors, so that likes, comments, favorites, author and timestamp survive an edit
 - the `Review(...)` construction in both `ReviewScreenViewModel.onSave` and `EditReviewViewModel.onSave`
 
 **Airbnb stays** are reviews with `platform = "Airbnb"` (empty for regular rentals and older reviews). Their street and number are never saved, because reviews are public, and `listingUrl` only holds what `airbnbListingUrl()` (`model/Airbnb.kt`) returns. Airbnb's guidelines allow naming it, but not using its logo or suggesting a partnership.

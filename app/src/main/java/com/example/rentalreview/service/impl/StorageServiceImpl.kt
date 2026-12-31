@@ -23,7 +23,13 @@ class StorageServiceImpl @Inject constructor(
 ) : StorageService  {
 
     override suspend fun saveReview(review: Review) {
-        firestore.collection(REVIEWS).add(review).await()
+        val document = firestore.collection(REVIEWS).document()
+        firestore.runBatch { batch ->
+            batch.set(document, review)
+            if (review.openToVisitors) {
+                batch.set(publicCopy(document.id), review.content() + (CREATE_AT to FieldValue.serverTimestamp()))
+            }
+        }.await()
     }
 
     override suspend fun getReviews(): List<Review?> = feedPage { it }
@@ -109,30 +115,45 @@ class StorageServiceImpl @Inject constructor(
         reviewId: String,
         review: Review
     ) {
-        // Only the fields editable in the form: likes, comments, favorites,
-        // author and timestamp must survive an edit.
-        firestore.collection(REVIEWS)
-            .document(reviewId)
-            .update(
-                mapOf(
-                    "title" to review.title,
-                    "type" to review.type,
-                    "platform" to review.platform,
-                    "listingUrl" to review.listingUrl,
-                    "startDate" to review.startDate,
-                    "endDate" to review.endDate,
-                    "rating" to review.rating,
-                    "review" to review.review,
-                    "address" to review.address,
-                    "imageUri" to review.imageUri
-                )
-            )
-            .await()
+        val document = firestore.collection(REVIEWS).document(reviewId)
+        val content = review.content()
+        // As it was saved: a Date would lose part of it, and the copy must be exactly the same
+        val timestamp = if (review.openToVisitors) document.get().await().getTimestamp(CREATE_AT) else null
+        firestore.runBatch { batch ->
+            batch.update(document, content)
+            if (review.openToVisitors) batch.set(publicCopy(reviewId), content + listOfNotNull(timestamp?.let { CREATE_AT to it }))
+            else batch.delete(publicCopy(reviewId))
+        }.await()
     }
+
+    override suspend fun isOpenToVisitors(reviewId: String) = publicCopy(reviewId).get().await().exists()
+
+    /** What visitors of the website read. The security rules require it to be equal to the review. */
+    private fun publicCopy(reviewId: String) = firestore.collection(PUBLIC_REVIEWS).document(reviewId)
+
+    /**
+     * Only the fields editable in the form: likes, comments, favorites, author and timestamp must
+     * survive an edit, and visitors must not see who wrote, liked or commented.
+     */
+    private fun Review.content() = mapOf(
+        "title" to title,
+        "type" to type,
+        "platform" to platform,
+        "listingUrl" to listingUrl,
+        "startDate" to startDate,
+        "endDate" to endDate,
+        "rating" to rating,
+        "review" to review,
+        "address" to address,
+        "imageUri" to imageUri
+    )
 
     /** Likes, comments and favorites live in the document and go with it; the photos stay on Cloudinary. */
     override suspend fun deleteReview(reviewId: String) {
-        firestore.collection(REVIEWS).document(reviewId).delete().await()
+        firestore.runBatch { batch ->
+            batch.delete(firestore.collection(REVIEWS).document(reviewId))
+            batch.delete(publicCopy(reviewId))
+        }.await()
     }
 
     /**
@@ -154,7 +175,7 @@ class StorageServiceImpl @Inject constructor(
 
     private suspend fun removeUser(review: DocumentSnapshot, userId: String) {
         if (review.getString("userId") == userId) {
-            review.reference.delete().await()
+            deleteReview(review.id)
             return
         }
         for (field in listOf(LIKES_IDS, FAVORITES)) {
@@ -194,6 +215,7 @@ class StorageServiceImpl @Inject constructor(
 
     companion object Collections{
         const val REVIEWS = "reviews"
+        const val PUBLIC_REVIEWS = "publicReviews"
         const val FEED_PAGE = 6L
         const val PAGE_TO_CLEAN = 100L
         const val CREATE_AT = "timestamp"

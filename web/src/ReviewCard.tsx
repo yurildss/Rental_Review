@@ -19,7 +19,7 @@ export const reviewTarget = ({ id, userId, title }: Review): ModerationTarget =>
 })
 
 /** Summary of a review, shared by every list. */
-export function ReviewCard({ review, userId }: ReviewProps) {
+export function ReviewCard({ review, userId }: { review: Review; userId?: string }) {
   const link = useRef<HTMLAnchorElement>(null)
   return (
     <article className="card">
@@ -36,27 +36,31 @@ export function ReviewCard({ review, userId }: ReviewProps) {
         <AddressLine address={review.address} />
         <p className="summary">{review.review}</p>
       </div>
-      <div className="actionsRow">
-        <LikeButton review={review} userId={userId} />
-        <Link
-          className="action"
-          to={`/review/${review.id}#comments`}
-          state={{ fromList: true }}
-          aria-label={`${t('comments_count', review.comments.length)}: ${review.title}`}
-        >
-          <Icon name="comment" />
-          {review.comments.length}
-        </Link>
-        <SaveButton review={review} userId={userId} />
-        {review.userId === userId ? (
-          <OwnerActions review={review} />
-        ) : (
-          <ModerationMenu target={reviewTarget(review)} userId={userId} />
-        )}
-      </div>
+      {userId && <CardActions review={review} userId={userId} />}
     </article>
   )
 }
+
+const CardActions = ({ review, userId }: ReviewProps) => (
+  <div className="actionsRow">
+    <LikeButton review={review} userId={userId} />
+    <Link
+      className="action"
+      to={`/review/${review.id}#comments`}
+      state={{ fromList: true }}
+      aria-label={`${t('comments_count', review.comments.length)}: ${review.title}`}
+    >
+      <Icon name="comment" />
+      {review.comments.length}
+    </Link>
+    <SaveButton review={review} userId={userId} />
+    {review.userId === userId ? (
+      <OwnerActions review={review} />
+    ) : (
+      <ModerationMenu target={reviewTarget(review)} userId={userId} />
+    )}
+  </div>
+)
 
 export function LikeButton(props: ReviewProps) {
   const { likesIds } = props.review

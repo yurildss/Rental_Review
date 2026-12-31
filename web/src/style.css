@@ -440,3 +440,16 @@ legend { padding: 0; margin-bottom: 8px; font-weight: 600; font-size: 15px }
 .commentForm textarea { flex: 1; min-height: 54px }
 .commentForm .button { width: 54px; min-height: 54px; padding: 0 }
 .commentForm .icon { margin: 0 }
+.switch { display: flex; align-items: center; gap: 14px; min-height: 48px; font-weight: 600; cursor: pointer }
+.switch input {
+  appearance: none; flex: none; position: relative; width: 52px; height: 32px; margin: 0; border-radius: 99px; background: var(--outline);
+  cursor: pointer; transition: background .15s;
+}
+.switch input::after { content: ''; position: absolute; inset: 4px auto 4px 4px; width: 24px; border-radius: 50%; background: var(--surface); transition: translate .15s }
+.switch input:checked { background: var(--blue) }
+.switch input:checked::after { translate: 20px }
+.latest .grid { margin-top: 32px }
+.visitor { margin: 32px 0 0; padding-block: 12px }
+.visitor a { font-weight: 650; padding: 8px; color: inherit }
+.visitorNote .actions { display: flex; flex-wrap: wrap; gap: 12px }
+.visitorNote > a { align-self: flex-start; padding-block: 12px; font-weight: 600 }

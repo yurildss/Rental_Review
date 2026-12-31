@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
-import { useLocation, useNavigationType, useSearchParams } from 'react-router'
+import { Link, useLocation, useNavigationType, useSearchParams } from 'react-router'
 import { EmptyState, Icon, usePageTitle } from './components'
 import type { Location } from './form'
 import { localizedPlace } from './labels'
@@ -7,7 +7,7 @@ import { LocationFields } from './LocationFields'
 import { citiesOf, loadCountries, loadPlaces, statesOf } from './locations'
 import { AIRBNB, type Review } from './model'
 import { ReviewList } from './ReviewList'
-import { loadCity } from './reviews'
+import { loadCity, loadPublicCity } from './reviews'
 import { t } from './texts'
 
 const REGULAR = 'regular'
@@ -15,9 +15,9 @@ const REGULAR = 'regular'
 export const searchPath = (country: string, state: string, city: string) => `/search?${new URLSearchParams({ country, state, city })}`
 
 /** The search is in the address of the page, which can be shared. */
-export function SearchPage({ userId }: { userId: string }) {
+export function SearchPage({ userId }: { userId?: string }) {
   const [params, setParams] = useSearchParams()
-  const { state } = useLocation()
+  const { state, pathname, search: address } = useLocation()
   const [country, region, city, platform] = ['country', 'state', 'city', 'platform'].map((name) => params.get(name) ?? '')
   const search = JSON.stringify([country, region, city, state?.at])
   const [place, setPlace] = useState<Location>({})
@@ -69,7 +69,7 @@ export function SearchPage({ userId }: { userId: string }) {
             <ReviewList
               key={search}
               userId={userId}
-              load={() => loadCity(city)}
+              load={() => (userId ? loadCity(city) : loadPublicCity(city))}
               filter={isShown}
               toolbar={(reviews) =>
                 new Set(reviews.map((review) => review.platform)).size > 1 && (
@@ -84,6 +84,12 @@ export function SearchPage({ userId }: { userId: string }) {
               }
               empty={<EmptyState inPage title={t('no_reviews_in', cityName)} hint={t('no_reviews_in_hint')} />}
             />
+            {!userId && (
+              <p className="notice visitor">
+                {t('site_visitor_search')}
+                <Link to="/login" state={{ from: pathname + address }}>{t('log_in')}</Link>
+              </p>
+            )}
           </>
         ) : (
           <EmptyState inPage title={t('site_choose_city')} hint={t('site_choose_city_hint')} />

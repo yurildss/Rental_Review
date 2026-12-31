@@ -24,6 +24,7 @@ object LocalFirebase {
     private const val HOST = "10.0.2.2"
     private const val AUTH_PORT = 9099
     private const val FIRESTORE_PORT = 8080
+    val PRIVATE_FIELDS = setOf("userId", "likesIds", "favoriteIdsUsers", "comments")
     const val PASSWORD = "password123yY"
 
     private val auth get() = FirebaseAuth.getInstance()
@@ -77,12 +78,11 @@ object LocalFirebase {
         minutesAgo: Int = 0,
         likes: List<String> = emptyList(),
         comments: List<String> = emptyList(),
-        fields: Map<String, Any?> = emptyMap()
+        fields: Map<String, Any?> = emptyMap(),
+        openToVisitors: Boolean = false
     ): String {
         val id = UUID.randomUUID().toString()
-        write(
-            "reviews/$id",
-            mapOf(
+        val review = mapOf(
                 "timestamp" to Instant.now().minusSeconds(minutesAgo * 60L),
                 "title" to title,
                 "rating" to 4,
@@ -105,7 +105,8 @@ object LocalFirebase {
                 "userId" to userId,
                 "imageUri" to emptyList<String>()
             ) + fields
-        )
+        write("reviews/$id", review)
+        if (openToVisitors) write("publicReviews/$id", review - PRIVATE_FIELDS)
         return id
     }
 
@@ -128,6 +129,11 @@ object LocalFirebase {
 
     /** Null when it does not exist. Dates come as [Instant]. */
     fun review(id: String): Map<String, Any?>? = read("reviews/$id")
+
+    /** What visitors of the website can read. Null when they cannot. */
+    fun publicCopy(id: String): Map<String, Any?>? = read("publicReviews/$id")
+
+    fun publicCopies() = all("publicReviews")
 
     fun reviewTitled(title: String): Map<String, Any?> = all("reviews").single { it["title"] == title }
 

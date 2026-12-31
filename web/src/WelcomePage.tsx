@@ -4,6 +4,9 @@ import { AddressLine, Icon, RatingStars, Tags, usePageTitle } from './components
 import type { Location } from './form'
 import { periodText } from './labels'
 import { LocationFields } from './LocationFields'
+import type { Review } from './model'
+import { ReviewCard } from './ReviewCard'
+import { loadPublicLatest } from './reviews'
 import { searchPath } from './SearchPage'
 import { Street } from './Street'
 import { language, sitePage, t } from './texts'
@@ -18,7 +21,7 @@ const EXAMPLE_ADDRESS = {
 }
 const NUMBERS = [1, 2, 3] as const
 
-/** What visitors see before the login. Reviews are only for who has an account, so the one here is an example. */
+/** What visitors see before the login. */
 export function WelcomePage() {
   usePageTitle()
   const { hash, key } = useLocation()
@@ -39,6 +42,8 @@ export function WelcomePage() {
         <CitySearch />
         <ExampleReview />
       </div>
+
+      <LatestReviews />
 
       <section className="band compare">
         <div>
@@ -106,6 +111,26 @@ export function WelcomePage() {
         <Street />
       </section>
     </>
+  )
+}
+
+/** Only appears when there is something to show. */
+function LatestReviews() {
+  const [reviews, setReviews] = useState<Review[]>([])
+  useEffect(() => {
+    let current = true
+    loadPublicLatest().then((found) => current && setReviews(found.reviews), () => {})
+    return () => void (current = false)
+  }, [])
+  if (!reviews.length) return null
+  return (
+    <section className="band latest">
+      <h2>{t('latest_reviews')}</h2>
+      <p className="hint">{t('site_feed_hint')}</p>
+      <div className="grid">
+        {reviews.map((review) => <ReviewCard key={review.id} review={review} />)}
+      </div>
+    </section>
   )
 }
 
